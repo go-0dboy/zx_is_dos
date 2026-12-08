@@ -106,5 +106,257 @@
     "url": "http://atmturbo.nedopc.com/download/isdos/modplay/modp_tas.zip",
     "title": "MOD Player, TASiS, комплект исходников",
     "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "periodicals/zxpress/IG11.zip",
+    "url": "https://zxpress.ru/files/IG11.zip",
+    "title": "info-guide/11 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/info-guide/11"
+  },
+  {
+    "path": "periodicals/zxpress/AVRNEWS4.ZIP",
+    "url": "https://zxpress.ru/files/AVRNEWS4.ZIP",
+    "title": "avro-news/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/avro-news/04"
+  },
+  {
+    "path": "periodicals/zxpress/IZHNEW0D.ZIP",
+    "url": "https://zxpress.ru/files/IZHNEW0D.ZIP",
+    "title": "izhnews/0d — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/izhnews/0d"
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM1.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM1.ZIP",
+    "title": "zx-format/01 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/01"
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM2.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM2.ZIP",
+    "title": "zx-format/02 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/02"
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM3.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM3.ZIP",
+    "title": "zx-format/03 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/03"
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM4.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM4.ZIP",
+    "title": "zx-format/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/04"
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM5.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM5.ZIP",
+    "title": "zx-format/05 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/05"
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM6.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM6.ZIP",
+    "title": "zx-format/06 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/06"
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM8.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM8.ZIP",
+    "title": "zx-format/08 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/08"
+  },
+  {
+    "path": "periodicals/zxpress/ZXNEWS39.ZIP",
+    "url": "https://zxpress.ru/files/ZXNEWS39.ZIP",
+    "title": "zx-news/39 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-news/39"
+  },
+  {
+    "path": "periodicals/zxpress/NEMOFAQ3.ZIP",
+    "url": "https://zxpress.ru/files/NEMOFAQ3.ZIP",
+    "title": "nemofaq/03 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/nemofaq/03"
+  },
+  {
+    "path": "periodicals/zxpress/NEMOFAQ4.ZIP",
+    "url": "https://zxpress.ru/files/NEMOFAQ4.ZIP",
+    "title": "nemofaq/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/nemofaq/04"
+  },
+  {
+    "path": "zxbyte/restarts.zip",
+    "url": "https://zxbyte.org/doc/isdos/restarts.zip",
+    "title": "ZXByte — restarts.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/hddboot.zip",
+    "url": "https://zxbyte.org/doc/isdos/hddboot.zip",
+    "title": "ZXByte — hddboot.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/LBA_KAY.zip",
+    "url": "https://zxbyte.org/doc/isdos/LBA_KAY.zip",
+    "title": "ZXByte — LBA_KAY.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/LBA_ATM.zip",
+    "url": "https://zxbyte.org/doc/isdos/LBA_ATM.zip",
+    "title": "ZXByte — LBA_ATM.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/MULTYKAY.zip",
+    "url": "https://zxbyte.org/doc/isdos/MULTYKAY.zip",
+    "title": "ZXByte — MULTYKAY.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/MULTYATM.zip",
+    "url": "https://zxbyte.org/doc/isdos/MULTYATM.zip",
+    "title": "ZXByte — MULTYATM.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/protect.zip",
+    "url": "https://zxbyte.org/doc/isdos/protect.zip",
+    "title": "ZXByte — protect.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/romdisk.zip",
+    "url": "https://zxbyte.org/doc/isdos/romdisk.zip",
+    "title": "ZXByte — romdisk.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/kformat.zip",
+    "url": "https://zxbyte.org/doc/isdos/kformat.zip",
+    "title": "ZXByte — kformat.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/kdi2flp.zip",
+    "url": "https://zxbyte.org/doc/isdos/kdi2flp.zip",
+    "title": "ZXByte — kdi2flp.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/ima2flp.zip",
+    "url": "https://zxbyte.org/doc/isdos/ima2flp.zip",
+    "title": "ZXByte — ima2flp.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/diskname_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/diskname_iSDOS.zip",
+    "title": "ZXByte — diskname_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/menu_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/menu_iSDOS.zip",
+    "title": "ZXByte — menu_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/trd_ram.zip",
+    "url": "https://zxbyte.org/doc/isdos/trd_ram.zip",
+    "title": "ZXByte — trd_ram.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/sv_trd.zip",
+    "url": "https://zxbyte.org/doc/isdos/sv_trd.zip",
+    "title": "ZXByte — sv_trd.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/sv_image.zip",
+    "url": "https://zxbyte.org/doc/isdos/sv_image.zip",
+    "title": "ZXByte — sv_image.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/ISPACK_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/ISPACK_iSDOS.zip",
+    "title": "ZXByte — ISPACK_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/ISPACK_TASiS.zip",
+    "url": "https://zxbyte.org/doc/isdos/ISPACK_TASiS.zip",
+    "title": "ZXByte — ISPACK_TASiS.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/cod2obj.zip",
+    "url": "https://zxbyte.org/doc/isdos/cod2obj.zip",
+    "title": "ZXByte — cod2obj.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/crw_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/crw_iSDOS.zip",
+    "title": "ZXByte — crw_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/cutter.zip",
+    "url": "https://zxbyte.org/doc/isdos/cutter.zip",
+    "title": "ZXByte — cutter.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "zxbyte/calc_TASiS.zip",
+    "url": "https://zxbyte.org/doc/isdos/calc_TASiS.zip",
+    "title": "ZXByte — calc_TASiS.zip",
+    "source": "https://zxbyte.org/?id=102"
+  },
+  {
+    "path": "nedopc/ATM_HDD.zip",
+    "url": "http://atmturbo.nedopc.com/download/ATM_HDD.zip",
+    "title": "NedoPC — ATM_HDD.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "nedopc/tas_541_200atm.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/tasis/tas_541_200atm.zip",
+    "title": "NedoPC — tas_541_200atm.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "nedopc/t540_104.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/tasis/t540_104.zip",
+    "title": "NedoPC — t540_104.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "nedopc/palitra.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/palitra/palitra.zip",
+    "title": "NedoPC — palitra.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "nedopc/edit_tas.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/is_edit/edit_tas.zip",
+    "title": "NedoPC — edit_tas.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "nedopc/exe.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/exe/exe.zip",
+    "title": "NedoPC — exe.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "nedopc/magic.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/magic/magic.zip",
+    "title": "NedoPC — magic.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
   }
 ]
