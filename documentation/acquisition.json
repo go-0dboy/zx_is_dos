@@ -1,0 +1,110 @@
+[
+  {
+    "path": "books/ISDOS_RP_1.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOS_RP_1.ZIP",
+    "title": "iS-DOS 1.0. Руководство пользователя, 1992",
+    "source": "https://zxpress.ru/ru/books/145"
+  },
+  {
+    "path": "books/ISDOSPOL.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOSPOL.ZIP",
+    "title": "iS-DOS. Руководство пользователя, Картавцев, 1992 по карточке каталога",
+    "source": "https://zxpress.ru/ru/books/44"
+  },
+  {
+    "path": "books/ISDOSPRG.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOSPRG.ZIP",
+    "title": "Программирование в среде iS-DOS. С. В. Криштопа, 1993 по карточке каталога",
+    "source": "https://zxpress.ru/en/books/129"
+  },
+  {
+    "path": "books/ISDOS1.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOS1.ZIP",
+    "title": "iS-DOS — первое знакомство. В. А. Елисеев",
+    "source": "https://zxpress.ru/ru/books/40"
+  },
+  {
+    "path": "api/ISD_REST.ZIP",
+    "url": "https://zxpress.ru/books_files/ISD_REST.ZIP",
+    "title": "Пакет документации о рестартах iS-DOS, приложения и листинги",
+    "source": "https://zxpress.ru/book.php?id=110"
+  },
+  {
+    "path": "api/is-dos-tasis_docs.zip",
+    "url": "http://atmturbo.nedopc.com/inf/books/isdos/is-dos&tasis_docs.zip",
+    "title": "Несортированный комплект документации по рестартам iS-DOS/TASiS в Word",
+    "source": "http://atmturbo.nedopc.com/atmcpm.htm"
+  },
+  {
+    "path": "distributions/tas_541_090evo.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/tasis/tas_541_090evo.zip",
+    "title": "TASiS 5.41 ZX-Evolution, дистрибутив 0.90.01",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "distributions/ch51_101.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/chic/ch51_101.zip",
+    "title": "iS-DOS Chic 5.01, дистрибутив 1.01",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "tools/ansiview_manual.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ansiview/ansiview_manual.zip",
+    "title": "Документация ANSI Viewer",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "drivers/is_hdd.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/is_hdd/is_hdd.zip",
+    "title": "Пакет драйверов HDD для iS-DOS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "drivers/is_boot.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/is_boot/is_boot.zip",
+    "title": "Загрузчик iS-DOS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "drivers/turbofdd.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/turbofdd/turbofdd.zip",
+    "title": "Поддержка FDD повышенной ёмкости",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "drivers/ed_atm.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ed_atm/ed_atm.zip",
+    "title": "RAM-диск ATM",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "drivers/ed_atm2t.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ed_atm2t/ed_atm2t.zip",
+    "title": "RAM-диск ATM, другая редакция",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "tools/ispc_isd.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ispacker/ispc_isd.zip",
+    "title": "iS-Packer для Classic/Chic",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "tools/ispc_tas.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ispacker/ispc_tas.zip",
+    "title": "iS-Packer для TASiS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "tools/modp_is.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/modplay/modp_is.zip",
+    "title": "MOD Player, iS-DOS, комплект исходников",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  },
+  {
+    "path": "tools/modp_tas.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/modplay/modp_tas.zip",
+    "title": "MOD Player, TASiS, комплект исходников",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm"
+  }
+]
