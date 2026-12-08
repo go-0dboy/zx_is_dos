@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/build-library.yml'
       - 'tools/build_research_library.py'
+      - 'tools/build_disk03.py'
+      - 'tools/import_recovery.py'
+      - 'isdos-recovery-2026-12-08.zip'
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,12 +23,15 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           python3 -m py_compile tools/build_research_library.py
+          if [ -f isdos-recovery-2026-12-08.zip ]; then python3 tools/import_recovery.py; fi
           python3 tools/build_research_library.py
+          python3 tools/build_disk03.py
       - name: Commit verified human-readable library
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add library
+          if [ -d archive ]; then git add archive; fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Organize original files, manuals, program cards and publications by human-readable names'
           git push origin HEAD:main
