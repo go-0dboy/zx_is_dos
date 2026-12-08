@@ -1,0 +1,298 @@
+[
+  {
+    "number": "07",
+    "address": "F77A",
+    "names_from_all_versions": [
+      "key",
+      "ttyin"
+    ],
+    "decoded": true,
+    "first_instruction": "JP $B04D"
+  },
+  {
+    "number": "08",
+    "address": "F77D",
+    "names_from_all_versions": [
+      "kwait"
+    ],
+    "decoded": true,
+    "first_instruction": "JP $B018"
+  },
+  {
+    "number": "09",
+    "address": "F780",
+    "names_from_all_versions": [
+      "ktest"
+    ],
+    "decoded": true,
+    "first_instruction": "JP $B039"
+  },
+  {
+    "number": "0B",
+    "address": "F78F",
+    "names_from_all_versions": [
+      "tycpl",
+      "prcpl"
+    ],
+    "decoded": true,
+    "first_instruction": "JP $BBF9"
+  },
+  {
+    "number": "15",
+    "address": "F7F5",
+    "names_from_all_versions": [],
+    "decoded": true,
+    "first_instruction": "RET"
+  },
+  {
+    "number": "10",
+    "address": "F966",
+    "names_from_all_versions": [
+      "g_cnfg",
+      "g_cnf"
+    ],
+    "decoded": true,
+    "first_instruction": "LD A,($F7B6)"
+  },
+  {
+    "number": "06",
+    "address": "F96E",
+    "names_from_all_versions": [
+      "quard"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $FD75"
+  },
+  {
+    "number": "19",
+    "address": "F978",
+    "names_from_all_versions": [
+      "newch"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $FBA0"
+  },
+  {
+    "number": "18",
+    "address": "F97D",
+    "names_from_all_versions": [
+      "crchn"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $FBB9"
+  },
+  {
+    "number": "11",
+    "address": "F985",
+    "names_from_all_versions": [
+      "g_key",
+      "g_ked"
+    ],
+    "decoded": true,
+    "first_instruction": "LD DE,$F779"
+  },
+  {
+    "number": "12",
+    "address": "F98D",
+    "names_from_all_versions": [
+      "g_typ",
+      "g_tyd"
+    ],
+    "decoded": true,
+    "first_instruction": "LD DE,$F78B"
+  },
+  {
+    "number": "13",
+    "address": "F996",
+    "names_from_all_versions": [
+      "g_blk",
+      "g_bld"
+    ],
+    "decoded": true,
+    "first_instruction": "LD DE,$F79D"
+  },
+  {
+    "number": "14",
+    "address": "F99E",
+    "names_from_all_versions": [
+      "g_drv"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $FB4F"
+  },
+  {
+    "number": "0A",
+    "address": "F9B0",
+    "names_from_all_versions": [
+      "type",
+      "ttyou"
+    ],
+    "decoded": true,
+    "first_instruction": "LD DE,($F798)"
+  },
+  {
+    "number": "0C",
+    "address": "F9C2",
+    "names_from_all_versions": [
+      "typos",
+      "prapd"
+    ],
+    "decoded": true,
+    "first_instruction": "LD ($F796),HL"
+  },
+  {
+    "number": "1A",
+    "address": "F9CC",
+    "names_from_all_versions": [
+      "swkey"
+    ],
+    "decoded": true,
+    "first_instruction": "LD HL,$F77A"
+  },
+  {
+    "number": "1B",
+    "address": "F9D6",
+    "names_from_all_versions": [
+      "swtyp"
+    ],
+    "decoded": true,
+    "first_instruction": "LD HL,$F78C"
+  },
+  {
+    "number": "1C",
+    "address": "F9E0",
+    "names_from_all_versions": [
+      "swblk"
+    ],
+    "decoded": true,
+    "first_instruction": "LD DE,$F79D"
+  },
+  {
+    "number": "1D",
+    "address": "FA51",
+    "names_from_all_versions": [
+      "ldnew"
+    ],
+    "decoded": true,
+    "first_instruction": "LD ($F7E6),A"
+  },
+  {
+    "number": "1E",
+    "address": "FA80",
+    "names_from_all_versions": [
+      "l_im2"
+    ],
+    "decoded": true,
+    "first_instruction": "AND A"
+  },
+  {
+    "number": "1F",
+    "address": "FB0B",
+    "names_from_all_versions": [
+      "erdrv"
+    ],
+    "decoded": true,
+    "first_instruction": "LD HL,($F7DD)"
+  },
+  {
+    "number": "0F",
+    "address": "FB13",
+    "names_from_all_versions": [
+      "binit"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F91B"
+  },
+  {
+    "number": "0D",
+    "address": "FB19",
+    "names_from_all_versions": [
+      "read",
+      "dread"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F91B"
+  },
+  {
+    "number": "0E",
+    "address": "FB25",
+    "names_from_all_versions": [
+      "write"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F91B"
+  },
+  {
+    "number": "16",
+    "address": "FB4F",
+    "names_from_all_versions": [
+      "stchn"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $FB5A"
+  },
+  {
+    "number": "17",
+    "address": "FB83",
+    "names_from_all_versions": [
+      "dlchn",
+      "delch"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $FB5A"
+  },
+  {
+    "number": "00",
+    "address": "FBF5",
+    "names_from_all_versions": [
+      "creat"
+    ],
+    "decoded": true,
+    "first_instruction": "LD H,$00"
+  },
+  {
+    "number": "01",
+    "address": "FC2F",
+    "names_from_all_versions": [
+      "clear"
+    ],
+    "decoded": true,
+    "first_instruction": "LD A,($F79D)"
+  },
+  {
+    "number": "05",
+    "address": "FC97",
+    "names_from_all_versions": [
+      "mltrd"
+    ],
+    "decoded": true,
+    "first_instruction": "PUSH HL"
+  },
+  {
+    "number": "04",
+    "address": "FD5F",
+    "names_from_all_versions": [
+      "unird"
+    ],
+    "decoded": true,
+    "first_instruction": "LD B,$01"
+  },
+  {
+    "number": "03",
+    "address": "FE4A",
+    "names_from_all_versions": [
+      "modwr"
+    ],
+    "decoded": true,
+    "first_instruction": "LD B,$01"
+  },
+  {
+    "number": "02",
+    "address": "FE98",
+    "names_from_all_versions": [
+      "flush"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $FEA4"
+  }
+]
