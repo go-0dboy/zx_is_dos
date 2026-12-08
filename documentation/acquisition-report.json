@@ -546,5 +546,1742 @@
         "crc32": "7a2009fd"
       }
     ]
+  },
+  {
+    "path": "periodicals/zxpress/IG11.zip",
+    "url": "https://zxpress.ru/files/IG11.zip",
+    "title": "info-guide/11 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/info-guide/11",
+    "status": "verified",
+    "size": 2950927,
+    "sha256": "11ce672e48ccca89fbf1de2838be308463c013ffef08f40f56e560b094250fb5",
+    "members": [
+      {
+        "name": "addendum/beeper_engines/introspec/octode_xl_demo/mr beep - interstellar drift (m4).sna",
+        "size": 49179,
+        "crc32": "09087169"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/octode_xl_demo/mr beep - night dancer (m2).sna",
+        "size": 49179,
+        "crc32": "f753e71e"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/octode_xl_demo/mr beep - psionic activity (x4).sna",
+        "size": 49179,
+        "crc32": "99a35f9b"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/octode_xl_demo/mr beep - spring is coming (x2).sna",
+        "size": 49179,
+        "crc32": "09bea30a"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/octode_xl_demo/octode.xl.asm",
+        "size": 5668,
+        "crc32": "844751f4"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/octode_xl_demo/shiru - default (x6).sna",
+        "size": 49179,
+        "crc32": "ffb711f7"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/cauldron2remix_newcore40.sna",
+        "size": 49179,
+        "crc32": "11527ed5"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/cauldron2remix_newcore56.sna",
+        "size": 49179,
+        "crc32": "79731deb"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/cauldron2remix_newcore64.sna",
+        "size": 49179,
+        "crc32": "102198a5"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/cauldron2remix_orig.tap",
+        "size": 1946,
+        "crc32": "ad6a8d8a"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/monkeymagic_newcore40.sna",
+        "size": 49179,
+        "crc32": "21a2f8c8"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/monkeymagic_newcore56.sna",
+        "size": 49179,
+        "crc32": "4fdb87c3"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/monkeymagic_newcore64.sna",
+        "size": 49179,
+        "crc32": "dd7b864f"
+      },
+      {
+        "name": "addendum/beeper_engines/introspec/savage_newcore/monkeymagic_orig.tap",
+        "size": 2057,
+        "crc32": "302be38f"
+      },
+      {
+        "name": "addendum/beeper_engines/jan deak/zx16.sna",
+        "size": 49179,
+        "crc32": "fcb0c4ef"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/anteater/anteater.sna",
+        "size": 49179,
+        "crc32": "7d2522c8"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/anteater/main.asm",
+        "size": 4136,
+        "crc32": "4d8cfe7d"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/ntropic/ntropic.asm",
+        "size": 3669,
+        "crc32": "01b9658d"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/ntropic/ntropic.sna",
+        "size": 49179,
+        "crc32": "4ac6a3d2"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/poww/poww.asm",
+        "size": 3633,
+        "crc32": "89c4f95c"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/poww/poww.sna",
+        "size": 49179,
+        "crc32": "27de1443"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/rawp/rawp.asm",
+        "size": 5103,
+        "crc32": "7b097614"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/rawp/rawp.sna",
+        "size": 49179,
+        "crc32": "db18c489"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/rawp/sampledata.asm",
+        "size": 3957,
+        "crc32": "3bc3b54c"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/inverting phases/test25.sna",
+        "size": 49179,
+        "crc32": "b4cef2be"
+      },
+      {
+        "name": "addendum/beeper_engines/utz/inverting phases/test50.sna",
+        "size": 49179,
+        "crc32": "28c7e7fd"
+      },
+      {
+        "name": "addendum/beeper_engines/alone coder/bitattack.sna",
+        "size": 49179,
+        "crc32": "efb69f05"
+      },
+      {
+        "name": "addendum/beeper_engines/alone coder/3 channel inverting phases.txt",
+        "size": 9715,
+        "crc32": "0a2f7460"
+      },
+      {
+        "name": "addendum/iar_samples/template/Cstartup.s01",
+        "size": 5769,
+        "crc32": "958c18a3"
+      },
+      {
+        "name": "addendum/iar_samples/template/Lnk.xcl",
+        "size": 1043,
+        "crc32": "acb82886"
+      },
+      {
+        "name": "addendum/iar_samples/template/main.c",
+        "size": 30,
+        "crc32": "da36a9d1"
+      },
+      {
+        "name": "addendum/iar_samples/template/make_c.bat",
+        "size": 301,
+        "crc32": "5b626c62"
+      },
+      {
+        "name": "addendum/iar_samples/testputcharlib/Cstartup.s01",
+        "size": 5769,
+        "crc32": "958c18a3"
+      },
+      {
+        "name": "addendum/iar_samples/testputcharlib/Lnk.xcl",
+        "size": 1043,
+        "crc32": "acb82886"
+      },
+      {
+        "name": "addendum/iar_samples/testputcharlib/main.c",
+        "size": 206,
+        "crc32": "a8368158"
+      },
+      {
+        "name": "addendum/iar_samples/testputcharlib/make_c.bat",
+        "size": 301,
+        "crc32": "5b626c62"
+      },
+      {
+        "name": "addendum/iar_samples/z80/bin/Thumbs.db",
+        "size": 9216,
+        "crc32": "c41b1f68"
+      },
+      {
+        "name": "addendum/iar_samples/z80/bin/trdtool.exe",
+        "size": 22528,
+        "crc32": "9483f5bf"
+      },
+      {
+        "name": "addendum/iar_samples/z80/bin/xlink.exe",
+        "size": 2311168,
+        "crc32": "b7988f50"
+      },
+      {
+        "name": "addendum/iar_samples/basicloader/basic_loader.s01",
+        "size": 561,
+        "crc32": "94a52778"
+      },
+      {
+        "name": "addendum/iar_samples/basicloader/BOOT.$B",
+        "size": 273,
+        "crc32": "8cf87c53"
+      },
+      {
+        "name": "addendum/iar_samples/basicloader/make_c.bat",
+        "size": 169,
+        "crc32": "58b6ff51"
+      },
+      {
+        "name": "addendum/iar_samples/int/Cstartup.s01",
+        "size": 5769,
+        "crc32": "958c18a3"
+      },
+      {
+        "name": "addendum/iar_samples/int/Lnk.xcl",
+        "size": 1043,
+        "crc32": "acb82886"
+      },
+      {
+        "name": "addendum/iar_samples/int/main.c",
+        "size": 400,
+        "crc32": "cbcbda8c"
+      },
+      {
+        "name": "addendum/iar_samples/int/make_c.bat",
+        "size": 301,
+        "crc32": "5b626c62"
+      },
+      {
+        "name": "addendum/iar_samples/int_dust/Cstartup.s01",
+        "size": 5769,
+        "crc32": "958c18a3"
+      },
+      {
+        "name": "addendum/iar_samples/int_dust/Lnk.xcl",
+        "size": 1039,
+        "crc32": "17f0bd58"
+      },
+      {
+        "name": "addendum/iar_samples/int_dust/main.c",
+        "size": 372,
+        "crc32": "abf0cdec"
+      },
+      {
+        "name": "addendum/iar_samples/int_dust/make_c.bat",
+        "size": 301,
+        "crc32": "5b626c62"
+      },
+      {
+        "name": "addendum/iar_samples/mylib/graf.s01",
+        "size": 1519,
+        "crc32": "14cc5c65"
+      },
+      {
+        "name": "addendum/iar_samples/mylib/make_c.bat",
+        "size": 208,
+        "crc32": "c2ce62a3"
+      },
+      {
+        "name": "addendum/iar_samples/mylib/myim2.s01",
+        "size": 323,
+        "crc32": "7e14b1f0"
+      },
+      {
+        "name": "addendum/iar_samples/mylib/mylib.c",
+        "size": 729,
+        "crc32": "75a4c784"
+      },
+      {
+        "name": "addendum/iar_samples/mylib/mylib.h",
+        "size": 361,
+        "crc32": "44300a37"
+      },
+      {
+        "name": "addendum/iar_samples/mylib/mylib.r01",
+        "size": 1720,
+        "crc32": "caa05f5a"
+      },
+      {
+        "name": "addendum/iar_samples/mylib/mylib.xlib",
+        "size": 99,
+        "crc32": "b8e49a77"
+      },
+      {
+        "name": "addendum/iar_samples/pixeltest/Cstartup.s01",
+        "size": 5769,
+        "crc32": "958c18a3"
+      },
+      {
+        "name": "addendum/iar_samples/pixeltest/Lnk.xcl",
+        "size": 1043,
+        "crc32": "acb82886"
+      },
+      {
+        "name": "addendum/iar_samples/pixeltest/main.c",
+        "size": 219,
+        "crc32": "5a63f190"
+      },
+      {
+        "name": "addendum/iar_samples/pixeltest/make_c.bat",
+        "size": 301,
+        "crc32": "5b626c62"
+      },
+      {
+        "name": "addendum/iar_samples/putchar/Cstartup.s01",
+        "size": 5769,
+        "crc32": "958c18a3"
+      },
+      {
+        "name": "addendum/iar_samples/putchar/Lnk.xcl",
+        "size": 953,
+        "crc32": "4ec2bd2d"
+      },
+      {
+        "name": "addendum/iar_samples/putchar/main.c",
+        "size": 855,
+        "crc32": "48897640"
+      },
+      {
+        "name": "addendum/iar_samples/putchar/make_c.bat",
+        "size": 301,
+        "crc32": "5b626c62"
+      },
+      {
+        "name": "addendum/L7engine_defines/defines.asm",
+        "size": 10995,
+        "crc32": "8b66b00e"
+      },
+      {
+        "name": "addendum/L7engine_defines/structure",
+        "size": 9864,
+        "crc32": "83c7595a"
+      },
+      {
+        "name": "addendum/pt3_doc/ACBDOC.txt",
+        "size": 3695,
+        "crc32": "680c0e24"
+      },
+      {
+        "name": "addendum/pt3_doc/PT3-63I.asc",
+        "size": 674,
+        "crc32": "64a8b09c"
+      },
+      {
+        "name": "addendum/pt3_doc/PT3hist.txt",
+        "size": 28267,
+        "crc32": "1ea26602"
+      },
+      {
+        "name": "addendum/pt3_doc/PT3_71.asc",
+        "size": 1148,
+        "crc32": "911f63e2"
+      },
+      {
+        "name": "addendum/pt3_doc/PT3_7X.eng",
+        "size": 5082,
+        "crc32": "ab7cec34"
+      },
+      {
+        "name": "addendum/pt3_doc/PT3_7X.txt",
+        "size": 6195,
+        "crc32": "d05faebd"
+      },
+      {
+        "name": "addendum/pt3_doc/PTDOC.txt",
+        "size": 11830,
+        "crc32": "7d515e90"
+      },
+      {
+        "name": "addendum/pt3_doc/PTIDEAS.txt",
+        "size": 12455,
+        "crc32": "628a185f"
+      },
+      {
+        "name": "addendum/pt3_doc/pt_vs_vt.txt",
+        "size": 3128,
+        "crc32": "5a13646f"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/PT3X0B.asm",
+        "size": 22170,
+        "crc32": "bc01f577"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/depkmain.asm",
+        "size": 546,
+        "crc32": "0107c14e"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/megaLZunpack.asm",
+        "size": 2648,
+        "crc32": "2346b53c"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/main.asm",
+        "size": 2425,
+        "crc32": "1ec5662e"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/compile.bat",
+        "size": 339,
+        "crc32": "e0b25ae4"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/purecode.c",
+        "size": 2143,
+        "crc32": "e8f93725"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/depkcode.c",
+        "size": 141,
+        "crc32": "e13bd975"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/code.c",
+        "size": 1879,
+        "crc32": "3fc201a3"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/BOOT.$B",
+        "size": 273,
+        "crc32": "0c7140a5"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/PT3X0B_init.asm",
+        "size": 1814,
+        "crc32": "3980f4d0"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/TB_REAL.$C!",
+        "size": 192,
+        "crc32": "11d85d68"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/TB_PT.$C!",
+        "size": 192,
+        "crc32": "56a8b257"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/TB_ST.$C!",
+        "size": 192,
+        "crc32": "5cb4f9e3"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/TB_ASM.$C!",
+        "size": 192,
+        "crc32": "b41f76ce"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/pt3parse.asm",
+        "size": 4619,
+        "crc32": "3b54dd47"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/b555.m.pt3",
+        "size": 1572,
+        "crc32": "abf01791"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/allcode.c",
+        "size": 33887,
+        "crc32": "f7ceb966"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/allcode.c.mlz",
+        "size": 1738,
+        "crc32": "f9ead707"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play/test.scl",
+        "size": 2345,
+        "crc32": "84034382"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/BOOT.$B",
+        "size": 273,
+        "crc32": "0c7140a5"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/TB_ASM.$C!",
+        "size": 192,
+        "crc32": "b41f76ce"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/TB_PT.$C!",
+        "size": 192,
+        "crc32": "56a8b257"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/TB_REAL.$C!",
+        "size": 192,
+        "crc32": "11d85d68"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/TB_ST.$C!",
+        "size": 192,
+        "crc32": "5cb4f9e3"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/depkmain.asm",
+        "size": 569,
+        "crc32": "ba324818"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/main.asm",
+        "size": 2245,
+        "crc32": "5980baef"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/megaLZunpack.asm",
+        "size": 2648,
+        "crc32": "2346b53c"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/compile.bat",
+        "size": 339,
+        "crc32": "e0b25ae4"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/allcode.c",
+        "size": 15938,
+        "crc32": "83bd7370"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/code.c",
+        "size": 4594,
+        "crc32": "e9a8e4c5"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/depkcode.c",
+        "size": 117,
+        "crc32": "5bd28d7d"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/purecode.c",
+        "size": 7746,
+        "crc32": "69e13a54"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/allcode.c.mlz",
+        "size": 4477,
+        "crc32": "2322d84b"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/PLAYFAS5.C",
+        "size": 27033,
+        "crc32": "90cb9840"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/PLAYFAS5.asm",
+        "size": 31305,
+        "crc32": "a660fa14"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/PLAYFAS5_init.asm",
+        "size": 4761,
+        "crc32": "720d3539"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/compiletap.bat",
+        "size": 318,
+        "crc32": "0119cb58"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/loader.TAP",
+        "size": 101,
+        "crc32": "6b0fce11"
+      },
+      {
+        "name": "addendum/pt3_players/pt3play_fast/ZAGA9.pt3",
+        "size": 4657,
+        "crc32": "e56122b2"
+      },
+      {
+        "name": "addendum/pt3_players/BD10PLAY.SCL",
+        "size": 25683,
+        "crc32": "ab1bacd1"
+      },
+      {
+        "name": "addendum/trdtool/Release/trdtool.exe",
+        "size": 22528,
+        "crc32": "3a72f5db"
+      },
+      {
+        "name": "addendum/trdtool/Release/trdtool.pdb",
+        "size": 338944,
+        "crc32": "9a34ffa9"
+      },
+      {
+        "name": "addendum/trdtool/trdtool/stdafx.cpp",
+        "size": 294,
+        "crc32": "53dba0bf"
+      },
+      {
+        "name": "addendum/trdtool/trdtool/stdafx.h",
+        "size": 320,
+        "crc32": "c3262ff7"
+      },
+      {
+        "name": "addendum/trdtool/trdtool/targetver.h",
+        "size": 765,
+        "crc32": "f3ebab66"
+      },
+      {
+        "name": "addendum/trdtool/trdtool/trdtool.cpp",
+        "size": 30289,
+        "crc32": "7f1c763c"
+      },
+      {
+        "name": "addendum/trdtool/trdtool/trdtool.vcproj",
+        "size": 4596,
+        "crc32": "49cedd42"
+      },
+      {
+        "name": "addendum/trdtool/trdtool.sln",
+        "size": 887,
+        "crc32": "5fe18f73"
+      },
+      {
+        "name": "addendum/video_pack/page0.asm",
+        "size": 3999,
+        "crc32": "02a8c3fd"
+      },
+      {
+        "name": "addendum/video_pack/VideoModeAtm320x200.cpp",
+        "size": 14436,
+        "crc32": "ae3c1dcd"
+      },
+      {
+        "name": "addendum/video_pack/VideoModeAtm320x200.h",
+        "size": 1873,
+        "crc32": "56631fd5"
+      },
+      {
+        "name": "addendum/video_pack/gfx_unpack.asm",
+        "size": 1469,
+        "crc32": "c8ae248e"
+      },
+      {
+        "name": "addendum/video_pack/animation.asm",
+        "size": 4457,
+        "crc32": "9c6f3f39"
+      },
+      {
+        "name": "addendum/Reconstruction Chaos party version compiled by Tiboh - see fixed version in TRD.SCL",
+        "size": 55579,
+        "crc32": "edb554e5"
+      },
+      {
+        "name": "addendum/bge307_doc/outdated/bge3o1.txt",
+        "size": 24336,
+        "crc32": "4d461bb1"
+      },
+      {
+        "name": "addendum/bge307_doc/outdated/bge222.txt",
+        "size": 16609,
+        "crc32": "a45432ac"
+      },
+      {
+        "name": "addendum/bge307_doc/outdated/bge240.txt",
+        "size": 14947,
+        "crc32": "abd69118"
+      },
+      {
+        "name": "addendum/bge307_doc/outdated/bge240fl.txt",
+        "size": 14667,
+        "crc32": "777178aa"
+      },
+      {
+        "name": "addendum/bge307_doc/outdated/bge241.txt",
+        "size": 15040,
+        "crc32": "78ffa69c"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-in_system/example.asm",
+        "size": 14849,
+        "crc32": "d162ccc2"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-in_system/KerBGE.asm",
+        "size": 12139,
+        "crc32": "b92ba329"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-in_system/NumGUI.asm",
+        "size": 844,
+        "crc32": "48a29c0d"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-in_system/ScrPrn.asm",
+        "size": 20840,
+        "crc32": "493a595d"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-in_system/outdated/GUI_2_x.txt",
+        "size": 14896,
+        "crc32": "e2dd1fff"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/missing_plug-ins.eng.txt",
+        "size": 686,
+        "crc32": "2c4a149a"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/ScrPrint.rus.txt",
+        "size": 5173,
+        "crc32": "e56ec6c1"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/CEv0_4c.rus.txt",
+        "size": 2846,
+        "crc32": "b7a28652"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/new_plug-ins_301.rus.txt",
+        "size": 6472,
+        "crc32": "339e0506"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/add.txt",
+        "size": 437,
+        "crc32": "c2add589"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/outdated/filters_demo_2_x.txt",
+        "size": 5317,
+        "crc32": "721eef08"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/outdated/standard_plug-ins_2_x.txt",
+        "size": 11260,
+        "crc32": "81cb152d"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/outdated/GScon_2_x.txt",
+        "size": 241,
+        "crc32": "1182d595"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/3color.add",
+        "size": 567,
+        "crc32": "503cff0b"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/add.add",
+        "size": 51,
+        "crc32": "02069232"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/addx.add",
+        "size": 3737,
+        "crc32": "0373a1ec"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/blc.add",
+        "size": 3489,
+        "crc32": "b936eed0"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/CEv0_4c.add",
+        "size": 931,
+        "crc32": "bea65007"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/chanker.add",
+        "size": 2415,
+        "crc32": "061084a4"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/cleaner.add",
+        "size": 1441,
+        "crc32": "50e5d48c"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/deform-6.add",
+        "size": 1935,
+        "crc32": "3c8d236d"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/example.add",
+        "size": 1926,
+        "crc32": "0f4aa40e"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/flager.add",
+        "size": 1536,
+        "crc32": "410b6db9"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/incliner.add",
+        "size": 650,
+        "crc32": "3a83522a"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/magnifer.add",
+        "size": 640,
+        "crc32": "0296f721"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/optim-.add",
+        "size": 261,
+        "crc32": "c63ac21e"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/optim1_1.add",
+        "size": 615,
+        "crc32": "54aa665e"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/scr-txt.add",
+        "size": 2959,
+        "crc32": "09c24fba"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/ScrPrint.add",
+        "size": 3057,
+        "crc32": "baf3b529"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/slide.add",
+        "size": 2516,
+        "crc32": "05f71c2e"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/spline3.add",
+        "size": 1484,
+        "crc32": "101f0de0"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/spriter.add",
+        "size": 3007,
+        "crc32": "be5847bb"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/traces.add",
+        "size": 4094,
+        "crc32": "890874b1"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/turner.add",
+        "size": 1100,
+        "crc32": "829a1baa"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/wizzard.add",
+        "size": 1757,
+        "crc32": "a94185df"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/zoomer.add",
+        "size": 180,
+        "crc32": "bac2c259"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/PrDrBB55.drv",
+        "size": 81,
+        "crc32": "2d4defd9"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/clown.plc",
+        "size": 1053,
+        "crc32": "7564c343"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/krueger.plc",
+        "size": 1269,
+        "crc32": "668b7310"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/rostov.plc",
+        "size": 1322,
+        "crc32": "56e32895"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/sinn.plc",
+        "size": 1284,
+        "crc32": "3c3430eb"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/tiden.plc",
+        "size": 1177,
+        "crc32": "87a721fc"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-ins/bin/wizard.plc",
+        "size": 1285,
+        "crc32": "f465b5ad"
+      },
+      {
+        "name": "addendum/bge307_doc/bge.eng.txt",
+        "size": 14784,
+        "crc32": "68788d28"
+      },
+      {
+        "name": "addendum/bge307_doc/bge_changes.txt",
+        "size": 8949,
+        "crc32": "b4d4754e"
+      },
+      {
+        "name": "addendum/bge307_doc/bge.rus.txt",
+        "size": 15684,
+        "crc32": "fa46de16"
+      },
+      {
+        "name": "addendum/bge307_doc/plug-in_system/GuiVar.asm",
+        "size": 5793,
+        "crc32": "564c8a68"
+      },
+      {
+        "name": "IG11rus.TRD",
+        "size": 655360,
+        "crc32": "b8680d55"
+      },
+      {
+        "name": "IG11eng.TRD",
+        "size": 655360,
+        "crc32": "77f36a06"
+      },
+      {
+        "name": "addendum/multicolor_scroll120fix48K.zip",
+        "size": 16556,
+        "crc32": "195acb27"
+      },
+      {
+        "name": "addendum/multicolor_scroll120fix48_128K.zip",
+        "size": 16694,
+        "crc32": "4378d349"
+      },
+      {
+        "name": "links.htm",
+        "size": 691,
+        "crc32": "08fe31ca"
+      },
+      {
+        "name": "addendum/¬á¬ αáí«ΓáΓ∞ ó ¬«¼á¡ñÑ.txt",
+        "size": 6721,
+        "crc32": "d6d292a5"
+      },
+      {
+        "name": "file_id.diz",
+        "size": 1275,
+        "crc32": "0ce95cb7"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/AVRNEWS4.ZIP",
+    "url": "https://zxpress.ru/files/AVRNEWS4.ZIP",
+    "title": "avro-news/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/avro-news/04",
+    "status": "verified",
+    "size": 32603,
+    "sha256": "d7368d4dc3686c0d1de195554fa1753ad5b5d7c1239eba095640295b383d7cb5",
+    "members": [
+      {
+        "name": "AVRNEWS4.SCL",
+        "size": 32823,
+        "crc32": "5067b714"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/IZHNEW0D.ZIP",
+    "url": "https://zxpress.ru/files/IZHNEW0D.ZIP",
+    "title": "izhnews/0d — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/izhnews/0d",
+    "status": "verified",
+    "size": 1068263,
+    "sha256": "fb24e962647d08e2567ac1188b4392081a16c0dd501ef3033fbfe420d6181ecd",
+    "members": [
+      {
+        "name": "IN_#0D_2.TRD",
+        "size": 655360,
+        "crc32": "ec3c9a8e"
+      },
+      {
+        "name": "IN_#0D_1.TRD",
+        "size": 655360,
+        "crc32": "25fa473d"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM1.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM1.ZIP",
+    "title": "zx-format/01 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/01",
+    "status": "verified",
+    "size": 432705,
+    "sha256": "9bdd227d234f3d8f541e4fd8e08174a5f8a7fec5325217a0d057949ab45d464f",
+    "members": [
+      {
+        "name": "ZX-FORM1.TRD",
+        "size": 655360,
+        "crc32": "c55ffe22"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM2.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM2.ZIP",
+    "title": "zx-format/02 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/02",
+    "status": "verified",
+    "size": 480484,
+    "sha256": "3f18e425a5478586a1b140e2480d9d1c2502eb1c036a9c4eea1e28f28d57db28",
+    "members": [
+      {
+        "name": "ZX-FORM2.TRD",
+        "size": 655360,
+        "crc32": "6891388e"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM3.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM3.ZIP",
+    "title": "zx-format/03 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/03",
+    "status": "verified",
+    "size": 531244,
+    "sha256": "2c1883c29ba1a454e47cc3f853fdd826066371d0d3687848ba37f87d381096a3",
+    "members": [
+      {
+        "name": "ZX-FORM3.TRD",
+        "size": 655360,
+        "crc32": "6ef8db3f"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM4.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM4.ZIP",
+    "title": "zx-format/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/04",
+    "status": "verified",
+    "size": 683063,
+    "sha256": "2da966cdf53af30ece82b60600b3ae5b1dccd7d3b93c543a1b3ce6201e9a8e91",
+    "members": [
+      {
+        "name": "ZX-FOR41.TRD",
+        "size": 655360,
+        "crc32": "2495319c"
+      },
+      {
+        "name": "ZX-FOR42.TRD",
+        "size": 655360,
+        "crc32": "535491c5"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM5.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM5.ZIP",
+    "title": "zx-format/05 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/05",
+    "status": "verified",
+    "size": 599334,
+    "sha256": "0c0e9ca1d506003416a0768c6035db0e85adbd0167f3c76abc6eb2acb2458fac",
+    "members": [
+      {
+        "name": "FILE_ID.DIZ",
+        "size": 479,
+        "crc32": "2c7b92c4"
+      },
+      {
+        "name": "ZX-FOR51.TRD",
+        "size": 655360,
+        "crc32": "aa21e824"
+      },
+      {
+        "name": "ZX-FOR52.TRD",
+        "size": 655360,
+        "crc32": "2c89a755"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM6.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM6.ZIP",
+    "title": "zx-format/06 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/06",
+    "status": "verified",
+    "size": 1160119,
+    "sha256": "516b860a68bee786436d4cbd719e5fafdd69ecf5d168cadbaf856870f560d054",
+    "members": [
+      {
+        "name": "ZX-FOR63.SCL",
+        "size": 43561,
+        "crc32": "db8d518e"
+      },
+      {
+        "name": "ZX-FOR61.TRD",
+        "size": 655360,
+        "crc32": "e9845293"
+      },
+      {
+        "name": "ZX-FOR62.TRD",
+        "size": 655360,
+        "crc32": "5d103c70"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZX-FORM8.ZIP",
+    "url": "https://zxpress.ru/files/ZX-FORM8.ZIP",
+    "title": "zx-format/08 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/08",
+    "status": "verified",
+    "size": 587848,
+    "sha256": "e9efcca43699de9ce013ad80f052527922010b6459f858d131d0a3225490cfb1",
+    "members": [
+      {
+        "name": "ZX-FORM8.TRD",
+        "size": 655360,
+        "crc32": "1dd70920"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/ZXNEWS39.ZIP",
+    "url": "https://zxpress.ru/files/ZXNEWS39.ZIP",
+    "title": "zx-news/39 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-news/39",
+    "status": "verified",
+    "size": 49178,
+    "sha256": "bdab39e205a92d21c2aa24a011bb50c35e6658bfaf8bd739efe9e0de0d138949",
+    "members": [
+      {
+        "name": "ZXNEWS39.SCL",
+        "size": 51995,
+        "crc32": "d873b701"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/NEMOFAQ3.ZIP",
+    "url": "https://zxpress.ru/files/NEMOFAQ3.ZIP",
+    "title": "nemofaq/03 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/nemofaq/03",
+    "status": "verified",
+    "size": 30129,
+    "sha256": "60b1e29bc95defb17fee6d3177b253b9af900c1b7152bc8efd5ad189d4c061b6",
+    "members": [
+      {
+        "name": "NEMOFAQ3.SCL",
+        "size": 33051,
+        "crc32": "cd329e76"
+      }
+    ]
+  },
+  {
+    "path": "periodicals/zxpress/NEMOFAQ4.ZIP",
+    "url": "https://zxpress.ru/files/NEMOFAQ4.ZIP",
+    "title": "nemofaq/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/nemofaq/04",
+    "status": "verified",
+    "size": 59095,
+    "sha256": "328116c37a3ddafd3162068832226e3488424c9f8ea283cede9b8d46362a5b95",
+    "members": [
+      {
+        "name": "NEMOFAQ4.SCL",
+        "size": 69431,
+        "crc32": "4213c48e"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/restarts.zip",
+    "url": "https://zxbyte.org/doc/isdos/restarts.zip",
+    "title": "ZXByte — restarts.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 694925,
+    "sha256": "a21257a590d385648ed5362782ad540c7b11ae23c02043d8dbfb10a2132e7948",
+    "members": [
+      {
+        "name": "Åα¿½«ªÑ¡¿∩.pdf",
+        "size": 197320,
+        "crc32": "9aab71db"
+      },
+      {
+        "name": "ÉÑßΓáαΓδ.pdf",
+        "size": 539116,
+        "crc32": "6d48aaa3"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/hddboot.zip",
+    "url": "https://zxbyte.org/doc/isdos/hddboot.zip",
+    "title": "ZXByte — hddboot.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 72347,
+    "sha256": "e5a93659e89dd32ef5699f34c99cbc80f5bed05c0df413293471ac5b18f1cab2",
+    "members": [
+      {
+        "name": "HDD BOOT.pdf",
+        "size": 74966,
+        "crc32": "4822a61f"
+      },
+      {
+        "name": "HDD_BOOT.ASM",
+        "size": 14711,
+        "crc32": "3e1ed89f"
+      },
+      {
+        "name": "HDD_BOOT.COD",
+        "size": 438,
+        "crc32": "fe37f1ed"
+      },
+      {
+        "name": "HDD_BOOT.HLP",
+        "size": 508,
+        "crc32": "131fa6d2"
+      },
+      {
+        "name": "is_dos soft.txt",
+        "size": 153,
+        "crc32": "d6c1c9a0"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/LBA_KAY.zip",
+    "url": "https://zxbyte.org/doc/isdos/LBA_KAY.zip",
+    "title": "ZXByte — LBA_KAY.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 4870,
+    "sha256": "4e9d3eeb9efb55f26a432f281e9ba7884bc9e3ea1c55be3b0516f810769f8b85",
+    "members": [
+      {
+        "name": "LBA_KAY.IMG",
+        "size": 15872,
+        "crc32": "1e42e9b2"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/LBA_ATM.zip",
+    "url": "https://zxbyte.org/doc/isdos/LBA_ATM.zip",
+    "title": "ZXByte — LBA_ATM.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 4232,
+    "sha256": "871774efd5cdd4ce72c16f3282478b82cde0e90d33da5309fffaacc3875fbf81",
+    "members": [
+      {
+        "name": "LBA_ATM.IMG",
+        "size": 15616,
+        "crc32": "3334538a"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/MULTYKAY.zip",
+    "url": "https://zxbyte.org/doc/isdos/MULTYKAY.zip",
+    "title": "ZXByte — MULTYKAY.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 10178,
+    "sha256": "49ed1f5ca8fa30ac175379d87d50ee593a6b1c79f2dc352d15f83c42114b17e7",
+    "members": [
+      {
+        "name": "MULTYKAY.IMG",
+        "size": 27136,
+        "crc32": "083b6683"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/MULTYATM.zip",
+    "url": "https://zxbyte.org/doc/isdos/MULTYATM.zip",
+    "title": "ZXByte — MULTYATM.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 10421,
+    "sha256": "174cbc10cbe5aed45261d2807a60159ef03a1635339700adcceb200602195a2c",
+    "members": [
+      {
+        "name": "MULTYATM.IMG",
+        "size": 27392,
+        "crc32": "8729cedd"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/protect.zip",
+    "url": "https://zxbyte.org/doc/isdos/protect.zip",
+    "title": "ZXByte — protect.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 2166,
+    "sha256": "2ce0805f8c7acbe5a1d9fab27653ac604fa95e248094f0a8a01a7f07c8ff3341",
+    "members": [
+      {
+        "name": "protect.img",
+        "size": 4864,
+        "crc32": "053c076f"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/romdisk.zip",
+    "url": "https://zxbyte.org/doc/isdos/romdisk.zip",
+    "title": "ZXByte — romdisk.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 5057,
+    "sha256": "f807e43294ae2dcc24add336cebfdb882fe757fc1e0d7f5750fa5c524ff8e254",
+    "members": [
+      {
+        "name": "ROM_IS (iS-DOS version).IMG",
+        "size": 7168,
+        "crc32": "9fb521b6"
+      },
+      {
+        "name": "ROM_TAS (TASiS version).IMG",
+        "size": 7168,
+        "crc32": "8f924398"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/kformat.zip",
+    "url": "https://zxbyte.org/doc/isdos/kformat.zip",
+    "title": "ZXByte — kformat.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 3662,
+    "sha256": "aef329afa1c22617fce97006a78e77ad4f435cdd6aa4dcede6f73c1babad8fae",
+    "members": [
+      {
+        "name": "KFORMAT.IMG",
+        "size": 9472,
+        "crc32": "b7c6e1e5"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/kdi2flp.zip",
+    "url": "https://zxbyte.org/doc/isdos/kdi2flp.zip",
+    "title": "ZXByte — kdi2flp.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 3514,
+    "sha256": "e993c680ad772708df45509f0784b95eaef867ee2b5faf5d325023b6944a17ef",
+    "members": [
+      {
+        "name": "KDI2FLP.IMG",
+        "size": 10240,
+        "crc32": "4009dbb6"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/ima2flp.zip",
+    "url": "https://zxbyte.org/doc/isdos/ima2flp.zip",
+    "title": "ZXByte — ima2flp.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 3640,
+    "sha256": "a1ec74c11ebae95247f830d29592d1e7d56c12ed541ae3ed868990d694a6eaf2",
+    "members": [
+      {
+        "name": "IMA2FLP.IMG",
+        "size": 8704,
+        "crc32": "2f2a2783"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/diskname_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/diskname_iSDOS.zip",
+    "title": "ZXByte — diskname_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 1539,
+    "sha256": "f972f87bd56e8c1bde2ec909c2282681d3fe26b873608d7bba5af4bd2af420cb",
+    "members": [
+      {
+        "name": "diskname_iSDOS.img",
+        "size": 3840,
+        "crc32": "9f3292fa"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/menu_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/menu_iSDOS.zip",
+    "title": "ZXByte — menu_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 4064,
+    "sha256": "52922347012e444f067ab704e90b4e82007011ad6a290b0b79301f7e00eba4c6",
+    "members": [
+      {
+        "name": "menu_iSDOS.img",
+        "size": 9472,
+        "crc32": "38ea9aa3"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/trd_ram.zip",
+    "url": "https://zxbyte.org/doc/isdos/trd_ram.zip",
+    "title": "ZXByte — trd_ram.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 5184,
+    "sha256": "04f84814ba0e462849627c4cd82783341c3b67d18e0feb4fdb39f8cd26c33b6a",
+    "members": [
+      {
+        "name": "TRD_RAM.IMG",
+        "size": 21248,
+        "crc32": "7da3a8c0"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/sv_trd.zip",
+    "url": "https://zxbyte.org/doc/isdos/sv_trd.zip",
+    "title": "ZXByte — sv_trd.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 2502,
+    "sha256": "e02482be47d35a3e6b3bb728146cce0ee47be652605aa9ae397fd0845ff37481",
+    "members": [
+      {
+        "name": "SV_TRD.IMG",
+        "size": 8704,
+        "crc32": "2698889d"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/sv_image.zip",
+    "url": "https://zxbyte.org/doc/isdos/sv_image.zip",
+    "title": "ZXByte — sv_image.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 2600,
+    "sha256": "84c609c80068559f450b383fa720a60ac85fc7a857ff33abdba6a02c40d8aa23",
+    "members": [
+      {
+        "name": "SV_IMAGE.IMG",
+        "size": 5376,
+        "crc32": "39fadf8d"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/ISPACK_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/ISPACK_iSDOS.zip",
+    "title": "ZXByte — ISPACK_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 31830,
+    "sha256": "5a2d4eae5b18678f033d42735e28ab2228d3a526573fc5224c25e5877ad15282",
+    "members": [
+      {
+        "name": "ISPACK_iSDOS.IMG",
+        "size": 39680,
+        "crc32": "46975d18"
+      },
+      {
+        "name": "unispack.com",
+        "size": 3517,
+        "crc32": "1e839f06"
+      },
+      {
+        "name": "unispack.txt",
+        "size": 4515,
+        "crc32": "c248e68f"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/ISPACK_TASiS.zip",
+    "url": "https://zxbyte.org/doc/isdos/ISPACK_TASiS.zip",
+    "title": "ZXByte — ISPACK_TASiS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 31444,
+    "sha256": "9d15e4674e91e3ab8f2bb345da8b7439734726cc8bd6a48a94264be9903e8f79",
+    "members": [
+      {
+        "name": "ISPACK_TASiS.IMG",
+        "size": 39680,
+        "crc32": "c7345ba9"
+      },
+      {
+        "name": "unispack.com",
+        "size": 3393,
+        "crc32": "f63d807b"
+      },
+      {
+        "name": "unispack.txt",
+        "size": 4515,
+        "crc32": "4d98d64c"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/cod2obj.zip",
+    "url": "https://zxbyte.org/doc/isdos/cod2obj.zip",
+    "title": "ZXByte — cod2obj.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 2294,
+    "sha256": "4e69632a9c52c07dc121275fa8e6342f293fac3bba11f779e469c70bd3ea06d0",
+    "members": [
+      {
+        "name": "cod2obj.img",
+        "size": 5120,
+        "crc32": "ada922c3"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/crw_iSDOS.zip",
+    "url": "https://zxbyte.org/doc/isdos/crw_iSDOS.zip",
+    "title": "ZXByte — crw_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 2108,
+    "sha256": "791f73ce9d3e741a9f88a655619f2a53e06347f708d06c25c7e9c3f4a2e77600",
+    "members": [
+      {
+        "name": "crw_iSDOS.img",
+        "size": 4608,
+        "crc32": "0286cf5c"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/cutter.zip",
+    "url": "https://zxbyte.org/doc/isdos/cutter.zip",
+    "title": "ZXByte — cutter.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 4707,
+    "sha256": "59e1505462cf47cb492bc330b9b8e3a7e8070d2d18e5dd9f1a34179208590b0e",
+    "members": [
+      {
+        "name": "CUTTER.IMG",
+        "size": 19456,
+        "crc32": "4c990750"
+      }
+    ]
+  },
+  {
+    "path": "zxbyte/calc_TASiS.zip",
+    "url": "https://zxbyte.org/doc/isdos/calc_TASiS.zip",
+    "title": "ZXByte — calc_TASiS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "status": "verified",
+    "size": 1284,
+    "sha256": "93aeb474c4458cfb3fad914254caef1cf6a76977273078c67985625cf3a37638",
+    "members": [
+      {
+        "name": "CALC.IMG",
+        "size": 6912,
+        "crc32": "b550bcec"
+      }
+    ]
+  },
+  {
+    "path": "nedopc/ATM_HDD.zip",
+    "url": "http://atmturbo.nedopc.com/download/ATM_HDD.zip",
+    "title": "NedoPC — ATM_HDD.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 10719880,
+    "sha256": "5cec7a1a7b61c9914da9fcf818f9672aac4d8ca4ab294d6dfac8717f19c5cc27",
+    "members": [
+      {
+        "name": "ATM_HDD.HDD",
+        "size": 206438400,
+        "crc32": "8303b92f"
+      },
+      {
+        "name": "ATM_HDD.inf",
+        "size": 1185,
+        "crc32": "2fbaaeb7"
+      }
+    ]
+  },
+  {
+    "path": "nedopc/tas_541_200atm.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/tasis/tas_541_200atm.zip",
+    "title": "NedoPC — tas_541_200atm.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 626365,
+    "sha256": "8f8fc854b5171eb50c6d454712746cf83147fd7920e7d29790b46ca6f88d544f",
+    "members": [
+      {
+        "name": "tasis541_v200_01_atm_disk1.fdi",
+        "size": 825935,
+        "crc32": "e22a63dd"
+      },
+      {
+        "name": "tasis541_v200_01_atm_disk2.fdi",
+        "size": 825935,
+        "crc32": "41039bde"
+      },
+      {
+        "name": "history.txt",
+        "size": 1268,
+        "crc32": "adc08dd3"
+      },
+      {
+        "name": "readme.txt",
+        "size": 7421,
+        "crc32": "b805d353"
+      }
+    ]
+  },
+  {
+    "path": "nedopc/t540_104.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/tasis/t540_104.zip",
+    "title": "NedoPC — t540_104.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 397857,
+    "sha256": "86c42b51838870742adc743b4dac47485d6c48e19d30e4120654dd752f22e1ad",
+    "members": [
+      {
+        "name": "tasis540.inf",
+        "size": 6095,
+        "crc32": "70a9391d"
+      },
+      {
+        "name": "tasis540.fdi",
+        "size": 825993,
+        "crc32": "ddda660a"
+      },
+      {
+        "name": "history.txt",
+        "size": 8263,
+        "crc32": "7cbc8092"
+      }
+    ]
+  },
+  {
+    "path": "nedopc/palitra.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/palitra/palitra.zip",
+    "title": "NedoPC — palitra.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 1982,
+    "sha256": "bb44d2586b1df2e66020626d02b64f0c76d3a01fcd4d207abac0c6c38d8cc611",
+    "members": [
+      {
+        "name": "PALITRA.COM",
+        "size": 897,
+        "crc32": "8be0d4b5"
+      },
+      {
+        "name": "palitra.inf",
+        "size": 1754,
+        "crc32": "cb028006"
+      }
+    ]
+  },
+  {
+    "path": "nedopc/edit_tas.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/is_edit/edit_tas.zip",
+    "title": "NedoPC — edit_tas.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 37007,
+    "sha256": "a84610839d1ff20ee31f1d0660bafae24788bae0a76b56c44cdb826060f9807f",
+    "members": [
+      {
+        "name": "edit_tas.img",
+        "size": 87552,
+        "crc32": "63afa292"
+      }
+    ]
+  },
+  {
+    "path": "nedopc/exe.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/exe/exe.zip",
+    "title": "NedoPC — exe.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 2729,
+    "sha256": "19e87572e6b77de8700c720ab1e5b8429ddeb536185b9317fa3895e204f0c40b",
+    "members": [
+      {
+        "name": "EXE.COM",
+        "size": 1167,
+        "crc32": "585f0b82"
+      },
+      {
+        "name": "exe.inf",
+        "size": 3211,
+        "crc32": "ffbe46f5"
+      }
+    ]
+  },
+  {
+    "path": "nedopc/magic.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/magic/magic.zip",
+    "title": "NedoPC — magic.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 2031,
+    "sha256": "a900f9068735a7fec9e20cb966cb7bc420293b5c0c20cf8faf6e374372a566a6",
+    "members": [
+      {
+        "name": "MAGIC.COM",
+        "size": 1014,
+        "crc32": "58040548"
+      },
+      {
+        "name": "magic.inf",
+        "size": 1788,
+        "crc32": "5efbbee1"
+      }
+    ]
   }
 ]
