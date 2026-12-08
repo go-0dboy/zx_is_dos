@@ -1,0 +1,1 @@
+CAT Q:FORTHclsQ:UTIL\eliminat /aQ:RES\set /l4Q:RES\set /l3mforthQ:SERVICE\isrld Q:SERVICE\is_dos.sys

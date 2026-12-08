@@ -1,0 +1,1 @@
+key	EQU	7ktest	EQU	9$PRINT	LD	E,AWAIT	EI	LD	C,ktest	RST	16	JR	Z,READY	LD	C,key	RST	16	CP	#10	JR	Z,BREAK	CP	#16	JR	Z,BREAKREADY	DI       IN   A,(#FB)       ADD  A,A       JP   M,WAIT       JR   NC,WAIT       LD   A,E       OUT  (#FB),A	XOR	A$LPEND	EI$EMPTY$INI	RET*************************BREAK       LD   A,151 ;Erbrk       SCF       RET;**;**

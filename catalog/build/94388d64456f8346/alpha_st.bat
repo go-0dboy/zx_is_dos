@@ -1,0 +1,1 @@
+Q:RES\set Q:ALPHA\alpha_pr.res /e;Q:RES\set Q:PRINT\M_ir23.lpr   /e;Q:RES\set Q:PRINT\M_ir23.lprQ:RES\set Q:ALPHA\alpha_pr.res@alpha_pr Q:ALPHA\ALP\

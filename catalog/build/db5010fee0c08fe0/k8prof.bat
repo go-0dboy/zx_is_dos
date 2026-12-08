@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as koi_8 /autoQ:IS-ASM\ASM\as lprof /autoQ:IS-ASM\ASM\link /out k8prof.lpr /res koi_8 lprof rst

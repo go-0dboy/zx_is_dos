@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\exit.hlpT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu T:SHELL\MENU\iS-help.mnu

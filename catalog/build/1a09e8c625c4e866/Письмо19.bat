@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПОЧТА\Письмо19.txtT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F5 T:SHELL\MENU\iS-почта.mnu

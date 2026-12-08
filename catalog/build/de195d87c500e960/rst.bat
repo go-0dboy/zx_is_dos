@@ -1,0 +1,1 @@
+;Генерация таблицы системных рестартов;       rst.gtbQ:IS-ASM\ASM\as rst /autoQ:IS-ASM\ASM\link rst /-del;; Удалите потом rst.com

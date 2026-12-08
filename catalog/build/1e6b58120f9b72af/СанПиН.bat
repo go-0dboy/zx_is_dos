@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:САМISДАТ\IST\СанПиН.frg*E@bat T:SHELL\BAT\Час_проб.bat

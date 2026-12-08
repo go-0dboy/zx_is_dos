@@ -1,0 +1,1 @@
+S:RES\set lotus_pr.res /r@lotus_pr S:=SALES=\LOTUS\FONT\

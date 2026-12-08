@@ -1,0 +1,1 @@
+T:DBF\razmer /31800*l*eT:‡€_Š\PROC\zap0

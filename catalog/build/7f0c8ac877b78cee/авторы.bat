@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-FILES\авторы.txtT:SHELL\cls+ /0T:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F4 T:SHELL\MENU\shell.mnu

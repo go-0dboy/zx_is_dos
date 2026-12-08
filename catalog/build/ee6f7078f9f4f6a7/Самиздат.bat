@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\(C)NEMO\‘ ¬¨§¤ â.sttT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F2 T:SHELL\MENU\‘ ¬iS¤ â.mnu

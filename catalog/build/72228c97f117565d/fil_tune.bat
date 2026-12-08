@@ -1,0 +1,1 @@
+ide_tune ide+3.blk;Настройка файла драйвера IDE-винчестера;См. ide_tune.hlp

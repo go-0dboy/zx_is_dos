@@ -1,0 +1,1 @@
+q:SHELL\copy25 /d/u t:Š€’_Š7\DOC\*.* t:Š€’_Š7\DOC\

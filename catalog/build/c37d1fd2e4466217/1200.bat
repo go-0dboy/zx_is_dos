@@ -1,0 +1,1 @@
+Q:RES\set.com S:MODEM\type1200.res zx_lproS:MODEM\modem.com zx_lproQ:RES\set.com zx_lpro.res /e

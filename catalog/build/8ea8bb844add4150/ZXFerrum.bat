@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:РЕКЛАМА\ZXFerrum.txtT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F6 T:SHELL\MENU\реклама.mnu

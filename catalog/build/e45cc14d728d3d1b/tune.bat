@@ -1,0 +1,1 @@
+clsansiview /p7 S:INSTALL\instruct.ansCAT S:INSTALL\TEMPide_tuneCAT S:cls@bat S:INSTALL\TEMP\setdrv_x.bat@bat S:INSTALL\start2.bat

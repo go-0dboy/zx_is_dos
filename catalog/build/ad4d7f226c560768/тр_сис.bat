@@ -1,0 +1,1 @@
+                                          Q:SHELL\tv T:TEXT\тр_сис.txt                                          Q:UTIL\cls                                          Q:SHELL\menu T:journal.mnu

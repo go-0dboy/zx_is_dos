@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as epson /autoQ:IS-ASM\ASM\as lprof /autoQ:IS-ASM\ASM\link /out eprof.lpr /res epson lprof rst

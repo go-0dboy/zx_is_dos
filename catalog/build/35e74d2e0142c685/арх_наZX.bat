@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:САМISДАТ\(C)IST\АРХ_НАZX\арх_наZX.sttT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee T:САМISДАТ\(C)IST\АРХ_НАZX\ris_1.ipsT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F3 T:SHELL\MENU\СамiSдат.mnu

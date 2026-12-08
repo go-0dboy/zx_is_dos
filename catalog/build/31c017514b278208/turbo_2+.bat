@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\TURBO_2+\turbo_2+.infT:SHELL\tv T:IS-ПРОГИ\TURBO_2+\resident.hlpT:SHELL\tv T:IS-ПРОГИ\TURBO_2+\quit.hlpT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F6 T:SHELL\MENU\iS-проги.mnu

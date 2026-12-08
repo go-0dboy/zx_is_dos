@@ -1,0 +1,1 @@
+set dint.resset modbat_p.resset modbat_t.resset lbat.res

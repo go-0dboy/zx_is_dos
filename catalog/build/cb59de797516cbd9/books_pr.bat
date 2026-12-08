@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:РЕКЛАМА\books_pr.txtT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F3 T:SHELL\MENU\реклама.mnu

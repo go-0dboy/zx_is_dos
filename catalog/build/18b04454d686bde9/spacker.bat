@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ƒˆ\UPGRADE\SPACKER\spacker.hlpT:SHELL\tv T:IS-ƒˆ\UPGRADE\SPACKER\spacker.hisT:IS-ƒˆ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F7 T:SHELL\MENU\Upgrade.mnu

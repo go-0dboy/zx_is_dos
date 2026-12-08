@@ -1,0 +1,1 @@
+;**** Создание RAM-диска для Profi 512 ****;Q:RES\set Q:RES\pr384ips.blk;;   Выбери драйвер 'С' или 'Е':;;Q:SERVICE\create RAM_DISK /-c/d1536;L_Q /CQ:SERVICE\create RAM_DISK /-e/d1536/b2

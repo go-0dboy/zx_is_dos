@@ -1,0 +1,1 @@
+;**** Создание RAM-диска для ZXNEXT512 ****;         Объем 384кб. -стандарт-A:RES\set A:ZXNEXT\next512.blk;;   Выбери драйвер 'С' или 'Е':;;Q:SERVICE\create RAM_DISK /-c/d1536;L_Q /CQ:SERVICE\create RAM_DISK /-c/d1536/b2L_T /C

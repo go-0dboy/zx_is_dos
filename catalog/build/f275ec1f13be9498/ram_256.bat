@@ -1,0 +1,1 @@
+clsask Q:RES\ram.txt;**** Создание RAM-диска для Profi 256 ****;S:RES\set S:RES\pr384ips.blk;;   Выбери драйвер 'С' или 'Е':;;S:SERVICE\create RAM_DISK /-c/d512;L_Q /CS:SERVICE\create RAM_DISK /-e/d512/b2S:demo

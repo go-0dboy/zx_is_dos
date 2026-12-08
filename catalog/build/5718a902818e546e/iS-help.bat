@@ -1,0 +1,1 @@
+*L-T:IS-èêéÉà\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ipsT:SHELL\menu T:SHELL\MENU\iS-help.mnu*E

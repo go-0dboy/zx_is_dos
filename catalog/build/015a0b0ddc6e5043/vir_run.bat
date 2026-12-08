@@ -1,0 +1,1 @@
+                                              A:RES\set A:VIRUS\vir.res                                                @vir; & wait...

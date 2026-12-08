@@ -1,0 +1,1 @@
+channel /2000exebat T:DBF\dbf_Clas.batmenu T:Š€’_Š€\menu.txt

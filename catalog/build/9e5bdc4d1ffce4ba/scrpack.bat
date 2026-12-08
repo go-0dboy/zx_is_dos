@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\SCRPACK\scrpack.infT:SHELL\tv T:IS-ПРОГИ\SCRPACK\scrpack.hlpT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F4 T:SHELL\MENU\iS-проги.mnu

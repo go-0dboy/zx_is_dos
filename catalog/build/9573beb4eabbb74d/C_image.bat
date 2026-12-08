@@ -1,0 +1,1 @@
+Q:SERVICE\image Q:SERVICE\AZZURO.img /-HL_Q /HL_T /H

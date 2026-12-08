@@ -1,0 +1,1 @@
+;  Настройка драйвера IDE CHS slaveclsrename S:RES\BLK\schs_tas.blk S:RES\BLK\zchs_sys.blkchs_tunerename S:RES\BLK\zchs_sys.blk S:RES\BLK\schs_tas.blkcls

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\(C)ISOFT\Šà_ªãàá.sttT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F3 T:SHELL\MENU\‘ ¬iS¤ â.mnu

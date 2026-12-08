@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\PAUSE+\pause+.hlpT:SHELL\tv T:IS-ПРОГИ\PAUSE+\pause+.inf*E@bat T:SHELL\BAT\iS-проги.bat

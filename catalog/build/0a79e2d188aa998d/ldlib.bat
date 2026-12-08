@@ -1,0 +1,1 @@
+@bat S:INSTALL\copylib.batT:SHELL\menu S:INSTALL\mainmenv.mnu

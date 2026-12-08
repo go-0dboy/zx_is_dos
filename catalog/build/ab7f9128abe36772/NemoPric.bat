@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:РЕКЛАМА\NemoPric.txt*E@bat T:SHELL\BAT\реклама.bat

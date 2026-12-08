@@ -1,0 +1,1 @@
+S:RES\set dint.resS:RES\set modbat_p.resS:RES\set modbat_t.resS:RES\set lbat.res@dint modbat modbat.txt

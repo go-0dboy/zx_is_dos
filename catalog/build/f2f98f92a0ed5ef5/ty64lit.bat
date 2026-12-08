@@ -1,0 +1,1 @@
+S:RES\set ty64.typ /eS:RES\set S:UPGRADE\RES\TYP\ty64lit.typ ty64 /r

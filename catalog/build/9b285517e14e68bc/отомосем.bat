@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПОЧТА\отомосем.txtT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F14 T:SHELL\MENU\iS-почта.mnu

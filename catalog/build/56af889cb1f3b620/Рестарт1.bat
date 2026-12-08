@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€IS„€’\IS-ASSM\¥αβ ΰβ1.stt*E@bat T:SHELL\BAT\iS-Assm.bat

@@ -1,0 +1,1 @@
+;Q:UTIL\dev sys_driv.blk /-b /+cQ:SHELL\wait /A /CL_Q /CS:RES\word.com

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПОЧТА\KEEPER\Keeper_4.txt*E@bat T:SHELL\BAT\iS-почта.bat

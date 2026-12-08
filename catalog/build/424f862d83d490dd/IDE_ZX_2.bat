@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\IST\IDE_ZX_2.sttT:SHELL\cls+ /7T:SHELL\exescr /w T:‘€ŒIS„€’\IST\ˆ««_1.scrT:SHELL\exescr /w T:‘€ŒIS„€’\IST\ˆ««_2.scrT:SHELL\cls+ /0T:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F5 T:SHELL\MENU\‘ ¬iS¤ â.mnu

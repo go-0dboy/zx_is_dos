@@ -1,0 +1,1 @@
+clsask Q:RES\ram.txt;**** Создание RAM-диска для ATM-turbo 2 ****;Q:RES\set Q:RES\ed_t2.blk;;   Выбери драйвер 'С' или 'Е':;;Q:SERVICE\create RAM_DISK /-e/d1536;L_Q /CQ:SERVICE\create RAM_DISK /-c/d1536/b2;S:demo

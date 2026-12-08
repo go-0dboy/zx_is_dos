@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as /l+ /t+ /cut clock.asmQ:IS-ASM\ASM\link /a64239 clock.obj

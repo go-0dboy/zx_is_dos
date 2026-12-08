@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\‹“1&KO\testing2.txtT:SHELL\tv T:IS-ƒˆ\testing2.inf*E@bat T:SHELL\BAT\Testing.bat

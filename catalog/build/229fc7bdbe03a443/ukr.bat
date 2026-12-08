@@ -1,0 +1,1 @@
+S:RES\set ttyin.key /eS:RES\set tt_ukr.key ttyin /r

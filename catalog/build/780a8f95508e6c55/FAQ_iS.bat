@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\FAQ_iS.txt*E@bat T:SHELL\BAT\iS-help.bat

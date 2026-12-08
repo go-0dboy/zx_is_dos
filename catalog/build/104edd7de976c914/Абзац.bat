@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:РЕКЛАМА\Абзац.txt*E@bat T:SHELL\BAT\реклама.bat

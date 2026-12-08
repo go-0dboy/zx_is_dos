@@ -1,0 +1,1 @@
+*L-T:SHELL\exescr /w T:‘€ŒIS„€’\(C)NEMO\¨á_2.scr*E@bat T:SHELL\BAT\(c)Nemo.bat

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\PLAYERS\players.infT:SHELL\tv T:IS-ПРОГИ\PLAYERS\HELP\players.hlpT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F4 T:SHELL\MENU\iS-проги.mnu

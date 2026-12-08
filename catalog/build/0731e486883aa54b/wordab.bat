@@ -1,0 +1,1 @@
+;T:RES\set T:RES\word.sysL_Q /bT:RES\word.comCAT Q:

@@ -1,0 +1,1 @@
+set ttyin.key /eset Q:RES\ttyin48.key ttyinQ:RES\junc /m яверты48.tab ttyin.key

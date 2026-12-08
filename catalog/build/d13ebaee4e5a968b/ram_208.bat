@@ -1,0 +1,1 @@
+;**** Создание RAM-диска для ZXNEXT256 ****;       Объем  208кб -(128K+80K)A:RES\set A:ZXNEXT\next256.blk;;   Выбери драйвер 'С' или 'Е':;;Q:SERVICE\create RAM_DISK /-c/d832;L_Q /CQ:SERVICE\create RAM_DISK /-c/d832/b2L_T /C

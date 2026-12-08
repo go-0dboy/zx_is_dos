@@ -1,0 +1,1 @@
+;cls;ask Q:RES\ram.txt;**** Создание RAM-диска для TURBO 2+ ****;Q:RES\set Q:RES\ed_t2.blk;;   Выбери драйвер 'С' или 'Е':;Q:SERVICE\create RAM_DISK /-f/d3584;L_Q /C;Q:SERVICE\create RAM_DISK /-c/d3584/b2;S:demo

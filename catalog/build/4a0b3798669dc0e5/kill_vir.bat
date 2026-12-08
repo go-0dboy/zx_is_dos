@@ -1,0 +1,1 @@
+                                             A:RES\set vir.res /e

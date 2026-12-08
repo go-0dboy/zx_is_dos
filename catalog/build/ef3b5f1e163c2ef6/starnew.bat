@@ -1,0 +1,1 @@
+Q:RES\set Q:UPGRADE\RES\STAR\starnew.res /eQ:RES\set Q:UPGRADE\RES\STAR\starnew.res /r@starnew

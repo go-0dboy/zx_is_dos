@@ -1,0 +1,1 @@
+;Настройка iS-DOS Chic под KAY-256 или;Scorpion.put zs_rom_m.rom is_dos.romput zs_rom_n.rom is_dos.romQ:UTIL\calc is_dos.rom;Перезагрузитесь после запуска этого;bat-файла.

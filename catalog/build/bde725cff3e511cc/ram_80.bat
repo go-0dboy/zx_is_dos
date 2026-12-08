@@ -1,0 +1,1 @@
+;**** Создание RAM-диска для ZXNEXT128 ****;      Объем 80кб можно любой для 128кC:RES\set C:ZXNEXT\unirdisk.blk;;   Выбери драйвер 'С' или 'Е':;;Q:SERVICE\create RAM_DISK /-c/d320;L_Q /CQ:SERVICE\create RAM_DISK /-e/d320L_T /E

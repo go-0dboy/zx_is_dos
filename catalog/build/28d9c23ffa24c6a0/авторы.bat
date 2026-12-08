@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-FILES\авторы.txtT:SHELL\cls+ /0T:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F4 T:SHELL\MENU\shell.mnu

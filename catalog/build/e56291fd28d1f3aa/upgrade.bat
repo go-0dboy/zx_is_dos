@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ƒˆ\UPGRADE\upgrade.inf*E@bat T:SHELL\BAT\Upgrade.bat

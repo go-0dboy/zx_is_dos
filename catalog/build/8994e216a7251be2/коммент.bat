@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\IST\ª®¬¬¥­â.txt*E@bat T:SHELL\BAT\— á_¯à®¡.bat

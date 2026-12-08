@@ -1,0 +1,1 @@
+CAT S:RESjunc /m S:RES\KEY\sti.tab ttyin.keyQ:UTIL\menu Q:mainmenu.txt

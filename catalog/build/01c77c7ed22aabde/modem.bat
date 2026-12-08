@@ -1,0 +1,1 @@
+Q:SHELL\menu.com S:MODEM\modem.mnu

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПОЧТА\iS-area.infT:SHELL\exescr /w T:IS-ПОЧТА\iS-area.scr*E@bat T:SHELL\BAT\iS-почта.bat

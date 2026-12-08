@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as.com /l- /cut proga.asmQ:IS-ASM\ASM\link.com /a24000 proga.objproga test.txt

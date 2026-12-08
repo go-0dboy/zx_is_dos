@@ -1,0 +1,1 @@
+;**** Создание RAM-диска для ПодПЗУ16 **;Q:RES\set Q:RES\ed16.blk;;   Выбери драйвер 'С' или 'Е':;;Q:SERVICE\create RAM_DISK /-c/d64;L_Q /CQ:SERVICE\create RAM_DISK /-e/d64/b2

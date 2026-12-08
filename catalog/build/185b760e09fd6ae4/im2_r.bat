@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as /l+ /t+ /cut im2_r.asmQ:IS-ASM\ASM\link /a50000 im2_r.obj

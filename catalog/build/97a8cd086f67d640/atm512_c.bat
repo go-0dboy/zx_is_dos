@@ -1,0 +1,1 @@
+;cls;ask Q:RES\ram.txt;**** Создание RAM-диска для ATM 512 ****;Q:RES\set Q:RES\ed_atm.blk;;   Выбери драйвер 'С' или 'Е':;Q:SERVICE\create RAM_DISK /-c/d1536;L_Q /C;Q:SERVICE\create RAM_DISK /-c/d1536/b2;S:demo

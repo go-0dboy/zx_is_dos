@@ -1,0 +1,1 @@
+;**** Создание RAM-диска для Scorp 256 ****;Q:RES\set Q:RES\ed_scorp.blk;;   Выбери драйвер 'С' или 'Е':;;Q:SERVICE\create RAM_DISK /-c/d512;L_Q /CQ:SERVICE\create RAM_DISK /-e/d512/b2

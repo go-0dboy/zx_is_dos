@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-Žƒˆ\“‹€Ž‚\GRAPH\graph.hlpT:IS-Žƒˆ\UPGRADE\ACDSEE\ACDSee T:‘€ŒIS„€’\‹“1&KO\roza.ipsT:IS-Žƒˆ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F13 T:SHELL\MENU\Testing.mnu

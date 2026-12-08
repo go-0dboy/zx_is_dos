@@ -1,0 +1,1 @@
+;Настройка драйвера электронного диска;и iS-DOS Chic под KAY-256:put kay_1m.rom is_dos.romput kay_1n.rom is_dos.romput kay_3.rom is_dos.romQ:UTIL\calc is_dos.rom;Перезагрузитесь после запуска этого;bat-файла.

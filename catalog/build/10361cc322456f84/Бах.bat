@@ -1,0 +1,1 @@
+*L-Q:RES\set T:MUSIC\music.res /r@musicQ:RES\set mus.res /eQ:RES\set T:MUSIC\m20.res mus*E@music mus

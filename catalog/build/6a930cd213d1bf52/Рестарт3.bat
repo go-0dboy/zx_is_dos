@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ASSM\‘_€‘’‚\¥αβ ΰβ3.sttT:IS-ƒ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F3 T:SHELL\MENU\iS-Assm.mnu

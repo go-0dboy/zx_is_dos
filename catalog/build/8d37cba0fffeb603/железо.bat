@@ -1,0 +1,1 @@
+                                          Q:SHELL\menu T:TEXT\железо.mnu                                          Q:UTIL\cls                                          Q:SHELL\menu T:journal.mnu

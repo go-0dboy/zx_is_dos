@@ -1,0 +1,1 @@
+S:RES\set t42.typ /eS:RES\set S:SERVICE\TYP\t42_f.typ typ42_f

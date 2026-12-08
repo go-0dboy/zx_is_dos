@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\CLS_\cls_.hlp*E@bat T:SHELL\BAT\iS-проги.bat

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\AY_PLAY\AY_play.infT:SHELL\tv T:IS-ПРОГИ\AY_PLAY\AY_play.hlpT:SHELL\tv T:IS-ПРОГИ\AY_PLAY\AY_play.hisT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F3 T:SHELL\MENU\iS-проги.mnu

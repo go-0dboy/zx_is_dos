@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\SCR_BMP\scr_bmp.hlpT:SHELL\tv T:IS-ПРОГИ\SCR_BMP\scr_bmp.inf*E@bat T:SHELL\BAT\iS-проги.bat

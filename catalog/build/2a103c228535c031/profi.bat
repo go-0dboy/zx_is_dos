@@ -1,0 +1,1 @@
+;Настройка драйвера электронного диска;и iS-DOS Chic под PROFI:put pr_rom_m.rom is_dos.romput pr_rom_n.rom is_dos.romput profi3.rom is_dos.romQ:RES\calc is_dos.rom;Перезагрузитесь после запуска этого;bat-файла.

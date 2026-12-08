@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:РЕКЛАМА\iS_price.txt*E@bat T:SHELL\BAT\реклама.bat

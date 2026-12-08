@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-Žƒˆ\UPGRADE\WFDS_S\wfds_s.hlpT:SHELL\tv T:IS-Žƒˆ\UPGRADE\WFDS_S\wfds_s.hisT:IS-Žƒˆ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F5 T:SHELL\MENU\Upgrade.mnu

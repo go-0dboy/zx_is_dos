@@ -1,0 +1,1 @@
+Q:RES\set Q:DATALOG\dat.sysQ:UTIL\menu Q:menu.mnu

@@ -1,0 +1,1 @@
+*L-T:IS-èêéÉà\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ipsT:SHELL\menu T:SHELL\MENU\iS-Assm.mnu*E@bat T:SHELL\BAT\shell.bat

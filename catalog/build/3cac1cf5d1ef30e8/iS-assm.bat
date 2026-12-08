@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ASSM\iS-Assm.inf*E@bat T:SHELL\BAT\iS-Assm.bat

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\SVIEWER\sviewer.hlpT:SHELL\tv T:IS-ПРОГИ\SVIEWER\sviewer.inf*E@bat T:SHELL\BAT\iS-проги.bat

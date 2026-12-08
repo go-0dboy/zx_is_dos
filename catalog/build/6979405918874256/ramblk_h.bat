@@ -1,0 +1,1 @@
+;Q:UTIL\dev TASi_FLP.blk /-hQ:UTIL\dev mchs_tas.blk /-hQ:UTIL\dev schs_tas.blk /-hQ:UTIL\dev mlba_tas.blk /-hQ:UTIL\dev slba_tas.blk /-hQ:RES\set Q:RES\BLK\TASi_RAM.blkQ:UTIL\dev TASi_RAM.blk /+hQ:SERVICE\create RAM_DISK /-H /d3200  /c0 /s2 /b2 /v0CAT H:

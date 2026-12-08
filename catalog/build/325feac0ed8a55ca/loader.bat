@@ -1,0 +1,1 @@
+*L-T:SHELL\cls+ /0T:SHELL\path T:SHELL\path.txtT:SHELL\exescr T:IS-FILES\iS-file2.scrT:IS-Žƒˆ\PLAYERS\PT3_PLAY\pt3_play /w T:IS-Žƒˆ\PLAYERS\PT3_PLAY\Inf_2_32.pt3@bat T:SHELL\BAT\shell.bat

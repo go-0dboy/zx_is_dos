@@ -1,0 +1,1 @@
+       LD A,10       CALL $_INITD       RET C       LD A,20       LD B,10LOOP1  DEC A       CALL $_DEBUG       DJNZ LOOP1       RET

@@ -1,0 +1,1 @@
+Q:SHELL\exescr pentisQ:SHELL\exepac pentis

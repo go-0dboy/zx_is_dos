@@ -1,0 +1,1 @@
+                                          Q:SHELL\menu T:TEXT\реклама.mnu                                          Q:UTIL\cls                                          Q:SHELL\menu T:journal.mnu

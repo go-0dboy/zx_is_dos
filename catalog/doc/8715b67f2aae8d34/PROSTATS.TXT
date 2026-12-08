@@ -1,0 +1,1098 @@
+                            
+
+
+                                  
+
+                       ------------------------------
+                       |  QUANTITATIVE DESCRIPTION  |
+                       |         OF CERTAIN         |
+                       |         SOCIAL DATA        |
+                       |         RELATING TO        |
+                       |    JAPANESE PROFESSIONAL   |
+                       |         GO PLAYERS         |
+                       ------------------------------
+                              Steven J.C. Mays
+                                 March, 1994
+                      ---------------------------------
+                      doucet@maths1.mathcn.umontreal.ca
+                      ---------------------------------
+
+
+
+
+
+
+                              -----------------
+                              TABLE OF CONTENTS
+                              -----------------
+
+
+                    INTRODUCTION
+                    
+                 I  ALL PLAYERS
+                    1.  Rank
+                    2.  Sex
+                    3.  Age
+                    4.  Place of Birth
+                    5.  Age at 1-dan
+                    6.  Age at Current Rank
+                    7.  Family Ties
+                    8.  Association Affiliation
+
+                II  MALE/FEMALE PLAYERS: COMPARISONS
+                    9.  Rank
+                    10. Age
+                    11. Place of Birth
+                    12. Age at 1-dan
+                    13. Age at Current Rank
+
+               III  NIHON KI-IN/KANSAI KI-IN: COMPARISONS
+                    14. Rank
+                    15. Sex
+                    16. Age
+                    17. Place of Birth
+                    18. Age at 1-dan
+                    19. Age at Current Rank
+                    20. Family Ties
+
+================================================================================
+
+                                 ------------
+                                 INTRODUCTION
+                                 ------------
+
+The Go Player's Almanac has a section entitled "Who's Who in the Go World".
+In the section devoted to Japanese go personalities, the author of the
+Almanac listed the names of 494 go players, members of both the Nihon Ki-in
+and Kansai Ki-in. Of these, 48 were listed as deceased, 8 as retired, and 5
+as simply very strong amateurs. This left a total of 433 active
+professional go players as of 1992.
+
+In the Almanac, each professional is given a short biographical sketch in
+which certain basic information reappears consistently. These items
+include: (1) name; (2) rank; (3) sex; (4) date of birth; (5) place of birth
+(i.e., the prefecture); (6) name of mentor; (7) year of becoming 1-dan; (8)
+year of reaching current rank; and (9) association affiliation. Another
+item of information frequently supplied includes family ties with other go
+players listed in the Almanac.
+
+In the belief that others might find the following information interesting,
+I am providing below a quantitative description of some of the information
+on the few consistently given data regarding Japanese go professionals. Not
+being able to read Japanese, I was forcibly limited to the information
+taken from the Almanac.
+
+This study is divided into three parts. In Part I, all 433 players are
+looked at as a single collectivity. The other two parts make comparisons
+within the collectivity: Part II compares male and female go players, and
+Part III compares the go players from the two professional go associations
+in Japan (the Nihon Ki-in and the Kansai Ki-in).
+
+Despite what my e-mail address might induce the reader to infer, I am not a
+mathematician nor a statistician by training. Furthermore, I produced the
+statistical information below with the help of a database program
+(Microsoft Works ver. 2.0) and a scientific calculator, not a statistical
+package program. Consequently, the degree to which I would have liked to
+pursue my statistical inquiry was limited by my knowledge of statistics,
+the software at my disposal, and the time I was willing to devote to this.
+
+All the statistics given below reflect the situation as it existed in June
+1992, the first printing of the Almanac.
+
+N.B.: The reader should note that in the Almanac certain players were not
+provided with the indicators of (R) for retired, and (F) for female. They
+are: (R) Fujisawa Hosai, Watanabe Hideo, and Wimmer Manfred; (F) Sato
+Machiko. I detected these omissions due to information provided within the
+short biographical sketches.
+
+================================================================================
+
+                                    PART I
+                                 -----------
+                                 ALL PLAYERS
+                                 -----------
+
+1. *** RANK ***
+
+Table 1.1 gives summary information on the number of players for each dan
+level.
+
+                      TABLE 1.1
+
+                      Frequency distribution of the number of
+                      professional go players per rank.
+                      
+                      RANK          NUMBER        PERCENTAGE
+                      ----          ------        ----------
+                      1-dan           32             7.4%
+                      2-dan           24             5.5%
+                      3-dan           42             9.7%
+                      4-dan           41             9.5%
+                      5-dan           48            11.1%
+                      6-dan           73            16.9%
+                      7-dan           44            10.2%
+                      8-dan           43             9.9%
+                      9-dan           86            19.9%
+                      -----          ---           -----
+                      Total          433           100.0%
+
+Remarks: Of particular interest here is the rather large number of 9-dan's.
+Given that only a handful of them are regularly in the news because of the
+outstanding brilliance of their play, this table would seem to indicate
+that the upper ceiling of 9-dan is unrepresentative of the true strength of
+all 9-dan players. This truism is well known to many knowledgeable
+amateurs, but this table brings the point home rather clearly.
+
+Another point of interest is the comparatively few number of players in
+the lower dan's. This would seem to suggest that movement out of these low
+dan levels is fairly rapid.
+
+
+
+2. *** SEX ***
+
+                      TABLE 2.1
+
+                      Frequency distribution of go players
+                      according to sex.
+
+                      SEX           NUMBER       PERCENTAGE
+                      ---           ------       ----------
+                      Male           386            89.1%
+                      Female          47            10.9%
+                      ------         ---           ------
+                      Total          433           100.0%
+
+Remarks: Given that women generally are not noted for their participation
+in games such as go and chess, at least not in Western society, the figure
+of 10.9% might be seen as very good. On the other hand, given that women
+make up half of any given population group, 10.9% might be interpreted as
+rather disappointing.
+
+
+
+3. *** AGE ***
+                
+The tables in this section are a snap-shot of the ages of the go players as
+they existed in 1992. The information was derived from their dates of birth.
+
+
+                      TABLE 3.1
+
+                      Frequency distribution of go players
+                      according to selected age groups.
+
+                      AGE
+                      GROUP        NUMBER       PERCENTAGE
+                      ------       ------       ----------
+                      15-19          17             3.9%
+                      20-24          53            12.2%   (24.2%)
+                      25-29          52            12.0%
+                      30-34          32             7.4%   (14.1%)
+                      35-39          29             6.7%
+                      40-44          43             9.9%   (20.3%)
+                      45-49          45            10.4%
+                      50-54          62            14.3%   (21.7%)
+                      55-59          32             7.4%
+                      60-64          15             3.5%   ( 7.0%)
+                      65-69          15             3.5%
+                      70-74          24             5.5%   ( 7.2%)
+                      75-79           7             1.6%
+                      80-84           5             1.2%   ( 1.4%)
+                      85-89           1             0.2%
+                      90-94           1             0.2%
+                      -----         ---           ------
+                      Total         433           100.0%
+
+Remarks: The overall average age of a go professional is 43.2 years.
+
+                             TABLE 3.2
+
+                             Average age of go
+                             players per rank.
+
+                             RANK         AVG. AGE
+                             ----         --------
+                             1-dan          39.2
+                             2-dan          30.4
+                             3-dan          35.0
+                             4-dan          38.8
+                             5-dan          40.7
+                             6-dan          44.3
+                             7-dan          45.1
+                             8-dan          47.1
+                             9-dan          52.2
+                             -----          ----
+                             Tot. Avg.      43.2
+
+Remarks: As expected, there is a positive relationship between growing
+older and becoming stronger. However, the high average age of all 1-dan's
+is very curious.
+
+
+
+4. *** PLACE OF BIRTH ***
+
+                      TABLE 4.1
+
+                      Frequency distribution of go players
+                      according to country of birth.
+
+                      COUNTRY      NUMBER       PERCENTAGE
+                      -------      ------       ----------
+                      Japan         414            95.6%
+                      Taiwan          9             2.1%
+                      China           4              .9%
+                      Korea           4              .9%
+                      U.S.A.          2              .5%
+                      -----         ---           ------
+                      Total         433           100.0%
+
+Remarks: The obvious point here is that a large majority of Japan's
+go professionals are Japanese-born.
+
+
+                 TABLE 4.2
+
+                 Frequency distribution of go players according to
+                 place of birth (prefecture) and district.
+                                                                  
+                 DISTRICT    PREFECTURE    NUMBER     PERCENTAGE
+                 --------    ----------    ------     ------------
+                 Tohoku      Akita             2           .6%
+                             Aomori            2           .6%
+                             Fukushima         2           .6%
+                             Iwate             1           .3%
+                             Miyagi            2           .6%
+                             Yamagata
+                             --------         --        ------
+                             Subtotal          9          2.8%
+
+                 Kanto       Chiba            10          3.2%
+                             Gumma             4          1.3%
+                             Ibaraki           2           .6%
+                             Kanagawa         24          7.6%
+                             Saitama           7          2.2%
+                             Tochigi
+                             Tokyo            75         23.7%
+                             --------        ---        ------
+                             Subtotal        122         38.6%
+
+                 Chubu       Aichi            27          8.5
+                             Fukui             2           .6%
+                             Gifu              9          2.8%
+                             Ishikawa          5          1.6%
+                             Nagano            5          1.6%
+                             Niigata           5          1.6%
+                             Shizuoka          6          1.9%
+                             Toyama            2           .6%
+                             Yamanashi         2           .6%
+                             --------         --        ------
+                             Subtotal         63         19.9%
+
+                 Kinki       Hyogo            16          5.1%
+                             Kyoto            10          3.2%
+                             Mie               3           .9%
+                             Nara              3           .9%
+                             Osaka            21          6.6%
+                             Shiga             1           .3%
+                             Wakayama
+                             --------         --        ------
+                             Subtotal         54         17.1%
+
+                 Chugoku     Hiroshima         7          2.2%
+                             Okayama           3           .9%
+                             Shimane           3           .9%
+                             Tottori
+                             Yamaguchi         5          1.6%
+                             --------         --        ------
+                             Subtotal         18          5.7%
+
+                 Shikoku     Ehime             3           .9%
+                             Kagawa            1           .3%
+                             Kochi             2           .6%
+                             Tokoshima         1           .3%
+                             --------         --        ------
+                             Subtotal          7          2.2%
+
+                 Kyushu      Fukukoa          12          3.8%
+                             Kagoshima         5          1.6%
+                             Kumamoto          2           .6%
+                             Miyazaki          5          1.6%
+                             Nagasaki          2           .6%
+                             Oita              2           .6%
+                             Saga              4          1.3%
+                             --------         --        ------
+                             Subtotal         32         10.1%
+
+                 Hokkaido                      8          2.5%
+
+                 Okinawa                       3           .9%
+                             ===========     ===        ======
+                             Grand Total     316        100.0%
+
+Remarks: Japan is divided internally into 47 administrative units called
+prefectures. These prefectures are grouped into 9 regional administrative
+units called districts. (N.B., I assumed that Okinawa is a district onto
+itself.)
+
+Of the 414 Japanese-born go players listed in the Almanac, 316 (76.3%) had
+their prefecture of birth listed, the other 98 (23.7%) did not. With such a
+large proportion of cases with missing values, I was hesitant to
+incorporate Table 4.2 into this study. However, incomplete though it be,
+and bearing in mind the possible distortions due to the missing cases, it's
+still interesting to note the regional representation among go players (see
+Table 4.3 below). Of course, certain prefectures have more native-born go
+players than the proportion of their population would seem to entitle them
+to, but this is due in large measure to the result of the urban
+concentration that these prefectures enjoy and to the benefits and
+opportunities that flow from it.
+
+
+                TABLE 4.3
+
+                Comparisons of the percentage of go players to the
+                percentage of the population by district.
+
+                               PERCENT.       PERCENT.
+                DISTRICT       PLAYERS       POPULATION (1)   RATE (2)
+                --------       -------       ----------       ----
+                Tohoku           2.8%           7.9%           .92
+                Kanto           38.6%          31.2%          3.17
+                Chubu           19.9%          17.0%          3.00
+                Kinki           17.1%          18.0%          2.43
+                Chugoku          5.7%           6.3%          2.32
+                Shikoku          2.2%           3.4%          1.67
+                Kyushu          10.1%          10.8%          2.41
+                Hokkaido         2.5%           4.6%          1.42
+                Okinawa           .9%           1.0%          2.45
+                -------        ------         ------          ----
+                Total          100.0%         100.0%          2.56
+
+                (1) Source: Japan Statistical Yearbook (1991) p. 29.
+                (2) Per 1,000,000 population.
+
+Remarks: Making allowance for the 98 cases with missing values, the degree
+of symmetry between the proportional relationship of players and population
+would certainly make one presume that there is either a conscious
+recruitment pattern in place designed to ensure regional balance or that
+go-playing ability is a gift evenly distributed among the population. Since
+I doubt the former, it must the latter.
+
+The figures in the rate column are determined by dividing the number of
+regionally-born go players by the total population of that region and
+then multiplying the quotient by 1,000,000. Rates serve the purpose of
+providing a convenient index allowing an easier means of comparing two or
+more objects of interest (in this case, regions) while integrating two or
+more variables (in this case, players and population) both of which may
+have values that are in some proportional relationship.
+
+A rate column was not provided in Table 4.2 because of the serious
+distortion that would stem from the magnitude of the number of missing
+cases. Even in Table 4.3 the distortion is still significant. With 414
+native-born players, Japan produces 3.35 professional players per million
+population, not 2.56 as shown in the table. However, the rate column does
+provide some rough comparability between the districts; for example, we can
+see which regions are above the the national average, and which ones are
+below.
+
+       
+
+5. ***AGE AT 1-DAN ***
+
+The information presented here concerns the age at which all go
+professionals became 1-dan.
+
+                      TABLE 5.1
+
+                      Frequency distribution of the number of
+                      go players per selected age groups upon
+                      becoming 1-dan.
+
+                      AGE
+                      GROUP        NUMBER       PERCENTAGE
+                      -----        ------       ----------
+                      11-14          50            11.7%
+                      15-19         236            55.4%
+                      20-24          89            20.9%
+                      25-29          25             5.9%
+                      30-34          15             3.5%
+                      35-39           6             1.4%
+                      40-44           4              .9%
+                      45-49
+                      50-54           1              .2%
+                      -----         ---            -----
+                      Total         426 (1)        100.0%
+
+                      (1) 7 cases had no values for this variable.
+
+Remarks: The overall average age upon becoming 1-dan was 19.2 years old.
+With a standard deviation of 5.4 this means that 95% of all players
+achieved professional status between 8.4 and 30.0 years of age.
+
+However, of considerable interest here is the surprisingly large number of
+players who achieved professional status in their 30's, 40's, and even
+50's! (26 in all, or 6.1% of all known cases). I was under the impression
+that in order to ensure a promising career it was considered paramount to
+begin learning go early in life, and that if a youngster couldn't make the
+grade by his late teens or early twenties he was invited to leave by his
+sensei. How does it come to pass that certain players can become
+professionals so "late" in life?
+
+(N.B.: For the purpose of this table if the player was born in the first
+half of his year of birth, then his age upon reaching 1-dan was determined
+my subtracting the year at which he reached 1-dan from his year of birth;
+however, if the player was born in the second half of his year of birth,
+then his age upon reaching 1-dan was determined by subtracting 1 from the
+difference between the year of becoming 1-dan and the year of his birth.)
+
+
+                                                     
+6. *** AGE AT CURRENT RANK ***
+
+The information in this section concerns the age at which go professionals
+attained their current (1992) rank.
+
+                             TABLE 6.1
+
+                             Average age of go
+                             players upon achieving
+                             current rank (1).
+
+                             RANK         AVG. AGE
+                             ----         --------
+                             1-dan          23.7
+                             2-dan          24.6
+                             3-dan          26.2
+                             4-dan          29.9
+                             5-dan          31.1
+                             6-dan          35.4
+                             7-dan          37.5
+                             8-dan          39.7
+                             9-dan          36.8
+                             -----          ----
+
+                             (1) 4 cases had no values
+                                 for this variable.
+
+Remarks: Again, the relationship between rank and age is positive for all
+ranks except the last one. It suggests that those who succeeded in
+achieving the pinnacle of their go careers did so at a slightly younger age
+than those who achieved the rank of 7- and 8-dan. It would be interesting
+to speculate on why this is so.
+
+(N.B.: For the purpose of this table if the player was born in the first
+half of his year of birth, then his age upon reaching his current rank was
+determined my subtracting the year at which he reached his current rank
+from his year of birth; however, if the player was born in the second half
+of his year of birth, then his age upon reaching his current rank was
+determined by subtracting 1 from the difference between the year of
+reaching his current rank and the year of his birth).
+
+
+
+7. *** FAMILY TIES ***
+
+In the Almanac, 71 (16.4%) individuals are related in some fashion to one
+another. Whether or not the listing of this information was consistently
+adhered to in the Almanac is unknown, since there is no way to verify.
+
+                      TABLE 7.1
+
+                      Frequency distribution of different
+                      kinds of family ties.
+
+                      TIES                      NUMBER
+                      ----                      ------
+                      Brother/Brother              9
+                      Brother/Sister               4
+                      Brother/Brother/Brother      1
+                      Brother/Brother/Sister       1
+                      Sister/Sister/Sister         1
+                      Father/Son                   8
+                      Father/Daughter              1
+                      Father-in-law/Son-in-law     1
+                      Husband/Wife                 8
+                      ----------                  --
+                      Total Ties                  72
+                            
+Remarks: One individual has more than one relationship: Sugiuchi Kazuko
+8-dan is the sister of Honda Sachiko 6-dan and Kusunoki Teruko 7-dan and is
+the wife of Sugiuchi Masao 9-dan.  This explains the discrepancy between
+the total of 72 at the bottom of the column and the figure of 71 mentioned
+at the beginning of this section.
+
+Had the retired players been included, there would have been a few more
+family relationships to include.
+
+
+
+8. *** ASSOCIATION AFFILIATION ***
+
+                      TABLE 8.1
+
+                      Frequency distribution of the different
+                      association affiliations of go players.
+
+                      ASSOC.      NUMBER      PERCENTAGE
+                      ------      ------      ----------
+                      Nihon Ki-in:
+                      -----------
+                      NKTB         220           50.8%
+                      NKCJB         43            9.9%
+                      NKWJB         43            9.9%
+                        --------   ---           -----
+                        Subtotal   306           70.7%
+
+                      Kansai Ki-in:
+                      ------------
+                      KK           115           26.6%
+                      KKCJ           7            1.6%
+                      KKWJ           5            1.2%
+                        --------   ---          ------
+                        Subtotal   127           29.3%
+                      ===========  ===          ======
+                      Grand Total  433          100.0%
+
+Abbreviation symbols:
+NKTB  Nihon Ki-in, Tokyo Branch (see N.B. below).
+NKCJB Nihon Ki-in, Central Japan Branch (Nagoya).
+NKWJB Nihon Ki-in, Western Japan Branch (Osaka).
+KK    Kansai Ki-in.
+KKWJ  Kansai Ki-in, Western Japan (presumably, see N.B. below).
+KKCJ  Kansai Ki-in, Central Japan (Branch).
+
+(N.B.: On p. 78 of the Almanac, only 4 abbreviations are defined (KK, KKCJ,
+NKCJB, and NKWJB). However, in the biographical sketches, two other
+abbreviations are used: KKWJ, which I left as such in Table 8.1; and KKCJB,
+which was used twice and perhaps was a typo (the two cases were joined to
+KKCJ in the above table). In addition, the abbreviation NKTB is not used at
+all. In the Almanac, 220 cases have no identification of affiliation.
+Although nothing is stated in the Almanac, I presumed that these players
+belong to what I called the Tokyo branch of the Nihon Ki-in.)
+                                                             
+Remarks: Of course, this table reveals what is already well known by most
+knowledgeable amateurs, that the Nihon Ki-in is far and away the larger of
+the two professional go associations in Japan. However, I was not aware that
+either professional association had branches. It would be interesting to
+know the reasons for these branches, and how their members are selected.
+
+
+                                   PART II
+                             -------------------
+                             MALE/FEMALE PLAYERS
+                                 COMPARISONS
+                             -------------------
+
+
+9. *** RANK ***
+
+                TABLE 9.1
+
+                Frequency distribution of male and female go
+                players according to rank.
+
+                        (MALE)               (FEMALE)
+                RANK    NUMBER   PERCENTAGE   NUMBER   PERCENTAGE
+                ----    ------   ----------   ------   ----------
+                1-dan     18         4.7%       14        29.8%
+                2-dan      9         2.3%       15        31.9%
+                3-dan     36         9.3%        6        12.8%
+                4-dan     35         9.1%        6        12.8%
+                5-dan     47        12.2%        1         2.1%
+                6-dan     70        18.1%        3         6.4%
+                7-dan     43        11.1%        1         2.1%
+                8-dan     42        10.9%        1         2.1%
+                9-dan     86        22.3%
+                -----    ---       ------       --        ------
+                Total    386       100.0%       47        100.0%
+                            
+Remarks: As expected, the overall strength of Japanese professional women
+go players is considerably lower than their male counterparts.
+
+An interesting but perhaps crude indicator of the comparative strengths of
+the two sexes is to compare the average dan level of the two groups: Males,
+6.1-dan; Females, 2.6-dan. (This average was obtained by multiplying the
+number of players in each dan level by the dan level itself (e.g., 86 x
+9-dan = 774) and then dividing the sum of the products by the total number
+of players in the two respective sex groups.)
+
+Another point worth noticing is that women players outnumber the men
+(albeit slightly) in their domination of the first two dan levels combined.
+Moreover, 87.2% of women players are located in what is called the lower
+dan ranks, as opposed to 25.4% of the men.
+
+This table reveals even more strikingly than does Table 1.1 the extent to
+which male players move out of the low dan ranks.
+
+
+
+10. *** AGE ***
+
+                TABLE 10.1
+
+                Frequency distribution of male and female go players
+                for selected age groups.
+
+                AGE      (MALE)               (FEMALE)
+                GROUP    NUMBER   PERCENTAGE   NUMBER   PERCENTAGE
+                ------   ------   ----------   ------   ----------
+                15-19      16         4.1%        1         2.1%
+                20-24      42        10.9%       11        23.4%
+                25-29      45        11.7%        7        14.9%
+                30-34      27         7.0%        5        10.6%
+                35-39      26         6.7%        3         6.4%
+                40-44      39        10.1%        4         8.5%
+                45-49      39        10.1%        6        12.8%
+                50-54      57        14.8%        5        10.6%
+                55-59      31         8.0%        1         2.1%
+                60-64      14         3.6%        1         2.1%
+                65-69      13         3.4%        2         4.3%
+                70-74      23         6.0%        1         2.1%
+                75-79       7         1.8%
+                80-84       5         1.3%
+                85-89       1          .3%
+                90-94       1          .3%
+                -----     ---       ------       --       ------
+                Total     386       100.0%       47       100.0%
+
+Remarks: On the whole, women players tend to be younger than male players.
+The overall average age of male players is 44.0 years old, for female
+players it's 37.3 years.
+
+
+                      TABLE 10.2
+
+                      Comparison of the average age of male
+                      and female go players per rank.
+
+                                    (MALE)        (FEMALE)
+                      RANK         AVG. AGE       AVG. AGE
+                      ----         --------       --------
+                      1-dan          42.1           35.4
+                      2-dan          26.7           32.6
+                      3-dan          34.0           40.7
+                      4-dan          39.6           37.5
+                      5-dan          40.7           37.0
+                      6-dan          44.1           48.7
+                      7-dan          44.9           52.0
+                      8-dan          46.7           65.0
+                      9-dan          52.2
+                      -----          ----           ----
+                      Tot. Avg.      44.0           37.3
+
+Remarks: Even more noticeable here in comparison with Table 3.2 is the
+extremely high average age of male 1-dan's, followed immediately by the
+sudden drop to the low average age of 26.7 for the male 2-dan's.
+
+One must be extremely careful about the significance of the average age of
+women 5-, 7-, and 8-dan's since there is only one player for each one of
+these ranks.
+
+
+
+11. *** PLACE OF BIRTH ***
+
+All women go professional players are Japanese-born. The comparison table
+is not presented here because the percentage differences among male players
+that would result in subtracting the effect of the women's country of birth
+are hardly noticeable. (See Table 4.1.)
+
+
+
+12. *** AGE AT 1-DAN ***
+
+                TABLE 12.1
+
+                Frequency distribution of male and female go players
+                per selected age groups upon becoming 1-dan.
+
+                AGE      (MALE)               (FEMALE)
+                GROUP    NUMBER   PERCENTAGE   NUMBER   PERCENTAGE
+                -----    ------   ----------   ------   ----------
+                11-14      49        12.9%        1         2.2%
+                15-19     214        56.3%       22        47.8%
+                20-24      73        19.2%       16        34.8%
+                25-29      20         5.3%        5        10.9%
+                30-34      13         3.4%        2         4.3%
+                35-39       6         1.6%
+                40-44       4         1.1%
+                45-49
+                50-54       1          .3%
+                -----     ---         -----      --       ------
+                Total     380 (1)    100.0%      46 (2)    100.0%
+
+                (1) 6 cases had no values for this variable.
+                (2) 1 case had no value for this variable.
+
+Remarks: Like men, the lion's share of women players achieved their
+professional status before the age of 30 (93.7% for men, 95.7% for women).
+
+An interesting point to notice is how few women achieve professional status
+early in life, in the 11-14 age group. However, almost the same proportion
+of women become professional players after 30 as men (6.3% for men, 4.3%
+for women).
+
+The average age at which men and women achieved their rank of 1-dan is very
+close: Men, 19.1, Women, 20.4.
+
+
+
+13. *** AGE AT CURRENT RANK ***
+
+                      TABLE 13.1
+
+                      Average age of male and female go players
+                      upon achieving their current ranks.
+                     
+                                    (MALE)        (FEMALE)
+                      RANK         AVG. AGE (1)   AVG. AGE (2)
+                      ----         --------       --------
+                      1-dan          25.3           21.5
+                      2-dan          22.6           25.8
+                      3-dan          25.1           32.3
+                      4-dan          30.2           28.0
+                      5-dan          31.2           23.0
+                      6-dan          35.4           34.3
+                      7-dan          37.3           44.0
+                      8-dan          39.3           56.0
+                      9-dan          36.8
+                      -----          ----           ----
+
+                      (1) 3 cases had no values for this variable.
+                      (2) 1 case had no value for this variable.
+
+Remarks: This table illustrates the average age of all players of either
+sex among the various dan levels upon achieving their current rank. As was
+seen in Table 6.1, there is a more-or-less positive relationship between
+age and playing strength. Of interest here is the fact male players tend to
+achieve their level of 1-dan later than females players. This is is due to
+the fact that 24 male players achieved their level of 1-dan at the age of
+30 or later (see Table 12.1), thus pushing the average up. Whereas only 2
+female players became 1-dan at or after 30.
+
+Some readers will observe an apparent contradiction between the average age
+at which male and female go players achieved their level of 1-dan (19.1,
+20.4, see the bottom of section 12) and the figure of 25.3 and 21.5 in
+Table 13.1. There is no contradiction. The explanation lies in the fact
+that the first set of averages encompasses all the professional players for
+whom we have values (i.e., 427); whereas the figures in Table 13.1 refer
+only to those players who were 1-dan in 1992.
+
+
+
+                                  PART III
+                          ------------------------
+                          NIHON KI-IN/KANSAI KI-IN
+                                COMPARISONS
+                          ------------------------
+
+
+14. *** RANK ***
+
+                TABLE 14.1
+
+                Frequency distribution of the number of professional
+                go players per rank for each association.
+
+                         (NIHON)              (KANSAI)
+                RANK     NUMBER   PERCENTAGE   NUMBER   PERCENTAGE
+                ----     ------   ----------   ------   ----------
+                1-dan      22         7.2%       10         7.9%
+                2-dan      17         5.6%        7         5.5%
+                3-dan      29         9.5%       13        10.2%
+                4-dan      29         9.5%       12         9.4%
+                5-dan      38        12.4%       10         7.9%
+                6-dan      52        17.0%       21        16.5%
+                7-dan      36        11.8%        8         6.3%
+                8-dan      26         8.5%       17        13.4%
+                9-dan      57        18.6%       29        22.8%
+                -----     ---       ------      ---       ------
+                Total     306       100.0%      127       100.0%
+
+Remarks: As we can see, with 306 members, the Nihon Ki-in has 70.7% of all
+the professional go players in Japan. Its rival, the Kansai Ki-in, has 127
+members, or 29.3%.
+
+If we compare the percentage distribution of the number of go players for
+each rank in each association with the overall distribution for all go
+players (see Table 1.1), the figures are fairly close to one another.
+
+Another way to compare the two associations is to examine the extent to
+which their share of players for each rank is above or below their
+total share of players.
+
+
+                      TABLE 14.2
+
+                      Proportional share of players per rank
+                      between the two associations.
+
+                                 (NIHON)         (KANSAI)
+                      RANK      PERCENTAGE      PERCENTAGE
+                      ----      ----------      ----------
+                      1-dan        68.8%           31.2%
+                      2-dan        70.8%           29.2%
+                      3-dan        69.0%           31.0%
+                      4-dan        70.7%           29.3%
+                      5-dan        79.2%           20.8%
+                      6-dan        71.2%           28.8%
+                      7-dan        81.8%           18.2%
+                      8-dan        60.5%           39.5%
+                      9-dan        66.3%           33.7%
+                      -----        -----           -----
+                      Tot. Share   70.7%           29.3%
+
+Remarks: The differences in each association's share of players for each
+rank is most noticeable in the high dan ranks of 5-dan and up. Using the
+same crude indicator as was first used in Section 9, the average go-playing
+strength of Kansai Ki-in players in the high dan's is 7.4-dan, only slightly
+stronger that the average of 7.1-dan for the players in the Nihon Ki-in.
+However, overall, the average playing STRENGTH is even closer: 5.8-dan
+(Kansai Ki-in) versus 5.7-dan (Nihon Ki-in).
+
+
+
+15. *** SEX ***
+
+                TABLE 15.1
+
+                Frequency distribution of the number of go players
+                per sex for each association.
+
+                         (NIHON)              (KANSAI)
+                SEX      NUMBER   PERCENTAGE   NUMBER   PERCENTAGE
+                ---      ------   ----------   ------   ----------
+                Male       273       89.2%       113        89.0%
+                Female      33       10.8%        14        11.0%
+                -----      ---      ------       ---       ------
+                Total      306      100.0%       127       100.0%
+
+Remarks: Interestingly, both associations have almost an identical
+proportional share of women players.
+
+                                                                
+                      TABLE 15.2
+
+                      Frequency distribution of the number of
+                      women go players for each professional
+                      association.
+
+                      ASSOCIATION     NUMBER    PERCENTAGE
+                      -----------     ------    ----------
+                      Nihon Ki-in       33         70.2%
+                      Kansai Ki-in      14         29.8%
+                      -----             --         -----
+                      Total             47        100.0%
+
+Remarks: Each association's share of women go players is also remarkably
+consistent with its overall share of go players, 7 to 3 (see Table 8.1).
+
+
+
+16. *** AGE ****
+
+                TABLE 16.1
+
+                Frequency distribution of the number of go players
+                per selected age groups for each association.
+
+                AGE      (NIHON)              (KANSAI)
+                GROUP    NUMBER   PERCENTAGE   NUMBER   PERCENTAGE
+                ------   ------   ----------   ------   ----------
+                15-19      11         3.6%        6         4.7%
+                20-24      40        13.1%       13        10.2%
+                25-29      40        13.1%       12         9.4%
+                30-34      27         8.8%        5         3.9%
+                35-39      23         7.5%        6         4.7%
+                40-44      27         8.8%       16        12.6%
+                45-49      32        10.5%       13        10.2%
+                50-54      45        14.7%       17        13.4%
+                55-59      20         6.5%       12         9.4%
+                60-64      11         3.6%        4         3.1%
+                65-69       9         2.9%        6         4.7%
+                70-74      16         5.2%        8         6.3%
+                75-79       2          .7%        5         3.9%
+                80-84       2          .7%        3         2.4%
+                85-89                             1          .8%
+                90-94       1          .3%
+                -----     ---       ------      ---       ------
+                Total     306       100.0%      127       100.0%
+
+Remarks: On the whole, the players of the Nihon Ki-in tend to be a little
+younger than their counterparts in the Kansai Ki-in: 41.9 years old versus
+46.6 years old.
+
+
+                      TABLE 16.2
+
+                      Comparison of the average age per rank
+                      for the go players of each association.
+
+
+                                   (NIHON)        (KANSAI)
+                      RANK         AVG. AGE       AVG. AGE
+                      ----         --------       --------
+                      1-dan          38.5           40.6
+                      2-dan          28.5           35.0
+                      3-dan          31.1           43.6
+                      4-dan          36.8           43.8
+                      5-dan          37.2           53.8
+                      6-dan          43.5           46.2
+                      7-dan          46.3           39.3
+                      8-dan          44.7           50.8
+                      9-dan          52.7           51.2
+                      -----          ----           ----
+                      Tot. Avg.      41.9           46.6
+
+Remarks: Of considerable interest here is the way the average age of the
+members of the Kansai Ki-in is older than their counterparts in the Nihon
+Ki-in at every dan level, except 7- and 9-dan; and in some instances, the
+gulf separating the two average ages is considerable, more than 10 years
+for the 3- and 5-dan's.
+
+
+
+17. *** PLACE OF BIRTH ***
+
+                TABLE 17.1
+
+                Frequency distribution of the number of go players
+                per country of birth for each association.
+
+                          (NIHON)             (KANSAI)
+                COUNTRY   NUMBER  PERCENTAGE   NUMBER   PERCENTAGE
+                -------   ------  ----------   ------   ----------
+                Japan      288       94.1%      126        99.2%
+                Taiwan       9        2.9%
+                China        3        1.0%        1          .8%
+                Korea        4        1.3%
+                U.S.A.       2         .7%
+                -----      ---      ------      ---       ------
+                Total      306      100.0%      127       100.0%
+
+Remarks: The obvious observation here is that all but one of the
+non Japanese-born go players are members of the Nihon Ki-in. Curious
+situation.
+
+It would be meaningless to compare the prefecture of birth of the members
+of the Nihon Ki-in with those of the Kansai Ki-in, for 95 (75.4%) of the
+126 Japanese-born members of the Kansai Ki-in do not have their place of
+birth listed in the Almanac. The only ones who have this information listed
+are 28 of the 29 9-dan's and 3 of the 17 8-dan's. (The reader may be
+interested in knowing that of the 98 cases with missing information on the
+prefecture of birth, 95, or 96.9%, are members of the Kansai Ki-in.
+Undoubtedly, the source used by the author of the Almanac for his
+information on the members of the Kansai Ki-in does not list the prefecture
+of birth except for the very strong players.)
+
+
+
+18. *** AGE AT 1-DAN ***
+
+                TABLE 18.1
+
+                Frequency distribution of the number of go players
+                for each association per selected age groups upon
+                becoming 1-dan.
+
+                AGE      (NIHON)              (KANSAI)
+                GROUP    NUMBER   PERCENTAGE   NUMBER   PERCENTAGE
+                -----    ------   ----------   ------   ----------
+                11-14      28         9.2%       22        17.9%
+                15-19     171        56.4%       65        52.8%
+                20-24      74        24.4%       15        12.2%
+                25-29      20         6.6%        5         4.1%
+                30-34       7         2.3%        8         6.5%
+                35-39       1          .3%        5         4.1%
+                40-44       1          .3%        3         2.4%
+                45-49
+                50-54       1          .3%
+                -----     ---       ------      ---       ------
+                Total     303 (1)   100.0%      123 (2)   100.0%
+
+                (1) 3 cases have no values for this variable.
+                (2) 4 cases have no values for this variable.
+              
+Remarks: Interestingly, a noticeable percentage of Kansai Ki-in members
+achieved their status of 1-dan early in life (11-14 age group) as compared
+to their counterparts in the Nihon Ki-in (17.9% vs. 9.2%); at the same
+time, a noticeable percentage achieved their professional status after 30
+as compared with the Nihon Ki-in (13.0% vs. 3.3%). However, the average age
+for achieving 1-dan for the members of both associations is almost identical:
+Nihon Ki-in, 19.2 years old; Kansai Ki-in, 19.5 years old.
+
+
+
+19. *** AGE AT CURRENT RANK ***
+
+                      TABLE 19.1
+
+                      Average age of the members of each
+                      association upon achieving their
+                      current ranks.
+
+                                    (NIHON)       (KANSAI)
+                      RANK         AVG. AGE (1)   AVG. AGE (2)
+                      ----         --------       --------
+                      1-dan          23.5           24.2
+                      2-dan          22.9           28.6
+                      3-dan          24.1           31.5
+                      4-dan          29.1           31.7
+                      5-dan          29.8           35.8
+                      6-dan          34.6           37.1
+                      7-dan          38.6           32.3
+                      8-dan          39.3           40.2
+                      9-dan          38.3           34.0
+                      -----          ----           ----
+
+                      (1) 1 case had no value for this variable.
+                      (2) 3 cases had no values for this variable.
+
+Remarks: Although there is a rough positive relationship between average
+age upon obtaining the current rank and dan level (except for 1- and
+9-dan, and the latter was noted before in Section 6), the relationship is
+more erratic for the members of the Kansai Ki-in than it is for those of
+the Nihon Ki-in.
+
+In addition, there are a few instances where the difference in the average
+age between the two associations is fairly substantial, over 5 years for
+the 2-, 3-, 5-, and 7-dan's.
+
+
+
+20. *** FAMILY TIES ***
+
+                TABLE 20.1
+
+                Frequency distribution of the number of family ties
+                in each professional association.
+
+                                             (NIHON)       (KANSAI)
+                TIES                         NUMBER         NUMBER
+                ----                         ------         ------
+                Brother/Brother                 7              2
+                Brother/Sister                  3              1
+                Brother/Brother/Brother         1
+                Brother/Brother/Sister          1
+                Sister/Sister/Sister            1
+                Father/Son                      6              2
+                Father/Daughter                 1
+                Father-in-law/Son-in-law        1
+                Husband/Wife                    7              1
+                ----------                     --             --
+                Total Ties                     60 (1)         12
+
+                (1) One player has two relationships (see Section 7).
+
+Remarks: There are two points to be made regarding the above table: (1) the
+clear dominance of the Nihon Ki-in in having members with family ties; and
+(2) the fact that there are no instances of family members divided between
+the two professional associations.
+
+If we take into account the proportional differences in the number of
+members between the two associations (306 members in the Nihon Ki-in and
+127 in the Kansai Ki-in), then the proportion of players with family ties
+in the Nihon Ki-in is 19.3% versus 9.4% in the Kansai Ki-in.
+
+                   -----------------------------------------

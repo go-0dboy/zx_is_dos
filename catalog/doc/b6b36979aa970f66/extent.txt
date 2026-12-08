@@ -1,0 +1,1 @@
+com:nmi:Q:SERVICE\ARC\nmipackbat:Q:SHELL\exebatpac:Q:SHELL\exepacscr:Q:SHELL\exescr /wtxt:Q:SHELL\tvdpr:Q:SHELL\tvwet:Q:SHELL\tvhlp:Q:SHELL\tvshw:Q:SHOW\exeshowlpr:Q:RES\settyp:Q:RES\setres:Q:RES\setblk:Q:RES\setbas:@bassys:Q:SERVICE\isrldmnu:Q:SHELL\menu.comzip:Q:UPGRADE\FIDOSOFT\isunzjruue:Q:UPGRADE\FIDOSOFT\uudc

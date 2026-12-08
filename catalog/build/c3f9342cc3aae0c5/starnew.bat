@@ -1,0 +1,1 @@
+Q:RES\set Q:RES\RES_2\starnew.res /r@starnew

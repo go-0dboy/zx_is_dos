@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as.com /cut deb.asmQ:IS-ASM\ASM\link.com /a25000 deb.obj dbg.obj
