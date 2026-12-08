@@ -1,0 +1,550 @@
+[
+  {
+    "path": "books/ISDOS_RP_1.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOS_RP_1.ZIP",
+    "title": "iS-DOS 1.0. Руководство пользователя, 1992",
+    "source": "https://zxpress.ru/ru/books/145",
+    "status": "verified",
+    "size": 1894722,
+    "sha256": "82c0936c4b66629c9a13a29e8e82840f43964f2a0f418dea7ff06003e3bd8966",
+    "members": [
+      {
+        "name": "ISDOS_RP.djvu",
+        "size": 1896248,
+        "crc32": "e0715cf6"
+      }
+    ]
+  },
+  {
+    "path": "books/ISDOSPOL.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOSPOL.ZIP",
+    "title": "iS-DOS. Руководство пользователя, Картавцев, 1992 по карточке каталога",
+    "source": "https://zxpress.ru/ru/books/44",
+    "status": "verified",
+    "size": 2524943,
+    "sha256": "7a3bc68d678c66646be9b6e23f546d7172b022502fffce4c61b43de46ce02b13",
+    "members": [
+      {
+        "name": "IS-DOS Éπ¬«ó«ñßΓó« »«½∞º«óáΓÑ½∩.djvu",
+        "size": 2527614,
+        "crc32": "4aa56d98"
+      }
+    ]
+  },
+  {
+    "path": "books/ISDOSPRG.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOSPRG.ZIP",
+    "title": "Программирование в среде iS-DOS. С. В. Криштопа, 1993 по карточке каталога",
+    "source": "https://zxpress.ru/en/books/129",
+    "status": "verified",
+    "size": 973167,
+    "sha256": "2317db1842b20e5ce4dac478ca31c73464aaa8ae68d641af59496f355f360918",
+    "members": [
+      {
+        "name": "IS-DOS Éπ¬«ó«ñßΓó« »α«úαá¼¼¿ßΓá.djvu",
+        "size": 976637,
+        "crc32": "57367bbd"
+      }
+    ]
+  },
+  {
+    "path": "books/ISDOS1.ZIP",
+    "url": "https://zxpress.ru/books_files/ISDOS1.ZIP",
+    "title": "iS-DOS — первое знакомство. В. А. Елисеев",
+    "source": "https://zxpress.ru/ru/books/40",
+    "status": "verified",
+    "size": 264809,
+    "sha256": "e8df4048d3e85f2a8a1fd749c77c90510729d9726b84158d43bb1f729d95eeef",
+    "members": [
+      {
+        "name": "isdos1.pdf",
+        "size": 270212,
+        "crc32": "c06d18eb"
+      },
+      {
+        "name": "ISDOS1.TXT",
+        "size": 125160,
+        "crc32": "7ff75e21"
+      }
+    ]
+  },
+  {
+    "path": "api/ISD_REST.ZIP",
+    "url": "https://zxpress.ru/books_files/ISD_REST.ZIP",
+    "title": "Пакет документации о рестартах iS-DOS, приложения и листинги",
+    "source": "https://zxpress.ru/book.php?id=110",
+    "status": "verified",
+    "size": 296206,
+    "sha256": "48dc9a4e836db8d376844c2433e8807b031d7a351e9677f15e622b4e62c34d4d",
+    "members": [
+      {
+        "name": "iS-DOS ¿ßσ«ñ¡¿¬¿.doc",
+        "size": 327168,
+        "crc32": "eae35ef6"
+      },
+      {
+        "name": "ÅÉêïÄåàìêƒ.doc",
+        "size": 360448,
+        "crc32": "f6c3dd68"
+      },
+      {
+        "name": "Åα¿¼Ñαδ »α«µÑñπα.doc",
+        "size": 25600,
+        "crc32": "354f232b"
+      },
+      {
+        "name": "ÉÑ¬«¼Ñ¡ñáµ¿¿ »«½∞º«óáΓÑ½ε.doc",
+        "size": 118272,
+        "crc32": "5f464c92"
+      },
+      {
+        "name": "ÉÑßΓáαΓδ.doc",
+        "size": 787968,
+        "crc32": "c88639a6"
+      },
+      {
+        "name": "æÅÉÇéÄùìêè ÅÄ ÆàÉîêìÄïÄâêê.doc",
+        "size": 48128,
+        "crc32": "a03a0693"
+      }
+    ]
+  },
+  {
+    "path": "api/is-dos-tasis_docs.zip",
+    "url": "http://atmturbo.nedopc.com/inf/books/isdos/is-dos&tasis_docs.zip",
+    "title": "Несортированный комплект документации по рестартам iS-DOS/TASiS в Word",
+    "source": "http://atmturbo.nedopc.com/atmcpm.htm",
+    "status": "verified",
+    "size": 338735,
+    "sha256": "78a03fc710c1b0c86f1de791f48f871b4a70888d45e20d112a9913f5afd93ced",
+    "members": [
+      {
+        "name": "Restarty_iS-DOS_i_TASiS.doc",
+        "size": 927232,
+        "crc32": "34391e86"
+      },
+      {
+        "name": "PRILOZhENIYa.doc",
+        "size": 664064,
+        "crc32": "a4acb01b"
+      },
+      {
+        "name": "Biblioteka_graficheskaya.doc",
+        "size": 188416,
+        "crc32": "ae9c0198"
+      },
+      {
+        "name": "TASiS_Vega.doc",
+        "size": 29696,
+        "crc32": "9b68ddf4"
+      },
+      {
+        "name": "TASiS_EX.doc",
+        "size": 53248,
+        "crc32": "8725ee6f"
+      },
+      {
+        "name": "TASiS.doc",
+        "size": 200192,
+        "crc32": "47d3d03b"
+      }
+    ]
+  },
+  {
+    "path": "distributions/tas_541_090evo.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/tasis/tas_541_090evo.zip",
+    "title": "TASiS 5.41 ZX-Evolution, дистрибутив 0.90.01",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 621256,
+    "sha256": "2dee1a102a94532a528ba62eef33faaa783245161de0f98841229d231a05802f",
+    "members": [
+      {
+        "name": "history.txt",
+        "size": 1268,
+        "crc32": "adc08dd3"
+      },
+      {
+        "name": "readme.txt",
+        "size": 7421,
+        "crc32": "b805d353"
+      },
+      {
+        "name": "tasis541_v090_01_evo_disk1.fdi",
+        "size": 825935,
+        "crc32": "6026161d"
+      },
+      {
+        "name": "tasis541_v090_01_evo_disk2.fdi",
+        "size": 825935,
+        "crc32": "a4e10916"
+      }
+    ]
+  },
+  {
+    "path": "distributions/ch51_101.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/os/chic/ch51_101.zip",
+    "title": "iS-DOS Chic 5.01, дистрибутив 1.01",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 373055,
+    "sha256": "e0552565cf0319c2b89870da3f0d5d1f72adadb74b2d334d05fe69656c92cf8b",
+    "members": [
+      {
+        "name": "ch51_101.fdi",
+        "size": 825993,
+        "crc32": "db2518f2"
+      },
+      {
+        "name": "chic_501.inf",
+        "size": 3507,
+        "crc32": "2d97db5a"
+      },
+      {
+        "name": "history.txt",
+        "size": 2300,
+        "crc32": "3bc877ae"
+      }
+    ]
+  },
+  {
+    "path": "tools/ansiview_manual.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ansiview/ansiview_manual.zip",
+    "title": "Документация ANSI Viewer",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 19733,
+    "sha256": "bcf636602540ec69df923713d757e27a1a7b9dfacdeb8cbf6591d8f6c51ef5be",
+    "members": [
+      {
+        "name": "ANSIVIEW.TXT",
+        "size": 22398,
+        "crc32": "60748f77"
+      },
+      {
+        "name": "ANSIVIEW.ANS",
+        "size": 26456,
+        "crc32": "121fd753"
+      }
+    ]
+  },
+  {
+    "path": "drivers/is_hdd.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/is_hdd/is_hdd.zip",
+    "title": "Пакет драйверов HDD для iS-DOS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 2665,
+    "sha256": "ad3eebb94e6c1b3c210ff53943d14a8321564b0968b3686ce2a63aaeefe6beac",
+    "members": [
+      {
+        "name": "hdd_drv.inf",
+        "size": 1902,
+        "crc32": "c9c8fd49"
+      },
+      {
+        "name": "HDD_MART.BLK",
+        "size": 828,
+        "crc32": "612f5bc6"
+      },
+      {
+        "name": "HDD_TUNE.COM",
+        "size": 977,
+        "crc32": "f2fa1699"
+      }
+    ]
+  },
+  {
+    "path": "drivers/is_boot.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/is_boot/is_boot.zip",
+    "title": "Загрузчик iS-DOS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 3340,
+    "sha256": "d62a5f7fa4f8e1b1edd3664d1cd0748873caad312a8107f7bf3a266f860b67a9",
+    "members": [
+      {
+        "name": "is_boot.inf",
+        "size": 3181,
+        "crc32": "bd036a28"
+      },
+      {
+        "name": "boot.sys",
+        "size": 623,
+        "crc32": "7cc7ad3d"
+      },
+      {
+        "name": "setboot.com",
+        "size": 1250,
+        "crc32": "0c3dc7a7"
+      },
+      {
+        "name": "sysboot.com",
+        "size": 297,
+        "crc32": "fd938961"
+      },
+      {
+        "name": "turbocon.com",
+        "size": 396,
+        "crc32": "ade51cf8"
+      }
+    ]
+  },
+  {
+    "path": "drivers/turbofdd.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/turbofdd/turbofdd.zip",
+    "title": "Поддержка FDD повышенной ёмкости",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 21157,
+    "sha256": "100f166eab8f6095708332750976d566e4e6403387eeb43a857d3232ef35128a",
+    "members": [
+      {
+        "name": "CREAT7.COM",
+        "size": 3134,
+        "crc32": "27fb3d40"
+      },
+      {
+        "name": "CREAT5.COM",
+        "size": 3134,
+        "crc32": "84093a5e"
+      },
+      {
+        "name": "#0R_driv.blk",
+        "size": 2037,
+        "crc32": "996165ef"
+      },
+      {
+        "name": "FORM_HD.COM",
+        "size": 1785,
+        "crc32": "2c261b2c"
+      },
+      {
+        "name": "FORM_HD.HLP",
+        "size": 1761,
+        "crc32": "221848c0"
+      },
+      {
+        "name": "HD_DRIVE.TXT",
+        "size": 14789,
+        "crc32": "3cbed04f"
+      },
+      {
+        "name": "turbofdd.inf",
+        "size": 204,
+        "crc32": "d97176cf"
+      },
+      {
+        "name": "sys_driv.blk",
+        "size": 2081,
+        "crc32": "7baefc76"
+      },
+      {
+        "name": "sys_driv.hlp",
+        "size": 5747,
+        "crc32": "6a9a0695"
+      },
+      {
+        "name": "tr-dos.blk",
+        "size": 694,
+        "crc32": "5643707c"
+      },
+      {
+        "name": "tr-dos.hlp",
+        "size": 1346,
+        "crc32": "95b2868b"
+      },
+      {
+        "name": "tr-dos0.blk",
+        "size": 752,
+        "crc32": "2be4de11"
+      },
+      {
+        "name": "tr-dos0.hlp",
+        "size": 1346,
+        "crc32": "6b065fe6"
+      }
+    ]
+  },
+  {
+    "path": "drivers/ed_atm.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ed_atm/ed_atm.zip",
+    "title": "RAM-диск ATM",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 832,
+    "sha256": "9b786dfcaf39b7010f9cd3638d7f3d207bc03fdc80acbffedce6aa78f11f6257",
+    "members": [
+      {
+        "name": "ed_atm.blk",
+        "size": 528,
+        "crc32": "7691cd0f"
+      },
+      {
+        "name": "ed_atm.txt",
+        "size": 458,
+        "crc32": "649c0728"
+      }
+    ]
+  },
+  {
+    "path": "drivers/ed_atm2t.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ed_atm2t/ed_atm2t.zip",
+    "title": "RAM-диск ATM, другая редакция",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 1312,
+    "sha256": "4b4034de9f9c74222401de0f6b4455a59813e5b0800f94c82056cedccc1da0f0",
+    "members": [
+      {
+        "name": "ed_atm2.txt",
+        "size": 1000,
+        "crc32": "1e27e9ec"
+      },
+      {
+        "name": "ED_ATM2T.BLK",
+        "size": 207,
+        "crc32": "25c02c71"
+      },
+      {
+        "name": "ED_T2.BLK",
+        "size": 218,
+        "crc32": "ee85c5ed"
+      }
+    ]
+  },
+  {
+    "path": "tools/ispc_isd.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ispacker/ispc_isd.zip",
+    "title": "iS-Packer для Classic/Chic",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 31819,
+    "sha256": "2cd28f3224dc52394449d781d2b39874719bbafe3862d25650802f72aa69fb45",
+    "members": [
+      {
+        "name": "ispc_isd.img",
+        "size": 39680,
+        "crc32": "46975d18"
+      },
+      {
+        "name": "unispack.com",
+        "size": 3517,
+        "crc32": "1e839f06"
+      },
+      {
+        "name": "unispack.txt",
+        "size": 4515,
+        "crc32": "4ba6ec1e"
+      }
+    ]
+  },
+  {
+    "path": "tools/ispc_tas.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/ispacker/ispc_tas.zip",
+    "title": "iS-Packer для TASiS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 31433,
+    "sha256": "98dd5f7e2ec146a997adc5de7b3557e1321ae1a24ed78ac1e2431c6680c64479",
+    "members": [
+      {
+        "name": "ispc_tas.img",
+        "size": 39680,
+        "crc32": "c7345ba9"
+      },
+      {
+        "name": "unispack.com",
+        "size": 3393,
+        "crc32": "f63d807b"
+      },
+      {
+        "name": "unispack.txt",
+        "size": 4515,
+        "crc32": "4ba6ec1e"
+      }
+    ]
+  },
+  {
+    "path": "tools/modp_is.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/modplay/modp_is.zip",
+    "title": "MOD Player, iS-DOS, комплект исходников",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 7755,
+    "sha256": "40511c5e15283ef448558e52ef002b75049e716207e38556f46f85c44536a7f9",
+    "members": [
+      {
+        "name": "$modvr.asm",
+        "size": 464,
+        "crc32": "86545228"
+      },
+      {
+        "name": "chip_t.asm",
+        "size": 5414,
+        "crc32": "66885e90"
+      },
+      {
+        "name": "flbuf.asm",
+        "size": 62,
+        "crc32": "03b57ecb"
+      },
+      {
+        "name": "modplay.asm",
+        "size": 19415,
+        "crc32": "a23f6976"
+      },
+      {
+        "name": "modplay.bat",
+        "size": 272,
+        "crc32": "42cc6973"
+      },
+      {
+        "name": "resgs.asm",
+        "size": 1748,
+        "crc32": "7a2009fd"
+      }
+    ]
+  },
+  {
+    "path": "tools/modp_tas.zip",
+    "url": "http://atmturbo.nedopc.com/download/isdos/modplay/modp_tas.zip",
+    "title": "MOD Player, TASiS, комплект исходников",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "status": "verified",
+    "size": 8717,
+    "sha256": "af33f639f1d153e44a2affa1b759e7bcc8eb967509184fb55fa62676b658290a",
+    "members": [
+      {
+        "name": "$modvr.asm",
+        "size": 505,
+        "crc32": "f28d5762"
+      },
+      {
+        "name": "chip_t.asm",
+        "size": 5414,
+        "crc32": "66885e90"
+      },
+      {
+        "name": "flbuf.asm",
+        "size": 62,
+        "crc32": "03b57ecb"
+      },
+      {
+        "name": "modplay.asm",
+        "size": 21082,
+        "crc32": "e4d53a39"
+      },
+      {
+        "name": "modplay.bat",
+        "size": 272,
+        "crc32": "42cc6973"
+      },
+      {
+        "name": "resgs.asm",
+        "size": 1748,
+        "crc32": "7a2009fd"
+      }
+    ]
+  }
+]
