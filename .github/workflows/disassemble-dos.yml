@@ -24,12 +24,14 @@ jobs:
       - run: python3 -m pip install skoolkit==10.1
       - run: |
           python3 -m py_compile tools/disassemble_dos.py
+          python3 tools/test_disassemble_flow.py
           python3 tools/disassemble_dos.py
+          python3 tools/disassemble_dos.py --level DUD
       - name: Commit verified disassembly
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add research/kernel/disassembly
+          git add research/kernel/disassembly research/kernel/disassembly-dud
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Record byte-exact DOS disassembly and control-flow evidence'
+          git commit -m 'Record DOS and DUD disassembly and control-flow evidence'
           git push origin HEAD:main

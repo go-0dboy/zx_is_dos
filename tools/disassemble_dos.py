@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Trace statically reachable Z80 code from DOS restart slots; preserve all bytes."""
-import collections, csv, hashlib, json, re
+import argparse, collections, csv, hashlib, json, re
 from pathlib import Path
 from types import SimpleNamespace
 from skoolkit.disassembler import Disassembler
@@ -21,7 +21,7 @@ def successors(addr,raw,op):
     if m in ('DEFB','DEFW','DEFM','DEFS'):return [],'undecoded'
     if m in ('RETI','RETN'):return [],'return'
     if m=='RET':return ([(end,'conditional-fallthrough')] if arg else []),'return'
-    if m=='HALT':return [],'halt'
+    if m=='HALT':return [(end,'post-interrupt-halt')],'halt'
     if m in ('JP','JR','DJNZ','CALL','RST'):
         target=arg.split(',')[-1].strip()
         if target.startswith('$'):dest=int(target[1:],16)
@@ -31,8 +31,8 @@ def successors(addr,raw,op):
         if m in ('CALL','RST','DJNZ') or ',' in arg:edges.append((end,'fallthrough'))
         return edges,None
     return [(end,'fallthrough')],None
-def build_variant(name,k,slots,rom_paths,api):
-    folder=OUT/name;folder.mkdir(parents=True,exist_ok=True)
+def build_variant(name,k,slots,rom_paths,api,levels=('DOS',),output=OUT):
+    folder=output/name;folder.mkdir(parents=True,exist_ok=True)
     b=(ROOT/k['path']).read_bytes();assert digest(b)==k['sha256']
     base=int(k['load'],16);assert base+len(b)==65536
     mem=bytearray(65536);mem[base:]=b
@@ -50,11 +50,12 @@ def build_variant(name,k,slots,rom_paths,api):
     roots=collections.defaultdict(list);outside=set()
     for s in slots:
         a=int(s['target'],16);n=int(s['number'],16)
-        if s['level']=='DOS':roots[a].append(n)
+        if s['level'] in levels:roots[a].append(n)
         else:outside.add(a)
     d=disasm(list(mem));assembler=Assembler()
     decoded={};owners={};edges=[];issues=[];stops=collections.Counter()
     queue=collections.deque(sorted(roots))
+    root_bytes=set(roots)
     def stop(a,why,origin=None):
         stops[why]+=1
         if why in ('overlap','protected','unmapped','undecoded','roundtrip-mismatch','cross-region'):issues.append({'address':h(a),'reason':why,'from':h(origin) if origin is not None else None})
@@ -67,7 +68,7 @@ def build_variant(name,k,slots,rom_paths,api):
         ins=d.disassemble(a,a+1,'h')[0];raw=ins.bytes;op=ins.operation
         if not raw or any(not loaded(x) for x in range(a,a+len(raw))):stop(a,'cross-region');continue
         if any(x in protected for x in range(a,a+len(raw))):stop(a,'protected');continue
-        if any(x in owners for x in range(a,a+len(raw))):stop(a,'overlap');continue
+        if any(x in owners for x in range(a,a+len(raw))) or any(x in root_bytes for x in range(a+1,a+len(raw))):stop(a,'overlap');continue
         if op.split()[0]=='DEFB':stop(a,'undecoded');continue
         if bytes(assembler.assemble(op,a))!=raw:stop(a,'roundtrip-mismatch');continue
         assert bytes(mem[a:a+len(raw)])==raw
@@ -77,11 +78,12 @@ def build_variant(name,k,slots,rom_paths,api):
         if terminal:stops[terminal]+=1
         for dest,kind in nexts:
             status='follow'
-            if not loaded(dest):status='external'
+            if kind=='rst':status='dynamic-rst'
+            elif kind=='post-interrupt-halt':status='unresolved-halt-resume'
+            elif not loaded(dest):status='external'
             elif dest in protected:status='protected'
             elif dest in outside and dest not in roots:status='other-api-entry'
             # RST vectors dispatch dynamically; do not treat ROM vector bodies as ordinary direct callees.
-            elif kind=='rst':status='dynamic-rst'
             edges.append({'from':h(a),'to':h(dest),'kind':kind,'status':status})
             if status=='follow':queue.append(dest)
     # Listing with exact bytes for all regions, including unclassified data.
@@ -89,10 +91,10 @@ def build_variant(name,k,slots,rom_paths,api):
     def rawop(raw):return 'DEFB '+','.join('$%02X'%x for x in raw)
     coverage={}
     for tag,lo,hi,original in regions:
-        lines=['; Static DOS reachability. Unclassified bytes kept as DEFB.','; Addresses and bytes preserved; not an original source.','ORG $'+h(lo)]
+        lines=['; Static '+','.join(levels)+' reachability. Unclassified bytes kept as DEFB.','; Addresses and bytes preserved; not an original source.','ORG $'+h(lo)]
         a=lo;codebytes=0;data_bytes=0
         while a<hi:
-            if a in roots:lines.append('; DOS entries '+','.join('$%02X'%x for x in roots[a]))
+            if a in roots:lines.append('; API entries '+','.join('$%02X'%x for x in roots[a]))
             if a in decoded:
                 op,raw=decoded[a];codebytes+=len(raw)
             else:
@@ -116,11 +118,13 @@ def build_variant(name,k,slots,rom_paths,api):
         for n in nums:
             root_rows.append({'number':f'{n:02X}','address':h(a),'names_from_all_versions':api.get(n,[]),'decoded':a in decoded,'first_instruction':decoded[a][0] if a in decoded else None})
     save(folder/'entries.json',root_rows);save(folder/'edges.json',edges);save(folder/'issues.json',issues)
-    summary={'kernel_sha256':k['sha256'],'rom_sha256':roms[0] if roms else None,'dos_slots':sum(map(len,roots.values())),'distinct_entry_addresses':len(roots),'decoded_entry_slots':sum(len(v) for a,v in roots.items() if a in decoded),'instructions':len(decoded),'edges':len(edges),'edge_status':dict(collections.Counter(e['status'] for e in edges)),'stops':dict(stops),'regions':coverage}
+    summary={'kernel_sha256':k['sha256'],'rom_sha256':roms[0] if roms else None,'levels':list(levels),'entry_slots':sum(map(len,roots.values())), 'dos_slots':sum(map(len,roots.values())) if levels==('DOS',) else None,'distinct_entry_addresses':len(roots),'decoded_entry_slots':sum(len(v) for a,v in roots.items() if a in decoded),'instructions':len(decoded),'edges':len(edges),'edge_status':dict(collections.Counter(e['status'] for e in edges)),'stops':dict(stops),'regions':coverage}
     save(folder/'summary.json',summary)
     return summary
 def main():
-    OUT.mkdir(parents=True,exist_ok=True)
+    parser=argparse.ArgumentParser();parser.add_argument('--level',choices=['DOS','DUD','COM','WIND','SHELL'],default='DOS');args=parser.parse_args()
+    levels=(args.level,);output=OUT if args.level=='DOS' else K/('disassembly-'+args.level.lower())
+    output.mkdir(parents=True,exist_ok=True)
     inv=load(K/'inventory.json');slots=load(K/'dispatch-slots.json')
     rom_paths={}
     for row in load(ROOT/'documentation/processed/inventory.json'):
@@ -131,7 +135,7 @@ def main():
     for name,prefix in SELECT.items():
         matches=[k for k in inv if k['sha256'].startswith(prefix)];assert len(matches)==1
         k=matches[0];assert len(k['candidates'])==1 and k['candidates'][0]['g_cnfg_verified']
-        results[name]=build_variant(name,k,[s for s in slots if s['kernel']==k['sha256']],rom_paths,api)
-    save(OUT/'summary.json',results)
+        results[name]=build_variant(name,k,[s for s in slots if s['kernel']==k['sha256']],rom_paths,api,levels,output)
+    save(output/'summary.json',results)
     print(json.dumps(results,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()
