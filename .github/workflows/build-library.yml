@@ -6,6 +6,7 @@ on:
       - '.github/workflows/build-library.yml'
       - 'tools/build_research_library.py'
       - 'tools/build_disk03.py'
+      - 'tools/build_distributions.py'
       - 'tools/import_recovery.py'
       - 'isdos-recovery-2026-12-08.zip'
   workflow_dispatch:
@@ -25,6 +26,7 @@ jobs:
           python3 -m py_compile tools/build_research_library.py
           if [ -f isdos-recovery-2026-12-08.zip ]; then python3 tools/import_recovery.py; fi
           python3 tools/build_disk03.py
+          python3 tools/build_distributions.py
           python3 tools/build_research_library.py
       - name: Commit verified human-readable library
         run: |
