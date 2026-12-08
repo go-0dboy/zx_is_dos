@@ -1,0 +1,79 @@
+; 10.5.96   Ляп: Classic Astrob=0 not 1!
+; 21.9.94
+;(27.7.94   BREAK)
+; 30.8.93   #FF??,ktest
+; 24.11.92
+
+; для Вячеслава, дом. тел. 159-55-69
+; машина: KAY-256
+
+	IF	.KEY
+*L+	; Chic
+Astrob	EQU	#31
+Pstrob	EQU	#11
+*L-
+	ELSE
+*L+	; Classic
+Astrob EQU  0
+Pstrob	EQU	#20
+*L-
+	END
+$PRINT
+	LD	E,A
+	DI
+	LD	BC,#FFFD
+	LD	A,7
+	OUT	(C),A
+
+	LD	A,#40
+	LD	B,#BF
+	OUT	(C),A
+
+	LD	B,-1
+	LD	A,#F
+	OUT	(C),A
+1$
+	EI
+	LD	C,9
+	RST	16
+	JR	Z,2$
+
+	LD	C,7
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+	CP	#16
+	JR	Z,BREAK
+2$
+	DI
+	LD	C,#FD
+	IN	A,(C)
+	AND	4
+	JR	NZ,1$
+
+	LD	A,#E
+	OUT	(C),A
+
+	LD	B,15
+	DJNZ	$
+
+	LD	B,#BF
+	OUT	(C),E ; DATA
+
+	LD	B,#1F
+	LD	A,Astrob
+	OUT	(C),A
+	NOP
+	LD	A,Pstrob
+	OUT	(C),A
+$LPEND
+	EI
+$INI
+$EMPTY
+	RET
+*******
+BREAK
+	LD	A,151
+	SCF
+	RET
+;**;**

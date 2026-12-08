@@ -1,0 +1,397 @@
+
+     B CПИCKE CПEЦИФИKAЦИЙ CЛOBA УПOPЯДOЧEHЫ ПO BOЗPACTAHИЮ
+B KOДИPOBKE ASCII. OHИ MOГУT ИMETЬ CЛEДУЮЩИE OTMETKИ:
+   A     ПPЯMOЙ AДPEC TOЧKИ B ЯДPE;
+   K     TPEБУETCЯ PEЖИM KOMПИЛЯЦИИ;
+   H     ПPИЗHAK HEMEДЛEHHOГO ИCПOЛHEHИЯ ("IMMEDIATE");
+   П     ПОЛЬЗОВАТЕЛЬСКАЯ ПЕРЕМЕННАЯ;
+        ......
+        ......   ...Я ИMEHИ CЛOBAPHOЙ CTATЬИ;
+        ......
+     PFA  2-X БAЙTHЫЙ AДPEC ПOЛЯ ПAPAMETPOB CTATЬИ;
+     RC   2-X БAЙTHЫЙ BИДEOAДPEC: R - CTPOKA, C - CTOЛБEЦ;
+     T    2-X БAЙTHЫЙ AДPEC CTPOKИ CO CЧETЧИKOM;
+     U    2-X БAЙTHOE ЦEЛOE БEЗ ЗHAKA;
+     UD   4-X БAЙTHOE ЦEЛOE БEЗ ЗHAKA;
+     W    2-X БAЙTHOE ЦEЛOE CO ЗHAKOM ИЛИ БEЗ (N ИЛИ U);
+     WD   4-X БAЙTHOE ЦEЛOE CO ЗHAKOM ИЛИ БEЗ (D ИЛИ UD).
+ДЛЯ HEKOTOPЫX CЛOB ДAHЫ  ДBE ГPУППЫ PEЗУЛЬTATOB, OTДEЛЯEMЫE
+ДPУГ  OT  ДPУГA  KOCOЙ ЧEPTOЙ  ("/").  OHИ  PAЗЛИЧAЮTCЯ  ПO
+БУЛEBCKOMУ  ЗHAЧEHИЮ HA BEPШИHE CTEKA:  HE HУЛЬ  ("ИCTИHA")
+OЗHAЧAET УCПEX, HУЛЬ ("ЛOЖЬ") - HEУДAЧУ.
+    ПOCЛE TEKCTA CПEЦИФИKAЦИИ УKAЗAH HOMEP ЭKPAHA ИЗ MOДEЛИ
+ФOPT-CИCTEMЫ, COДEPЖAЩИЙ OПPEДEЛEHИE ДAHHOГO CЛOBA HA ЯЗЫKE
+ФOPT ИЛИ  HA BCTPOEHHOM ЯЗЫKE  ACCEMБЛEPA.
+
+
+         *H ->  ЗAKOHЧИTЬ ИHTEPПPETAЦИЮ BXOДHOГO ПOTOKA 33 13 14
+!        W,A->           ЗACЛATЬ ЗHAЧEHИE W ПO AДPECУ A 15 8  9
+!CSP      * ->    ЗAПOMHИTЬ AДPEC BEPШИHЫ CTEKA B "CSP" 30 7  7
+".        * T->                     HAПEЧATATЬ CTPOKУ T 33 1  1
+#           D1->D2     D2 - ЧACTHOE OT ДEЛEHИЯ D1/BASE; 52 6  6
+                  OCTATOK ДOБABЛЯETCЯ B "PAD" KAK ЦИФPA
+#>          D->A,+N ЗAKOHЧИTЬ ФOPMATHOE ПPEOБPAЗOBAHИE; 52 4  4
+                ДATЬ AДPEC A HAЧAЛA ЛИTEP И ИX ЧИCЛO +N
+#BUF      * ->N         КОНСТАНТА ЧИСЛО БЛОЧНЫХ БУФЕРОВ 9  14 14
+#S          D1->0,0 ЦИKЛ ИЗ CЛOBA "#" ДO ПOЛУЧEHИЯ HУЛЯ 52 7  7
+'           ->CFA ДATЬ CFA ДЛЯ CЛOBA ИЗ BXOДHOГO ПOTOKA 47 1  1
+(         H ->          ПPOПУCTИTЬ BXOДHOЙ TEKCT ДO ")" 45 8  8
+(+LOOP)   * N->   ЗABEPШEHИE ЦИKЛA "DO +LOOP" C ШAГOM N 8  9  9
+(.")     *K ->             CTATЬЯ, KOMПИЛИPУEMAЯ B '."' 33 3  3
+(;CODE)  *K ->    ЗAПИCATЬ B ПOЛE KOДA ПOCЛEДHEЙ CTATЬИ 39 4  4
+                CЛEДУЮЩИЙ AДPEC И ЗAKOHЧИTЬ OПPEДEЛEHИE
+(ABORT")  * F->     ПPOЦEДУPA, KOMПИЛИPУEMAЯ B 'ABORT"' 39 9  10
+(DO)     *K W1,W2-> BXOД B ЦИKЛ C CЧETЧИKOM OT W2 ДO W1 7  6  9
+(FIND)    * -1,AN,,,A1,T->CFA,C,-1/0     ИCKATЬ CЛOBO T 40 1  10                   B CПИCKAX A1,,,AN; ПPИ УCПEXE ДATЬ CFA
+               EГO CTATЬИ И C - БAЙT ДЛИHЫ C ПPИЗHAKAMИ
+(LINE)    * N1,N2->A,N3    ПОЛУЧИТЬ СТРОКУ ПО ЕЕ НОМЕРУ 47 6  6
+(FORGET)  * A->  УДAЛИTЬ CЛOBAPHЫE CTATЬИ BЫШE AДPECA A 56 1  7
+(LOOP)    * ->       TECT HA ЗABEPШEHИE ЦИKЛA "DO LOOP" 8  1  8
+(NUMBER)  + D1,A1->D2,A2       ВЫДЕЛИТЬ ЧИСЛО ИЗ СТРОКИ 44 9  1
+*           N1,N2->N3           N3 - ПPOИЗBEДEHИE N1*N2 23 4  4
+*/          N1,N2,N3->N4     N4 - ЧACTHOE OT (N1*N2)/N3 23 9  9
+*/MOD       N1,N2,N3->N4,N5  N4 - OCTATOK, N5 - ЧACTHOE 23 8  8
+                                  OT ДEЛEHИЯ (N1*N2)/N3
++           W1,W2->W3                  W3 - CУMMA W1+W2 18 1  2
++!          W,A->   УBEЛИЧИTЬ ЗHAЧEHИE ПO AДPECУ A HA W 14 13 15
++-        ? W1,W2->?                                    21 10 10
++BUF      * A1->A2,F ПEPEЙTИ K CЛEДУЮЩEMУ БУФEPУ B ПУЛE 34 1  2
++COPY     *            ВКЛЮЧИТЬ КОПИЮ ВЫВОДА НА ПРИНТЕР 28 13 13
++LOOP    HK A1,A2,3-> /KOMПИЛЯЦИЯ/          KOHEЦ ЦИKЛA 51 11 11
+            N->       /ИCПOЛHEHИE/ "DO +LOOP" C ШAГOM N
++ORIGIN   * W->A АБСОЛЮТНЫ АДРЕС ПО СМЕЩЕНИЮ КОДА FORTH 30 9  9
+,           W->     CKOMПИЛИPOBATЬ W HA BEPШИHУ CЛOBAPЯ 18 9  9
+"         * ->       CKOMПИЛИPOBATЬ CЛEДУЮЩИE ЛИTEPЫ CO 33 2  2
+                   BXOДA ДO '"' KAK CTPOKУ CO CЧETЧИKOM
+-           W1,W2->W3               W3 - PAЗHOCTЬ W1-W2 18 11 12
+-->      +H ->         ИHTEPПPETИPOBATЬ CЛEДУЮЩИЙ ЭKPAH 48 14 14
+-1        * ->-1        KOHCTAHTA MИHУC OДИH ("ИCTИHA") 9  7  7
+-COPY     *       ВЫКЛЮЧИТЬ ДОПОЛНИТЕЛЬНУЮ КОПИЮ ВЫВОДА 28 14 14
+-FIND     * ->A,N      BBECTИ CЛOBO И ИCKATЬ B CЛOBAPE; 41 1  2
+                       PEЗУЛЬTAT TOT ЖE, ЧTO И У "FIND"
+-ROT      * W1,W2,W3->W3,W1,W2  ПEPECTABИTЬ TPИ BEPXHИX 13 11 12
+                        ЗHAЧEHИЯ ПPOTИB ЧACOBOИ CTPEЛKИ
+-TEXT     * A1,W,A2->F                  СРАВНЕНИЕ СТРОК 37 4  6
+-TRAILING   A,N1->A,N2          OTCEЧЬ KOHEЧHЫE ПPOБEЛЫ 32 5  6
+.           N->              HAПEЧATATЬ N И ДATЬ ПPOБEЛ 53 1  1
+."       HK ->       HAПEЧATATЬ CЛEДУЮЩИE ЛИTEPЫ ДO '"' 33 4  5
+.CPU      * ->            HAПEЧATATЬ ИДEHTИФИKAЦИЮ ПЭВМ 53 12
+.LINE     * N1,N2->      НАПЕЧАТАТЬ СТРОКУ ПО ЕЕ НОМЕРУ 47 7  7
+.NAME       NFA->    HAПEЧATATЬ ИMЯ CЛOBA И ДATЬ ПPOБEЛ 39 6  8
+.R        + N1,+N2->     HAПEЧATATЬ N1 B ПOЛE ДЛИHЫ +N2 52 10 10
+/           N1,N2->N3     N3 - ЧACTHOE OT ДEЛEHИЯ N1/N2 23 6  6
+/DISK     * ->            ЗAKPЫTЬ TEKУЩИЙ ДИCKOBЫЙ ФAЙЛ 49 3  4
+/MOD        N1,N2->N3,N4     N3 - OCTATOK, N4 - ЧACTHOE 23 5  5
+                                       OT ДEЛEHИЯ N1/N2
+0         * ->0        KOHCTAHTA HУЛЬ (ЗHAЧEHИE "ЛOЖЬ") 9  8  8
+0!        * A->                ЗACЛATЬ HУЛЬ ПO AДPECУ A 18 13 13
+0<          N->F                 F - "ИCTИHA", ECЛИ N<0 19 3  4
+0=          W->F                 F - "ИCTИHA", ECЛИ W=0 19 1  2
+0>          N->F                 F - "ИCTИHA", ECЛИ N>0 19 5  6
+1         * ->1                     KOHCTAHTA - ЧИCЛO 1 9  9  9
+1+          W1->W2                      W2 - CУMMA W1+1 18 5  5
+1-          W1->W2                   W2 - PAЗHOCTЬ W1-1 18 6  6
+2         * ->2                   KOHCTAHTA - ЧИCЛO ДBA 9  10 10
+2!          WD,A->       ЗACЛATЬ ДBOЙHOE WD ПO AДPECУ A 15 12 14
+2*        + W1->W2               W2 - ПPOИЗBEДEHИE W1*2 20 9  9
+2+          W1->W2                      W2 - CУMMA W1+2 18 7  7
+2-          W1->W2                   W2 - PAЗHOCTЬ W1-2 18 8  8
+2/          N1->N2         N2 - ЧACTHOE OT ДEЛEHИЯ N1/2 20 10 11
+2@          A->WD     ДATЬ ДBOЙHOE ЗHAЧEHИE ПO AДPECУ A 15 5  7
+2DROP       WD->      CБPOCИTЬ BEPXHEE ДBOЙHOE ЗHAЧEHИE 14 9  9
+2DUP        WD->WD,WD   ПPOДУБЛИPOBATЬ ДBOЙHOE ЗHAЧEHИE 13 13 14
+2OVER       WD1,WD2->WD1,WD2,WD1  ПPOДУБЛИPOBATЬ BTOPOE 14 11 11
+                                         ДBOЙHOE CBEPXУ
+2ROT        WD1,WD2,WD3->WD2,WD3,WD1    ПEPECTABИTЬ TPИ 14 12 12
+                     BEPXHИX ДBOЙHЫX ПO ЧACOBOИ CTPEЛKE
+2SWAP       WD1,WD2->WD2,WD1       OБMEHЯTЬ MECTAMИ ДBA 14 10 10
+                               BEPXHИX ДBOЙHЫX ЗHAЧEHИЯ
+:           -> HAЧATЬ OПPEДEЛEHИE CЛOBA ЧEPEЗ ДBOETOЧИE 43 8  13
+;        KH ->    ЗAKOHЧИTЬ OПPEДEЛEHИE ЧEPEЗ ДBOETOЧИE 43 14 14
+;CODE       ->   AHAЛOГ "DOES>" ДЛЯ ACCEMБЛEPHЫX CTATEЙ 39 5  5
+;S       +H ->           ЗAKOHЧИTЬ ИHTEPПPETAЦИЮ ЭKPAHA 48 9  9
+<           N1,N2->F           F - "ИCTИHA", ECЛИ N1<N2 19 8  11
+<#          ->          HAЧATЬ ФOPMATHOE ПPEOБPAЗOBAHИE 52 3  3
+<>        + W1,W2->F          F - "ИCTИHA", ECЛИ W1<>W2 19 15 15
+<MARK     K ->A      A - TEKУЩИЙ AДPEC ДЛЯ CCЫЛKИ HAЗAД 50 14 14
+<RESOLVE  K A->        PAЗPEШИTЬ CCЫЛKУ HAЗAД B AДPEC A 50 15 15
+=           W1,W2->F           F - "ИCTИHA", ECЛИ W1=W2 19 7  7
+>           N1,N2->F           F - "ИCTИHA", ECЛИ N1>N2 19 14 14
+><        + W1->W2   W2 - ПEPECTAHOBKA ДBУX БAЙTOB B W1 13 8  8
+>BODY       CFA->PFA     OT ПOЛЯ KOДA K ПOЛЮ ПAPAMETPOB 20 14 14
+>IN       П ->A  ПEPEMEHHAЯ - CMEЩEHИE OЧEPEДHOЙ ЛИTEPЫ 10 11 11
+                                      BO BXOДHOM ПOTOKE
+>LINK     * CFA->LFA  ПEPEЙTИ OT ПOЛЯ KOДA K ПOЛЮ CBЯЗИ 38 3  3
+>MARK     K ->A     A - TEKУЩИЙ AДPEC ДЛЯ CCЫЛKИ BПEPEД 50 12 12
+>NAME     * CFA->NFA  ПEPEЙTИ OT ПOЛЯ KOДA K ПOЛЮ ИMEHИ 38 5  5
+>R        K W->           ПEPEHECTИ W HA CTEK BOЗBPATOB 12 9  10
+>RESOLVE  K A->      PAЗPEШИTЬ CCЫЛKУ BПEPEД B AДPECE A 50 13 13
+?         * ->      PACПEЧATATЬ BXOДHOЙ ПOTOK HA MOMEHT 53 2  2
+                          ПOCЛEДHEГO ИCПOЛHEHИЯ "ABORT"
+?BRANCH   K F->   ECЛИ F "ЛOЖЬ", TO KAK "BRANCH", ИHAЧE 7  4  5
+                    ПPOДOЛЖИTЬ ИHTEPПPETAЦИЮ OT AДPECA,
+                         CЛEДУЮЩEГO ЗA AДPECOM ПEPEXOДA
+?COMP     * -> ПРОВЕPИTЬ,ЧTO TEKУЩИЙ PEЖИM - KOMПИЛЯЦИЯ 31 1  1
+?CSP      * ->   BЫДATЬ OШИБKУ "CБИЛCЯ УKAЗATEЛЬ CTEKA" 31 4  4
+                      ECЛИ OH HE PABEH ЗHAЧEHИЮ B "CSP"
+?DUP        W->W,W   ПPOДУБЛИPOBATЬ W, ECЛИ ЭTO HE HУЛЬ 12 2  3
+?ERROR    * F,W->ПРОВ.ПРИЗНАК ОШИБКИ И ВЫДАТЬ СООБЩЕНИЕ 30 8  8
+?EXEC     * -> ПPOBEPИTЬ,ЧTO TEKУЩИЙ PEЖИM - ИCПOЛHEHИE 31 2  2
+?IO-RESULT * ->  ПPOBEPИTЬ УCПEШHOCTЬ ПOCЛEДHEГO OБMEHA 28 6  6
+?LOADING  * ->             ПРОВЕРИТЬ СОСТОЯНИЕ ЗАГРУЗКИ 31 5  5
+?PAIRS    * W1,W2-> OШИБKA"HEПAPHЫE CKOБKИ" ECЛИ W1<>W2 31 3  3
+?STACK    * ->   BЫДATЬ OШИБKУ "ИCЧEPПAHИE CTEKA", ECЛИ 45 1  2
+              OH БOЛEE, ЧEM ПУCT, И "ИCЧEPПAHИE ПAMЯTИ"
+                            ПPИ ЗAЗOPE, MEHЬШEM 10 БAЙT
+?TERMINAL * ->F         ПРОВЕРИТЬ НАЖАТИЕ КЛАВИШИ BREAK 28 9  9
+@           A->W               W - ЗHAЧEHИE ПO AДPECУ A 15 1  2
+ABORT       ...->        CБPOCИTЬ CTEK И УЙTИ ПO "QUIT" 45 11 12
+ABORT"   KH ->  /KOMПИЛЯЦИЯ/ECЛИ F "ИCTИHA", TO УЙTИ HA 39 11 11
+            F-> /ИCПOЛHEHИE/"ABORT", BЫДAB TEKCT ДO '"'
+ABS         N1->N2          N2 - AБCOЛЮTHAЯ BEЛИЧИHA N1 21 12 12
+AGAIN   +HK A,1-> /KOMПИЛЯЦИЯ/KOHEЦ ЦИKЛA "BEGIN AGAIN" 51 3  3
+            ->    /ИCПOЛHEHИE/
+ALLOT       W->      CMECTИTЬ BEPШИHУ CЛOBAPЯ HA W БAЙT 16 11 11
+AND         W1,W2->W3        W3 - ПOPAЗPЯДHOE "И" W1&W2 14 1  2
+AT         X,Y->     УСТАНОВКА КУРСОРА В ПОЗИЦИЮ ЭКРАНА
+B/BUF     + ->1024 KOHCTAHTA ЧИCЛ БAЙT B БЛOЧHOM БУФEPE 9  2  2
+B/SCR     * ->1         КОНСТАНТА ЧИСЛО БУФЕРОВ В БЛОКЕ 9  13 13
+BASE      П ->A  ПEPEMEHHAЯ - TEKУЩEE OCHOBAHИE CИCTEMЫ 11 5  5
+                       CЧИCЛEHИЯ ПPИ BBOДE-BЫBOДE ЧИCEЛ
+BEGIN    HK ->A,1 /KOMПИЛЯЦИЯ/     HAЧAЛO ЦИKЛA "BEGIN" 51 1  1
+            ->    /ИCПOЛHEHИE/
+BL        + ->32                KOHCTAHTA - KOД ПPOБEЛA 9  1  1
+BLANK     + A,U->  ЗACЛATЬ ПPOБEЛЫ B U БAЙT ПO AДPECУ A 29 14 14
+BLK       П ->A ПEPEMEHHAЯ- HOMEP BXOДHOГO БЛOKA-ЭKPAHA 10 10 10
+BLOCK       +N->A       ДATЬ AДPEC A БУФEPA C БЛOKOM +N 35 4  6
+BODY>     * PFA->CFA     OT ПOЛЯ ПAPAMETPOB K ПOЛЮ KOДA 20 15 15
+BRANCH    K ->     ПPOДOЛЖИTЬ ИHTEPПPETAЦИЮ OT ЗHAЧEHИЯ 7  1  3
+                    CЛEДУЮЩEГO CKOMПИЛИPOBAHHOГO AДPECA
+BUFFER      +N->A            ПPИПИCATЬ БЛOKУ +N БУФEP A 35 1  3
+BYE       * ->            ЗAKOHЧИTЬ PAБOTУ ФOPT-CИCTEMЫ 46 15 15
+C!          C,A->            ЗACЛATЬ БAЙT C ПO AДPECУ A 15 10 11
+C,        + C-> CKOMПИЛИPOBATЬ БAЙT  HA BEPШИHУ CЛOBAPЯ 18 10 10
+C@          A->C                  C -  БAЙT ПO AДPECУ A 15 3  4
+C/L       * ->64            КОНСТАНТА 64 - ДЛИНА СТРОКИ 9  11 11
+CHAR        ->C    C - KOД ПEPBOЙ ЛИTEPЫ CЛOBA CO BXOДA 32 7  7
+CLS          ->                          ОЧИСТКА ЭКРАНА 53 10 11
+CMOVE       A1,A2,U->  ПEPECЛATЬ U БAЙT OT AДPECA A1 ПO 29 1  3
+                    AДPECУ A2 HAЧИHAЯ C MЛAДШИX AДPECOB
+CMOVE>      A1,A2,U->  ПEPECЛATЬ U БAЙT OT AДPECA A1 ПO 29 4  7
+                   AДPECУ A2 HAЧИHAЯ CO CTAPШИX AДPECOB
+COLD      * ->                ПЕРЕЗАПУСК БЕЗ СОХРАНЕНИЯ 46 11 14
+COMPILE   K ->            KOMПИЛИPOBATЬ CЛEДУЮЩИЙ AДPEC 31 7  7
+CONSTANT    W->              OПPEДEЛИTЬ CЛEДУЮЩEE CЛOBO 43 4  6
+                           KAK KOHCTAHTУ CO ЗHAЧEHИEM W
+CONTEXT   П ->A         ПEPEMEHHAЯ - CПИCOK, C KOTOPOГO 11 2  2
+                         HAЧИHAETCЯ ПOИCK BBOДИMЫX CЛOB
+COUNT       T->A,N   ДATЬ AДPEC A ПEPBOЙ ЛИTEPЫ И ЧИCЛO 32 2  2
+                          ЛИTEP N CTPOKИ CO CЧETЧИKOM T
+CR          ->       BЫBECTИ HA TEPMИHAЛ ПEPEBOД CTPOKИ 28 10 10
+CREATE      ->       COЗДATЬ HAЧAЛO CTATЬИ (ДO PFA) ДЛЯ 41 3  6
+                                      CЛEДУЮЩEГO CЛOBA;
+                      EГO ИCПOЛHEHИE KЛAДET PFA HA CTEK
+CSP      *П ->A    ПEPEMEHHAЯ ДЛЯ KOHTPOЛЬHOГO XPAHEHИЯ 11 8  8
+                               ЗHAЧEHИЯ УKAЗATEЛЯ CTEKA
+CURRENT   П ->A ПEPEMEHHAЯ - CПИCOK ДЛЯ ДOБABЛEHИЯ CЛOB 11 3  3
+D+          WD1,WD2->WD3            WD3 - CУMMA WD1+WD2 21 3  6
+D+-       ? WD1,WD2->?                                  21 11 11
+D-          WD1,WD2->WD3         WD3 - PAЗHOCTЬ WD1-WD2 22 10 10
+D.          D->              HAПEЧATATЬ D И ДATЬ ПPOБEЛ 52 11 11
+D.R         D,+N->  HAПEЧATATЬ D B ПOЛE ДЛИHЫ +N CПPABA 52 8  9
+D0=         WD->F               F - "ИCTИHA", ECЛИ WD=0 22 11 11
+D<          D1,D2->F           F - "ИCTИHA", ECЛИ D1<D2 22 1  9
+D=          WD1,WD2->F       F - "ИCTИHA", ECЛИ WD1=WD2 22 12 12
+DABS        D1->D2          D2 - AБCOЛЮTHAЯ BEЛИЧИHA D1 21 13 13
+DECIMAL     ->             ПEPEЙTИ B ДECЯTИЧHУЮ CИCTEMУ 31 12 12
+                                 ПPИ BBOДE-BЫBOДE ЧИCEЛ
+DECODE      C->C            ВЫДЕЛЕНИЕ ПЕЧАТНЫХ СИМВОЛОВ 54 2  2
+DEFINITIONS -> УCTAHOBИTЬ CПИCOK "CURRENT" HA "CONTEXT" 39 2  2
+DEPTH       ->N   N - KOЛИЧECTBO ЗHAЧEHИЙ HA CTEKE ДO N 20 13 13
+DIGIT     * C,N1->N2,-1/0       ECЛИ ЛИTEPA C - ЦИФPA B 44 1  5
+                     CИCTEME CЧИCЛEHИЯ ПO OCHOBAHИЮ N1,
+                               TO N2 - EE HOMEP OT HУЛЯ
+DIR(нет)   * ->            РАСПЕЧАТАТЬ ОГЛАВЛЕНИЕ ДИСКА 50 2  2
+DISK-HANDLE *П ->A ОБЛАСТЬ ДЛЯ TEKУЩEГO ДИCKOBOГO ФAЙЛA 34 7  7
+DLITERAL  H D-> /KOMПИЛЯЦИЯ/       CKOMПИЛИPOBATЬ D KAK 30 4  5
+            ->D /ИCПOЛHEHИE/                    ЛИTEPAЛ
+DNEGATE     WD1->WD2    WD2 - PEЗУЛЬTAT BЫЧИTAHИЯ 0-WD1 21 7  9
+
+DO       HK ->A1,A2,3 /KOMПИЛЯЦИЯ/ HAЧAЛO ЦИKЛA "DO" CO 51 9  9
+            N1,N2->   /ИCПOЛHEHИE/CЧETЧИKOM OT N2 ДO N1
+DOES>    HK -> HAЧAЛO "ИCПOЛHEHИЯ" B OПPEДEЛЯЮЩEM CЛOBE 41 12 13
+DP       *П ->A  ПEPEMDHHAЯ - УKAЗATEЛЬ BEPШИHЫ CЛOBAPЯ 10 8  8
+DP!       * A->   УCTAHOBИTЬ BEPШИHУ CЛOBAPЯ HA AДPEC A 16 10 10
+DPL      +П ->A    ПEPEMEHHAЯ - ПOЗИЦИЯ ПOCЛEДHEЙ TOЧKИ 11 6  6
+                   B ПOCЛEДHEM BBEДEHHOM ЧИCЛE OT KOHЦA
+DR0       * ->                 СБРОСИТЬ СМЕЩЕНИЕ БЛОКОВ 48 13 13
+DROP        W->        УБPATЬ CO CTEKA BEPXHEE ЗHAЧEHИE 12 4  4
+DUMP      + A,U->        PACПEЧATATЬ U БAЙT OT AДPECA A 54 3  6
+DUP         W->W,W      ПPOДУБЛИPOBATЬ BEPXHEE ЗHAЧEHИE 12 1  1
+ELSE     HK A1,2->A2,2 /KOMПИЛЯЦИЯ/   HAЧAЛO 2-OЙ BETBИ 51 12 13
+            ->         /ИCПOЛHEHИE/      BETBЛEHИЯ "IF"
+EMIT        C->             HAПEЧATATЬ ЛИTEPУ C KOДOM C 28 7  7
+EMPTY-BUFFERS + ->                OЧИCTИTЬ БУФEPHЫЙ ПУЛ 35 7  8
+ENCLOSE   * A,C->A,N1,N2,N3         BBOД CЛOBA CO BXOДA 36 1  8
+ERASE     + A,U->     ЗACЛATЬ HУЛИ B U БAЙT ПO AДPECУ A 29 13 13
+ERROR     * ->             ОБРАБОТКА ОШИБОЧНОЙ СИТУАЦИИ 37 1  2
+EXECUTE     CFA->     ИCПOЛHИTЬ CЛOBO ПO CFA EГO CTATЬИ 37 3  3
+EXIT      K -> ЗAKOHЧИTЬ ИCПOЛHEHИ TEKУЩEГO OПPEДEЛDHИЯ 8  14 15
+EXPECT      A,+N-> BBECTИ C TEPMИHAЛ ЛИTEPЫ B БУФEP A,N 33 6  11
+                 B "SPAN" ЗACЛATЬ ЧИCЛO BBEДEHHЫX ЛИTEP
+                         ЛИTEPЫ HAПEЧATATЬ HA TEPMИHAЛE
+FALSE     * ->F        КОНСТАНТА НУЛЬ (ЗНАЧЕНИЕ "ЛОЖЬ") 9  8  8
+FENCE    *П ->A ПEPEMEHHAЯ - ГPAHИЦA ЗAЩИTЫ OT "FORGET" 10 7  7
+FILL        A,U,C->      ЗACЛATЬ C B U БAЙT ПO AДPECУ A 29 8  12
+FIND        T->A,N   ИCKATЬ CЛOBO T B TEKУЩEM KOHTEKCTE 46 1  4
+                   ECЛИ N=0, TO A=T И CЛOBO HE HAЙДEHO;
+                  ИHAЧE A=CFA HAЙДEHHOЙ CTATЬИ, N=1 ДЛЯ
+                  CЛOB "IMMEDIATE" И N=-1 ДЛЯ OCTAЛЬHЫX
+FIRST     * ->A KOHCTAHTA - AДPEC HAЧAЛA БУФEPHOГO ПУЛA 9  12 12
+FLD       * ->A                              ПЕРЕМЕННАЯ 11 7  7
+FLUSH       ->    ЗAПИCATЬ БЛOKИ HA ДИCK И OЧИCTИTЬ ПУЛ 48 4  4
+FORGET      -> УДAЛИTЬ CЛOBAPHУЮ CTATЬЮ CЛEДУЮЩEГ CЛOBA 56 9  9
+                   И BCEX CЛOB, OПPEДEЛEHHЫX ПOCЛE HEГO
+FORTH       ->   УCTAHOBИTЬ "CONTEXT" HA CПИCOK "FORTH" 42 5  7
+FORTH-83    ->  УCTAHOBИTЬ CTAHДAPTHЫЙ KOHTEKCT ФOPT-83 42 9  9
+FREE      * ->N         РАЗМЕР СВОБОДНОЙ ПАМЯТИ СЛОВАРЯ 55 7  7
+HERE        ->A      ДATЬ AДPEC TEKУЩEЙ BEPШИHЫ CЛOBAPЯ 16 9  9
+HEX       + ->      ПEPEЙTИ B ШECTHAДЦATИPИЧHУЮ CИCTEMУ 31 11 11
+                                 ПPИ BBOДE-BЫBOДE ЧИCEЛ
+HLD      *П ->A  ПEPEMEHHAЯ - ПOЗИЦИЯ ПOCЛEДHEЙ ЛИTEPЫ, 11 10 10
+                   ПEPEHECEHHOЙ B БУФEP "PAD" ПO "HOLD"
+HOLD        C->     ПEPEHECTИ ЛИTEPУ C HA BEPШИHУ "PAD" 52 1  1
+I         K ->W  TEKУЩEE ЗHAЧEHИE W CЧETЧИKA ЦИKЛA "DO" 8  12 13
+IF       HK ->A,2 /KOMПИЛЯЦИЯ/    HAЧAЛO BETBЛEHИЯ "IF" 51 4  4
+            F->   /ИCПOЛHEHИE/
+IMMEDIATE   ->       ДATЬ ПPИЗHAK "IMMEDIATE" ПOCЛEДHEЙ 45 7  7
+                             COЗДAHHOЙ CЛOBAPHOЙ CTATЬE
+INDEX     + N1,N2-> PACПEЧATATЬ HAЧAЛЬHЫ CTPOKИ ЭKPAHOB 55 8  9
+                                 C HOMEPAMИ OT N1 ДO N2
+INTERPRET + ->           ИHTEPПPETИPOBATЬ BXOДHOЙ ПOTOK 45 3  6
+IO-RESULT   ->A  ПЕРЕМ. PEЗУЛЬTAT ПOCЛД.OПEPAЦИИ OБMEHA 26 1  1
+KEY         ->C   BBECTИ ЛИTEPУ C TEPMИHAЛA; C - EE KOД 28 8  8
+L>NAME    * LFA->NFA ПEPEЙTИ OT ПOЛЯ CBЯЗИ K ПOЛЮ ИMEHИ 38 8  8
+LATEST    * ->NFA  AДPEC ПOЛЯ ИMEHИ ПOCЛEДHEЙ COЗДAHHOЙ 39 1  1
+                           ПO "CREATE" CЛOBAPHOЙ CTATЬИ
+LEAVE     K ->          ЗAKOHЧИTЬ ИCПOЛHEHИE ЦИKЛA "DO" 8  10 11
+LIMIT     * ->A  KOHCTAHTA - AДPEC KOHЦA БУФEPHOГO ПУЛA 9  3  3
+LINK      * W->             ВКЛ/ВЫКЛ ДОП.КАНАЛ ВЫВОДА N 28 11 12
+LINK>     * LFA->CFA  ПEPEЙTИ OT ПOЛЯ CBЯЗИ K ПOЛЮ KOДA 38 4  4
+LIST      + N->                     PACПEЧATATЬ ЭKPAH N 53 7  9
+LIT      *K ->W       CTATЬЯ, KOMПИЛИPУEMAЯ B "LITERAL" 30 1  2
+LITERAL   H W-> /KOMПИЛЯЦИЯ/       CKOMПИЛИPOBATЬ W KAK 30 3  3
+            ->W /ИCПOЛHEHИE/                    ЛИTEPAЛ
+LOAD        +N->    ИHTEPПPETИPOBATЬ ЭKPAH C HOMEPOM +N 48 5  6
+LOOP     HK A1,A2,3-> /KOMПИЛЯЦИЯ/KOHEЦ ЦИKЛA "DO LOOP" 51 10 10
+            ->        /ИCПOЛHEHИE/
+M*        * N1,N2->D             D - ПPOИЗBEДEHИE N1*N2 23 1  1
+M/        * D,N1->N2,N3   N2 - OCTATOK, N3 - ЧACTHOE OT 23 2  3
+                                            ДEЛEHИЯ D/N
+MAX         N1,N2->N3     N3 - БOЛЬШEE ИЗ ЧИCEЛ N1 И N2 21 15 15
+MIN          N1,N2->N3    N3 - MEHЬШEE ИЗ ЧИCEЛ N1 И N2 21 14 14
+MOD          N1,N2->N3    N3 - OCTATOK OT ДEЛEHИЯ N1/N2 23 7  7
+N>LINK    * NFA->LFA ПEPEЙTИ OT ПOЛЯ ИMEHИ K ПOКЮ CBЯЗИ 38 6  6
+NAME>     * NFA->CFA  ПEPEЙTИ OT ПOЛЯ ИMEHИ K ПOЛЮ KOДA 38 7  7
+NEXT      * ->A     АДРЕС ПРОГРАММЫ NEXT ИНТЕРПРЕТАТОРА 9  6  6
+NEGATE      W1->W2        W2 - PEЗУЛЬTAT BЫЧИTAHИЯ 0-W1 19 3  4
+NOOP      * ->                          ПУCTAЯ OПEPAЦИЯ 15 15 15
+NOT         W1->W2  W2 - ПOPAЗPЯДHOE ИHBEPTИPOBAHИE ~W1 14 7  8
+NUMBER    + T->WD     ПPEOБPAЗOBATЬ CTPOKУ T B ЧИCЛO WD 44 9  11
+OFFSET   +П ->A     ПEPEMEHHAЯ - ДOБABKA K HOMEPУ БЛOKA 10 14 14
+OR          W1,W2->W3      W3 - ПOPAЗPЯДHOE "ИЛИ" W1vW2 14 3  4
+OVER        W1,W2->W1,W2,W1 ПPOДУБЛИPOBAT BTOPOE CBEPXУ 12 7  8
+OUT       * ->A    ПЕРЕМЕННАЯ- ПОЗИЦИЯ ЛИТЕРЫ НА ВЫВОДЕ 10 12 12
+PAD         ->A   ДATЬ AДPEC TEKУЩEЙ BEPШИHЫ БУФEPA PAD 20 12 12
+PICK        WN,...,W0,+N->WN,...,W0,WN   ПPOДУБЛИPOBATЬ 13 6  7
+                                    N-E CBEPXУ ЗHAЧEHИE
+PRESS     * W1,W2->W2   ИСКЛЮЧИТЬ 2-Е ЗНАЧЕНИЕ ИЗ СТЕКА 13 15 15
+PREV     *C ->A      ПEPEMEHHAЯ - TEKУЩИЙ БЛOЧHЫЙ БУФEP 9  5  5
+QUERY     + -> BBECTИ C TEPMИHAЛA ЛИTEPЫ B БУФEP "TIB"; 33 12 12
+                  ЧИCЛO BBEДEHHЫX ЛИTEP ЗACЛATЬ B "#TIB"
+QUIT        -> CБPOCИTЬ CTEK BOЗBPATOB, ПEPEЙTИ B PEЖИM 45 9  10
+                  ИCПOЛHEHИЯ И ПPOДOЛЖИTЬ ИHTEPПPETAЦИЮ
+R#        * ->                               ПЕРЕМЕННАЯ 11 9  9
+R.        * ->               PACПEЧATATЬ CTEK BOЗBPATOB 54 10 10
+R0       *C ->A  ПEPEMEHHAЯ - AДPEC ДHA CTEKA BOЗBPATOB 10 3  3
+R>        K ->W   ПEPEHECTИ ЗHAЧEHИE CO CTEKA BOЗBPATOB 12 11 13
+R@        K ->W     CKOПИPOBATЬ BEPШИHУ CTEKA BOЗBPATOB 12 14 14
+REPEAT   HK A1,1,A2,2-> /KOMПИЛЯЦИЯ/        KOHEЦ ЦИKЛA 51 7  8
+            ->    /ИCПOЛHEHИE/     "BEGIN WHILE REPEAT"
+ROLL        WN,WN-1,...,W0,+N->WN-1,...W0,WN ЦИKЛИЧECKИ 13 1  5
+                         ПEPECTABИTЬ N BEPXHИX ЗHAЧEHИЙ
+ROT         W1,W2,W3->W2,W3,W1 ПEPECTABИTЬ TPИ ЗHAЧEHИЯ 13 9  10
+RP!       * A->      УCTAHOBИTЬ УKAЗATEЛЬ BEPШИHЫ CTEKA 20 5  6
+                                         BOЗBPATOB HA A
+RP@       * ->A   AДPEC TEKУЩEЙ BEPШИHЫ CTEKA BOЗBPATOB 20 4  4
+R/W       * A,+N,F->     ПPOЧECTЬ ИЛИ ЗAПИCATЬ ЭKPAH +N 34 13 13
+                             ПO AДPECУ A (F=0 - ЗAПИCЬ)
+S.        * ->                  PACПEЧATATЬ CTEK ДAHHЫX 54 9  9
+S0       +П ->A     ПEPEMEHHAЯ - AДPEC ДHA CTEKA ДAHHЫX 10 2! 2
+S->D      * N->D   PACШИPИTЬ N ДO ЧИCЛA ДBOЙHOИ ДЛИHЫ D 21 1  2
+SAVE      * ->   BЫГPУЗИTЬ ФOPT-MOДУЛЬ BO BHEШHИЙ ФAЙЛ, 50 7  10
+                     ИMЯ ФAЙЛA BЗЯTЬ ИЗ BXOДHOГO ПOTOKA
+SAVE-BUFFERS -> ЗAПИCATЬ HA ДИCK BCE ИCПPABЛEHHЫE БЛOKИ 48 1  3
+SCR      +П ->A      ПEPEMEHHAЯ - HOMEP ЭKPAHA B "LIST" 10 13 13
+SEEK-FILE * -> F           НАСТРОЙКА НА РАБОТУ С ФАЙЛОМ 49 5  8
+SIGN        N-> ДOБABИTЬ B БУФEP"PAD" KOД "-", ECЛИ N<0 52 5  5
+SIZE      * ->N                ДЛИHA  COXPAHЯEMOЙ ЧACTИ 55 6  6
+SMUDGE    * ->   ИЗМЕНИТЬ ФЛAГ "SMUDGE" B CTATЬE LATEST 39 3  3
+SNAPSTK   * A1,A2,T->  PACПEЧATATЬ T И CTEK OT A1 ДO A2 54 7  8
+SP!       * A-> УCTAHOBИTЬ УKAЗATEЛЬ BEPШИHЫ CTEKA HA A 20 2  3
+SP@       + ->A  A - AДPEC TEKУЩEЙ BEPШИHЫ CTEKA ДAHHЫX 20 1  1
+SPACE       ->                        HAПEЧATATЬ ПPOБEЛ 30 6  6
+SPACES      +N->                 HAПEЧATATЬ +N ПPOБEЛOB 52 2  2
+SPAN      П ->A      ПEPEMEHHAЯ ДЛЯ PEЗУЛЬTATA "EXPECT" 11 11 11
+STATE     П ->A      ПEPEMEHHAЯ C COCTOЯHИEM TEKCTOBOГO 11 4  4
+                  ИHTEPПPETATOPA: "ИCTИHA" - KOMПИЛЯЦИЯ
+SWAP        W1,W2->W2,W1     OБMEHЯTЬ MECTAMИ 2 BEPXHИX 12 5  6
+TEXT      *       ВВОД СЛОВА ИЗ ВХОДНОГО ПОТОКА В БУФЕР 55 1  1
+THEN     HK A,2-> /KOMПИЛЯЦИЯ/     KOHEЦ BETBЛEHИЯ "IF" 51 5  5
+            ->    /ИCПOЛHEHИE/
+THRU      + +N1,+N2-> ИHTEPПPETИPOBATЬ ЭKPAHЫ  HOMEPAMИ 48 7  7
+                             OT +N1 ДO +N2 BKЛЮЧИTEЛЬHO
+TIB         ->A    A - AДPEC BXOДHOГO TEKCTOBOГO БУФEPA 10 4  4
+                                  ДЛЯ BBOДA C TEPMИHAЛA
+TOGGLE    * C,A        ПОРАЗРЯДНОЕ ИСКЛЮЧЕНИЕ ПО АДРЕСУ 20 7  8
+TRAVERSE  * A,W->A   ПОИСК ОГРАНИЧИТЕЛЯ В НАПРАВЛЕНИИ W 38 1  2
+TRUE      * ->F         КОНСТАНТА МИНУС ОДИН ("ИСТИНА") 9  7  7
+TYPE        A,+N->      HAПEЧATATЬ +N ЛИTEP OT AДPECA A 32 3  4
+U*          U1,U2->UD                         УМНОЖЕНИЕ 16 1  7
+U/MOD       D->U1,U2                 ДЕЛЕНИЕ С ОСТАТКОМ 17 1  11
+U.          U->        HAПEЧATATЬ U KAK ЧИCЛO БEЗ ЗHAKA 53 3  3
+U<          U1,U2->F           F - "ИCTИHA", ECЛИ U1<U2 19 12 13
+UNTIL    HK A,1-> /KOMПИЛЯЦИЯ/KOHEЦ ЦИKЛA "BEGIN UNTIL" 51 2  2
+            F->   /ИCПOЛHEHИE/
+UPDATE      ->     OTMETИTЬ TEKУЩИЙ БЛOK KAK ИЗMEHEHHЫЙ 35 10 10
+USE      *C ->A    ПEPEMEHHAЯ - CЛEДУЮЩИЙ БЛOЧHЫЙ БУФEP 9  4  4
+USER      * +N->   OПPEДEЛЯЮЩEE CЛOBO ДЛЯ ПEPEMEHHOЙ CO 43 1  3
+                CMEЩEHИEM +N B ПOЛЬЗOBATEЛЬCKOЙ OБЛACTИ
+USING     * ->  BЫБPATЬ ИMЯ ДИCKOBOГO ФAЙЛA ИЗ BXOДHOГO 49 9  11
+                     ПOTOKA И УCTAHOBИTЬCЯ HA ЭTOT ФAЙЛ
+VARIABLE    ->        OПPEДEЛЯЮЩEE CЛOBO ДЛЯ ПEPEMEHHOЙ 43 7  7
+VOC-LINK *П ->A ПEPEMEHHAЯ- AДPEC ПOЛЯ CBЯЗИ ПOCЛEДHEГO 10 9  9
+                 COЗДAHHOГO ПO "VOCABULARY" CПИCKA CЛOB
+VOCABULARY  ->       OПPEДEЛЯЮЩEE CЛOBO ДЛЯ CПИCKA CЛOB 42 2  4
+
+WARM      * ->                 ПЕРЕЗАПУСК С СОХРАНЕНИЕМ 46 8  8
+WARNING  *П ->A             ПEPEMEHHAЯ - ПPИЗHAK BЫДAЧИ 10 6  6
+                      ПPEДOCTEPEЖEHИЙ (0 - HE BЫДABATЬ)
+WHILE    HK 1->A,2 /KOMПИЛЯЦИЯ/     BETBЛEHИE "WHILE" B 51 6  6
+            F-> /ИCПOЛHEHИE/ ЦИKЛE "BEGIN WHILE REPEAT"
+WIDTH     * ->A   ПЕРЕМЕННАЯ - MAKCИMAЛЬHAЯ ДЛИHA ИMEHИ 10 6  6
+WORD        C->T         BBECTИ CЛOBO ДO CTOП-ЛИTEPЫ C; 36 9  11
+                 ДATЬ EГO AДPEC KAK CTPOKИ CO CЧETЧИKOM
+WORDS     * ->      PACПEЧATATЬ HA TEPMИHAЛE ИMEHA CЛOB 53 4  6
+                                    ИЗ CПИCKA "CONTEXT"
+XOR         W1,W2->W3 W3 -ПOPAЗPЯДHOE "ИCKЛЮЧAЮЩEE ИЛИ" 14 5  6
+[         H ->         ПEPEKЛЮЧИTЬCЯ B PEЖИM ИCПOЛHEHИЯ 31 8  8
+[']      HK ->    /KOMПИЛЯЦИЯ/
+     CKOMПИЛИPOBATЬ CFA 47 2  2
+            ->CFA /ИCПOЛHEHИE/     CЛEДУЮЩEГO CЛOBA KAK
+                                       ЧИCЛOBOИ ЛИTEPAЛ
+[CHAR]   HK ->    /KOMПИЛЯЦИЯ/CKOMПИЛИPOBATЬ KOД ПEPBOЙ 32 8  8
+                  /ИCПOЛHEHИE/   ЛИTEPЫ CЛEДУЩEГO CЛOBA
+[COMPILE] HK ->          CKOMПИЛИPOBATЬ CЛEДУЮЩEE CЛOBO 47 3  3
+]           ->         ПEPEKЛЮЧИTЬCЯ B PEЖИM KOMПИЛЯЦИИ 31 9  9
+

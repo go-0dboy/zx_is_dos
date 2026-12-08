@@ -1,0 +1,249 @@
+;  8.5.95   Ляп: ty64_F
+;  5.4.95   ЛЯПА: EDVEC:0,1,18,21->1,2A
+;  6.2.95   $WISE2
+; 6.12.94   -STAT, -vwivt.asm
+;22.11.94   `MODEL
+;  7.6.93   CP 64
+;19.11.92   g_driv
+;  4.9.92
+; 24.4.92
+; 17.7.91
+
+; edvw.as
+;        TV.com
+;=141/135/128/148
+; auto tuning of EDWT-
+;vector using "usual" one
+
+	.GLOB	`MODEL
+
+X_SIZE	EQU	3
+x_coor	EQU	6
+X_size	EQU	7
+SWT	EQU	11
+;-----
+A43
+;A=A*4/3; C=REST
+	RLCA
+	RLCA
+	LD	C,3
+	LD	B,0
+A43_1
+	INC	B
+	SUB	C
+	JR	Z,A43_EX
+	JR	NC,A43_1
+
+	DEC	B
+	ADD	A,C
+A43_EX
+	LD	C,A
+	LD	A,B
+	DEC	C
+	DEC	C
+	RET	NZ
+
+	INC	A
+	RET
+;-----
+$swap
+; IX=EDVEC
+	LD	C,$g_typ
+	RST	16
+	LD	(DEV0+1),A
+NEXT
+	INC	A
+	CP	#10
+	JR	NZ,NX_1
+	RRA	; A=8
+NX_1
+DEV0	LD	C,0
+	CP	C
+	RET	Z ; SOLO
+
+	LD	B,A ;save
+	LD	C,$g_drv
+	RST	16
+	LD	A,B
+	JR	C,NEXT
+
+	EXX
+	LD	BC,13
+	ADD	HL,BC
+	LD	A,(HL)
+	EXX
+	OR	A
+	LD	A,B ;Dev chan
+	JR	NZ,NEXT
+
+	LD	C,$swtyp
+	RST	16
+	RET	C
+
+	LD	A,B
+	LD	($TYCHN),A
+$WT_TU
+; IX=$EDVEC
+	LD	C,$g_typ
+	RST	16
+	EXX
+	LD	A,(HL)
+	LD	(IX+SWT),A
+$WT_T1
+; IX= ANOTHER vector
+; A=4/6/8..=cursor length
+	CP	6
+	LD	A,(IX)
+	INC	A
+	JR	C,Tune64
+;42
+	JR	Z,T42_FF
+
+	DEC	A
+	CALL	A43
+	INC	A
+T42_FF
+	LD	(IX+x_coor),A
+	LD	L,A
+	LD	A,(IX)
+	ADD	A,(IX+X_SIZE)
+	CALL	A43
+	CP	44
+	JR	C,$+4
+
+	LD	A,43
+
+	SUB	L
+	LD	L,2
+
+	JR	Tunex
+;-----
+Tune64
+	JR	Z,T64_FF
+
+	DEC	A
+	RLCA
+	INC	A
+T64_FF
+	LD	(IX+x_coor),A
+	LD	L,A
+	LD	A,(IX)
+	ADD	A,(IX+X_SIZE)
+	RLCA
+	CP	66
+	JR	C,$+4
+
+	LD	A,65
+
+	SUB	L
+	LD	L,4
+Tunex
+	DEC	A
+;      CP   64
+;      JR   C,$+4
+;      LD   A,64
+	LD	(IX+X_size),A
+	LD	A,L
+	LD	(`MODEL+6),A
+	XOR	A
+	RET
+;-----
+VECTOR	DEFS	6
+$WISE2
+	LD	A,2
+$WISE
+;in: A=0 - single / no box
+;    A=2 - double / colour
+;(else - no box?)
+;    IX=vector
+
+;out :Carry if cls
+
+	LD	(CSR+1),A
+	XOR	A
+	LD	(MODE+1),A
+	PUSH	IX
+	POP	HL
+	PUSH	HL
+	LD	DE,VECTOR
+	PUSH	DE
+	POP	IX
+	LD	BC,6
+	LDIR
+
+	LD	A,(IX);X
+	CP	-1
+	JR	NZ,WX_0
+
+	INC	(IX)
+	DEC	(IX+3)
+	LD	(MODE+1),A
+	JR	W_XS
+;-----
+WX_0
+	CP	#1E
+	JR	NC,EXIT
+W_XS
+	LD	A,(IX+3);XS
+	ADD	A,(IX)
+	CP	#21
+	JR	NZ,WXS_0
+
+	DEC	(IX+3)
+	LD	(MODE+1),A
+	JR	W_Y
+;-----
+WXS_0
+	JR	NC,EXIT
+W_Y
+	LD	A,(IX+1);Y
+	CP	-1
+	JR	NZ,WY_0
+
+	LD	(MODE+1),A
+	INC	(IX+1)
+	DEC	(IX+2)
+	JR	W_YS
+;-----
+WY_0
+	CP	#16
+	JR	NC,EXIT
+W_YS
+	LD	A,(IX+2);YS
+	ADD	A,(IX+1)
+	CP	#19
+	JR	NZ,WYS_0
+
+	DEC	(IX+2)
+	LD	(MODE+1),A
+	JR	WIND
+;-----
+WYS_0
+	JR	NC,EXIT
+WIND
+WIND_0
+MODE	LD	A,0
+	OR	A
+CSR	LD	A,0
+	JR	Z,WiseWT
+
+	OR	A
+	LD	A,1
+	JR	Z,WiseWT
+
+$CLS	LD	A,0
+	OR	A
+	JR	NZ,2$
+
+	LD	C,$cls
+	RST	16
+2$
+	LD	A,-1
+	LD	($CLS+1),A
+WiseWT
+	LD	C,$wt
+	RST	16
+EXIT
+	POP	IX
+	RET
+;**;**

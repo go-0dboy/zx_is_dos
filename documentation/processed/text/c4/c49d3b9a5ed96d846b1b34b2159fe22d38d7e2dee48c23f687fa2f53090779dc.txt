@@ -1,0 +1,189 @@
+
+The Japanese word "atari" does not have a kanji character
+associated with it. Instead, the word is written using the
+Japanese sound alphabet kata-kana.
+Here is the 14pt bitimage of the kata-kana for ATARI:
+
+=================================================================
+----------------------- ----------##--------- ---------------##--
+----------------####--- -----------##-------- -----#----------##-
+--#----###############- -----------##----##-- ------#---------###
+--########---------#### ----------##########- ------##--------##-
+---###------------##### ---------###-###--### ------##--------##-
+----------##-----####-- ---------##-------##- ------##--------##-
+-----------###--##----- --------##-------###- ------##--------##-
+------------####------- -------##--------##-- ------##--------##-
+------------##--------- ------##-##-----##--- ------##--------##-
+------------##--------- -----##---##---###--- ------##--------##-
+-----------##---------- ---##------##--##---- ------##--------##-
+-----------##---------- -----------##-##----- ------##--------##-
+-----------#----------- -------------###----- ------##--------##-
+----------##----------- -------------##------ ------#--------###-
+----------#------------ ------------##------- ---------------##--
+---------##------------ -----------##-------- ---------------##--
+---------#------------- ----------##--------- --------------##---
+--------##------------- ---------##---------- --------------##---
+--------#-------------- --------##----------- -------------##----
+-------#--------------- -------##------------ ------------##-----
+------#---------------- -----##-------------- ----------##-------
+-----#----------------- ---##---------------- -------###---------
+=================================================================
+
+    0x2522 (9506)           0x253f (9535)        0x256a (9578)
+    BBX 21 21 2 -1          BBX 18 22 3 -1       BBX 14 22 5 -1
+
+  (Encoding according to JISx0208 scheme)
+=================================================================
+
+Jan van der Steen
+
+From:    uii760@aztec.asu.edu (MOTOYASU MIYATA)
+Subject: Re: Kanji spelling for "atari" and other Go terms
+
+There is a Chinese character for Atari, although very few people
+use it. Look up a Kokugo-jiten.
+
+The Japanes word "atari" is composed of two parts: "ata" and the
+ending "ri". The hexadecimal JIS code for the Chinese character
+"ata" is "4576", wheas that for the Japanese Hiragana "ri" is
+"246A":
+
+    =============================================
+       ----------###-------------#------------
+       ----------##------#-------##-----------
+       --#-------##------###------#----####---
+       ---#------##-----###-------#---#---##--
+       ----#-----##-----##--------#--#-----##-
+       ----##----##----##---------#--#-----##-
+       -----##---##----#---------##-#-------##
+       -----##---##---#----------##-#-------##
+       ----------##--#-----------###--------##
+       ----------##------##------###--------##
+       --###################-----##---------##
+       ------------------##------##---------##
+       ------------------##------##---------##
+       ------------------##------##---------##
+       ------------------##-------#---------##
+       ------------------##----------------##-
+       ---#################----------------##-
+       ------------------##----------------##-
+       ------------------##---------------##--
+       ------------------##---------------##--
+       ------------------##--------------##---
+       ------------------##-------------##----
+       --##################------------##-----
+       ------------------##----------##-------
+    =============================================
+         BBX 19 24 3 -2         BBX 13 24 6 -2
+         0x4576 (17782)         246A (9322)
+
+        (Encoding according to JISx0208 scheme)
+    =============================================
+
+However, I would not use these characters for graphic purpose in
+Go magazines.  
+
+The word "atari" is so commonly used in everyday life,
+and it may mean so many things, no Japanese (and no Chinese perhaps)
+would associate the corresponding Chinese character with Go, unless
+he is a Go addict.
+
+It may mean any of:
+
+    1.  Hit     (It is a clean hit. Hard hit ball)
+    2.  Correct (Your answer is correct.)
+    3.  Win     (He won the lottery.)
+    4.  Success (The movie was a success.)
+    5.  Bite    (I had no bite today.)
+
+Not only that, the character "ata" (at least the simplified version we
+use today) is not particularly pretty.
+
+Best wishes,
+Moto Miyata
+
+Victoria Go Club
+moto@ios.bc.ca
+
+
+From: nakano@rssun3.cs.shinshu-u.ac.jp (NAKANO Yasuaki)
+Subject: Re: Kanji spelling for "atari" and other Go terms
+Organization: Dept. of Information Engineering, Shinshu Univ., Nagano, Japan
+Date: Wed, 14 Sep 1994 01:08:46 GMT
+
+I am a humble beginner in the go game, so I don't think I am
+qualified to answer this question. But I am afraid noone posts
+an answer.
+
+Here is an incomplete list of the terms. I think many terms
+are usually written using katakana. I could not find kanji for
+many words. Many words derived from verbs, such as ate, hiraki,
+etc., can be used as verbs, but the verbal representation is
+neglected.
+
+Yasuaki Nakano
+
+ 
+
+  atari .........  $BEv$j (J ...........  $B%"%?%j (J
+  ate ...........  $BEv$F (J ...........  $B%"%F (J
+  atekomi ........................  $B%"%F%3%_ (J
+  boshi ..........................  $B%\%&%7 (J
+  dame ...........................  $B%@%a (J
+  de(ru) ........  $B=P!J$k!K (J
+  degiri ........  $B=P@Z$j (J
+  hane ...........................  $B%O%M (J
+  hasami ........  $B64$_ (J ...........  $B%O%5%_ (J
+  hasiri ........  $BAv$j (J ...........  $B%O%7%j (J
+  hiraki ........  $B3+$- (J ...........  $B%R%i%- (J
+  hoshi .........  $B@1 (J
+  fukure .........................  $B%U%/%l (J
+  ikken .........  $B0l4V (J
+  geta ...........................  $B%2%? (J
+  go ............  $B8k (J
+  goban .........  $B8kHW (J
+  goishi ........  $B8k@P (J
+  goke ..........  $B8k?Z (J
+  gote ..........  $B8e<j (J
+  guzumi .........................  $B%0%:%_ (J
+  igo ...........  $B0O8k (J
+  iki ...........  $B3h$- (J
+  ishi ..........  $B@P (J
+  ishinoshita ...  $B@P$N2< (J
+  kakari ........  $B7|$j (J ...........  $B%+%+%j (J
+  kakoi .........  $B0O$$ (J
+  keima .........  $B7KGO (J ...........  $B%1%$%^ (J
+  kiri ..........  $B@Z$j (J ...........  $B%-%j (J
+  komi ...........................  $B%3%_ (J
+  kosumi ........  $B@m$_ (J ...........  $B%3%9%_ (J
+  kou ...........  $B9e (J .............  $B%3%& (J
+  kuro ..........  $B9u (J
+  magari ........  $B6J$j (J ...........  $B%^%,%j (J
+  me ............  $BL\ (J
+  nakade ........  $BCf<j (J ...........  $B%J%+%G (J
+  niken .........  $BFs4V (J
+  nobi ...........................  $B%N%S (J
+  nozoki .........................  $B%N%>%- (J
+  oki ...........  $BCV$- (J
+  okigo .........  $BCV$-8k (J
+  oogeima ........................  $B%*%*%2%$%^ (J
+  sagai .........  $B2<$j (J ...........  $B%5%,%j (J
+  sansan ........  $B;0!9 (J
+  seimoku .......  $B0fL\ (J
+  seki ...........................  $B%;%- (J
+  sente .........  $B@h<j (J
+  sini ..........  $B;`$K (J
+  siro ..........  $BGr (J
+  sityou ........  $B@, (J .............  $B%7%A%g%& (J
+  suberi ........  $B3j$j (J ...........  $B%9%Y%j (J 
+  tagaisen ......  $B8_@h (J
+  takehu .........................  $B%?%1%U (J
+  tengen ........  $BE785 (J
+  tobi ...........................  $B%H%S (J
+  tsugi ..........................  $B%D%  (J
+  tsuke(ru) ......................  $B%D%1!J%k!K (J
+  tsume(ru)d .....................  $B%D%a!J%k!K (J
+  uchikomi ......  $BBG$A9~$_ (J
+  warikomi ......  $B3d$j9~$_ (J
+  wariuchi ......  $B3d$jBG$A (J
+  zigo ..........  $B;}8k (J

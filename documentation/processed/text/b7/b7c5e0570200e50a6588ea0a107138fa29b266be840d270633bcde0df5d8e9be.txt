@@ -1,0 +1,50 @@
+com:
+asm:Q:MY_PROGS\AS\as /auto
+as :Q:MY_PROGS\AS\as /auto
+obj:Q:MY_PROGS\AS\link /old /sym Q:MY_PROGS\AS\rst
+ob :Q:MY_PROGS\AS\link /res /old /sym Q:MY_PROGS\AS\rst
+tap:Q:MY_PROGS\FIDOSOFT\tap2hob
+psc:Q:MY_PROGS\AY_PLAY\ay_play /r
+stp:Q:MY_PROGS\AY_PLAY\ay_play /r
+pt2:Q:MY_PROGS\AY_PLAY\ay_play /r
+pt3:Q:MY_PROGS\AY_PLAY\ay_play /r
+mus:Q:MY_PROGS\AY_PLAY\ay_play /r
+ayp:Q:MY_PROGS\AY_PLAY\ay_play
+tfc:C:MY_PROGS\AY_PLAY\tfmplay
+tfp:C:MY_PROGS\AY_PLAY\tfmplay
+mod:Q:MY_PROGS\modplay /5
+bat:Q:SHELL\exebat
+bbs:Q:SHELL\tv
+let:Q:SHELL\tv
+txt:Q:SHELL\tv
+doc:Q:SHELL\tv
+wet:Q:SHELL\tv
+bak:Q:SHELL\tv
+hlp:Q:SHELL\tv
+diz:Q:SHELL\tv
+inf:Q:SHELL\tv
+typ:Q:RES\set
+key:Q:RES\set
+blk:Q:RES\set
+res:Q:RES\set
+lpr:Q:RES\set
+sys:Q:RES\set
+go :Q:GO\sgf_9
+sgf:Q:GO\sgf
+;img:Q:SERVICE\image
+ink:Q:UTIL\unicolor
+scr:Q:SHELL\GRAFICA\exescr /w
+nmi:Q:SHELL\magic /t /w /r
+zip:Q:SHELL\isunzjr
+;zip:Q:SHELL\menu Q:SHELL\notadapt.mnu
+shw:Q:SHOW\exeshow
+mnu:Q:SHELL\menu
+exe:Q:SHELL\exenew
+bmp:Q:SHELL\GRAFICA\bmp /w
+bms:Q:SHELL\GRAFICA\bmsview
+trd:Q:SHELL\menu Q:SHELL\notadapt.mnu
+tr0:Q:SHELL\menu Q:SHELL\notadapt.mnu
+img:Q:SHELL\menu Q:SHELL\notadapt.mnu
+im0:Q:SHELL\menu Q:SHELL\notadapt.mnu
+uue:Q:MY_PROGS\FIDOSOFT\uudc /m
+ipc:Q:SERVICE\unispack

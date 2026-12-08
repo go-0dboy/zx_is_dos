@@ -1,0 +1,5 @@
+;Оба драйвера вместе (стандартный - первый)
+Q:RES\set Q:RES\esc.typ /e
+Q:RES\set Q:RES\TASiS.typ /e
+Q:RES\set Q:RES\TASiS.typ /r
+Q:RES\set Q:RES\esc.typ /r

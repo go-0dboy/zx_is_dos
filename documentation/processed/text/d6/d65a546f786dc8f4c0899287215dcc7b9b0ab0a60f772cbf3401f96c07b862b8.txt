@@ -1,0 +1,190 @@
+; 24.7.99   BUG! in CLASS
+;  7.6.99   New Chic Vector: #FA
+;  6.6.99   iSDOS Chic-ZS
+;27.12.94   Chic
+; 26.8.93   14:16 OUT
+; 12.4.92   18:46
+
+; nmitu.as
+
+;=102/62
+
+$NMITU
+	LD	A,($KOLDP)
+	DEC	A
+	RET	Z
+
+	CP	4
+	LD	DE,$TB_3
+	LD	BC,($PORT1)
+	LD	A,($NOFF1)
+	LD	HL,($NON1)
+	LD	H,0
+	JR	Z,1$
+
+	LD	DE,$TB_11
+	LD	BC,($PORT2)
+	LD	A,($NOFF2)  ; #10
+	LD	HL,($NON20)
+	LD	H,#C0
+1$
+	LD	($TABDP+1),DE
+	LD	($port+1),BC
+	LD	($NMIOF+1),A  ; #10
+	LD	D,A
+
+;Chic test:
+;6.6.99: Buff-80 of ZX-128
+;Since 6.6.99 there are 2 "Chics"
+;1. KAY: #10 128-Compatible
+;2. ZS:  #15
+
+	DI
+	EXX
+	LD	HL,#FA
+	LD	A,(HL)
+	LD	E,A
+	DEC	(HL)
+	DEC	A
+	XOR	(HL)   ; Chic if Z
+	LD	(HL),E
+	JR	NZ,CLASS
+
+;KAY or ZS or Profi or 64?
+
+	EI
+	LD	A,($KOLDP)
+	CP	11 ;+80
+	RET	NZ
+
+	LD	A,(#FA)
+	CP	#10
+	RET	Z ; KAY or Profi
+
+	CP	#15 ; ZS
+	RET	NZ  ; 64 or UFO
+
+	LD	($NOFF2),A
+	LD	($NMIOF+1),A  ; #15
+	RET	; Z
+;-----
+	IF	0
+
+;Look for LDIR:ED,B0
+
+	EI
+	LD	BC,#22
+1$
+	LD	A,#ED
+	CPIR
+	RET	NZ
+
+	LD	A,(HL)
+	INC	HL
+	CP	#B0
+	JR	NZ,1$
+
+	LD	DE,LDIR
+	LD	B,7
+2$
+	LD	A,(DE)
+	CP	(HL)
+	RET	NZ
+
+	INC	HL
+	INC	DE
+	DJNZ	2$
+
+	LD	E,(HL)
+	INC	HL
+	LD	D,(HL)
+	LD	HL,#61ED
+	EX	DE,HL
+	LD	BC,#153E
+	SBC	HL,DE
+	RET	Z    ; KAY/Profi-Chic
+
+	ADD	HL,DE
+	XOR	A
+	SBC	HL,BC
+	RET	NZ
+;ZS-Chic:
+	LD	A,#15
+	LD	($NOFF2),A
+	LD	($NMIOF+1),A  ; #15
+	RET	; Z
+
+	END
+;-----
+CLASS
+;Classic. 128-TEST:
+;L=($NON20)= #11, D=($NOFF2)= #10
+
+;      DI
+	EXX
+	LD	E,(HL) ; 24.7.99
+	OUT	(C),L  ; ON
+
+	LD	A,(HL)
+	DEC	(HL)
+	DEC	A
+	XOR	(HL)
+
+	OUT	(C),D ; OFF
+	EI
+	RET	NZ ; No RAM there (ROM)
+
+	LD	A,(HL)
+	CP	E  ; Byte from "OFF"
+	LD	(HL),E
+	RET	NZ ; RAM but one
+
+	DI
+	OUT	(C),L ; ON   11
+	INC	(HL)
+	OUT	(C),D ; OFF  10
+	EI
+	XOR	A
+	RET	; O.K.
+;-----
+$TSTB
+	LD	A,($KOLDP)
+	DEC	A
+	RET	Z
+
+	LD	HL,($TABDP+1)
+	LD	E,(HL)
+	INC	HL
+	LD	D,(HL)
+	EX	DE,HL
+	LD	B,A
+	LD	A,($KOLOP)
+TST_0
+	CP	(HL)
+	JR	NC,TST_1
+	LD	(HL),A
+TST_1
+	INC	HL
+	INC	HL
+	INC	HL
+	DJNZ	TST_0
+	RET
+;-----
+	IF	0
+LDIR
+;      DEFB #ED
+;      DEFB #B0
+
+	DEFB	#D9 ;EXX
+	DEFB	#3E ;LD A,#11
+	DEFB	#11
+	DEFB	#ED ;OUT (C),A
+	DEFB	#79
+	DEFB	#06 ;LD B,#7F
+	DEFB	#7F
+
+;      DEFB #3E ;LD A,#15 / OUT (C),H
+;      DEFB #15
+
+	END
+;**;**

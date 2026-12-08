@@ -1,0 +1,1 @@
+   Переход в каталог картинокCAT Q:MY_DOCS\PICTURES

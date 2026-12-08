@@ -1,0 +1,120 @@
+   Џа®Ја ¬¬  PRT_MENU.COM ЇаҐ¤бв ў«пҐв
+б®Ў®© ®ўҐа«Ґ©­л© ¬®¤г«м Їа®Ја ¬¬­®Ј® Є®¬-
+Ї«ҐЄб  ЇҐз вЁ вҐЄбв®ўле д ©«®ў. ‡ ЇгбЄ -
+Ґвбп Їа®Ја ¬¬®© PRINT.COM. Џ®§ў®«пҐв ®бг-
+йҐбвўЁвм агз­го ­ бва®©Єг Ї а ¬Ґва®ў ЇҐ-
+з вЁ ў ¬Ґ­о. ( б¬. print.hlp ).
+
+   ‘®  2-Ј®  ¤ҐЄ Ўап  1995 Ј®¤  28 жўҐв®ў
+д ©«   prt_menu.com  ­ бва Ёў овбп  ­®ў®©
+ўҐабЁҐ©  Їа®Ја ¬¬л UniColor (printune.com
+‚ ¬, ўЁ¤Ё¬®, Ў®«ҐҐ ­Ґ Ї®­ ¤®ЎЁвбп).
+
+Color 0 - –ўҐв б ¬®Ј® Ў®«ми®Ј® ®Є­ .
+          (Ї®¤а®Ў­ҐҐ б¬. prt.hlp)
+
+Color 1 - ЋЄ­® ЪДДДДДДДДДДДДДДДДї
+Color 2 - ’Ґ­м і Wrong wet file і
+               АДДДДДДДДДДДДДДДДЩ
+
+Color 3 - ЋЄ­® ЪДДДДДДДДДДДДДДДї
+Color 4 - вҐ­м і NO driver SET і
+               АДДДДДДДДДДДДДДДЩ
+
+Color 5 - ЋЄ­® ЙННННННННННН»
+Color 6 - ’Ґ­м є           є
+               є IskraSOFT є
+               є  PRINTER  є
+               є  (c)1995  є
+               є           є
+               ИНННННННННННј
+
+Color 7 - ¬Ґ­о        ЙННННННННННННННН»
+Color 8 - Єгаб®а      є   ..BREAK..   є
+Color 9 - а Ў. Єгаб®а є     Cancel    є
+                      є     Go on     є
+                      ИНННННННННННННННј
+
+Color 10 - Ј« ў­. ¬Ґ­оЙНННННННННННН»
+Color 11 - Єгаб®а     є PRINT      є
+Color 12 - а Ў. Єгаб®ає FORMAT     є
+                      є CHOOSE FONTє
+                      є    --      є
+                      є SET UP     є
+                      є TO:printer є
+                      є INIT LP    є
+                      є SAVE       є
+                      є QUIT       є
+                      ИННННННННННННј
+
+Color 13 - ¬Ґ­о       ЙНННН SET UP ННН»
+Color 14 - Єгаб®а     є AUTO          є
+Color 15 - а Ў. Єгаб®ає Filtrate    Y є
+                      є Empty Lines N є
+                      є Print FF    Y є
+                      є LF after CR Y є
+                      є Convertion  Y є
+                      є Not prt  ДДДД є
+                      є 7F  ДД> FB ы є
+                      є every page    є
+                      є COMMANDS: ON  є
+                      є execute       є
+                      є substitute    є
+                      є 1st tab     7 є
+                      є 2nd tab     5 є
+                      ИНННННННННННННННј
+
+Color 16 - ¬Ґ­о       ЙННН FORMAT НН»
+Color 17 - Єгаб®а     є PAGE SIZE 70є
+Color 18 - а Ў. Єгаб®ає LINE SIZE 60є
+                      є COLUMNS    1є
+                      є LEFT       2є
+                      є RIGHT      3є
+                      є UP         4є
+                      є DOWN       5є
+                      є Lin Nr.Gap 2є
+                      є PAGE NUMB  Yє
+                      є LINE NUMB  Yє
+                      є FILE NAME  Yє
+                      є SKIP       0є
+                      є FIRST      1є
+                      ИНННННННННННННј
+
+Color 19 - ¬Ґ­о    ЙННННН EPSON НННННН»
+Color 20 - Єгаб®а  є LINE SPACE    27 є
+Color 21 - а Ў®зЁ© є ITALIC         N є
+           Єгаб®а  є EXPANDED       N є
+                   є DOUBLE-STRIKE  N є
+                   є EMPHASIZED     N є
+                   є CONDENSED      Y є
+                   є PROPORTIONAL   N є
+                   є ELITE          N є
+                   є QUALITY        N є
+                   є One Direction  Y є
+                   ИННННННННННННННННННј
+
+Color 22 - ¬Ґ­о    ЙННН MC 6304 НННН»
+Color 23 - Єгаб®а  є LINE SPACE   4 є
+Color 24 - а Ў®зЁ© є CHAR SPACE   1 є
+           Єгаб®а  є DOUBLE WIDTH N є
+                   є DOUBLE HIGHT N є
+                   ИННННННННННННННННј
+
+Color 25 - ¬Ґ­о    ЙНННН MC 6313 НННН»
+Color 26 - Єгаб®а  є LINE SPACE   27 є
+Color 27 - а Ў®зЁ© є CHAR/INCH   5.0 є
+           Єгаб®а  є DOUBLE-STRIKE N є
+                   є EXPANDED      N є
+                   є HIGH          N є
+                   є QUALITY       N є
+                   ИНННННННННННННННННј
+
+Color 28 - –ўҐв Ў®а¤оа 
+
+*****************************************
+            Ђ«ҐЄбҐ© ‹Ґ®­вмҐў
+    1996, IskraSOFT, ‘ ­Єв-ЏҐвҐаЎгаЈ,
+   ‹Ґб­®© Їа. 65/1 в. (812) 245-00-91
+            бЇа®бЁвм "€б¤®б"
+      Ё«Ё 245-90-11, ¤®Ў ў®з­л© 716
+*****************************************

@@ -1,0 +1,61 @@
+;  4.10.94  22:27
+
+; sputnik.asm  (4.10.57)
+
+key	EQU	7
+ktest	EQU	9
+
+$PRINT
+	LD	E,A
+WAIT
+;      CALL 8020
+;      JR   NC,BREAK
+	EI
+	LD	C,ktest
+	RST	16
+	JR	Z,READY
+
+	LD	C,key
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+	CP	#16
+	JR	Z,BREAK
+READY
+       IN   A,(#10)
+       RLA
+       JR   NC,WAIT
+
+       LD   A,E
+;      CPL
+       DI
+       OUT  (#30),A
+       LD   A,#02
+       OUT  (#70),A
+LFEA7
+       IN   A,(#10)
+       RLA
+       JR   C,LFEA7
+$LPEND
+       EI
+       LD   A,#03
+       OUT  (#70),A
+$EMPTY
+       RET
+;--------------------
+$INI
+       CP   #FE
+       RET  NC
+
+       DI
+       XOR  A
+       OUT  (#50),A
+       LD   A,#90
+       OUT  (#70),A
+       JR   $LPEND
+*************************
+BREAK
+       LD   A,151 ;Erbrk
+       SCF
+       RET
+;**;**

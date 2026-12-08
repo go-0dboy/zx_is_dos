@@ -1,0 +1,164 @@
+T:
+Ы device.sys     28.04.99     3
+Ы mon.com        02.05.93     1
+Ы 2iliaso3.txt   30.04.01    21
+Ы 600-697C.inf   26.11.01     1
+Ы 600-697C.zip   03.05.00   427
+Ы treefile.txt   07.01.02    26
+ГДPRINT      
+і Ы prn.com        23.01.96     2
+і Ы print.com      30.04.96     4
+і Ы prt_menu.com   25.06.96    20
+і Ы prt.com        29.04.01    20
+і Ы 10cpi.prn      24.04.96     1
+і Ы draft.prn      24.04.96     1
+і Ы fontest.txt    27.10.92     2
+і Ы print.txt      15.01.96     4
+і Ы test.txt       01.05.96     2
+і ГДHELP       
+і і Ы inilp.hlp      07.11.92     4
+і і Ы window.hlp     24.11.93     4
+і і Ы prn.hlp        08.12.95     5
+і і Ы prt.hlp        09.12.95    11
+і і Ы print.hlp      18.06.96    76
+і і Ы prt_menu.hlp   18.06.96    16
+і і Ы lpr.hlp        15.01.97    10
+і і Ы prt.txt        23.10.92    11
+і і Ы m.txt          25.12.95     1
+і і Ы p.txt          25.12.95     1
+і і Ы print_bk.txt   01.05.96     4
+і і Ы graf.txt       23.03.93     1
+і і Ы alt_0.txt      06.11.93     3
+і і Ы fontest.txt    15.07.94     2
+і АДOLD        
+і   Ы tlwkr.cod      23.02.96     1
+і   Ы inilp.hlp      07.11.92     4
+і   Ы window.hlp     24.11.93     4
+і   Ы window+.lpr    16.02.95     2
+і   Ы dump.lpr       04.03.95     2
+і   Ы udcs.prn       24.04.96     1
+і   Ы test.prn       01.05.96     4
+і   Ы meter.txt      15.06.92     2
+і   Ы inilp.txt      07.11.92     1
+і   Ы m.txt          25.12.95     1
+і   Ы p.txt          25.12.95     1
+ГДALPHA      
+і Ы alpha_st.bat   02.11.95     1
+і Ы alpha_ts.txt   02.11.95    11
+і Ы alpha_ed.com   17.07.96    20
+і Ы alpha_pr.res   17.07.96     5
+і ГДHELP       
+і і Ы alpha_ed.hlp   17.07.96    21
+і і Ы alpha_pr.hlp   17.07.96    20
+і АДALP        
+і   Ы matem.alp      17.07.96     5
+і   Ы astro.alp      17.07.96     5
+і   Ы grech.alp      17.07.96     5
+і   Ы rus_prop.alp   17.07.96     5
+і   Ы rus_dubl.alp   17.07.96     5
+і   Ы rus_norm.alp   17.07.96     5
+ГДFORTH      
+і Ы forth.bat      01.11.93     1
+і Ы asm+.bat       15.12.94     1
+і Ы works.bat      15.12.94     1
+і Ы edit.blk       02.10.93    44
+і Ы test.blk       02.10.93    44
+і Ы forth.blk      09.10.93   248
+і Ы service.blk    09.10.93    80
+і Ы asm.blk        10.10.93    96
+і Ы cls.com        20.08.93     1
+і Ы forth.com      30.10.93    34
+і Ы mforth.com     00.00.94    34
+і Ы works.com      00.00.94    43
+і Ы asm+.com       01.00.94    56
+і Ы asm+ed.com     01.00.94    65
+і Ы fcreate.com    02.05.94     1
+і Ы ttyin.bat      06.04.98     1
+і Ы ttyin.key      11.05.93     4
+і АДHELP       
+і   Ы forth.hlp      15.11.93     4
+і   Ы edit.hlp       25.04.94     5
+і   Ы fcreate.hlp    02.05.94     2
+і   Ы manual.txt     04.06.93   181
+і   Ы dict.txt       28.04.94    94
+і   Ы SOBOLEV.doc    22.02.94     4
+ГДSHOW       
+і Ы exeshow.com    19.02.93     2
+і Ы show.run       18.02.93   120
+і Ы SHOW.shw       23.09.93    10
+і Ы sw24.shw       01.11.93    11
+і Ы text.shw       16.09.92    12
+і Ы ќв®‚ ¦­®.txt   07.08.99     1
+і Ы Bepa.shw       03.02.94     4
+і Ы demo.shw       03.02.94     5
+і Ы ISDOS.shw      03.02.94    10
+і Ы PFSHOW.shw     03.02.94     4
+і Ы menu.mnu       03.02.94     1
+і АДHELP       
+і   Ы exeshow1.hlp   26.11.71     6
+і   Ы scrshow.hlp    24.04.92     4
+і   Ы exeshow.hlp    03.02.94     7
+АДDATALOG    
+  Ы autoexec.bat   04.10.98     1
+  Ы DATALOG.bat    07.08.99     1
+  Ы datalog.cod    01.10.94    19
+  Ы datacon.com    05.06.94     4
+  Ы datalog.com    05.06.94     4
+  Ы datalog.hlp    01.11.93   165
+  Ы datacon.hlp    09.11.93     9
+  Ы menu.mnu       01.11.93     2
+  Ы ram.mnu        15.12.94     1
+  Ы dat.sys        05.06.94    11
+  Ы menu.txt       26.03.00     1
+  ГДDATA       
+  і Ы fio.bas        00.00.00    23
+  і Ы is-dos.bas     00.00.00    29
+  і Ы fio.ind        00.00.00     9
+  і Ы is-dos.ind     00.00.00     9
+  ГДDATAF      
+  і Ы fio.bas        00.00.00     6
+  і Ы is-dos.bas     00.00.00    10
+  і Ы fio.ind        00.00.00     2
+  і Ы is-dos.ind     00.00.00     2
+  ГДDATAM      
+  і Ы is-dos.bas     00.00.00     1
+  і Ы is-dos.ind     00.00.00     2
+  ГДDOC        
+  і Ы e_000.txt      00.00.00    71
+  і Ы и____000.txt   00.00.00    30
+  і Ы и____001.txt   00.00.00     4
+  і Ы и____002.txt   00.00.00    35
+  і Ы и____003.txt   00.00.00    16
+  ГДDOCM       
+  і Ы и Ў«®­.txt     15.12.94     1
+  і Ы и Ў«®­2.txt    15.12.94     1
+  і Ы и Ў«®­3.txt    15.12.94     1
+  АДPROC       
+    Ы 1.bas          00.00.00     1
+    Ы 2.bas          00.00.00     1
+    Ы 3.bas          00.00.00     6
+    Ы 4.bas          00.00.00     1
+    Ы 5.bas          00.00.00     1
+    Ы 6.bas          00.00.00     1
+    Ы 7.bas          00.00.00     1
+    Ы 8.bas          00.00.00     1
+    Ы tabdata.bis    00.08.94    19
+    Ы datal1.com     05.06.94     8
+    Ы datal4.com     05.06.94     7
+    Ы datal7.com     05.06.94    13
+    Ы datal2.com     01.10.94    20
+    Ы datal3.com     01.10.94    22
+    Ы datal5.com     01.12.94     6
+    Ы datal6.com     01.12.94     5
+    Ы 1.ind          00.00.00     2
+    Ы 2.ind          00.00.00     2
+    Ы 3.ind          00.00.00     9
+    Ы ind.ind        00.00.00     5
+    Ы tekst1.txt     05.06.94     3
+    Ы tekst2.txt     05.06.94     2
+    Ы tekst3.txt     05.06.94     4
+    Ы tekst5.txt     05.06.94     2
+    Ы tekst6.txt     05.06.94     2
+    Ы tekst7.txt     05.06.94     2
+    Ы tekst4.txt     01.10.94     7
+|

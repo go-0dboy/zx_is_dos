@@ -1,0 +1,68 @@
+; 30.7.94   BREAK
+; 1.10.93   LAPSA
+;(15.10.92)
+
+; UiPsoft "UIP2.DRV"
+; 8251:
+; F0,F1 - Data
+; F2,F3 - Command/Status
+;=84
+
+$PRINT
+	LD	E,A
+1$
+	EI
+	LD	C,9
+	RST	16
+	JR	Z,2$
+
+	LD	C,7
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+	CP	#16
+	JR	Z,BREAK
+2$
+	DI
+	LD	BC,#FFF2
+	IN	A,(C)
+	CPL
+	AND	#81
+	JR	NZ,1$
+
+	LD	BC,#80F1
+	OUT	(C),E
+EXIT
+	XOR	A
+LPEND
+	EI
+$EMPTY
+	RET
+*******
+BREAK
+	LD	A,151
+	SCF
+	RET
+;------
+$INI
+	CP	-2
+	RET	NC
+
+;init 8251:
+	DI
+	LD	BC,#80F3
+	LD	HL,INITAB
+1$
+	LD	A,(HL)
+	INC	HL
+	OUT	(C),A
+	DEC	A
+	JR	NZ,1$
+
+	LD	BC,#80F1
+	LD	A,7
+	OUT	(C),A
+	JR	EXIT
+;------
+INITAB	DEFB	#12,#40,#FE,1
+;**;**

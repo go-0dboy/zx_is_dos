@@ -1,0 +1,10 @@
+;Created autoload disks
+CAT Q:
+format
+cls
+copy Q:SERVICE\is_dos.sys T:
+copy Q:SERVICE\boot.com T:boot+.com
+con T:is_dos.sys
+CAT T:
+boot+.com
+delete boot+.com

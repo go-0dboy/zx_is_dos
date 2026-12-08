@@ -1,0 +1,20 @@
+K/A5/T0/K%00101000/J%01001110/C38/H0/G1/B0/N3
+aЙННННННННННННННННННННННННННН»
+aє                           є
+aє   ‚лЎҐаЁвҐ   Є®«ЁзҐбвў®   є
+aє                           є
+aє       ¤ЁбЄ®ў®¤®ў.         є
+aє                           є
+aИНННННННННННННННННННННННННННј
+a
+aЙННННННННННННННННННННННННННН»
+Aє       Ћ¤Ё­ ¤ЁбЄ®ў®¤       є
+HIskraSOFT n.leont@pop.ioffe.rssi.ru
+CS:SHELL\exebat S:UTIL\word.bat
+Aє       „ў  ¤ЁбЄ®ў®¤        є
+CS:SHELL\exebat S:UTIL\wordab.bat
+Aє“бв ­®ўЄ  агббЄ®© Є®¤Ёа®ўЄЁє
+CS:UTIL\menu S:RES\KEY\menu.txt
+Aє   Exit to the iS-DOS      є
+ZCAT S:
+aИНННННННННННННННННННННННННННј

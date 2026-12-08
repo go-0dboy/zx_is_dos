@@ -1,0 +1,119 @@
+;
+;       программа-часы
+;--------------------------------
+START   LD      A,#FA
+        LD      I,A
+        IM      2
+        RET
+;--------------------------------
+STOP    IM      1
+        RET
+;--------------------------------
+        NOP
+        NOP
+        NOP
+        NOP
+        NOP
+        NOP
+        NOP
+        NOP
+;--------------------------------
+INT     PUSH    BC
+        PUSH    DE
+        PUSH    HL
+        PUSH    AF
+        LD      HL,#FAF9
+        DEC     (HL)
+        JR      NZ,#FB28
+        LD      (HL),#32
+        LD      B,#02
+INT1    INC     HL
+        LD      A,(HL)
+        INC     A
+        OR      A
+        DAA
+        CP      #60
+        JR      C,#FB27
+        XOR     A
+        LD      (HL),A
+        DJNZ    #FB0F
+        INC     HL
+        LD      A,(HL)
+        INC     A
+        OR      A
+        DAA
+        CP      #13
+        JR      NZ,#FB27
+        LD      A,#01
+INT2    LD      (HL),A
+;----------------------------------
+ATTR    LD      HL,#5818
+        LD      B,#08
+ATTR1   LD      (HL),#4E
+        INC     HL
+        DJNZ    #FB2D
+;----------------------------------
+OUT     LD      DE,#4018
+        LD      HL,#FAFC
+        LD      B,#02
+OUT1    LD      A,(HL)
+        CALL    #FB54
+        LD      A,#0A
+        CALL    #FB63
+        DEC     HL
+        DJNZ    #FB3A
+        LD      A,(HL)
+        CALL    #FB54
+;----------------------------------
+CONTROL CALL    #FB80
+;----------------------------------
+END     POP     AF
+        POP     HL
+        POP     DE
+        POP     BC
+        JR      #0038
+;----------------------------------
+PRINT   PUSH    AF
+        SRL     A
+        SRL     A
+        SRL     A
+        SRL     A
+        CALL    #FB63
+        POP     AF
+        AND     #0F
+;----------------------------------
+PRN     PUSH    BC
+        PUSH    DE
+        PUSH    HL
+        ADD     A,A
+        ADD     A,A
+        ADD     A,A
+        ADD     A,#80
+        LD      HL,#FA17
+        LD      B,#01
+        LD      C,A
+        ADD     HL,BC
+        LD      B,#08
+PRN1    LD      A,(HL)
+        CPL
+        LD      (DE),A
+        INC     HL
+        INC     D
+        DJNZ    #FB74
+        POP     HL
+        POP     DE
+        POP     BC
+        INC     DE
+        RET
+ALARM   LD      HL,(#FAFB)
+        LD      DE,(#FAFD)
+        OR      A
+        SBC     HL,DE
+        JR      Z,#FB90
+        LD      A,#4E
+        JR      #FB92
+ALARM1  LD      A,#CE
+ALARM2  LD      (#FB2E),A
+        RET
+
+

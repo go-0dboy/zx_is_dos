@@ -1,0 +1,7 @@
+;Q:RES\set Q:RES\univ.res
+;Q:RES\set Q:RES\ch+.res
+;@univ ch+ *.*
+;@univ ch+ *.* /X
+;Q:RES\set ch+.res /e
+;Q:RES\set univ.res /e
+Q:SHELL\ch+2

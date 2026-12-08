@@ -1,0 +1,14 @@
+.
+wet
+txt
+dpr
+hlp
+doc
+shw
+bat
+lst
+asm
+ass
+bak
+as
+mnu

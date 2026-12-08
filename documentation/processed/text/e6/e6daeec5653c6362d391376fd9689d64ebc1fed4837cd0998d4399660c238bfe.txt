@@ -1,0 +1,53 @@
+; 20.5.95
+
+; KEMPSTON ports used:
+PORT_B	EQU	#3F
+PORT_C	EQU	#5F
+PORT_S	EQU	#7F
+
+$PRINT
+	LD	E,A
+WAIT
+	EI
+       LD   C,9 ; $ktest
+	RST	16
+	JR	Z,1$
+
+       LD   C,7 ; $key
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+
+	CP	#16
+	JR	Z,BREAK
+1$
+	DI
+	IN	A,(#5F)
+	RRA
+	JR	C,WAIT
+
+	LD	A,E
+	OUT	(#3F),A
+	XOR	A
+	OUT	(#5F),A
+LPEND
+	DEC	A
+	OUT	(#5F),A
+	EI
+$EMPTY
+	RET
+*************************
+BREAK
+	LD	A,151 ;Erbrk
+	SCF
+	RET
+*************************
+$INI
+	CP	-2
+	RET	NC
+
+	LD	A,#81
+	OUT	(#7F),A
+	XOR	A
+	JR	LPEND
+;**;**

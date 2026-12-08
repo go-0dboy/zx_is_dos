@@ -1,0 +1,70 @@
+; 21.9.94   20:11
+;(27.7.94   21:26 BREAK)
+; 30.8.93   23:06 #FF??,ktest
+; 24.11.92  16:34
+
+; atas.asm
+
+key	EQU	7
+ktest	EQU	9
+
+$PRINT
+	LD	E,A
+
+	LD	A,#0E
+	OUT	(#5F),A
+
+;      DI
+WAIT
+;      CALL 8020
+;      JR   NC,BREAK
+       EI
+       LD   C,ktest
+       RST  16
+       JR   Z,READY
+
+       LD   C,key
+       RST  16
+       CP   #10
+       JR   Z,BREAK
+       CP   #16
+       JR   Z,BREAK
+READY
+       DI
+	IN	A,(#5F)
+	BIT	6,A
+       JR   NZ,WAIT
+
+       DI
+       LD   A,E
+	OUT	(#1F),A
+	LD	A,#0A
+	OUT	(#5F),A
+
+       PUSH AF
+	POP	AF
+$LPEND
+       LD   A,#0E
+	OUT	(#5F),A
+	NOP
+	NOP
+	NOP
+	XOR	A
+	LD	E,#0E
+	LD	C,#5F
+	OUT	(C),E
+	EI
+$EMPTY
+       RET
+$INI
+       CP   #FE
+       RET  NC
+       LD   A,#88
+       OUT  (#7F),A
+       JR   $LPEND
+*************************
+BREAK
+       LD   A,151 ;Erbrk
+       SCF
+       RET
+;**;**

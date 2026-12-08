@@ -1,0 +1,94 @@
+   PROGRAM T ;
+	uses graph,crt;
+  var
+         x,y,yp:array[1..1000] of real;
+         i,n,t,j,gd,gm:integer;
+         c:char;
+         b,e,h,s,u,x0,y0:real;
+  function f(x0,y0:real):real;
+  begin
+     f:=-2*(X0-2)*Y0+X0*COS(X0)*EXP(4*X0-X0*x0);
+  end;
+  function dy(h,x0,y0:real):real;
+     var k1,k2,k3:real;
+  begin
+    k1:=f(x0,y0)*h;
+    k2:=f(x0+h/3,y0+k1/3)*h;
+    k3:=f(x0+2*h/3,y0+2*k2/3)*h;
+    dy:=(k1+3*k3)/4;
+   end;
+  function ref(x:real):real;
+  begin
+     ref:=(9+COS(X)+X*SIN(X))*EXP(4*X-X*x);
+  end;
+procedure ris_fun;
+var p:real;
+    x1,y1:real;
+begin
+    x1:=x0;
+    y1:=y0;
+    s:=0.05;
+    u:=5;
+    p:=(getmaxx+1)/(b-x0);
+    moveto(round(p*x1),getmaxy-2-round(y1/u));
+    while x1<=b do
+    begin
+       x1:=x1+s;
+       y1:=ref(x1);
+       lineto(round(p*x1),getmaxy-2-round(y1/u));
+    end;
+end;
+procedure ris_rung;
+var p:real;
+    d,y1,y2,xx,yy:real;
+begin
+    i:=1;
+    xx:=x0;
+    yy:=y0;
+    p:=(getmaxx+1)/(b-x0);
+    moveto(round(p*x0),getmaxy-2-round(y0/u));
+    while xx<=b do
+    begin
+       y1 :=dy(h,xx,yy)+yy;
+        d :=dy(h/2,xx,yy)+yy;
+       y2 :=dy(h/2,xx+h/2,d)+D;
+       if ((abs(y1-y2))/3)<e then
+           begin
+              xx:=xx+h;
+              yy:=y1;
+              lineto(round(p*xx),getmaxy-2-round(yy/u));
+              x[i]:=xx;
+              y[i]:=ref(xx);
+              yp[i]:=yy;
+              i:=i+1;
+              if abs(y1-y2)<e/8 then h:=h*2;
+           end
+           else h:=h/2;
+    end;
+    readln;
+end;
+procedure tab;
+var k:word;
+begin
+for k:=1 to i do begin
+writeln('x:',x[k]:4,' точ.:',y[k]:6,' приближ.:',yp[k]:6,'ошибка:',abs(y[k]-yp[k]),' N:',k);
+if k mod 24 = 0 then begin readln ;clrscr;end;
+end;
+end;
+begin
+   x0:=0;
+   b:=6;
+   y0:=10;
+   e:=0.005;
+   h:=0.5;
+   gd:=DETECT;
+   initgraph(gd,gm,'c:\tp');
+    line(0,0,0,getmaxy);
+    line(0,getmaxy,getmaxx,getmaxy);
+    line(0,0,4,4);
+   ris_fun;
+   ris_rung;
+   closegraph ;
+   tab;
+   readln;
+ end.

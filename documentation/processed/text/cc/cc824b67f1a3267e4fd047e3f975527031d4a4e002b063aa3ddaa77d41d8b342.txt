@@ -1,0 +1,40 @@
+
+; Программа открывает окно и подкрашивает
+; вторую строку.
+
+       ORG  24000
+
+       LD   A,0     ;одинарная рамка
+       LD   C,#61   ;wt - вывод окна
+       LD   IX,WIND1
+       RST  #10
+
+       LD   C,#66   ;adrwt - печать текста
+       LD   IX,WIND1
+       RST  #10
+
+       LD   C,#63   ;awt - подкрас. строки
+       LD   A,2     ;номер 2
+       LD   B,15    ;белым по синему
+       RST  #10
+
+       LD   C,#07   ;ttyin - ждать нажатие
+                    ;клавиши
+       RST  #10
+
+       XOR  A
+       LD   A,#F4
+       RET
+
+WIND1  DEFB 0,0,6,9,71,4,2,8
+       ;xc,yc,ys,xs,attr,shade,xcoor,xsize
+
+       DEFM "Строка 1"
+       DEFB 13
+       DEFM "Строка 2"
+       DEFB 13
+       DEFM "Строка 3"
+       DEFB 13
+       DEFM "Строка 4"
+       DEFB 13,3
+

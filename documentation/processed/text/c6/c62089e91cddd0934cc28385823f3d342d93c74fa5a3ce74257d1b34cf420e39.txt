@@ -1,0 +1,8 @@
+; 7.6.99    New Chic Standard Vector
+
+	ORG	#FA
+
+	DEFB	#10   ; FA - 7FFD default
+	DEFB	#01   ; FB - ROM
+	DEFB	#11   ; FC - RAM
+	DEFW	#DFFD ; FD - ROM-port

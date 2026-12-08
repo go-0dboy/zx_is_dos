@@ -1,0 +1,32 @@
+; 26.4.94   20:57
+
+; lp_Шах.asm (lp_3.as)
+
+; made by IskraSOFT для Шах В.В.
+
+$PRINT LD   E,A
+       DI
+WAIT   CALL 8020
+       JR   NC,BREAK
+
+       IN   A,(187)
+       RLA
+       JR   NC,WAIT
+
+       LD   A,E
+       OUT  (251),A
+       LD   A,128
+       OUT  (187),A
+       XOR  A
+       OUT  (187),A
+       EI
+       RET
+$INI    XOR  A
+$LPEND  EI
+$EMPTY  RET
+************************
+BREAK  LD   A,$Erbrk
+BRCON  CALL $ERPRN
+	JR	WAIT
+;**;**
+

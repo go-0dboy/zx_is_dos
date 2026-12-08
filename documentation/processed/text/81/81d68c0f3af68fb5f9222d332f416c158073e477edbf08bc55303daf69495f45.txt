@@ -1,0 +1,9 @@
+com:
+bat:@bat
+mnu:T:SHELL\menu
+scr:T:SHELL\exescr /w
+frg:T:SHELL\tv
+hlp:T:SHELL\tv
+inf:T:SHELL\tv
+txt:T:SHELL\tv
+stt:T:SHELL\tv

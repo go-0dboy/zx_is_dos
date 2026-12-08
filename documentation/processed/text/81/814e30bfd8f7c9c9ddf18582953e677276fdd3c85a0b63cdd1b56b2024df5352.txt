@@ -1,0 +1,224 @@
+    What do ranks mean?
+
+Statistical analysis of a large number of games (over 2000) by Jos
+Vermaseren (t68@nikhefh.nikhef.nl) suggests that the probability of
+winning an even game is given by:
+
+   P(x) = (1/2)*(2/3)^(2*x)
+
+in which x is the positive difference in rank and P(x) is the chance
+that the weaker player wins.
+
+
+
+From: lamping@parc.xerox.com (John Lamping)
+Subject: Some data on rating questions
+
+   Here is some information that may shed some light on the rating
+questions.  I've done an analysis of the results of the 1993 European Go
+Congress tournament to compare the odds of a strong player beating a player
+one stone weaker as opposed to the odds of a weak player beating a player
+one stone weaker.
+
+   It's always seemed to me that a one stone difference in strength would
+have more effect on the chance of winning at higher levels.  High kyu
+players routinely make 10 and 20 point mistakes, while high dan players are
+concious of every point (or so I presume).  It seems only natural that a
+one stone difference would have a much greater effect on the odds of
+winning for high dan players than for high kyu players.  On the other hand,
+the AGA rating system presumes that a one stone difference in strength has
+the same effect on the odds of winning for high kyu players as for high dan
+players.
+
+   To try to find out which was right (and to see how much of a miracle it
+would take for me beat Reid Augustine in an even game at the local club) I
+analyzed the results of the 1993 European Go Congress tournament, which the
+organizers kindly made available.  The tournament, while over 2000 games,
+turned out not to be enough data for me to draw definitive conclusions, but
+here are the conclusions it suggests, followed by a description of how I
+did the analysis.
+
+Results:
+
+   A one stone difference in strength has a slightly greater effect for
+strong players than for weak players, with a one stone difference between 5
+dan players being equivalent to perhaps a stone and a half difference
+between 12 kyu players.  The difference is much less that I would have
+thought.
+
+  A McMahon tournament is very effective at sorting players by relative
+strength.
+
+Analysis:
+
+   First, a caveat.  I'm 1 kyu go player; I've developed some abilities,
+but I'm definitely an amateur.  The same applies to my knowledge of
+statistics.  There may be a better way to analyze the data that I don't
+know of.
+
+   Now to the data.  The best data would have lots of games per player,
+including lots of handicap games, so that the analysis could determine
+directly both the strengths in terms of handicap stones and the relative
+chances of victory.  Unfortunately, I don't know of any such data.  The IGS
+and the AGA come to mind, but IGS includes both serious and not so serious
+games, with no way to tell which is which, while AGA data is spread over
+time, and it is hard to know whether a player's results might be the result
+of their getting stronger. 
+
+   The European Go Congress tournament has the advantage that it has lots
+of games (10 rounds, 510 players), all presumably played seriously, and all
+played within a few days of each other.  On the other hand, as a McMahon
+tournament, it pairs players of approximately equal strengths; it has no
+handicap games.  But it does have the official rank of each contestant, so
+those ranks can be compared to the actual performances.  The analysis
+assumes that a one stone difference in official rank is about equal to a
+one stone difference in playing strength.  The rest of the analysis is
+predicated on that assumption.
+
+   Since some individuals might be incorrectly ranked, the analysis relies
+on official ranks as little as possible.  It sets up a separate strength
+scale, where any given difference in strength always equals a certain
+increased chance of winning.  If two players differ in strength along this
+scale by an amount, s, then the chance of the stronger winning, P(s) =
+e^s/(1+e^s).  The chance of the weaker winning is P(-s).  This formula is
+close to the integral of the normal distribution, but more convenient for
+investigating alternative formulas.
+
+   Taking each player's strength along this strength measure as an
+independent variable, I did a maximum likelyhood fit to get a strength
+figure for each player, and then compared this strength measure to the
+ranking.  Here is a scattergram of the results:
+                                                    
+                                     ~#~""         '
+                    '              "###""           
+                           '      "###'             
+                                 #*##*              
+                  ' '  '       "##*#'               
+                     ''       *####~"               
+                 '  '  '     '#~##"                 
+                           '#####                   
+                           *##*~                    
+                  '      "'##*       '              
+                        #'##""'                     
+                       "*#"~                        
+                  '   "*#~"" '                      
+                      ~*~'                          
+                     """"''                         
+                '   "#'"'                           
+                   '~  '                            
+               ' ' ~~  "            '               
+                  ' '  '                            
+                ''~                 '               
+                ~  "                                
+                ~""                                 
+               " '   '                 '            
+            '  '~'                                  
+           '   "'                                   
+ "  ~ '  *  '  "                                    
+
+Official ranks are along the vertical axis, one rank per line, with 6 dan
+at the top and 20 kyu at the bottom.  Independently computed strength
+estimates are along the horixontal axis, with greater strength to the
+right.  Darker characters mean more players.  There is a slight, but
+definite, curvature suggesting that a one stone difference leads to a
+greater increase in the chance of winning for stronger players.  But the
+effect is not very big.
+
+   This was a big surprise for me.  I wish I understood why there is so
+little effect.  It is, however, consistent with what Jos Vermasseren found
+earlier on smaller data sets.
+
+   But it is dangerous to conclude too much from this plot, because the
+analysis is overfitting the data.  There are 510 parameters, one for each
+player, and barely 2000 data points.  (While there were 10 rounds, there
+can be at most 255 games per round, since it takes two to play a game, and
+not all players played all rounds.)
+
+   To estimate the amount of overfitting, I ran simulated McMahon
+tournaments.  For each player in the actual tournament, I entered a player
+in the simulated tournament with a rank equal to the rank of the actual
+player, and a strength directly proportional to their rank.  I then ran the
+simulated tournament, with the winner of each game determined
+probabilistically, based on the strength difference.  I fed the results of
+the simulated tournament into the maximum likelyhood estimator to get an
+estimated strength for each player, and compared that to the actual
+simulated strength.  The result was a nice linear relationship, but the
+estimated strength differences were as much as 8 times greater than the
+simulated strength differences.  In other words, the freedom to set each
+players estimated rank allowed the maximum likelyhood estimate to carefully
+arrange the estimated ranks so that the winner of each game was almost
+always given a stronger estimated strength than the loser.  This makes it
+appear that strength differences mattered much more to who won a game than
+they actually did.  (I'm anthropomorphising what a maximum likelyhood
+estimate does, but after playing with it, one gets a sense of almost
+diabolical ingenuity on the part of the algorithm to get an unreasonably
+good fit.)
+
+   This overfitting means that I don't know of any way to use this data to
+calculate the actual chances of winning, given a rank difference.  But the
+simulations do suggest that the curve in the scatter plot above is real,
+because the curve didn't show up in any of the simulations.
+
+While I had all this data, I compared the results of the maximum likelyhood
+estimate for the actual tournament with the finishing order of the actual
+tournament.  Here is the scatter plot:
+
+                                      ~~*"         '
+                                     ~#"            
+                                     ##             
+                                   '~#              
+                                   '##              
+                                    #*              
+                           '       #'               
+                                  "#~               
+                                  *#'               
+                                 "##'               
+                                 ##                 
+                    '           *#'                 
+                                 #                  
+                    '           ##"                 
+                                #~                  
+                       '       '#'                  
+                      '        ~#                   
+                              "##                   
+                  '           *#~                   
+                    '  '      #~                    
+                             *#'     '              
+                     '       *#"'                   
+                            ~#"                     
+                 '          "#                      
+                           "#*                      
+                           #* '                     
+                          "#~                       
+                         '##                        
+                  '      ##                         
+                        ##"'                        
+                        #"                          
+                       ##                           
+                  '   ~#'                           
+                    '##'            '               
+                    #~ '            '               
+               '''*#                                
+                #*"                    '            
+               ##'                                  
+ "  ~ ' 
+
+The vertical axis is rank in the tournament, and the horizontal axis is the
+strength estimate.  The agreement is quite good.  I looked at the outliers,
+and found that they were almost all players who played only a few rounds,
+and either won or lost all their games.  This caused the maximum likelyhood
+estimate to give them very high or very low strengths.  The McMahon result
+was probably more accurate.
+
+   To see how well McMahon worked, I ran another simulation, where I ran
+the same pairings as in the actual tournament, but chose winners randomly
+according to the same model as above.  This was not a McMahon tournament,
+in that winning didn't cause a player to get tougher opposition, since the
+pairings were pre-set.  The result was that there were far more players
+whose results didn't reflect their simulated strengths than in the
+simulated McMahon tournaments.  The reason, I presume, is that the McMahon
+system minimizes the effect of luck, since luck early on just gets you
+tougher opposition.
+
+
+

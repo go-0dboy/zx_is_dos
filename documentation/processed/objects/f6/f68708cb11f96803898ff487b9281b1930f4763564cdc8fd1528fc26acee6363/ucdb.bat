@@ -1,0 +1,1 @@
+;Q:SHELL\resident;Q:MY_SOFT\MY_SYST\UCDB\ucdb;Q:UTIL\ask Q:MY_SOFT\MY_SYST\UCDB\ucdb.ask;Q:MY_PROGS\CD_SOFT\cdbootQ:SHELL\menu Q:SHELL\MNU\nowork.mnu

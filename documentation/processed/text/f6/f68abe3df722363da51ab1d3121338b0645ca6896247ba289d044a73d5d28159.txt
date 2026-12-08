@@ -1,0 +1,64 @@
+;FADE-OUT эффект, имитирующий выключение
+;телевизора.
+;(c) Черебаев Андрей, г. Калуга.
+;Источник: "ZX-Ревю N7-8-9-10/1997 г.
+;Доработка для корректного возврата в ОС:
+;Евгений Илясов, 11.11.03.
+
+       ORG  24000
+
+       LD   HL,#5820
+       LD   DE,#5ADF
+       LD   B,11
+LOOP1  PUSH BC
+       LD   B,32
+LOOP   PUSH BC
+       LD   (HL),127
+       LD   BC,#0020
+       SBC  HL,BC
+       LD   (HL),0
+       ADC  HL,BC
+       INC  HL
+       EX   DE,HL
+       LD   (HL),127
+       ADC  HL,BC
+       LD   (HL),0
+       SBC  HL,BC
+       DEC  HL
+       EX   DE,HL
+       POP  BC
+       DJNZ LOOP
+       POP  BC
+       HALT
+       DJNZ LOOP1
+       LD   HL,#595F
+       LD   B,32
+LOOP2  INC  L
+       LD   (HL),0
+       DJNZ LOOP2
+       LD   B,16
+       LD   HL,#5980
+       LD   DE,#599F
+       XOR  A
+LOOP3  LD   (HL),A
+       INC  L
+       LD   (DE),A
+       DEC  E
+       HALT
+       DJNZ LOOP3
+       LD   B,8
+       LD   A,63
+       LD   HL,#598F
+LOOP4  LD   (HL),A
+       SUB  9
+       HALT
+       HALT
+       HALT
+       HALT
+       HALT
+       DJNZ LOOP4
+
+       XOR  A
+       LD   A,#F4
+       RET
+

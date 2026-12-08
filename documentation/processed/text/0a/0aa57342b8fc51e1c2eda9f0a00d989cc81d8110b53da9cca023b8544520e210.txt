@@ -1,0 +1,28 @@
+/mc /240 ;OS TASiS v5.40 (autoboot)    (A:,C:)
+/mc /272 ;OS iS-DOS Chic v5.01         (D:)
+/mc /304 ;OS iS-DOS Classic v5.00      (E:)
+/mc /336 ;Всякая всячина N1            (F:)
+/mc /368 ;Всякая всячина N2            (G:)
+/mc /400 ;Электронные книги и образы   (H:)
+/mc /432 ;BackUP-раздел                (B:)
+/mc /464 ;TR-DOS Games N1
+/mc /496 ;TR-DOS Games N2
+/mc /528 ;TR-DOS Games N3
+/mc /560 ;TR-DOS Demos & Music N1
+/mc /592 ;TR-DOS Demos & Music N2
+/mc /624 ;TR-DOS Demos & Music N3
+/mc /656 ;TR-DOS System
+/mc /688 ;TR-DOS Papers N1
+/mc /720 ;TR-DOS Papers N2
+/mc /752 ;Эксперименты по OS TASiS v6.00 (1)
+/mc /784 ;Эксперименты по OS TASiS v6.00 (2)
+/mc /816 ;Эксперименты по OS TASiS v6.00 (3)
+/mc /848 ;пусто (01)
+/mc /880 ;пусто (02)
+/mc /912 ;пусто (03)
+/mc /944 ;пусто (04)
+/mc /976 ;пусто (05)
+/mc /1008 ;пусто (06)
+/mc /1040 ;пусто (07)
+/mc /1072 ;пусто (08)
+/mc /1104 ;пусто (09)

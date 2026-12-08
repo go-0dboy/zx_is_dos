@@ -1,0 +1,136 @@
+
+;05.05.94  17:40
+
+;cache.as
+
+
+	ORG	23904
+
+	CALL	KLINI
+	RET	C
+
+	XOR	A
+	LD	A,#F4
+	RET
+
+; 08.01.93 19:19
+
+;      keyan.as
+
+KLINI
+	LD	C,$opcat
+	RST	16
+	RET	C
+	RET	NZ
+	EXX
+	CALL	KEYAN
+	RET	C
+	JR	KLINI
+KEYAN	LD	A,"/"
+	CP	(HL)
+	JR	NZ,NAME
+WK0	INC	HL
+	LD	B,(HL)
+	PUSH	BC
+	INC	HL
+	PUSH	HL
+	LD	B,0
+WK1	LD	A," "
+	CP	(HL)
+	JR	Z,WK2
+	LD	A,"/"
+	CP	(HL)
+	JR	Z,WK2
+	LD	A,13
+	CP	(HL)
+	JR	Z,WK2
+	INC	HL
+	INC	B
+	JR	WK1
+WK2	POP	DE;-pointer to begining of number ASCII  buffer.
+	PUSH	HL;pointer of  the new element -1.
+	INC	B
+	DEC	B
+	JR	Z,WK3;no numeric symbols.
+	EX	DE,HL;HL-begining of ASCII buffer.
+	LD	A,B;number of elements in buffer.
+	LD	B,10;base of  the number by ignor.
+	LD	C,$a_d
+	RST	16
+	JR	C,ERR
+	EXX
+	EX	DE,HL
+WK3	POP	HL
+	POP	AF
+	PUSH	HL
+	LD	HL,KLANL
+	RES	5,A
+	LD	C,$analy
+	RST	16
+	LD	A,23
+	POP	HL
+	RET	C
+	LD	A,"/"
+	CP	(HL)
+	JR	Z,WK0;key "/" followed without the " " before it.
+	XOR	A
+	RET	Z
+ERR
+	POP	HL
+	POP	HL
+	RET
+************************
+KLANL
+	DEFB	"C"
+	DEFW	CACHE
+	DEFB	255
+	DEFW	EMPTY
+************************
+CACHE
+	LD	A,E
+	CP	6
+	JR	NC,CC1
+	LD	A,6
+CC1
+	LD	C,$creat
+	RST	16
+	RET	C
+	XOR	A
+	RET
+EMPTY
+	SCF
+	RET
+************************
+NAME
+	IF	0
+
+	LD	C,$fopen
+	RST	16
+	RET	C
+	EXX
+	LD	BC,12
+	ADD	HL,DE
+	LD	E,(HL)
+	INC	HL
+	LD	D,(HL)
+	INC	HL
+	LD	C,(HL)
+	INC	HL
+	LD	B,(HL)
+	INC	HL
+	LD	A,(HL)
+	;DE-адре загрузки из описателя
+	;   открытого файла
+	;ABC или просто
+	;BC-длина открытого файла
+
+	CALL	РАБОТА_С_ОТКРЫТЫМ_ФАЙЛОМ
+
+	LD	C,$fmrst
+	RST	16
+	RET	C
+
+	END
+
+	XOR	A
+	RET

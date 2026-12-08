@@ -1,0 +1,8 @@
+        ORG     24000
+        DI
+        LD      BC,#7FFD
+        LD      A,#00
+        OUT     (C),A
+        LD      BC,#1FFD
+        LD      A,#08
+        OUT     (C),A

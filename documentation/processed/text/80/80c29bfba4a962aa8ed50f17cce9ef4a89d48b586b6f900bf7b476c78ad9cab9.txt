@@ -1,0 +1,45 @@
+T:                             T:\
+ГДSHELL                        T:SHELL\
+ГДUTIL                         T:UTIL\
+ГДSERVICE                      T:SERVICE\
+і ГДRAM_COPY                   T:SERVICE\RAM_COPY\
+і АДARC                        T:SERVICE\ARC\
+ГДRES                          T:RES\
+і АДRAM_DISK                   T:RES\RAM_DISK\
+ГДPRINT                        T:PRINT\
+і АДHELP                       T:PRINT\HELP\
+ГДEDIT                         T:EDIT\
+і АДHELP                       T:EDIT\HELP\
+ГДRECLAME                      T:RECLAME\
+ГДUPGRADE                      T:UPGRADE\
+і ГДUTIL                       T:UPGRADE\UTIL\
+і і АДHELP                     T:UPGRADE\UTIL\HELP\
+і ГДRES                        T:UPGRADE\RES\
+і і ГДSTAR                     T:UPGRADE\RES\STAR\
+і і і АДHELP                   T:UPGRADE\RES\STAR\HELP\
+і і ГДTYP                      T:UPGRADE\RES\TYP\
+і і і АДHELP                   T:UPGRADE\RES\TYP\HELP\
+і і АДKEY                      T:UPGRADE\RES\KEY\
+і і   АДHELP                   T:UPGRADE\RES\KEY\HELP\
+і ГДSERVICE                    T:UPGRADE\SERVICE\
+і і АДHELP                     T:UPGRADE\SERVICE\HELP\
+і ГДSPEED                      T:UPGRADE\SPEED\
+і і АДHELP                     T:UPGRADE\SPEED\HELP\
+і ГДRAM                        T:UPGRADE\RAM\
+і ГДSPACE                      T:UPGRADE\SPACE\
+і ГДMKDIR                      T:UPGRADE\MKDIR\
+і ГДSDRECORD                   T:UPGRADE\SDRECORD\
+і ГДHAYES                      T:UPGRADE\HAYES\
+і і АДHELP                     T:UPGRADE\HAYES\HELP\
+і ГДMDEMO                      T:UPGRADE\MDEMO\
+і ГДZX-NEXT                    T:UPGRADE\ZX-NEXT\
+і АДKAY                        T:UPGRADE\KAY\
+АДGAMES                        T:GAMES\
+  ГДDER_WALD                   T:GAMES\DER_WALD\
+  ГДЋЃ“—Ђ‹ЉЂ                   T:GAMES\ЋЃ“—Ђ‹ЉЂ\
+  і АДHELP                     T:GAMES\ЋЃ“—Ђ‹ЉЂ\HELP\
+  ГДAIRWOLF2                   T:GAMES\AIRWOLF2\
+  ГДVID_POOL                   T:GAMES\VID_POOL\
+  ГДSCRUSADE                   T:GAMES\SCRUSADE\
+  АДDIZZY_4R                   T:GAMES\DIZZY_4R\
+ж

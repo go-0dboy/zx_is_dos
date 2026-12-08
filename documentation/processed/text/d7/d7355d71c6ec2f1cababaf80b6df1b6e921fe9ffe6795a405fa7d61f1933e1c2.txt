@@ -1,0 +1,47 @@
+; 30.7.94   18:14 BREAK
+; 30.8.93   23:36
+
+; lpfan.as
+
+; for "FANNY" machine
+; of "Piter" corp.
+;=48
+
+$PRINT
+	LD	E,A
+1$
+	EI
+	LD	C,9
+	RST	16
+	JR	Z,2$
+
+	LD	C,7
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+	CP	#16
+	JR	Z,BREAK
+2$
+	DI
+	IN	A,(#FB)
+	RLA
+	JR	C,1$
+
+	LD	A,E
+	CPL
+	OUT	(#FB),A
+	XOR	A
+	DEC	A
+	JR	NZ,$-1
+$INI
+	XOR	A
+LPEND
+	EI
+$EMPTY
+	RET
+*******
+BREAK
+	LD	A,151
+	SCF
+	RET
+;**;**

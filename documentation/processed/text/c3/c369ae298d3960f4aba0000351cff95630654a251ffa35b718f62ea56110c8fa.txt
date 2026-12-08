@@ -1,0 +1,53 @@
+5 Q:UTIL\filecopy /c
+2 Q:UTIL\menu
+6 Q:UTIL\rename
+8 Q:UTIL\delete
+( Q:UTIL\qu
+0 Q:UTIL\УТИЛЬ\mask
+4 Q:EDIT\editor
+c Q:UTIL\tree
+d Q:UTIL\УТИЛЬ\date
+S Q:UTIL\sort /e /d
+f Q:UTIL\from_trd
+m @mon
+M Q:UTIL\mon
+! Q:UTIL\filecopy /m/c
+| Q:UTIL\show
+E Q:UTIL\eliminat
+x Q:UTIL\УТИЛЬ\vicom
+u Q:UTIL\УТИЛЬ\unicolor
+j Q:UTIL\cd+ /d/o
+J Q:UTIL\cd+ /a
+- Q:UTIL\cd+ /d/l/n/o
+? Q:UTIL\cd+
+. Q:UTIL\mark
+r Q:SHELL\remove
+_ Q:SHELL\exebat Q:RES\calc.bat
+) Q:SHELL\gmen
+'39 Q:SHELL\mkdir /s3 /c
+\ Q:SERVICE\demon
+e Q:SHELL\exebat Q:SERVICE\C_image.bat
+y Q:SHELL\exebat Q:SHELL\cpOD.bat
+Y Q:SHELL\exebat Q:SHELL\CPod.bat
+[ Q:SHELL\exebat Q:SHELL\CPodM.bat
+C Q:SERVICE\ANALECTA\calculat
+L Q:SERVICE\arzt+
+'16 Q:SHELL\pan /#4F
+'18 Q:SHELL\pan /#0F
+'17 Q:SHELL\pan /4
+* Q:SHELL\exebat Q:RES\both.bat
+{ Q:UTIL\УТИЛЬ\find
+t Q:UTIL\УТИЛЬ\to_trdos
+1 Q:UTIL\fileshow
+v Q:SHELL\move
+'12 Q:RES\calc
+k Q:SHELL\coca
+T Q:UTIL\УТИЛЬ\to_msdos
+F Q:UTIL\УТИЛЬ\from_msd
+'4 Q:SHELL\tv
+D Q:SERVICE\sIniDbg
+n Q:UTIL\netto
+K Q:UTIL\kit-kat
+'20 Q:UTIL\eradicat
+s Q:UTIL\sort
+H Q:SHELL\help

@@ -1,0 +1,38 @@
+$PRINT
+	LD	D,A
+WAIT
+	CALL	#1F54
+	JR	NC,BREAK
+
+	LD	BC,#FFFB
+	IN	A,(C)
+	BIT	7,A
+	JR	NZ,WAIT
+	BIT	6,A
+	JR	Z,WAIT
+
+	DI
+	LD	A,D
+	LD	B,#7F
+	OUT	(C),A
+	LD	B,-1
+	LD	A,1
+	OUT	(C),A
+	NOP
+	NOP
+	DEC	A
+	OUT	(C),A
+$INI
+	XOR	A
+LC3B9
+	EI
+$EMPTY
+	RET
+BREAK
+;      LD   A,#96
+;      CALL LC360
+;      JR   WAIT
+	LD	A,151
+	SCF
+	RET
+;-----

@@ -1,0 +1,103 @@
+; 14.1.96   -g_type
+;24.12.95   PRN
+; 28.7.94   RET if BREAK
+; 28.9.93   #90,#FF
+; 17.9.93   RUSS
+; 22.12.91
+*L+
+; koi_8.as
+*L-
+	ORG	1
+;=197/209
+
+g_type	EQU	#12
+
+	DEFW	$INI
+	DEFW	MAIN
+	DEFW	$EMPTY
+PRN	DEFW	$PRINT
+	DEFS	5
+	DEFB	1
+	DEFS	2
+ADTAB
+;Big letters
+	DEFB	#E1,#E2,#F7,#E7,#E4,#E5,#F6,#FA
+	DEFB	#E9,#EA,#EB,#EC,#ED,#EE,#EF,#F0
+
+	DEFB	#F2,#F3,#F4,#F5,#E6,#E8,#E3,#FE,#FB
+	DEFB	#FD,#FF,#F9,#F8,#FC,#E0,#F1
+
+;Graf letters
+	DEFB	"*","*","*","|"
+	DEFB	"|","|","|","+"
+	DEFB	"+","|","|","+"
+	DEFB	"+","+","+","+"
+
+	DEFB	"+","+","+","|"
+	DEFB	"-","+","|","|"
+	DEFB	"+","+","+","+"
+	DEFB	"|","-","+","-"
+
+	DEFB	"-","-","-","+"
+	DEFB	"+","+","+","+"
+	DEFB	"+","+","+","*"
+	DEFB	"*","*","*","*"
+MAIN
+;      PUSH AF
+;      LD   C,g_type
+;      RST  16
+;      EXX
+;      POP  AF
+	LD	HL,PRN+2
+	CP	#D
+	JR	NZ,1$
+
+	BIT	0,(HL)
+	JR	Z,Print
+	CALL	Print
+	RET	C
+
+	LD	A,#A
+	JR	Print
+;------
+1$
+	BIT	1,(HL)
+	JR	Z,Print
+	CP	#80
+	JR	C,Print
+	CP	#F0
+	JR	NC,SPACE
+
+	CP	#B0
+	JR	C,RUSS
+	CP	#E0
+	JR	C,GRAPH
+	SUB	#30
+RUSS
+	PUSH	AF
+	AND	#20
+	LD	C,A
+	POP	AF
+	AND	#1F
+CODER
+	LD	HL,ADTAB
+	LD	E,A
+	LD	D,0
+	ADD	HL,DE
+	LD	A,(HL)
+	SUB	C ; CASE
+	JR	Print
+;------
+SPACE
+	LD	A," "
+	JR	Print
+;------
+Print
+	LD	HL,(PRN)
+	JP	(HL)
+;------
+GRAPH
+	SUB	#90
+	LD	C,0
+	JR	CODER
+;**;**

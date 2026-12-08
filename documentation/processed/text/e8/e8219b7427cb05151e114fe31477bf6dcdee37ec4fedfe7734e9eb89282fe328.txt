@@ -1,0 +1,6 @@
+scr:Q:SHELL\exescr /w
+frg:Q:SHELL\tv
+hlp:Q:SHELL\tv
+inf:Q:SHELL\tv
+txt:Q:SHELL\tv
+stt:Q:SHELL\tv

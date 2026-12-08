@@ -1,0 +1,15 @@
+K/A5/t0/H15/K%00101000/J%01001110/I2/G10/B0
+A*** КАРТОТЕКА-7 ***
+C@ Q:КАРТ_К7\main.bat
+A*** КАРТОТЕКА ***
+C@ Q:КАРТ_КА\main.bat
+AКАРТОТЕКА 128 Кбайт
+CQ:SHELL\exebat Q:SERVICE\BLK\ed128К7.bat
+AКАРТОТЕКА 256 Кбайт
+CQ:SHELL\exebat Q:SERVICE\BLK\ed256К7.bat
+A ДРАЙВЕРЫ ПРИНТЕРА
+CQ:UTIL\menu Q:PRINT\DRIVE\menu.mnu
+A     UTIL MENU
+CQ:UTIL\menu Q:SHELL\MNU\menu.mnu
+A       QUIT
+CCAT S:

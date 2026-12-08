@@ -1,0 +1,421 @@
+T:
+Ы device.sys     31.10.95     3
+Ы boot.sys       31.10.95     4
+Ы autoexec.bat   06.06.96     2
+Ы treecat.txt    14.06.96     8
+Ы extent.txt     31.10.95     2
+Ы aidstest.com   06.06.96     2
+Ы treefile.txt   14.06.96    26
+ГДSHELL      
+і Ы attr.bat       29.06.93     1
+і Ы attrh.bat      27.06.93     1
+і Ы ask.com        21.08.93     1
+і Ы cls.com        20.08.93     1
+і Ы coca.com       20.12.93     3
+і Ы copy.com       27.09.93     8
+і Ы copy25.com     27.09.93     8
+і Ы echo.com       11.10.93     1
+і Ы exebat.com     18.01.94     1
+і Ы exepac.com     17.04.94     3
+і Ы exescr.com     08.07.92     2
+і Ы exit.com       18.08.93     1
+і Ы flush.com      03.07.93     1
+і Ы gmen.com       30.05.94     1
+і Ы menu.com       30.12.92     5
+і Ы mkdir.com      28.09.93     2
+і Ы move.com       03.05.94     2
+і Ы remote.com     14.06.93     1
+і Ы tv.com         23.03.94    13
+і Ы viewtune.com   07.06.93     4
+і Ы wait.com       22.03.92     1
+і Ы copy.ink       06.10.94     1
+і Ы disk.mnu       08.10.94     4
+і Ы help.mnu       12.12.95     1
+і Ы menu.mnu       27.04.96     3
+і Ы ms_dos.mnu     22.12.93     2
+і Ы pack.mnu       12.04.95     1
+і Ы r_dsk.mnu      08.10.94     3
+і Ы res.mnu        11.10.93     2
+і Ы tr_dos.mnu     25.07.93     1
+і Ы ask.txt        11.10.93     1
+і Ы extkey.txt     07.05.96     3
+і Ы extprint.txt   26.02.93     1
+і Ы extview.txt    29.12.95     2
+і Ы help.com       24.05.92     1
+і АДPAN        
+і   Ы pan.com        23.12.93     1
+ГДUTIL       
+і Ы abba.com       31.10.93     3
+і Ы abba1.com      25.07.93     3
+і Ы cal.com        08.11.93    12
+і Ы calculat.com   20.12.93     6
+і Ы cd.com         15.04.93     2
+і Ы cd+.com        05.09.94     3
+і Ы cls.com        21.05.94     1
+і Ы copytune.com   19.05.93     9
+і Ы date+3.com     27.12.92     8
+і Ы delete.com     07.04.94     3
+і Ы dev.com        22.05.93     3
+і Ы diskname.com   05.05.92     4
+і Ы eliminat.com   13.01.94     3
+і Ы exhumer.com    01.11.93     3
+і Ы fdir.com       16.06.93     4
+і Ы filecopy.com   27.12.93    11
+і Ы find.com       12.04.94     5
+і Ы formms.com     08.12.93     9
+і Ы free.com       26.11.92     1
+і Ы freenew.com    01.10.94     3
+і Ы from_msd.com   26.08.93    21
+і Ы from_tlw.com   11.12.92     1
+і Ы from_trd.com   23.11.93    16
+і Ы help.com       24.05.92     1
+і Ы mark.com       19.04.93     3
+і Ы mask.com       27.05.92     4
+і Ы menu.com       30.12.92     5
+і Ы mon.com        02.05.93     1
+і Ы mon_ins.com    23.09.92     1
+і Ы msdos.com      06.05.93    20
+і Ы path.com       08.11.93     1
+і Ы path.txt       04.10.94     1
+і Ы qu.com         26.04.94     3
+і Ы rcache.com     25.01.94     1
+і Ы renam.com      29.07.94     2
+і Ы rename.com     07.04.94    10
+і Ы retri.com      29.07.94     3
+і Ы run.com        01.10.94     1
+і Ы scrcopy.com    01.11.93     1
+і Ы sort.com       07.04.94     3
+і Ы sysinfo.com    16.12.92     5
+і Ы sysinfo.ink    16.01.93     1
+і Ы to_msdos.com   26.08.93    17
+і Ы to_trdos.com   26.08.93    13
+і Ы tree.com       02.05.93     3
+і Ы treecat.com    23.03.94     4
+і Ы treefile.com   16.12.92     4
+і Ы tst_kbd.com    08.03.93     1
+і Ы unicolor.com   25.03.94     8
+і Ы wait_ent.com   14.07.92     1
+і Ы mkdir.res      26.09.93     2
+і АДUTIL_2     
+і   Ы demon.com      21.01.94    21
+і   Ы fdm.com        16.03.94    12
+і   Ы demon.hlp      05.11.93    14
+і   Ы fdm.hlp        11.10.93    37
+і   Ы copy.mnu       27.02.94     1
+і   Ы disk.mnu       10.09.94     3
+і   Ы fcop_.mnu      17.10.95     2
+і   Ы hot_key1.mnu   04.03.95     1
+і   Ы k48.mnu        11.10.93     1
+і   Ы menu.mnu       04.07.94     3
+і   Ы ms_dos.mnu     27.02.94     2
+і   Ы pack.mnu       25.07.93     1
+і   Ы qb_up.mnu      06.11.95     1
+і   Ы qb_yes.mnu     06.11.95     2
+і   Ы r_disk.mnu     02.05.94     2
+і   Ы res.mnu        04.06.93     2
+і   Ы russ.mnu       04.06.93     1
+і   Ы sort_.mnu      17.10.95     1
+і   Ы tr_dos.mnu     25.07.93     1
+і   Ы tree_.mnu      16.10.95     1
+і   Ы view_com.mnu   13.12.95     1
+і   Ы extkey.txt     11.10.93     3
+і   Ы extview.txt    13.12.95     2
+ГДRES        
+і Ы 48пўҐав.bat    20.11.93     1
+і Ы both.bat       21.09.93     1
+і Ы calc.bat       23.06.93     1
+і Ы ch.bat         23.06.93     1
+і Ы dry.bat        05.10.94     1
+і Ы r_128k.bat     10.04.95     1
+і Ы r_1M.bat       11.10.93     1
+і Ы r_256K.bat     11.10.93     1
+і Ы r_512K.bat     11.10.93     1
+і Ы r_Scorp.bat    11.10.93     1
+і Ы set_bas.bat    27.06.92     1
+і Ы set_date.bat   13.10.93     1
+і Ы set_indi.bat   09.07.95     1
+і Ы set_mon.bat    25.07.93     1
+і Ы set_ren.bat    28.08.92     1
+і Ы t42_f.bat      11.10.93     1
+і Ы ttyin.bat      10.04.95     1
+і Ы ttyin_mh.bat   29.08.95     1
+і Ы жгЄҐ­.bat      04.06.93     1
+і Ы пўҐавл.bat     29.04.95     1
+і Ы ed256.blk      02.03.93     3
+і Ы ed_ips80.blk   26.06.93     1
+і Ы ed_scorp.blk   01.11.93     3
+і Ы pr384ips.blk   11.10.93     1
+і Ы junc.com       17.05.92     1
+і Ы ktest.com      26.12.93     1
+і Ы set.com        04.10.93     7
+і Ы svres.com      29.09.93     1
+і Ы tt_dl.key      29.03.93     4
+і Ы ttyi48mg.key   14.09.94     4
+і Ы ttyin.key      11.05.93     4
+і Ы ttyin48.key    01.12.94     4
+і Ы ttyin_mh.key   22.01.94     4
+і Ы bas.res        25.05.92     9
+і Ы bat.res        06.06.92     2
+і Ы calc.res       18.10.92     1
+і Ы ch.res         17.06.93     1
+і Ы coder.res      05.01.93     1
+і Ы date.res       27.12.92     1
+і Ы date+.res      30.01.93     1
+і Ы date+3.res     04.05.94     2
+і Ы del.res        10.11.93     1
+і Ы gmen.res       24.05.94     1
+і Ы indi.res       27.12.92     1
+і Ы indi+.res      10.11.93     1
+і Ы mkdir.res      26.09.93     2
+і Ы mon.res        29.03.94     3
+і Ы ren.res        16.11.93     2
+і Ы scan.res       26.04.94     2
+і Ы univ.res       05.10.93     2
+і Ы cont.tab       03.08.92     1
+і Ы dl.tab         22.03.93     1
+і Ы sti.tab        16.08.92     1
+і Ы жгЄҐ­.tab      22.03.93     1
+і Ы пўҐавл.tab     16.08.92     1
+і Ы пўҐавл48.tab   12.11.93     1
+і Ы ram.txt        11.10.93     1
+і Ы ty64.typ       06.12.92     8
+і Ы typ42_f.typ    13.05.93     9
+і АДTRAN       
+і   Ы bulg_alt.cod   04.09.93     1
+і   Ы koi8_alt.cod   04.09.93     1
+і   Ы main_alt.cod   04.09.93     1
+і   Ы tasw_alt.cod   04.09.93     1
+і   Ы voca_alt.cod   04.09.93     1
+і   Ы asis.com       14.09.93     2
+і   Ы bas_is.com     20.09.93     2
+і   Ы cc_is.com      22.10.93     1
+і   Ы delta.com      26.02.94     2
+і   Ы gens_is.com    13.03.94     2
+і   Ы ibm_is.com     06.04.94     2
+і   Ы inv.com        03.09.93     1
+і   Ы is_cc.com      22.10.93     1
+і   Ы is_gens.com    16.03.94     2
+і   Ы is_ibm.com     06.04.94     2
+і   Ы is_pas.com     30.10.93     2
+і   Ы pas_is.com     23.10.93     3
+і   Ы tasword.com    12.09.93     2
+і   Ы asis.res       14.09.93     3
+і   Ы bas_is.res     20.09.93     3
+і   Ы gens_is.res    13.03.94     2
+і   Ы ibm_is.res     06.04.94     2
+і   Ы is_gens.res    00.08.90     2
+і   Ы is_ibm.res     06.04.94     2
+і   Ы tasw.res       12.09.93     3
+і   Ы tran.res       31.08.93     2
+і   Ы alt1.txt       06.09.93     1
+і   Ы ibm_is.txt     06.04.94     2
+ГДMUSIC      
+і Ы music.res      18.11.92     7
+і Ы m1.res         16.11.92     2
+і Ы m2.res         16.11.92     3
+і Ы m3.res         16.11.92     6
+і Ы m4.res         16.11.92     5
+і Ы m5.res         16.11.92     4
+і Ы m6.res         16.11.92    10
+і Ы m7.res         16.11.92     5
+ГДSERVICE    
+і Ы arzt.com       25.04.94     7
+і Ы atom.com       25.04.94     1
+і Ы bad.com        31.08.93     4
+і Ы blk_tune.com   30.11.93     4
+і Ы boot.com       08.10.94    10
+і Ы con.com        22.07.93     2
+і Ы create.com     31.08.93    13
+і Ы doctor.com     07.07.94    18
+і Ы doctor_2.com   17.10.94    16
+і Ы format.com     08.12.93     7
+і Ы format1.com    15.11.93    19
+і Ы is_tune.com    04.11.92     6
+і Ы isrld.com      17.01.93     5
+і Ы shell.com      22.10.93     2
+і Ы sheltune.com   08.05.93     6
+і Ы sv.com         21.03.93     3
+і Ы trd_tst.com    23.08.93     1
+і Ы shell.ink      08.09.94     1
+і Ы shell_.ink     08.09.94     1
+і Ы sh_new.ink     26.05.96     1
+і Ы is_dos.sys     08.10.94    92
+і ГДRAM_COPY   
+і і Ы qbackup.com    06.08.93     3
+і і Ы ram_copy.com   11.10.93     4
+і і Ы qb__data.###   03.05.96   312
+і і АДHELP       
+і і   Ы ram_copy.hlp   08.10.94     9
+і АДARC        
+і   Ы cdpacker.com   05.08.92     8
+і   Ы nmipack.com    05.08.92    11
+і   Ы spacker.com    05.08.92     4
+ГДIS-ASM     
+і ГДASM        
+і і Ы as.com         16.03.94    36
+і і Ы demon.com      21.01.94    21
+і і Ы fdm.com        16.03.94    12
+і і Ы link.com       16.03.94    14
+і і АДHELP       
+і і   Ы as.hlp         11.10.93    76
+і і   Ы demon.hlp      05.11.93    14
+і і   Ы fdm.hlp        11.10.93    37
+і і   Ы link.hlp       11.10.93     7
+і ГДMY_EXERS   
+і і ГДPROB_DBG   
+і і і Ы DEB.doc        18.10.95     1
+і і і Ы dbg.obj        23.03.94     4
+і і і Ы deb.asm        18.10.95     1
+і і і Ы deb.bat        18.10.95     1
+і і і Ы deb.com        18.10.95     4
+і і і Ы screen.dbg     05.03.94     9
+і і ГДCR_FILE    
+і і і Ы CR_FILE.doc    12.11.95     1
+і і і Ы cr_file.asm    12.11.95     1
+і і і Ы cr_file.bat    18.10.95     1
+і і і Ы cr_file.obj    12.11.95     1
+і і і Ы cr_file.com    12.11.95     1
+і і і Ы cr_file.txt    13.15.17     1
+і і ГДQWERTY     
+і і і Ы im2_r.asm      06.12.95     3
+і і і Ы im2_r.bat      23.04.94     1
+і і АДC_MUSIC    
+і і   Ы C_MUSIC.doc    13.11.95     1
+і і   Ы c_music_.obj   06.12.95     1
+і і   Ы c_music_.asm   06.12.95     4
+і і   Ы c_music.bat    13.12.95     1
+і і   Ы c_music_.res   06.12.95     1
+і і   Ы c_music.asm    13.12.95     4
+і і   Ы c_music.obj    13.12.95     1
+і і   Ы c_music.res    13.12.95     1
+і ГДDBG        
+і і Ы instdbg.bat    11.10.93     1
+і і Ы screen.dbg     05.03.94     9
+і і Ы dbg.obj        23.03.94     4
+і і Ы dbg.sys        11.10.93     4
+і і АДHELP       
+і і   Ы dbg.txt        11.10.93    11
+і ГДTRAN       
+і і Ы gens_is.com    13.03.94     2
+і і Ы is_gens.com    00.08.90     2
+і і АДHELP       
+і і   Ы gens_is.hlp    11.10.93     3
+і ГДEXAMPLE    
+і і ГДWFDS_S     
+і і і Ы wfds_s.ink     23.03.94     1
+і і і Ы wfds_s.asm     23.05.94    19
+і і і Ы wfds_s.bat     11.10.93     1
+і і і Ы wfds_s.obj     11.10.93     5
+і і і Ы wfds_s.com     11.10.93     4
+і і ГДCACH       
+і і і Ы rcache.asm     11.10.93     8
+і і і Ы rcache.bat     11.10.93     1
+і і і Ы rcache.obj     11.10.93     1
+і і і Ы rcache.com     11.10.93     1
+і і ГДCLOCK      
+і і і Ы clock.bat      23.05.94     1
+і і і Ы clock.asm      23.04.94    10
+і і і Ы clock.obj      23.04.94     2
+і і і Ы clock.res      23.04.94     1
+і і АДIM2_R      
+і і   Ы im2_r.asm      23.04.94     3
+і і   Ы im2_r.bat      23.04.94     1
+і і   Ы im2_r.obj      09.12.95     1
+і і   Ы im2_r.com      09.12.95     1
+і ГДJUSTAS     
+і і Ы rst.as         21.12.95    12
+і і ГДAIDSTEST   
+і і і Ы aidstest.asm   06.06.96     8
+і і і Ы aidstest.bat   19.04.96     1
+і і і Ы aidstest.obj   06.06.96     2
+і і і Ы aidstest.com   06.06.96     2
+і і АДAIDS       
+і і   Ы virus.asm      10.06.96     5
+і і   Ы proga.bat      04.06.96     1
+і і   Ы virus.obj      10.06.96     1
+і і   Ы virus.com      10.06.96     1
+і АДNEW_PRO    
+і   Ы proga.asm      29.05.96    22
+і   Ы proga.bat      09.05.96     1
+і   Ы test.bat       07.05.96     1
+і   Ы proga.com      29.05.96     2
+і   Ы proga.obj      29.05.96     3
+і   Ы extkey.txt     03.05.96     3
+і   Ы test.txt       08.05.96     6
+і   АДBAK        
+і     Ы proga1.asm     07.05.96     4
+і     Ы proga2.asm     08.05.96     8
+і     Ы proga3.asm     09.05.96    19
+ГДHELP       
+і Ы error.txt      27.10.92    34
+і Ы hot_key.txt    20.08.95     3
+ГДEDIT       
+і Ы coder.com      05.01.93     1
+і Ы cut.com        18.01.94     3
+і Ы dry.com        13.05.94     2
+і Ы ed_copy.com    31.03.94     4
+і Ы edit.com       05.09.94    23
+і Ы editor.com     16.04.94     7
+і Ы tab.com        29.12.93     8
+і Ы wet.com        21.02.94     2
+і Ы ed0.ovr        19.05.94     8
+і Ы ed1.ovr        15.09.94     8
+і Ы ed2.ovr        14.09.94     7
+і Ы ed3.ovr        14.09.94     7
+і Ы ed4.ovr        10.11.93     2
+і Ы ed5.ovr        21.12.93     6
+і Ы ed6.ovr        03.08.94     3
+і Ы ed7.ovr        12.09.94     6
+і Ы coder.res      05.01.93     1
+і Ы ed.res         10.11.93     6
+і Ы ed_ext.txt     13.12.95     1
+і Ы ed_mac.txt     16.12.95     4
+і Ы edit_aux.wet   06.06.96     2
+і ГДKRIPTON    
+і і Ы cypher.res     16.01.94     2
+і і Ы krypton.res    18.01.94     2
+і АДHELP       
+і   Ы coder.hlp      21.12.93     7
+і   Ы cut.hlp        15.11.93     4
+і   Ы dry.hlp        25.03.94     6
+і   Ы ed.hlp         15.11.93     3
+і   Ы ed0.hlp        19.02.94    21
+і   Ы ed1.hlp        25.04.94    13
+і   Ы ed2.hlp        17.03.94    17
+і   Ы ed3.hlp        07.02.93     7
+і   Ы ed4.hlp        10.11.93    13
+і   Ы ed5.hlp        16.11.93    10
+і   Ы ed6.hlp        25.05.94     7
+і   Ы ed7.hlp        03.10.94     2
+і   Ы ed_ext.hlp     14.05.93     2
+і   Ы edit.hlp       25.05.94    39
+і   Ы editor.hlp     17.03.94    13
+і   Ы edittune.hlp   26.04.92    17
+і   Ы tab.hlp        14.05.93     5
+і   Ы wet.hlp        15.11.93     3
+ГДTXTARC     
+і Ы arctxt.com     24.12.93    13
+і Ы artext.com     24.12.93    10
+і Ы arxtxt.com     24.12.93    10
+і Ы unarc.com      24.12.93    11
+і Ы unart.com      08.11.93    10
+і Ы unarx.com      24.12.93    11
+і Ы viewar.com     08.11.93     2
+і Ы txtarc.mnu     02.07.95     2
+ГДFILES      
+і АДЂђ•€‚      
+і   Ы boot.bas       11.12.95     6
+і   Ы year.bat       24.12.95     1
+і   Ы who.bat        24.12.95     1
+і   Ы negroues.bat   24.12.95     1
+і   Ы beer.bat       24.12.95     1
+і   Ы den.bat        24.12.95     1
+і   Ы lost_den.bat   24.12.95     1
+і   Ы memtime.bat    24.12.95     1
+АДVIRUS      
+  Ы vir.res        30.09.93    15
+  Ы vir_run.bat    10.01.96     1
+  Ы kill_vir.bat   10.01.96     1
+  Ы aidstest.bat   10.01.96     1
+  Ы vir1.txt       07.01.96     3
+.

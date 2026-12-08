@@ -1,0 +1,7 @@
+K/A5/T0/H15/G15/K%00101000/J%00001110
+A  *БАЗА ДАННЫХ*
+CQ:DATALOG\datalog.com
+AБАЗА ДАННЫХ 512 k
+CQ:SHELL\exebat Q:SERVICE\BLK\ed512д.bat
+A      QUIT
+CCAT S:

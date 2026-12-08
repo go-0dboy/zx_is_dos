@@ -1,0 +1,41 @@
+{
+  "archives": 18,
+  "zip_members": 70,
+  "disk_images": [
+    {
+      "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk1.fdi",
+      "files": 539,
+      "errors": []
+    },
+    {
+      "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk2.fdi",
+      "files": 372,
+      "errors": []
+    },
+    {
+      "origin": "distributions/ch51_101.zip::ch51_101.fdi",
+      "files": 456,
+      "errors": []
+    },
+    {
+      "origin": "tools/ispc_isd.zip::ispc_isd.img",
+      "files": 6,
+      "errors": []
+    },
+    {
+      "origin": "tools/ispc_tas.zip::ispc_tas.img",
+      "files": 6,
+      "errors": []
+    }
+  ],
+  "disk_files": 1379,
+  "new_unique_objects": 517,
+  "source_occurrences": 10,
+  "new_unique_sources": 7,
+  "text_status": {
+    "no_text_layer": 3,
+    "converted": 1660,
+    "failed": 3
+  },
+  "errors": []
+}

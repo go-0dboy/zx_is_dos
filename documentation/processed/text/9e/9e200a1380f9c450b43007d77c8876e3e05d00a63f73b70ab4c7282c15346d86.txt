@@ -1,0 +1,43 @@
+T:                             T:\
+ГДSHELL                        T:SHELL\
+і АДPAN                        T:SHELL\PAN\
+ГДUTIL                         T:UTIL\
+і АДUTIL_2                     T:UTIL\UTIL_2\
+ГДRES                          T:RES\
+і АДTRAN                       T:RES\TRAN\
+ГДMUSIC                        T:MUSIC\
+ГДSERVICE                      T:SERVICE\
+і ГДRAM_COPY                   T:SERVICE\RAM_COPY\
+і і АДHELP                     T:SERVICE\RAM_COPY\HELP\
+і АДARC                        T:SERVICE\ARC\
+ГДIS-ASM                       T:IS-ASM\
+і ГДASM                        T:IS-ASM\ASM\
+і і АДHELP                     T:IS-ASM\ASM\HELP\
+і ГДMY_EXERS                   T:IS-ASM\MY_EXERS\
+і і ГДPROB_DBG                 T:IS-ASM\MY_EXERS\PROB_DBG\
+і і ГДCR_FILE                  T:IS-ASM\MY_EXERS\CR_FILE\
+і і ГДQWERTY                   T:IS-ASM\MY_EXERS\QWERTY\
+і і АДC_MUSIC                  T:IS-ASM\MY_EXERS\C_MUSIC\
+і ГДDBG                        T:IS-ASM\DBG\
+і і АДHELP                     T:IS-ASM\DBG\HELP\
+і ГДTRAN                       T:IS-ASM\TRAN\
+і і АДHELP                     T:IS-ASM\TRAN\HELP\
+і ГДEXAMPLE                    T:IS-ASM\EXAMPLE\
+і і ГДWFDS_S                   T:IS-ASM\EXAMPLE\WFDS_S\
+і і ГДCACH                     T:IS-ASM\EXAMPLE\CACH\
+і і ГДCLOCK                    T:IS-ASM\EXAMPLE\CLOCK\
+і і АДIM2_R                    T:IS-ASM\EXAMPLE\IM2_R\
+і ГДJUSTAS                     T:IS-ASM\JUSTAS\
+і і ГДAIDSTEST                 T:IS-ASM\JUSTAS\AIDSTEST\
+і і АДAIDS                     T:IS-ASM\JUSTAS\AIDS\
+і АДNEW_PRO                    T:IS-ASM\NEW_PRO\
+і   АДBAK                      T:IS-ASM\NEW_PRO\BAK\
+ГДHELP                         T:HELP\
+ГДEDIT                         T:EDIT\
+і ГДKRIPTON                    T:EDIT\KRIPTON\
+і АДHELP                       T:EDIT\HELP\
+ГДTXTARC                       T:TXTARC\
+ГДFILES                        T:FILES\
+і АДЂђ•€‚                      T:FILES\Ђђ•€‚\
+АДVIRUS                        T:VIRUS\
+Ж

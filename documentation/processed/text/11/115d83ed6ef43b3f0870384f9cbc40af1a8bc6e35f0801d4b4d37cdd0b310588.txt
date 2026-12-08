@@ -1,0 +1,40 @@
+
+; Распечатка трех строк в окне.
+
+       ORG  24000
+
+       LD   A,0
+       LD   C,#61   ;wt - вывод окна
+       LD   IX,WIND1
+       RST  #10
+
+       LD   C,#65   ;lwt - распечатка
+       LD   B,3     ;трех строк
+       LD   A,2     ;начиная со второй
+                    ;строки окна,
+       LD   IX,WIND1     ;печать в окно
+                         ;WIND1 текста,
+       LD   HL,TEXT      ;содержащегося
+                         ;по адресу TEXT
+       RST  #10
+
+       LD   C,#07   ;ttyin - ожидание на-
+                    ;жатия клавиши
+       RST  #10
+
+       XOR  A
+       LD   A,#F4
+       RET
+
+TEXT   DEFM "1. Один"
+       DEFB 13
+       DEFM "2. Два"
+       DEFB 13
+       DEFM "3. Три"
+       DEFB 13
+       DEFM "4. Четыре"
+       DEFB 13
+
+WIND1  DEFB 1,10,6,8,71,4,2,9
+       ;xc,yc,ys,xs,attr,shade,xcoor,xsize
+

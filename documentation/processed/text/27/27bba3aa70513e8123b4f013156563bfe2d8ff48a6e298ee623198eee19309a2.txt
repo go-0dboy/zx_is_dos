@@ -1,0 +1,65 @@
+;Программа для вывода фaйла в окно
+;Начато   03.05.96
+;Кончено  07.05.96
+
+;FILE    EQU 25000
+        JP START
+WINDOW  DEFB 0,0
+W_LEN   DEFB 24,32,%00000111,255
+        DEFB 1,41
+
+OPEN_W  LD C,#61
+        LD A,2
+        LD IX,WINDOW
+        RST #10
+        RET
+
+LOAD_F  LD C,#40
+        RST #10
+        LD C,#35
+        RST #10
+        EXX
+        LD DE,14
+        ADD HL,DE
+        LD E,(HL)
+        INC HL
+        LD D,(HL)
+        XOR A
+        LD HL,0
+        LD IX,FILE
+        LD C,#29
+        RST #10
+        RET
+
+OUT_MES
+        LD A,(W_LEN)
+        LD B,A
+        DEC B
+        DEC B
+        LD A,1
+        LD IX,WINDOW
+        LD HL,FILE
+        LD C,#65
+        RST #10
+        RET
+
+WAIT    LD C,9
+        RST #10
+        JR Z,WAIT
+        LD C,#08
+        RST #10
+        RET
+
+
+START   CALL OPEN_W
+;Открыли форточку
+        CALL LOAD_F
+;Загрузили ...
+        CALL OUT_MES
+;Выводим ...
+        CALL WAIT
+        LD C,#81
+        RST #10
+        RET
+FILE    DEFW 0000
+

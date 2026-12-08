@@ -1,0 +1,13 @@
+K/A5/T0/H15/G15/K%00101000/J%00001110
+A*ЗАПИСНАЯ КНИЖКА*
+C@ T:ЗАП_КН\main.bat
+AЗАП-КН  128 Кбайт
+cQ:SHELL\exebat T:SERVICE\BLK\ed128З.bat
+AЗАП-КН  256 Кбайт
+cQ:SHELL\exebat T:SERVICE\BLK\ed256З.bat
+A ДРАЙВЕР ПРИНTЕРА
+CQ:UTIL\menu T:PRINT\DRIVE\menu.mnu
+A   UTIL MENU
+CQ:UTIL\menu T:SHELL\MNU\menu.mnu
+A     QUIT
+CCAT S:

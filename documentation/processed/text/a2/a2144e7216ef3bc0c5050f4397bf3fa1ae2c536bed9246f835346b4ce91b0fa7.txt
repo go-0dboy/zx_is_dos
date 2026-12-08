@@ -1,0 +1,21 @@
+.qu1 QUALITY ON
+IndeX:.ix2 Upper.ix1 Lower.ix0 Off
+.em1Emphasa.em0         Off
+Lampeduza: .ix15
+.dw1Double Width.dw0 Off
+.el1Elite.el0           Off (Pica)
+.cd1Condenced.cd0       Off
+.ds1Double Strike.ds0   Off
+.av27-1Underline.av27-0 Off
+.it1 italic .it0 off
+         .ls10Line Space 10
+.ls12Line Space 12
+.ls14Line Space 14
+.ls16Line Space 16
+.ls18Line Space 18
+.ls20Line Space 20
+.ls22Line Space 22
+.ls24Line Space 24
+.ls26Line Space 26
+.ls28Line Space 28
+.ls30Line Space 30

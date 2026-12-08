@@ -1,0 +1,9 @@
+T:
+Ы device.sys     28.04.99     3
+Ы hardwar2.zip   22.02.01  1502
+Ы software.zip   03.05.00   916
+Ы is-doc.zip     06.05.00   444
+Ы go.zip         06.05.00   223
+Ы changes.zip    06.05.00   136
+Ы treefile.txt   02.05.01    26
+њ

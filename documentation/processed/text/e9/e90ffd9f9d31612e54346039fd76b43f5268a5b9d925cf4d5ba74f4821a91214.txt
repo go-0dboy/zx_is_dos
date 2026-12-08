@@ -1,0 +1,61 @@
+	DEFM	|BHY6|
+	DEFM	|5TGV|
+	DEFM	|NJU7|
+	DEFM	|4RFC|
+	DEFM	|MKI8|
+	DEFM	|3EDX|
+	DEFB	1,"L","O","9" ; 2
+	DEFM	|2WSZ|
+	DEFB	" ",#D,"P","0"
+	DEFM	|1QA|
+	DEFB	0,1
+
+;  Control codes Digit keys & Cs
+CSDIG	DEFB	#C,7,6,4,5,8,#A,#B,9,#F
+
+; Russian codes Digit keys & Ss
+	DEFB	"љ","Ѓ","†","•","ќ",8,#A,#B,9,"ћ"
+
+;  Russian codes Main Digit keys
+;      DEFM |0123456789|
+SLTDIG	DEFM	|_!@#$%&'()|
+
+; Symbol codes Letter keys & Ss
+SLTCHR	DEFB	16
+	DEFM	Ы*?\Ы
+	DEFB	20
+	DEFM	Ы{}^-+=.,;"Ы
+	DEFB	21
+	DEFM	Ы<|>]/Ы
+	DEFB	19
+	DEFM	Ы`[:Ы
+
+; THE RUSS TABLE L mode and Cs
+RUSCHR	DEFM	|”€‘‚“ЂЏђ�Ћ‹„њ’™‡‰Љ›…ѓЊ–—Ќџ|
+
+; Grafics Codes  Letter Keys & Cs
+CGRCHR	DEFM	"іФЅЧТ¶сЖёШµєѕПНуД·ЗрСтЦРХУ"
+
+; Grafics Codes Main Letter Keys
+	DEFM	"іИЩЕВґЯМ»О№єјКНЭДїГЮЛЬЪБЙА"
+
+; Digit Grafics Modes
+;Caps Shift
+CGRDIG	DEFB	#C,"ф","х",4,5,8,#A,#B,9,#F
+;Main Digit Grafics
+	DEFB	12,"°","±","І","Ы",8,#A,#B,9,#F
+
+EXTAB
+	DEFB	"Я","т","ъ",#19 ;BHY6
+	DEFB	#18,"ы","у","Ю" ;5TGV
+	DEFB	#1E,"с","щ",#1A ;NJU7
+	DEFB	"ќ","ь","ф","" ;4RFC
+	DEFB	#1F,"р","ш","(" ;MKI8
+	DEFB	"•","э","х","Ь" ;3EDX
+	DEFB	#00,"~",#18,")" ;Ss,LO9
+	DEFB	"†","ю",#13,"Д" ;2WSZ
+	DEFB	#02,#0E,#1B,#02 ;Sp,Ent,P0
+	DEFB	"Ѓ",#FF,"ч"     ;1QA
+
+ETBKEY	EQU	$
+

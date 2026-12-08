@@ -1,0 +1,14 @@
+K/A5/T0/K%00100000/G1/N3/B0/C38
+TQ:UTIL\menu Q:SHELL\MNU\menu.txt
+PCAT Q:RES
+aЪДДДДДДДДДДДДДДДДДДДДДДДДДДДї
+aі        Is-Dos  3.0        і
+aГДДДДДДДДДДДДДДДДДДДДДДДДДДДґ
+aі“‘’ЂЌЋ‚ЉЂ ђ“‘‘ЉЋ‰ ЉЋ„€ђЋ‚Љ€і
+aАДДДДДДДДДДДДДДДДДДДДДДДДДДДЩ
+A   ђ“‘‘ЉЂџ Љ‹Ђ‚.->"©жгЄҐ­"
+CQ:UTIL\menu Q:mainmenu.txt
+A   ђ“‘‘ЉЂџ Љ‹Ђ‚.->"жгЄҐ­"
+CQ:SHELL\exebat S:RES\KEY\жгЄҐ­Ј.bat
+A   ђ“‘‘ЉЂџ Љ‹Ђ‚.->"пўҐавл"
+CQ:SHELL\exebat S:RES\KEY\пўҐавл.bat

@@ -1,0 +1,406 @@
+; 15.4.98
+;(29.11.97   CONTIG)
+;  9.8.95   Ляп: INDMAX
+; 23.6.95   + : busy blocks only !
+; 23.4.95   Ляп: contig from 128 till 255
+; 26.10.94  contiguous
+;  6.8.93
+;  6.8.93
+;(18.7.93)
+
+; sv_image.asm (abba.as)
+;      COPY-ALL:
+	ORG	24000
+
+	JP	START
+	DEFM	|UnCo|
+	DEFB	COLSZ
+COLOR	DEFB	7,1,7
+COLSZ	EQU	$-COLOR
+;-----
+COPY
+	PUSH	BC
+FROM	LD	BC,$swblk
+	RST	16
+	POP	BC
+	RET	C
+
+	LD	HL,BUFF
+	LD	C,$rifle
+	RST	16
+	RET	C
+
+	PUSH	BC
+DEST	LD	BC,$swblk
+	RST	16
+	POP	BC
+	RET	C
+
+	LD	C,$write
+	RST	16
+	RET	C
+
+BUFSZ	LD	HL,0
+	ADD	HL,DE
+	EX	DE,HL
+DSIZE	LD	HL,2560
+	LD	C,L
+	LD	B,H
+	XOR	A
+	SBC	HL,DE
+	JR	Z,COPEX
+	JR	C,COPEX
+
+	LD	HL,(BUFSZ+1)
+	ADD	HL,DE
+
+	PUSH	BC
+	PUSH	DE
+	PUSH	HL
+	CALL	INDIC
+	POP	HL
+	POP	DE
+	POP	BC
+
+	XOR	A
+	SBC	HL,BC
+	JR	C,FULL
+
+	LD	L,C
+	LD	H,B
+	AND	A
+	SBC	HL,DE
+	LD	B,L
+	JR	COPY
+;-----
+FULL
+	LD	A,(BUFSZ+1)
+	LD	B,A
+	JR	COPY
+;-----
+COPEX
+EDSIZ	LD	A,0
+	LD	C,$creat
+	RST	16
+	POP	HL
+EXIT
+	PUSH	AF
+IS_DE	LD	DE,0
+	LD	A,D
+	OR	E
+	JR	Z,QUIT
+
+IS_FR	LD	BC,$swblk
+	RST	16
+	POP	BC
+	RET	C
+
+	PUSH	BC
+	LD	HL,ISTAB
+	LD	BC,19
+	LDIR
+QUIT
+	LD	BC,(FROM+1)
+	RST	16
+	POP	BC
+	RET	C
+
+	PUSH	BC
+	POP	AF
+	RET	C
+
+	XOR	A
+	LD	A,#F6 ;cshel0
+	RET
+;-----
+CALC	DEFM	|@calc|
+	DEFB	#D
+`INDI	DEFB	0,20,3,32,0,#FF,1,41
+
+INDIC	LD	A,0
+	INC	A
+	LD	(INDIC+1),A
+
+	LD	B,A
+	XOR	A
+	SBC	HL,HL
+	LD	DE,41
+MUL
+	ADD	HL,DE
+	DJNZ	MUL
+
+INDMAX	LD	E,0
+DIV
+	SBC	HL,DE
+	INC	B
+	JR	NC,DIV
+
+	LD	A,B
+	CP	41
+	JR	C,$+4
+	LD	B,41
+
+	LD	HL,#100
+	LD	C,$wtpos
+	LD	IX,`INDI
+	RST	16
+
+	LD	C,$type
+TYPE
+	LD	A,#DB
+	RST	16
+	DJNZ	TYPE
+	RET
+;-----
+BUFF
+_WT_
+	XOR	A
+	LD	IX,`PROM
+	LD	HL,(COLOR)
+	LD	(`PROM+4),HL
+	LD	C,$wt
+	RST	16
+	LD	C,$adrwt
+	RST	16
+
+	XOR	A
+       SCF
+       JR   G_DEV+1
+G_DEV
+       XOR  A
+       LD   HL,#20E
+	LD	C,$g_dev
+	RST	16
+	RET	NZ ;COPEX ;QUIT
+;A=source device
+	LD	HL,0
+	LD	(DRVTYP+1),HL
+
+	LD	B,A
+	LD	C,$swblk
+	RST	16
+	RET	C
+
+;driver test:
+	LD	A,B
+	LD	C,$g_drv
+	RST	16
+	RET	C    ;Err 125?
+
+	EXX
+	LD	C,9
+	ADD	HL,BC
+	BIT	2,(HL)
+       JR   NZ,G_DEV ; NOT "kay.blk"
+
+	LD	C,33-9
+	ADD	HL,BC
+	LD	(DRVTYP+1),HL
+	LD	(IS_DE+1),HL
+	LD	A,(FROM+1)
+	LD	(IS_FR+1),A
+	LD	DE,TRTAB
+	LD	C,19
+	EX	DE,HL
+	LDIR
+
+;Disk test
+	CALL	TRDTST
+	RET	C
+       JR   NZ,G_DEV ; NOT tr-dos disk
+
+	LD	HL,(BUFSZ+1)
+	LD	H,L
+	LD	E,L
+	PUSH	HL
+
+	LD	HL,(DSIZE+1)
+	XOR	A
+	LD	D,A
+INDCNT
+	SBC	HL,DE
+	INC	A
+	JR	NC,INDCNT
+
+	DEC	A
+	LD	(INDMAX+1),A
+
+	LD	IX,`INDI
+	LD	A,(COLOR+2)
+	LD	(IX+4),A
+	LD	A,2
+	LD	C,$wt
+	RST	16
+
+	LD	HL,(DSIZE+1)
+	POP	BC
+	INC	H
+	DEC	H
+	JR	NZ,COPY_1
+
+	LD	A,L
+	CP	B
+	JR	NC,COPY_1
+	LD	B,A
+COPY_1
+	LD	DE,0
+	JP	COPY
+;-----
+FILE	DEFM	|image   trd|
+;-----
+TRTAB	DEFB	#83,1,16,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+ISTAB	DEFB	#83,4,5,0,1,2,3,8,0,0,0,0,0,0,0,0,0,0,0
+;-----
+TRDTST
+s80	EQU	0;soft
+d_s	EQU	1
+h80	EQU	7;hard
+
+	LD	DE,8
+	LD	HL,Buffer
+	LD	BC,#100+$dread
+	RST	16;TRDOS
+	RET	C
+;;     JR   C,SHOUT
+
+	LD	A,(Buffer+#E7)
+	CP	#10
+	JR	NZ,NoCop
+;;     CALL $ADRVT
+;;     RET  C
+DRVTYP	LD	HL,0
+	LD	A,L
+	OR	H
+	RET	Z
+
+	LD	A,(Buffer+#E3)
+	CP	#16
+	JR	C,NoCop
+	SET	s80,(HL)
+	SET	d_s,(HL)
+	JR	Z,HS_TST;DS80
+
+	CP	#1A
+	JR	NC,NoCop
+
+	CP	#18
+	RES	d_s,(HL)
+	JR	Z,HS_TST;SS80
+	RES	s80,(HL)
+	JR	NC,HS_TST;SS40
+	SET	d_s,(HL);DS40
+HS_TST
+	LD	A,(HL)
+	DEC	HL
+	DEC	HL
+	DEC	HL
+	LD	C,(HL)
+
+	BIT	d_s,C
+	JR	NZ,T_40
+	BIT	d_s,A
+	JR	NZ,ERIL
+T_40
+	BIT	s80,C
+	JR	NZ,TSTOK
+	BIT	s80,A
+	JR	NZ,TSTOK
+ERIL
+	LD	A,10
+	SCF
+	RET
+;-----
+TSTOK
+	RLCA
+	RL	C
+	RRA
+	LD	(TRTAB),A
+	INC	HL
+	INC	HL
+	INC	HL
+	LD	(HL),A
+	XOR	A
+	RET
+;-----
+NoCop
+	XOR	A
+	DEC	A
+	RET
+;-----
+BUFF1
+`PROM  DEFB 5,8,4,22,0,0,8,27
+source	DEFM	|Copy file |
+NAME	DEFM	|            |
+	DEFB	13
+destin	DEFM	|to TRDOS-disk A|
+	DEFB	3
+;-----
+START
+	LD	HL,EXIT
+	PUSH	HL
+       LD   C,$g_cat
+       RST  16
+       LD   (FROM+2),A
+	LD	C,$g_cnf
+	RST	16
+	EXX
+	LD	BC,7
+	ADD	HL,BC
+	LD	A,(HL)
+	LD	(EDSIZ+1),A
+
+	LD	A,6
+	LD	C,$creat
+	RST	16
+	RET	C
+
+	DEC	HL
+	LD	D,(HL)
+	DEC	HL
+	LD	E,(HL)
+	EX	DE,HL
+	LD	DE,BUFF
+	XOR	A
+	SBC	HL,DE
+	LD	L,H
+	LD	H,A
+	LD	(BUFSZ+1),HL
+OPCAT
+	LD	C,$opcat
+	RST	16
+	RET	C
+
+	EXX
+	JR	NZ,OPEX
+
+	OR	A
+	JR	NZ,OPEX;OPTION
+
+	LD	DE,FILE
+	LD	BC,11
+	LDIR
+	JR	OPCAT
+;-----
+OPEX
+	LD	HL,FILE
+	LD	C,$find
+	RST	16
+	RET	C
+
+	EXX
+	LD	DE,NAME
+	LD	C,$convr
+	RST	16
+	EXX
+	LD	A," "
+	LD	(DE),A
+	EXX
+	LD	BC,15
+	ADD	HL,BC
+	LD	DE,DSIZE+1
+	LDI
+	LDI
+	JP	_WT_ ; CLS
+;**;**
+fromID
+Buffer	EQU	$+4

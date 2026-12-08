@@ -1,0 +1,67 @@
+; 17.11.94  ktest
+; 30.7.94   BREAK: SCF,RET
+; 28.9.93   INI-FE
+; 19.11.92  INI-FF
+; 15.10.92
+; 22.12.91
+
+; lpcon.as
+
+; for Contact printer
+;=90/88
+
+$PRINT
+	LD	BC,#FB
+	OUT	(C),A
+	LD	B,#80
+1$
+	EI
+	LD	C,9
+	RST	16
+	JR	Z,2$
+
+	LD	C,7
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+	CP	#16
+	JR	Z,BREAK
+2$
+	DI
+	IN	A,(C)
+	BIT	6,A
+	JR	NZ,NREADY
+
+	RLA
+	JR	C,1$
+
+	LD	A,2
+	OUT	(C),A
+3$
+	IN	A,(C)
+	RLA
+	JR	NC,3$
+
+	XOR	A
+LPEND
+	LD	E,3
+	OUT	(C),E
+	EI
+$EMPTY
+	RET
+*******
+NREADY
+	LD	A,150
+	JR	$+4
+BREAK
+	LD	A,151
+	SCF
+	RET
+*******
+$INI
+	CP	#FE
+	RET	NC
+
+	LD	BC,#80FB
+	JR	LPEND-1
+;**;**

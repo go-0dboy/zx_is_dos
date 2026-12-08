@@ -1,0 +1,77 @@
+; 30.7.94   18:28 BREAK
+; 30.11.92   1:20 INI-FF
+; 13.11.92   3:29
+; lp_bm.as (lprof)
+;(06.05.92  22:22)
+
+;=84
+
+ASTROB	EQU	0
+PSTROB	EQU	#F
+
+; KEMPSTON ports used:
+PORT_B	EQU	#3F
+PORT_C	EQU	#5F
+PORT_S	EQU	#6F ; !!!
+
+$PRINT
+	LD	E,A
+	DI
+	LD	A,#F ; Passive
+	OUT	(#5F),A ; C
+1$
+	CALL	KTEST
+	DI
+	IN	A,(#5F) ; C
+	RLA
+	JR	C,1$
+
+;      BIT  5,A
+;      JR   Z,ERROR
+
+	LD	A,E
+	OUT	(#3F),A ; B
+
+	XOR	A
+	OUT	(#5F),A
+2$
+	CALL	KTEST
+	DI
+	IN	A,(#5F)
+	RLA
+	JR	NC,2$
+
+	XOR	A
+LPEND
+	LD	A,#F ; Passive
+	OUT	(#5F),A
+	EI
+$EMPTY
+	RET
+*******
+KTEST
+	EI
+	LD	C,9
+	RST	16
+	RET	Z
+
+	LD	C,7
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+	CP	#16
+	RET	NZ
+BREAK
+	POP	AF
+	LD	A,151
+	SCF
+	RET
+*******
+$INI
+	CP	-2
+	RET	NC
+
+	LD	A,#88
+	OUT	(#6F),A
+	JR	LPEND-1
+;**;**

@@ -1,0 +1,13 @@
+com:
+bat:@bat
+mnu:T:SHELL\menu
+scr:T:IS-ПРОГИ\ACDSEE\ACDSee /i
+ips:T:IS-ПРОГИ\ACDSEE\ACDSee /i
+frg:T:SHELL\tv
+hlp:T:SHELL\tv
+his:T:SHELL\tv
+inf:T:SHELL\tv
+txt:T:SHELL\tv
+stt:T:SHELL\tv
+mus:T:IS-ПРОГИ\AY_PLAY\AY_play
+hrp:T:IS-ПРОГИ\UNHRIP\unhrip /n

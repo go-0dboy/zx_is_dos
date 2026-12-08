@@ -1,0 +1,8 @@
+scr:T:IS-ПРОГИ\ACDSEE\ACDSee /i
+ips:T:IS-ПРОГИ\ACDSEE\ACDSee /i
+frg:Q:SHELL\tv
+hlp:Q:SHELL\tv
+his:Q:SHELL\tv
+inf:Q:SHELL\tv
+txt:Q:SHELL\tv
+stt:Q:SHELL\tv

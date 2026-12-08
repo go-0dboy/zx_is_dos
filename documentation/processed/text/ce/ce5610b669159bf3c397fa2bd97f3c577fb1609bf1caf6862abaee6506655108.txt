@@ -1,0 +1,12 @@
+as chip_t.asm /obj chp.obj
+as resgs.asm /obj rgs.obj
+link chp /out chip_t.bin
+link rgs /out resgs.bin
+cod2obj chip_t.bin /$Chip
+cod2obj resgs.bin /$RESGS
+delete /i chp.obj
+delete /i rgs.obj
+as modplay.asm
+as $modvr.asm
+as flbuf.asm
+link modplay chip_t resgs $modvr flbuf

@@ -1,0 +1,27 @@
+$modvr
+$Z5311  DEFM "M.K."
+        DEFM "M!K!"
+        DEFM "FLT4"
+        DEFM "M&K!"
+        DEFM "4CHN"
+        DEFM "N.T."
+
+
+$Z5315  DEFM "mod"
+$Z5318  DEFW #0000
+
+$Z5320  DEFB 0
+$MEMA
+$Z5321  DEFW #0000
+$Z5323  DEFB 0
+$Z5324  DEFB 0,0,0
+
+$Z5327  DEFB 0,0,0
+$Z5330  DEFW #0000
+$Z5332  DEFB 0
+$Z5333  DEFB 0
+$Z5334  DEFB #20,#20,#20
+$Z5337  DEFS 128     ;Table of patterns adress (128 bytes)
+;$FLBUF          ;each 5 blocks of MOD file load from this adress
+
+

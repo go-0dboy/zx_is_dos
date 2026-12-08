@@ -1,0 +1,119 @@
+;Программа для вывода фaйла в окно
+;Начато   03.05.96
+;Кончено  08.05.96
+
+;FILE    EQU 25000
+        JP START
+WIN     DEFB 0,0
+W_LEN   DEFB 24,32,%00000111,255
+        DEFB 1,41
+
+WIN1    DEFB 10,5,8,15,%00100010,0,15,16
+TEXT    DEFM "   PARAMETERS"
+        DEFB 13
+        DEFB 13
+        DEFM "      Zoom"
+        DEFB 13
+        DEFM "Change Of Colour"
+        DEFB 13
+        DEFM "   Save Setup"
+        DEFB 13
+        DEFM "      Exit"
+        DEFB 13,3
+
+
+OPEN_W  LD C,#61
+        LD A,2
+;        LD IX,WIN
+        RST #10
+        RET
+
+LOAD_F  LD C,#40
+        RST #10
+        LD C,#35
+        RST #10
+        EXX
+        LD DE,14
+        ADD HL,DE
+        LD E,(HL)
+        INC HL
+        LD D,(HL)
+        XOR A
+        LD HL,0
+        LD IX,FILE
+        LD C,#29
+        RST #10
+        RET
+
+INI_MES
+;        LD A,(W_LEN)
+        LD B,A
+        DEC B
+        DEC B
+        RET
+OUT_MES
+;        LD A,1
+;        LD IX,WIN
+;        LD HL,FILE
+        LD C,#65
+        RST #10
+        RET
+
+WAIT    LD C,9
+        RST #10
+        JR Z,WAIT
+        PUSH AF
+        LD C,#08
+        RST #10
+        POP AF
+        RET
+
+S_SP
+        LD IX,WIN1
+        CALL OPEN_W
+        LD C,#66
+        RST #10
+L_2     CALL WAIT
+        CP #10
+        LD A,0
+        POP BC
+        JR Z,L_0
+        JR L_2
+
+MWIN    RET
+
+C_EN    RET
+
+START
+        CALL LOAD_F
+;Загрузили ...
+L_0     XOR A
+        LD C,#73
+        RST #10
+        LD IX,WIN
+        CALL OPEN_W
+;Открыли форточку
+
+        LD HL,FILE
+        LD IX,WIN
+        LD A,(W_LEN)
+        CALL INI_MES
+        LD A,1
+        CALL OUT_MES
+;Выводим ...
+L_1     CALL WAIT
+;Что нажали
+        CP #12
+        CALL Z,S_SP
+        CP #11
+        CALL Z,C_EN
+        CP #10
+        CALL Z,EXIT
+        JR L_1
+EXIT    LD C,#81
+        RST #10
+        RET
+V_Y     DEFB #00
+
+FILE    DEFW 0000
+

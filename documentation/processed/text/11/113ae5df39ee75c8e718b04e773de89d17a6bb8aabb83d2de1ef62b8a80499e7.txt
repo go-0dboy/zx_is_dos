@@ -1,0 +1,24 @@
+A INIT NVZ:
+C Q:SHELL\exebat T:NVZ\nvz.bat
+A деловой календарь
+c@ T:ДЕЛ_КАЛ\main.bat
+A мат.ресурсы
+c@ T:МАТ_РЕС\main.bat
+A мат.ценности
+c@ T:МАТ_ЦЕН\main.bat
+a---dbf----------------
+A INIT DBF:
+C Q:SHELL\exebat T:DBF\dbf.bat
+A картотека преступлений
+c@ T:КАРТ_ПР\main.bat
+A картотека
+c@ T:КАРТ_КА\main.bat
+A картотека 7
+c@ T:КАРТ_К7\main.bat
+A записная книжка
+c@ T:ЗАП_КН\main.bat
+a---dbf+fin------------
+A INIT DBF+FIN:
+C Q:SHELL\exebat T:DBF\fin.bat
+A КОНСУЛ
+c@ T:КОНСУЛ\main.bat

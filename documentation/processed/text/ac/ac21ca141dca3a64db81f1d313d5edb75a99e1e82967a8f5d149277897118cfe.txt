@@ -1,0 +1,87 @@
+	ORG	#C350
+
+
+       DEFW $INI
+       DEFW MAIN
+       DEFW $EMPTY
+       DEFW $EMPTY
+       DEFS 5
+       DEFB 1
+       DEFW 0
+
+LC360
+       PUSH BC
+	PUSH	DE
+	PUSH	HL
+       LD   BC,6
+	ADD	HL,BC
+	CALL	LC372
+	POP	HL
+	POP	DE
+	POP	BC
+       DI
+	RET	NC
+	POP	HL
+	JR	LC3B9
+;-----
+LC372
+       EI
+	PUSH	AF
+       LD   C,$kwait
+       RST  16
+	POP	AF
+	LD	E,(HL)
+	INC	HL
+	LD	D,(HL)
+	EX	DE,HL
+	JP	(HL)
+;-----
+MAIN
+       PUSH AF
+       LD   C,$g_typ
+       RST  16
+       EXX
+	POP	AF
+	CP	#D
+       JR   NZ,$PRINT
+	BIT	0,(HL)
+       JR   Z,$PRINT
+       CALL $PRINT
+	RET	C
+       CALL $EMPTY
+	LD	A,#A
+$PRINT
+       LD   D,A
+WAIT
+       CALL #1F54
+       JR   NC,BREAK
+
+       LD   BC,#FFFB
+	IN	A,(C)
+	BIT	7,A
+       JR   NZ,WAIT
+	BIT	6,A
+       JR   Z,WAIT
+
+       DI
+	LD	A,D
+	LD	B,#7F
+	OUT	(C),A
+       LD   B,-1
+       LD   A,1
+	OUT	(C),A
+       NOP
+       NOP
+	DEC	A
+	OUT	(C),A
+$INI
+       XOR  A
+LC3B9
+       EI
+$EMPTY
+       RET
+BREAK
+       LD   A,#96
+	CALL	LC360
+       JR   WAIT
+;-----

@@ -1,0 +1,49 @@
+;im2_r.res v1.01 by Bobylkow Ivan
+
+      ORG   50000
+;
+MEM00 EQU   $-1
+      DEFW  INIT
+      DEFW  #0000
+;
+      LD    A,#FF
+MEM01 EQU   $
+      LD    HL,__IM2
+      LD    C,#1E
+      RST   #10
+      RET
+;
+INIT  CP    #FE
+      LD    A,#00
+      JR    Z,__DEL
+      LD    A,#FF
+MEM02 EQU   $
+__DEL LD    HL,__IM2
+      LD    C,#1E
+      RST   #10
+      RET
+;
+      DEFW #0000
+__IM2 LD A,#7F
+      IN A,(#FE)
+      RRA
+      RRA
+      RET C
+      LD HL,#0101
+;LEV1  LD A,R
+;      LD (HL),A
+;      LD A,L
+;      CP 0
+;      JR Z,LEV2
+;      DEC L
+;      JR LEV1
+      RST 16
+      LD HL,( )
+
+
+LEV2  RET
+;
+; Таблица адресов резидента
+;
+      DEFW  #FFFF
+      DEFW  MEM00,MEM01,MEM02

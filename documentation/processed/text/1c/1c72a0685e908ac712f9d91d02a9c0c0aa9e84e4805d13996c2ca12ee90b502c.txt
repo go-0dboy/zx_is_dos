@@ -1,0 +1,7 @@
+bat:Q:PRINT\print
+doc:Q:PRINT\print
+txt:Q:PRINT\print
+dpr:Q:PRINT\print
+hlp:Q:PRINT\print
+wet:Q:PRINT\print
+scr:Q:PRINT\PL\ps

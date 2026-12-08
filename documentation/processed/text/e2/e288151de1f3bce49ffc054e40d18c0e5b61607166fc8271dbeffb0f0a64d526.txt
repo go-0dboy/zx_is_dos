@@ -1,0 +1,349 @@
+; Disassembled by _A.com 7.10.98
+
+	ORG	#5DC0
+
+	JP	START
+;???!
+	JP	swp_3B
+
+	JP	swp_99
+
+	CALL	swp_3B
+	JR	L5DD8
+
+L5DCE	DEFB	#4F
+	DEFB	#50
+	DEFB	#51
+	DEFB	#41
+	DEFB	#20
+	DEFB	#00
+L5DD4	DEFB	#64
+	DEFB	#00
+L5DD6	DEFB	#64
+	DEFB	#00
+
+L5DD8	LD	IX,__ID
+	LD	C,$g_sta
+	XOR	A
+	RST	16
+	LD	C,$cls
+	XOR	A
+	RST	16
+
+	LD	IX,0
+L5DE6	EQU	$-#2
+	LD	(IX+#0),#0
+L5DEB	EQU	$-#1
+	LD	(IX+#6),#0
+L5DEF	EQU	$-#1
+	LD	(IX+#2),#0
+L5DF3	EQU	$-#1
+	LD	HL,0
+L5DF5	EQU	$-#2
+	LD	(0),HL
+L5DF8	EQU	$-#2
+	CALL	L5E03
+	LD	A,#F2
+	CP	A
+	LD	C,$shout
+	RST	16
+L5E03
+	LD	C,$g_cnf
+	RST	16
+	EXX	
+	INC	HL
+	INC	HL
+	INC	HL
+	LD	DE,9
+L5E0B	EQU	$-#2
+	LD	(HL),E
+	INC	HL
+	LD	(HL),D
+	LD	A,#0
+L5E11	EQU	$-#1
+	LD	C,$creat
+	RST	16
+	RET
+;-----
+swp_3B
+	CALL	SWAP
+	LD	A,#10
+	OUT	(C),A
+	LD	A,#3B
+	LD	I,A
+	EI
+	RET
+;-----
+swp_99
+	CALL	SWAP
+	LD	A,#16
+	OUT	(C),A
+	LD	A,#99
+	LD	I,A
+	EI
+	RET
+;-----
+SWAP
+	DI
+	LD	BC,#7FFD
+	PUSH	BC
+	LD	A,#17
+	OUT	(C),A
+	LD	HL,#8000
+	LD	DE,#C000
+	LD	BC,#4000
+1$
+	LD	A,(DE)
+	LDI
+	DEC	HL
+	LD	(HL),A
+	INC	HL
+	JP	PE,1$
+
+	POP	BC
+	RET
+;-----
+__ID	DEFS	4
+;-----
+START
+	LD	C,$g_cnf
+	RST	16
+	EXX	
+	INC	HL
+	INC	HL
+	INC	HL
+	LD	BC,#8000
+	LD	E,(HL)
+	LD	(HL),C
+	INC	HL
+	LD	D,(HL)
+	LD	(HL),B
+	LD	(L5E0B),DE
+	INC	HL
+	INC	HL
+	INC	HL
+	LD	A,(HL)
+	LD	(L5E11),A
+	LD	B,#28
+1$
+	LD	A,B
+	CP	#5
+	JR	Z,L5E79
+
+	LD	C,$creat
+	RST	16
+	JR	NC,L5E80
+	DJNZ	1$
+
+L5E79	CALL	L5E03
+	LD	A,#82
+	INC	SP
+	RET	
+L5E80
+	LD	C,$g_cur
+	RST	16
+	EXX	
+	PUSH	HL
+	LD	DE,-4
+	ADD	HL,DE
+	LD	(L5DF8),HL
+	LD	E,(HL)
+	LD	(HL),0
+	INC	HL
+	LD	D,(HL)
+	LD	(HL),0
+	LD	(L5DF5),DE
+	POP	HL
+	LD	(L5DE6),HL
+	LD	A,(HL)
+	LD	(L5DEB),A
+	LD	(HL),#C
+	INC	HL
+	INC	HL
+	LD	A,(HL)
+	LD	(L5DF3),A
+	LD	(HL),#C
+	INC	HL
+	INC	HL
+	INC	HL
+	INC	HL
+	LD	A,(HL)
+	LD	(L5DEF),A
+	LD	(HL),#12
+	LD	C,$g_typ
+	RST	16
+	LD	C,$g_drv
+	RST	16
+	EXX
+	LD	DE,#11
+	ADD	HL,DE
+	LD	A,(HL)
+	INC	HL
+	CP	#7
+	JR	NZ,L5EC9
+
+	LD	A,#C1
+	LD	(L5EDE),A
+L5EC9
+	LD	DE,BUFF
+	LD	BC,#800
+	LDIR
+	LD	BC,#7FFD
+	LD	A,#14
+	DI
+	OUT	(C),A
+	LD	HL,BUFF
+	LD	DE,#C010
+L5EDE	EQU	$-#1
+	LD	BC,#800
+	LDIR
+	LD	HL,#806
+       LD   (#C004),HL
+	LD	BC,#7FFD
+	LD	A,#10
+	OUT	(C),A
+	EI
+	LD	IX,__ID
+	XOR	A
+	LD	C,$p_sta
+	RST	16
+	LD	C,$g_com
+	RST	16
+	EXX
+	LD	DE,-9
+	ADD	HL,DE
+	PUSH	HL
+	POP	IX
+	XOR	A
+	LD	C,$g_sta
+	RST	16
+	LD	HL,ARTCOD
+	LD	C,$fopen
+	RST	16
+	JP	C,L5DD8
+
+	LD	B,#20
+	CALL	L5FC7
+	JP	C,L5DD8
+
+	LD	B,#15
+	LD	A,#40
+	LD	(L5FCF),A
+	LD	A,#C0
+	LD	(L5FE1),A
+	LD	A,#16
+	LD	(L5FD9),A
+	CALL	L5FC7
+	JP	C,L5DD8
+
+	LD	IX,__ID
+	XOR	A
+	LD	C,$g_sta
+	RST	16
+
+	LD	HL,#6200
+	LD	DE,#6201
+	LD	(HL),L
+	LD	BC,#1800
+	LDIR
+
+	LD	BC,#2FF
+	LD	(HL),#38
+	LDIR
+	LD	C,$oparm
+	RST	16
+	JP	C,L5DD8
+	JR	NZ,L5F61
+
+	LD	BC,#1B00+$rifle
+	LD	DE,0
+	LD	HL,#6200
+	RST	16
+	JP	C,L5DD8
+L5F61
+	DI
+	LD	BC,#7FFD
+	LD	A,#17
+	OUT	(C),A
+	LD	HL,#8000
+	LD	DE,#C000
+	LD	BC,#4000
+L5F72
+	LD	A,(DE)
+	LDI
+	DEC	HL
+	LD	(HL),A
+	INC	HL
+	JP	PE,L5F72
+
+	LD	BC,#7FFD
+	LD	A,#16
+	OUT	(C),A
+	LD	A,#99
+	LD	I,A
+	LD	HL,#E800
+	LD	DE,#7D00
+	LD	BC,#200
+	LDIR
+	LD	BC,#60
+	PUSH	BC
+	LD	HL,#8000
+	LD	DE,#7F60
+	LDIR	
+	POP	BC
+	PUSH	BC
+	LD	HL,#8100
+	LDIR	
+	POP	BC
+	LD	HL,#8200
+	LD	DE,#E800
+	LDIR
+	LD	HL,L5DCE
+	LD	DE,#87FA
+	LD	BC,6
+	LDIR
+	LD	HL,(L5DD4)
+       LD   (#D90A),HL
+	LD	HL,(L5DD6)
+       LD   (#D8F0),HL
+	JP	#9958
+;===============
+L5FC7	PUSH	BC
+	LD	BC,#200+$rifle
+	LD	HL,BUFF
+	LD	DE,0
+L5FCF	EQU	$-#2
+	RST	16
+	JR	C,L5FF0
+
+	DI
+	LD	BC,#7FFD
+	LD	A,#17
+L5FD9	EQU	$-#1
+	OUT	(C),A
+	LD	HL,BUFF
+	LD	DE,#C000
+L5FE1	EQU	$-#1
+	LD	BC,#200
+	LDIR
+	LD	BC,#7FFD
+	LD	A,#10
+	OUT	(C),A
+	EI
+	XOR	A
+L5FF0	POP	BC
+	RET	C
+
+	LD	A,(L5FCF)
+	ADD	A,#2
+	LD	(L5FCF),A
+	LD	A,(L5FE1)
+	ADD	A,#2
+	LD	(L5FE1),A
+	DJNZ	L5FC7
+	XOR	A
+	RET	
+ARTCOD	DEFM	|art     cod|
+
+BUFF	EQU	$
+

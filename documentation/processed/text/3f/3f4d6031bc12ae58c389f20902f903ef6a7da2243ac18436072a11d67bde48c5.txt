@@ -1,0 +1,72 @@
+; RR.cod
+; Obviously RS232 for Pentagon 128
+
+       ORG  #7530
+
+	PUSH	AF
+	PUSH	BC
+	PUSH	DE
+	PUSH	HL
+	LD	C,#FD
+       PUSH AF ; A = character
+WAIT
+       CALL #1F54     ; BREAK
+       JR   C,1$
+
+	POP	AF
+	RST	#8
+	INC	C
+       JR   EXIT
+;-----
+1$
+       LD   B,-1
+	IN	A,(C)
+	RLA	
+	RLA	
+       JR   C,WAIT
+
+	DI
+	LD	A,#F7
+	LD	B,#BF
+	OUT	(C),A
+       CALL DELAY
+       POP  DE   ; D = character
+	LD	E,#8
+LOOP_8
+	RR	D
+       JR   C,1$
+
+	LD	A,#F7
+	OUT	(C),A
+       JR   2$
+;-----
+1$
+       LD   A,-1
+	OUT	(C),A
+2$
+       CALL DELAY
+	DEC	E
+       JR   NZ,LOOP_8
+
+       LD   A,-1
+	OUT	(C),A
+       CALL DELAY
+EXIT
+	EI
+	POP	HL
+	POP	DE
+	POP	BC
+	POP	AF
+	RET
+;-----
+DELAY
+	PUSH	BC
+	LD	BC,#1301
+1$
+       DJNZ 1$
+	DEC	C
+       JR   NZ,1$
+
+	POP	BC
+	RET
+	NOP

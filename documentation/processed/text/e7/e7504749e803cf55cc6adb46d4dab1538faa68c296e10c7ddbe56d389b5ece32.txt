@@ -1,0 +1,30 @@
+A    Compact ASM
+CQ:RES\TRANS\is_gens /s
+A   - CHECK SUM -
+CQ:RES\ch+2
+A     CUTTER-80
+CQ:EDIT\cut /o /80
+A     SET MENU
+CQ:UTIL\menu Q:SHELL\set.mnu
+A Save iSDOS disk IMAGE
+CQ:SERVICE\sv_image
+A TR-DOS  boot <B>
+CS:SERVICE\ANALECTA\trd_ram /b
+A Save TR-DOS disk A:
+CS:SERVICE\ANALECTA\sv_trd
+A  - MS-DOS v2.2 -
+CQ:UTIL\УТИЛЬ\msdos
+A    iS > IBM
+CQ:RES\TRANS\is_ibm+
+A    iS > IBM MARKED
+CQ:SHELL\exebat Q:RES\TRANS\is_ibm+.bat
+A   IBM > iS
+CQ:RES\TRANS\ibm_is+
+A   IBM > iS MARKED
+CQ:SHELL\exebat Q:RES\TRANS\ibm_is+.bat
+A  UNIX > iS MARKED
+CQ:SHELL\exebat Q:RES\TRANS\unix_is.bat
+A  GENS > iS
+CQ:RES\TRANS\gens_is
+A   STAND BY
+CS:SERVICE\ANALECTA\standby

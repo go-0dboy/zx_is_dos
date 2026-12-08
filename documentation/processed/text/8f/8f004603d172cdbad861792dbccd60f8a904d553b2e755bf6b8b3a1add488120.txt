@@ -1,0 +1,67 @@
+; 31.10.99
+; (c) Алексей Леонтьев, (c)iSDOS 1999
+; Специально для Андрея Лозинского
+; Реконструкция старого драйвера
+; принтера для PROFI
+; iSDOS Classic ONLY!!!
+; Старый програмный интерфейс (до 1996)
+
+$PRINT
+	LD	E,A
+	LD	A,#F
+       OUT  (#3F),A ; #F в порт данных?
+                    ; и это работало??!
+	DI
+WAIT_1
+	CALL	#1F54 ; Обращение в ПЗУ
+	; Недопустимо в Шике!!!
+	JR	NC,BREAK1
+
+	IN	A,(#5F)
+	RLA
+	JR	C,WAIT_1
+	LD	A,E
+       OUT  (#3F),A ; Данные в 3f
+	LD	A,#E
+       OUT  (#5F),A ; Строб в 5f
+WAIT_2
+	CALL	#1F54 ; Обращение в ПЗУ
+	; Недопустимо в Шике!!!
+	JR	NC,BREAK2
+
+	IN	A,(#5F)
+	RLA
+	JR	NC,WAIT_2
+;-----
+LC3B7
+	XOR	A
+LC3B8
+	LD	E,#F
+	LD	C,#5F
+	OUT	(C),E ; Строб в 5f
+	EI
+$EMPTY
+	RET
+;-----
+LC3C0
+	LD	A,#96
+	JR	LC360
+;-----
+BREAK1
+	CALL	LC3C0 ; Прыг в print.com
+	;(Старый интерфейс)
+	JR	WAIT_1
+;-----
+BREAK2
+	CALL	LC3C0 ; Прыг в print.com
+	;(Старый интерфейс)
+	JR	WAIT_2
+;-----
+$INI
+	INC	A
+	RET	Z     ; При снятии драйвера
+	; отваливаем
+	LD	A,#88
+	OUT	(#7F),A ; инициализация ВВ55
+	JR	LC3B7
+;**;**

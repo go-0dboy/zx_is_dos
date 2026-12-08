@@ -1,0 +1,38 @@
+
+; Программа открывает окно, устанавливает
+; курсор и печатает "IS-DOS" - первые
+; шесть символов строки.
+
+       ORG  24000
+
+       LD   A,0
+       LD   C,#61   ;wt - вывод окна
+       LD   IX,WIND1
+       RST  #10
+
+       LD   H,1
+       LD   L,5
+       LD   C,#6B   ;wtpos - уст. курсора
+       RST  #10
+
+       LD   B,6
+       LD   C,#6D   ;lnstr - печать строки
+                    ;длиной B=6 символов
+       LD   HL,TEXT
+       RST  #10
+
+       LD   C,#07   ;ttyin - ожид. наж.кл.
+       RST  #10
+
+       XOR  A
+       LD   A,#F4
+       RET
+
+TEXT   DEFM "IS-DOS - дисковая"
+       DEFM " операционная система"
+       DEFM " для ZX-Spectrum"
+       DEFB 13
+
+WIND1  DEFB 1,10,8,14,71,4,2,17
+       ;xc,yc,ys,xs,attr,shade,xcoor,xsize
+

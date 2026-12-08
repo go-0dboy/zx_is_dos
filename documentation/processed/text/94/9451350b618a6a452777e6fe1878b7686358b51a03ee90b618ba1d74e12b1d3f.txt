@@ -1,0 +1,59 @@
+The WWW Joseki Dictionary
+
+Introduction
+
+Welcome to the WWW Joseki Dictionary. The
+dictionary will enable you to perform jo-
+seki (established sequences usually situ-
+ated  in  the corner of the Go board) se-
+arches  in thousands of online professio-
+nal Go games. Each query will result in a
+list  of all games featuring the selected
+opening  pattern  and besides a variation
+tree containing all encountered continua-
+tions  merged and ordered by hit frequen-
+cy.  The  queries  are  performed  by the
+batch  version of the Go database program
+GoBase.
+
+
+Learn from Joseki
+
+The index below is based on the excellent
+joseki  dictionary  Ishida  Joseki Jiten,
+Seibundo  Publishing Company Joseki Jiten
+(Joseki Dictionary, edited by Ishida Yos-
+hio and published by the Seibundo Publis-
+hing  Company). The main reason for choo-
+sing  an  existing  index is that it will
+enable you to study the joseki using the-
+se books while using the online dictiona-
+ry  to  fetch up-to-date examples of each
+of  the  joseki  coming straight from the
+tough  battle grounds of professional Go.
+The  combination  of these two might help
+you  deepening your knowledge and unders-
+tanding  of  the  joseki sequences in the
+game of Go. Things which you might be in-
+terested  to  learn from the professional
+games are:
+
+Which joseki are applied in certain fuse-
+ ki pattern
+What  are  the follow-up sequences in the
+ joseki
+Which  joseki  are most frequently played
+ and by whom
+Which joseki are currently fashionable
+How do joseki evolve over the years
+
+Organization
+
+The dictionary is divided in six parts:
+
+Part 1 - (4,3) komoku
+Part 2 - (5,3) mokuhazushi
+Part 3 - (5,4) taka-mokuhazushi
+Part 4 - (4,4) hoshi
+Part 5 - (3,3) san-san
+Part 6 - (4,4) hoshi miscellaneous

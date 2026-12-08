@@ -1,0 +1,1099 @@
+      ORG  #BF68
+      DEFW INSTL
+      DEFW PRINT
+
+INSTL CP   #FF
+	JR   Z,LBF7D
+	CP   #FE
+	JR   NZ,LBFE6
+	LD   DE,(LBFF4)
+	CALL LBFF8
+	AND  A
+      RET
+LBF7D	CALL LC307
+	JR   C,LBFE6
+	PUSH HL
+	POP  DE
+	LD   HL,0
+LBF85	EQU	$-#2
+	ADD  HL,DE
+	PUSH DE
+	PUSH HL
+	POP  DE
+	POP  HL
+	LD   (HL),E
+	INC  HL
+      LD   (HL),D
+	AND  A
+	JR   LBFCE
+PRINT CALL LC307
+	JR   C,LBFCE
+      LD   DE,#6
+	ADD  HL,DE
+	LD   (LBFD6),HL
+	LD   HL,LC09C
+	BIT  4,(HL)
+	JR   NZ,LBFC7
+	PUSH HL
+	CALL LC001
+	POP  HL
+	JR   C,LBFCE
+	SET  4,(HL)
+	LD   (LBFF4),DE
+	LD   HL,(LBFF6)
+	AND  A
+	PUSH DE
+	PUSH HL
+	POP  DE
+	POP  HL
+	SBC  HL,DE
+	LD   (LBF85),HL
+	LD   DE,LC00D
+	CALL LBFF8
+	JR   C,LBFCE
+LBFC7 LD   C,#43    ;открываем устройство и
+      RST  #10      ;каталог по ком. строке
+      JR   C,LBFCE  ;выход по ошибке
+	JR   Z,LBFD8
+LBFCE	LD   HL,LC09C
+	RES  4,(HL)
+	LD   A,#1C
+      RET
+LBFD6 NOP
+      NOP
+LBFD8	PUSH IX
+	LD   IX,LBFF0
+	XOR  A
+      LD   C,#36   ;сохран. среду по адр. IX
+	RST  #10
+	POP  IX
+	JR   C,LBFCE
+LBFE6	XOR  A
+      RET
+LBFE8 DEFS    4
+LBFEC DEFS    4
+LBFF0 DEFS    4
+LBFF4 DEFW    #0000
+LBFF6 DEFW    #0000
+LBFF8	CALL LC307
+	JR   C,LC000
+	LD   (HL),E
+	INC  HL
+	LD   (HL),D
+LC000 RET
+LC001	CALL LC307
+	JR   C,LC000
+	LD   (LBFF6),HL
+	LD   E,(HL)
+	INC  HL
+	LD   D,(HL)
+      RET
+LC00D	PUSH HL
+	PUSH IX
+	AND  A
+	PUSH AF
+	POP  HL
+	LD   (LC047),HL
+	PUSH AF
+	LD   HL,LC09C
+	BIT  6,(HL)
+	JR   Z,LC02A
+	RES  6,(HL)
+	LD   HL,(LBFD6)
+	BIT  7,(HL)
+	JR   NZ,LC042
+	CALL LC1F8
+LC02A	POP  AF
+	CALL LC09D
+LC02C	EQU	$-#2
+	LD   HL,(LC047)
+	PUSH HL
+	LD   HL,LC09C
+	BIT  2,(HL)
+	JR   Z,LC042
+	POP  AF
+	PUSH AF
+	JR   NC,LC042
+	LD   HL,LC09C
+	SET  6,(HL)
+LC042	POP  AF
+	POP  IX
+	POP  HL
+      RET
+LC047 NOP
+      NOP
+LC049	LD   (LC02C),DE
+      RET
+LC04E	DEFB	#3C
+      DEFW    LC11D
+	DEFB	#72
+      DEFW    LC28D
+	DEFB	#78
+      DEFW    LC298
+	DEFB	#79
+      DEFW    LC2A3
+	DEFB	#31
+      DEFW    LC1D7
+	DEFB	#30
+      DEFW    LC1F8
+	DEFB	#6C
+      DEFW    LC2B9
+	DEFB	#69
+      DEFW    LC2AE
+	DEFB	#00
+LC067 PUSH BC
+	PUSH HL
+	LD   B,A
+	LD   HL,LC04E
+LC06D	LD   A,(HL)
+	OR   A
+	JR   Z,LC080
+	CP   B
+	JR   Z,LC079
+	INC  HL
+	INC  HL
+	INC  HL
+	JR   LC06D
+LC079	INC  HL
+	LD   E,(HL)
+	INC  HL
+	LD   D,(HL)
+	CALL LC049
+LC080	LD   HL,LC09C
+	RES  0,(HL)
+	RES  1,(HL)
+	POP  HL
+	POP  BC
+      RET
+LC08A	PUSH DE
+	PUSH HL
+	LD   DE,LC09D
+	CALL LC049
+	LD   HL,LC09C
+	RES  0,(HL)
+	RES  1,(HL)
+	POP  HL
+	POP  DE
+      RET
+LC09C NOP
+LC09D	PUSH HL
+	PUSH BC
+	LD   B,A
+	CALL LC4D0
+	JR   Z,LC0AB
+	CP   #7F
+	JR   NZ,LC0AB
+	LD   B,#20
+LC0AB	LD   HL,LC09C
+	LD   A,(HL)
+	AND  #3
+	XOR  #3
+	JR   Z,LC0F1
+	LD   A,B
+	CP   #2E
+	JR   NZ,LC0C3
+	BIT  0,(HL)
+	CALL NZ,LC0F7
+	SET  0,(HL)
+	JR   LC0ED
+LC0C3	CP   #25
+	JR   NZ,LC0D6
+	BIT  0,(HL)
+	JR   Z,LC0CF
+	SET  1,(HL)
+	JR   LC0ED
+LC0CF	LD   A,#25
+	CALL LC0F7
+	JR   LC0ED
+LC0D6	BIT  0,(HL)
+	JR   Z,LC0E7
+	LD   A,#2E
+	CALL LC0F7
+	RES  0,(HL)
+	LD   A,B
+	CALL LC0F7
+	JR   LC0ED
+LC0E7	BIT  2,(HL)
+	LD   A,B
+	CALL LC0F7
+LC0ED	POP  BC
+	POP  HL
+	XOR  A
+      RET
+LC0F1	LD   A,B
+	CALL LC067
+	JR   LC0ED
+LC0F7	PUSH HL
+	PUSH BC
+	LD   HL,LC09C
+	BIT  2,(HL)
+	PUSH AF
+	CALL Z,LC5AB
+	POP  AF
+	CALL NZ,LC4DA
+	POP  BC
+	POP  HL
+      RET
+
+LC109 DEFS    8
+LC111 DEFM    |        fnt|
+LC11C	DEFB	#00
+
+LC11D PUSH HL
+	PUSH DE
+	PUSH BC
+	CP   #3A
+	JR   Z,LC13D
+	LD   B,A
+	LD   A,(LC11C)
+	CP   #8
+	JR   NC,LC138
+	LD   E,A
+	LD   D,#0
+	LD   HL,LC109
+	ADD  HL,DE
+	LD   (HL),B
+	INC  A
+	LD   (LC11C),A
+LC138	POP  BC
+	POP  DE
+	POP  HL
+	XOR  A
+      RET
+LC13D	LD   A,(LC11C)
+	LD   E,A
+	LD   D,#0
+	LD   HL,LC109
+	ADD  HL,DE
+LC147	CP   #8
+	JR   NC,LC151
+	LD   (HL),#20
+	INC  A
+	INC  HL
+	JR   LC147
+LC151	LD   HL,LC109
+	LD   DE,LC111
+      LD   BC,#8
+      LDIR
+	LD   A,B
+	LD   (LC11C),A
+	PUSH IX
+	LD   IX,LBFE8
+      LD   C,#36    ;сохр. среду в IX
+	XOR  A
+      RST  #10
+	LD   IX,LBFF0
+      LD   C,#37    ;вост. среду из IX
+	XOR  A
+	RST  #10
+	LD   HL,LC09C
+	RES  5,(HL)
+	LD   HL,LC111
+      LD   C,#25    ;откр.файл по имени из HL
+	RST  #10
+	JR   C,LC1C8
+	XOR  A
+	LD   H,A
+	LD   L,A
+      LD   IX,LC640 ;прочитать DE байт из открытого файла со
+      PUSH IX       ;смещением AHL от начала файла по адресу
+      LD   DE,#6    ;в IX
+	LD   C,#29
+	RST  #10
+	POP  IX
+	JR   NC,LC197
+	LD   A,#0
+	LD   C,#84
+	RST  #10
+LC197	LD   A,(IX+#4)
+	CP   #11
+      JR   NC,LC1C8   ;ошибка, первая цифра размера фонта > 16
+	AND  A
+      JR   Z,LC1C8    ;ошибка, размер =0
+	LD   A,(IX+#5)
+      CP   #11        ;аналогично для второго размера фонта
+	JR   NC,LC1C8
+	AND  A
+      JR   Z,LC1C8    ;ошибка
+	LD   IX,LBFEC
+      LD   C,#36      ;сохраняем среду по адресу в IX
+	XOR  A
+	RST  #10
+	LD   HL,LC09C
+	SET  5,(HL)
+LC1B8	LD   IX,LBFE8
+      LD   C,#37      ;восстанавливаем среду из IX
+	XOR  A
+	RST  #10
+	POP  IX
+	CALL LC08A
+	JP   LC138
+;-------- процедура мигания бордюра при ошибке ввода фонта
+LC1C8 LD   BC,#2710
+	LD   A,#0
+LC1CD OUT  (#FE),A
+      CPL
+	DJNZ LC1CD
+	DEC  C
+	JR   NZ,LC1CD
+	JR   LC1B8
+;---------------------------------------
+LC1D7 PUSH HL
+	PUSH DE
+	LD   A,(LC332)
+	CP   #8
+	LD   A,#0
+	JR   Z,LC1E4
+	LD   A,#FF
+LC1E4	LD   (LC32F),A
+	LD   A,#FF
+	LD   (LC330),A
+	LD   HL,LC09C
+	SET  2,(HL)
+	CALL LC08A
+	POP  DE
+	POP  HL
+	XOR  A
+      RET
+LC1F8	PUSH HL
+	PUSH DE
+	LD   HL,LC09C
+	RES  2,(HL)
+	CALL LC08A
+	CALL LC4EF
+	POP  DE
+	POP  HL
+	XOR  A
+      RET
+
+LC209 DEFB    #1B
+	DEFB	#33
+LC20B	DEFB	#00
+LC20C	DEFB	#00
+	DEFB	#1B
+LC20E	DEFB	#00
+LC20F	DEFB	#00
+	DEFB	#00
+
+LC211 PUSH HL
+	PUSH BC
+	LD   HL,(LC61D)
+	LD   (LC20F),HL
+	LD   A,#3
+	CALL LC5E6
+	LD   HL,LC209
+	LD   B,#8
+LC223	LD   A,(HL)
+	CALL LC5AB
+	INC  HL
+	DJNZ LC223
+	LD   A,#4
+	CALL LC5E6
+	POP  BC
+	POP  HL
+      RET
+LC232	PUSH HL
+	PUSH BC
+	LD   A,#3
+	CALL LC5E6
+	LD   HL,LC303
+	LD   B,#3
+	JR   LC223
+LC240	PUSH HL
+	PUSH BC
+	LD   A,#2
+	CALL LC5E6
+	LD   HL,LC306
+	LD   B,#1
+	JR   LC223
+LC24E	CP   #3A
+	JR   Z,LC258
+	SUB  #30
+	LD   (LC28C),A
+      RET
+LC258	LD   A,(LC28C)
+LC25B	CP   #A
+	JR   NC,LC287
+	PUSH BC
+	LD   B,A
+	PUSH BC
+	LD   BC,LC20E
+	LD   A,H
+	SUB  B
+      ADD  A,L
+	SUB  C
+	POP  BC
+	LD   A,B
+	JR   NZ,LC285
+      LD   BC,#2A1B
+	CP   #8
+	JR   NZ,LC278
+	LD   A,#4B
+	JR   LC27E
+LC278	CP   #9
+	JR   NZ,LC281
+	LD   A,#4C
+LC27E LD   BC,#1B00
+LC281	LD   (LC20C),BC
+LC285	POP  BC
+	LD   (HL),A
+LC287	CALL LC08A
+	XOR  A
+      RET
+LC28C NOP
+LC28D LD   HL,#AFE
+	LD   (LC25B),HL
+	LD   HL,LC20E
+	JR   LC24E
+LC298 LD   HL,#AFE
+	LD   (LC25B),HL
+	LD   HL,LC647
+	JR   LC24E
+LC2A3 LD   HL,#AFE
+	LD   (LC25B),HL
+	LD   HL,LC648
+	JR   LC24E
+LC2AE LD   HL,#3FE
+	LD   (LC25B),HL
+	LD   HL,LC646
+	JR   LC24E
+LC2B9 CP   #3A
+	JR   Z,LC2E3
+	LD   HL,LC302
+	LD   DE,LC301
+      LDD
+	INC  HL
+	LD   (HL),A
+      RET
+LC2C8	PUSH BC
+	LD   B,#3
+	LD   C,A
+	LD   A,#0
+LC2CE ADD  A,C
+	DJNZ LC2CE
+	POP  BC
+      RET
+LC2D3	PUSH BC
+	CP   #0
+	JR   Z,LC2E1
+	LD   B,#0
+	LD   C,#3
+LC2DC	INC  B
+	SUB  C
+	JR   NZ,LC2DC
+	LD   A,B
+LC2E1	POP  BC
+      RET
+LC2E3	LD   HL,LC301
+      LD   BC,#7D
+      LD   A,#2      ;фиксируем изменения в КЭШ на диске
+	RST  #10
+	JR   C,LC2F7
+      EXX
+	LD   A,L
+	CALL LC2C8
+	LD   (LC305),A
+      EXX
+LC2F7 LD   HL,#2020
+	LD   (LC301),HL
+	CALL LC08A
+      RET
+LC301   DEFB #20
+LC302   DEFB #20
+LC303   DEFB #1B
+        DEFB #33
+LC305   DEFB #18
+LC306   DEFB #0D
+LC307   LD B,#8
+        LD   C,#16     ;ищем канал по номеру в А
+LC30B	LD   A,B
+	RST  #10
+      JR   C,LC319   ;нет канала
+      EXX
+      LD   DE,#7     ;HL - тело канала
+	ADD  HL,DE
+LC314	LD   A,(HL)
+	OR   A
+      EXX
+	JR   NZ,LC321
+LC319	INC  B
+	LD   A,B
+	CP   #10
+	JR   C,LC30B
+      SCF
+      RET
+LC321	LD   A,B
+	LD   C,#14
+LC323	EQU	$-#1
+      RST  #10   ;по номеру в А ищем драйвер
+      EXX        ;HL - тело драйвера
+	INC  HL
+	INC  HL
+	PUSH HL
+      EXX
+	POP  HL
+	XOR  A
+      RET
+LC32D NOP
+      NOP
+LC32F NOP
+LC330 NOP
+LC331 NOP
+LC332 DEFB #8
+LC333	PUSH IX
+	PUSH HL
+	PUSH DE
+	PUSH BC
+	PUSH AF
+	LD   IX,LBFE8
+	XOR  A
+      LD   C,#36     ;сохраняем среду в IX
+	RST  #10
+	LD   IX,LBFEC
+      LD   C,#37     ;восстанавливаем среду из IX
+	XOR  A
+	RST  #10
+	LD   A,(LC63F)
+	LD   (LC447),A
+	OR   A
+	JP   Z,LC4B8
+	LD   DE,(LC644)
+	LD   D,#0
+	LD   HL,0
+LC35C	ADD  HL,DE
+	DEC  A
+	JR   NZ,LC35C
+	LD   A,(LC647)
+	CP   #2
+	JR   C,LC36E
+	DEC  A
+	LD   E,L
+	LD   D,H
+LC36A	ADD  HL,DE
+	DEC  A
+	JR   NZ,LC36A
+LC36E	LD   (LC61D),HL
+	LD   A,(LC645)
+	LD   C,A
+	LD   A,(LC648)
+	OR   A
+	JR   NZ,LC37C
+	INC  A
+LC37C	LD   B,A
+	XOR  A
+LC37E ADD  A,C
+	DJNZ LC37E
+	PUSH AF
+	LD   A,(LC32F)
+	CP   #FF
+	JR   NZ,LC3AA
+	LD   A,(LC305)
+	CALL LC2D3
+	PUSH AF
+	LD   A,(LC332)
+	LD   B,A
+	LD   A,#8
+	SUB  B
+	CALL LC2C8
+	LD   (LC305),A
+	CALL LC232
+	CALL LC240
+	POP  AF
+	CALL LC2C8
+	LD   (LC305),A
+LC3AA	POP  AF
+	PUSH AF
+	AND  #7
+	LD   C,A
+	JR   NZ,LC3BE
+	LD   A,#8
+	LD   C,A
+	LD   A,#FF
+	LD   (LC331),A
+	LD   (LC591),A
+	JR   LC3D7
+LC3BE	LD   A,(LC330)
+	CP   #FF
+	JR   NZ,LC3D7
+	LD   A,#DD
+	LD   (LC330),A
+	LD   A,#8
+	SUB  C
+	LD   B,A
+	LD   A,#FF
+LC3D0	SRL  A
+	DJNZ LC3D0
+	LD   (LC331),A
+LC3D7	POP  AF
+	PUSH AF
+	AND  #F8
+	LD   A,#8
+	JR   NZ,LC3E0
+	LD   A,C
+LC3E0	LD   (LC332),A
+	LD   A,C
+	LD   (LC32F),A
+	POP  AF
+	DEC  A
+	SRL  A
+	SRL  A
+	SRL  A
+	INC  A
+	LD   C,A
+	PUSH HL
+	LD   HL,0
+	LD   A,(LC646)
+	AND  A
+	LD   A,#FF
+	JR   Z,LC403
+	LD   A,(LC331)
+	LD   HL,LFFEE
+LC403	LD   (LC58E),HL
+	LD   (LC32D),HL
+	LD   (LC331),A
+	LD   A,#0
+	CALL LC2C8
+	LD   (LC20B),A
+	POP  HL
+	XOR  A
+LC416	PUSH AF
+	PUSH AF
+	PUSH BC
+	LD   A,C
+	CP   #2
+	LD   A,#FF
+	LD   (LC591),A
+	LD   A,#8
+	JR   Z,LC429
+	JR   C,LC42E
+	JR   LC437
+LC429	LD   A,(LC32F)
+	JR   LC437
+LC42E	LD   A,(LC331)
+	LD   (LC591),A
+	LD   A,(LC332)
+LC437	CALL LC2C8
+	LD   (LC20B),A
+	POP  BC
+	POP  AF
+	CALL LC211
+	POP  AF
+	LD   HL,LC649
+	LD   B,#0
+LC447	EQU	$-#1
+	PUSH AF
+LC448	EQU	$-#1
+	PUSH HL
+	PUSH BC
+	PUSH AF
+	LD   A,#3
+	CALL LC5E6
+	LD   A,(HL)
+	PUSH AF
+	PUSH HL
+	CP   #20
+	LD   HL,(LC32D)
+	JR   NZ,LC45E
+	LD   HL,0
+LC45E	LD   (LC58E),HL
+	POP  HL
+	POP  AF
+	LD   E,A
+	LD   D,#0
+	CALL LC6D5
+	LD   H,D
+	LD   L,D
+LC46B	ADD  HL,DE
+	DEC  A
+	JR   NZ,LC46B
+      LD   DE,#10
+	ADD  HL,DE
+	XOR  A
+	LD   IX,LC61F
+      LD   DE,#20    ;прочитать DE байт из открытого файла со
+      LD   C,#29     ;смещением AHL от начала файла по адресу
+      RST  #10       ;в IX
+	JR   NC,LC485
+	LD   A,#0
+	LD   C,#84
+	RST  #10
+LC485	LD   A,(LC4D8)
+	LD   (LC508),A
+	LD   A,(LC4D9)
+	LD   (LC50A),A
+	POP  AF
+	CALL LC50D
+	LD   A,#4
+	CALL LC5E6
+	POP  BC
+	POP  HL
+	POP  AF
+	INC  HL
+	DJNZ LC448
+	PUSH AF
+;*****************************************
+      LD   A,C    ;убираем перевод строки
+      CP   2      ;(код #0D) после печати
+      JR   C,M1   ;строки
+;*****************************************
+      LD   A,#D
+	CALL LC5AB
+M1    LD   A,(LC508)
+	LD   (LC4D8),A
+	LD   A,(LC50A)
+	LD   (LC4D9),A
+	POP  AF
+	INC  A
+	DEC  C
+	JP   NZ,LC416
+LC4B8	LD   IX,LBFE8
+      LD   C,#37      ;восстанавливаем среду из IX
+	XOR  A
+	LD   (LC63F),A
+	RST  #10
+	CALL LC232
+	CALL LC240
+	POP  AF
+	POP  BC
+	POP  DE
+	POP  HL
+	POP  IX
+      RET
+LC4D0	PUSH HL
+	LD   HL,(LBFD6)
+	BIT  1,(HL)
+	POP  HL
+      RET
+LC4D8 NOP
+LC4D9 NOP
+LC4DA	LD   HL,LC09C
+	BIT  5,(HL)
+	RET  Z
+	CALL LC4D0
+	JR   NZ,LC4E7
+	XOR  A
+      RET
+LC4E7	LD   B,A
+	CP   #D
+	JR   NZ,LC4F4
+	CALL LC333
+LC4EF	XOR  A
+	LD   (LC63F),A
+      RET
+LC4F4	LD   A,(LC63F)
+	CP   #8C
+	RET  NC
+	LD   E,A
+	LD   D,#0
+	LD   HL,LC649
+	ADD  HL,DE
+	LD   (HL),B
+	INC  A
+	LD   (LC63F),A
+	XOR  A
+      RET
+LC508 NOP
+      NOP
+LC50A NOP
+LC50B NOP
+LC50C NOP
+LC50D	PUSH BC
+	PUSH IX
+	PUSH HL
+	PUSH DE
+	LD   (LC50C),A
+	LD   E,#0
+LC517	LD   A,(LC50C)
+	OR   A
+	JR   NZ,LC52F
+	LD   (LC508),A
+	LD   A,(LC648)
+	OR   A
+	JR   NZ,LC527
+	INC  A
+LC527	LD   (LC50A),A
+	LD   (LC4D9),A
+	LD   D,#0
+LC52F	LD   A,(LC508)
+	LD   D,A
+	LD   A,(LC4D9)
+	LD   (LC50A),A
+	LD   B,#8
+	PUSH BC
+	PUSH DE
+	LD   HL,LC61F
+	CALL LC7D1
+	POP  DE
+	POP  BC
+	LD   (LC50B),A
+	XOR  A
+	LD   (LC61C),A
+LC54C	LD   A,(LC50B)
+      RRA
+      CCF
+	LD   HL,LC61C
+	RL   (HL)
+	LD   A,(LC50A)
+	DEC  A
+	LD   (LC50A),A
+	JR   Z,LC563
+	DJNZ LC54C
+	JR   LC583
+LC563	LD   A,(LC648)
+	OR   A
+	JR   NZ,LC56A
+	INC  A
+LC56A	LD   (LC50A),A
+	LD   A,(LC645)
+	INC  D
+	CP   D
+	JR   Z,LC583
+	PUSH BC
+	PUSH DE
+	LD   HL,LC61F
+	CALL LC7D1
+	POP  DE
+	POP  BC
+	LD   (LC50B),A
+	DJNZ LC54C
+LC583	LD   A,(LC647)
+	OR   A
+	JR   NZ,LC58A
+	INC  A
+LC58A	LD   C,A
+LC58B	LD   A,(LC61C)
+LC58E NOP
+      NOP
+	AND  #FF
+LC591	EQU	$-#1
+	CALL LC5AB
+	DEC  C
+	JR   NZ,LC58B
+	INC  E
+	LD   A,(LC644)
+	CP   E
+	JP   NZ,LC517
+	LD   A,D
+	LD   (LC508),A
+	POP  DE
+	POP  HL
+	POP  IX
+	POP  BC
+      RET
+      RET
+LC5AB	PUSH HL
+	PUSH DE
+	PUSH BC
+	LD   (LC5E5),A
+LC5B1	LD   A,(LC5E5)
+	LD   HL,LC5BC
+	PUSH HL
+	LD   HL,(LBFF4)
+	JP   (HL)
+LC5BC	PUSH AF
+	POP  HL
+	PUSH HL
+	LD   HL,LC09C
+	BIT  2,(HL)
+	POP  HL
+	JR   NZ,LC5CA
+	AND  A
+	JR   LC5DB
+LC5CA	PUSH HL
+	POP  AF
+	JR   NC,LC5E0
+	PUSH HL
+LC5CF	LD   C,#9
+      RST  #10          ;нажата ли клавиша
+      JR   Z,LC5D9      ;не нажата
+      LD   C,#7         ;какая нажата
+	RST  #10
+	JR   LC5CF
+LC5D9	POP  HL
+      SCF
+LC5DB	LD   (LC047),HL
+	JR   C,LC5B1
+LC5E0	POP  BC
+	POP  DE
+	POP  HL
+	XOR  A
+      RET
+LC5E5 NOP
+LC5E6	PUSH HL
+	PUSH BC
+	PUSH DE
+	PUSH IX
+	PUSH IY
+	LD   (LC61A),A
+	LD   HL,(LBFD6)
+	LD   A,(LC61A)
+	BIT  2,A
+	JR   NZ,LC60E
+	LD   C,A
+	LD   A,(HL)
+	LD   (LC61B),A
+	LD   A,C
+	BIT  0,A
+	JR   Z,LC606
+	RES  0,(HL)
+LC606	BIT  1,A
+	JR   Z,LC612
+	RES  1,(HL)
+	JR   LC612
+LC60E	LD   A,(LC61B)
+	LD   (HL),A
+LC612	POP  IY
+	POP  IX
+	POP  DE
+	POP  BC
+	POP  HL
+      RET
+LC61A	DEFB	#00
+LC61B	DEFB	#00
+LC61C	DEFB	#00
+LC61D	DEFB	#00
+	DEFB	#00
+LC61F DEFS   32
+LC63F	DEFB	#00
+LC640	DEFB	#00
+LC641 DEFS   3
+LC644	DEFB	#00
+LC645	DEFB	#00
+LC646	DEFB	#00
+LC647	DEFB	#00
+LC648	DEFB	#00
+LC649 DEFS    140
+LC6D5	PUSH DE
+	LD   DE,(LC644)
+	LD   A,(LC640)
+	AND  #1
+	JR   Z,LC6E4
+	LD   A,E
+	LD   E,D
+	LD   D,A
+LC6E4	DEC  E
+	SRL  E
+	SRL  E
+	SRL  E
+	INC  E
+	LD   B,E
+	LD   C,D
+	XOR  A
+LC6EF ADD  A,E
+	DEC  D
+	JR   NZ,LC6EF
+	POP  DE
+      RET
+      NOP
+LC6F6	PUSH IX
+	LD   IX,LC7CB
+	LD   (IX+#4),E
+	LD   (IX+#5),D
+	LD   DE,(LC644)
+	LD   (IX+#0),E
+	LD   (IX+#1),D
+	LD   A,E
+	AND  #7
+	JR   Z,LC717
+	LD   A,#8
+      ADD  A,E
+	AND  #F8
+	LD   E,A
+LC717	LD   (IX+#2),E
+	LD   A,D
+	AND  #7
+	JR   Z,LC725
+	LD   A,#8
+      ADD  A,D
+	AND  #F8
+	LD   D,A
+LC725	LD   (IX+#3),D
+	LD   A,(LC640)
+	CP   #1
+	JR   NZ,LC742
+	LD   A,(IX+#4)
+	LD   B,(IX+#5)
+	LD   (IX+#5),A
+	LD   A,(IX+#1)
+	SUB  B
+	DEC  A
+	LD   (IX+#4),A
+	JR   LC771
+LC742	CP   #2
+	JR   NZ,LC75C
+	LD   A,(IX+#0)
+	SUB  (IX+#4)
+	DEC  A
+	LD   (IX+#4),A
+	LD   A,(IX+#1)
+	SUB  (IX+#5)
+	DEC  A
+	LD   (IX+#5),A
+	JR   LC789
+LC75C	CP   #3
+	JR   NZ,LC789
+	LD   B,(IX+#4)
+	LD   A,(IX+#5)
+	LD   (IX+#4),A
+	LD   A,(IX+#0)
+	SUB  B
+	DEC  A
+	LD   (IX+#5),A
+LC771	LD   A,(IX+#2)
+	LD   B,(IX+#3)
+	LD   (IX+#3),A
+	LD   (IX+#2),B
+	LD   A,(IX+#0)
+	LD   B,(IX+#1)
+	LD   (IX+#1),A
+	LD   (IX+#0),B
+LC789	LD   A,(LC641)
+	CP   #3
+	JR   NC,LC79F
+	OR   A
+	JR   Z,LC79F
+	LD   A,(IX+#2)
+	SUB  (IX+#0)
+	ADD  A,(IX+#4)
+	LD   (IX+#4),A
+LC79F	LD   B,(IX+#5)
+	LD   A,(IX+#2)
+	SRL  E
+	SRL  E
+	SRL  E
+	LD   D,#0
+LC7AD	LD   A,B
+	OR   A
+	JR   Z,LC7B5
+	ADD  HL,DE
+	DEC  B
+	JR   LC7AD
+LC7B5	LD   E,(IX+#4)
+	SRL  E
+	SRL  E
+	SRL  E
+	ADD  HL,DE
+	LD   A,(IX+#4)
+	AND  #7
+	SUB  #7
+      NEG
+	POP  IX
+      RET
+LC7CB NOP
+      NOP
+      NOP
+      NOP
+      NOP
+      NOP
+LC7D1	CALL LC6F6
+	LD   B,(HL)
+	INC  A
+	LD   C,A
+LC7D7	SRL  B
+	LD   A,#1
+	SBC  A,#0
+	DEC  C
+	JR   NZ,LC7D7
+      RET
+LFFEE	EQU	#FFEE
+

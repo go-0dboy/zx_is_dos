@@ -1,0 +1,34 @@
+5 Q:UTIL\filecopy /C
+2 Q:SHELL\menu Q:SHELL\menu.mnu
+6 Q:UTIL\rename
+8 Q:UTIL\delete
+0 S:UTIL\mask
+1 S:SHELL\menu S:SHELL\hot_key1.mnu
+4 Q:EDIT\editor
+? Q:SHELL\coca
+r S:SHELL\remote
+d S:UTIL\date
+D Q:SHELL\exebat S:RES\set_date.bat
+t Q:UTIL\tree
+e S:СЕРВИС\eliminat
+c S:UTIL\cd
+m Q:UTIL\mon
+u Q:СЕРВИС\qu
+S S:UTIL\sysinfo
+s Q:UTIL\sort
+| Q:UTIL\sort /e
+f S:UTIL\find
++ Q:UTIL\mark /m
+- Q:UTIL\mark /-
+M @mon
+n Q:UTIL\filecopy /m
+. Q:SHELL\move
+l Q:UTIL\free
+F Q:UTIL\filecopy /s
+z S:СЕРВИС\arzt
+# S:TXTARC\arctxt T:FILES\АРХИВ\архив
+@ S:TXTARC\unarx
+, S:EDITFONT\ef_coder
+_ S:UTIL\scrcopy
+` Q:EDIT\coder
+X Q:EDIT\coder /a

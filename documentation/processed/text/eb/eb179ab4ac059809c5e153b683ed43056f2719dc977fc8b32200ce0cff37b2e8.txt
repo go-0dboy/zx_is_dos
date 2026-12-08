@@ -1,0 +1,50 @@
+	DEFM	|BHY65TGVNJU74RFCMKI83EDX|
+	DEFB	#E
+	DEFM	|LO92WSZ |
+	DEFB	#D
+	DEFM	|P01QA|
+	DEFB	0,1
+
+CsDig	DEFB	#C,7,6,4,5,8,#A,#B,9,#F
+SRuDig	DEFB	"љ","Ѓ","†","•","ќ",8,#A,#B,9,"ћ"
+
+RusDig	DEFM	|%!"/#:,.;?|
+SLaDig	DEFM	|_!@#$%&'()|
+
+SLaChr	DEFB	16
+	DEFM	Ы*?\Ы
+	DEFB	20
+	DEFM	Ы{}^-+=.,;"Ы
+	DEFB	21
+	DEFM	Ы<|>]/Ы
+	DEFB	19
+	DEFM	Ы`[:Ы
+
+SRuChr	DEFB	16
+	DEFM	Ы*?\Ы
+	DEFB	20
+	DEFM	Ы{}^-+=ћЃ†ќЫ
+	DEFB	21
+	DEFM	Ы<|>љ/Ы
+	DEFB	19
+	DEFM	Ы`•:Ы
+
+RusChr	DEFM	|”€‘‚“ЂЏђ�Ћ‹„њ’™‡‰Љ›…ѓЊ–—Ќџ|
+; Cs/GRF-26: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+CGrChr	DEFM	"іФЅЧТ¶сЖёШµєѕПНуД·ЗрСтЦРХУ"
+	DEFM	"іИЩЕВґЯМ»О№єјКНЭДїГЮЛЬЪБЙА"
+
+CGrDig	DEFB	#C,"ф","х",4,5,8,#A,#B,9,#F
+	DEFB	12,"°","±","І","Ы",8,#A,#B,9,#F
+EXTAB
+       DEFB "Я",#F2,"•",#19 ;BHY6
+	DEFB	#18,#FB,#F3,"Ю" ;5TGV
+       DEFB "Ѓ",#F1,"љ",#1A ;NJU7
+	DEFB	"ќ",#FC,#F4,3   ;4RFC
+       DEFB "ћ",#B,#F8,#1B  ;MKI8
+	DEFB	"•",#FD,#F5,"Ь" ;3EDX
+       DEFB 0,#7E,"†","ћ"   ;Ss,LO9
+	DEFB	"†",#FE,#13,"Д" ;2WSZ
+	DEFB	2,#E,#1D,2      ;Sp,Ent,P0
+	DEFB	"Ѓ",#FF,#F7     ;1QA
+;**;**

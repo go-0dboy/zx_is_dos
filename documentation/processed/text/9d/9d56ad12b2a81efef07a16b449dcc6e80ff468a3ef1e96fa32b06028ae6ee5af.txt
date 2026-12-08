@@ -1,0 +1,1615 @@
+; 21.9.99   HLPEX: textID was spoiled
+;  9.6.99   % indication
+;24.11.95   $MARK
+;  6.9.95   cplCSR
+;  5.9.95   find in marked files
+;  3.9.95   -ibm.key
+; 22.5.95   $Rstr2
+; 15.5.95   Циклоп
+;  8.5.95   Ляп: ISDOS with t64.typ
+; 25.4.95   Ляпы: BORD, F_LEN<>FSIZ
+; 16.4.95   XOREX
+; 12.4.95   SAVVA
+;  6.4.95   ISDOS, 2 Files
+;    ЛЯПА: EDVEC:0,1,18,21>SCROLL
+;  6.2.95   $SETLN
+; 17.1.95   g_cur
+;  6.12.94  1$ in LN_TST
+; 22.11.94  1$
+; 19.11.94  LAPSA: lenwt-C^, CREATE
+; 29.10.94  21:42 MODEL
+; 31.7.94   21:27 ibm.key
+; 23.3.94   23:44 ALT:+#100
+; 22.2.94   23:55 Ln_Q8
+; 5.1.93    +#200
+; 2.11.93   -TEST
+; 10.6.93   23:06 TUNCSR
+; 30.4.93    0:04 ALTER
+; 17.11.92  17:00 swap
+; 19.10.92   3:17
+; 31.8.92    0:33
+; 27.5.92   22:43
+; 25.9.91    0:09
+
+; vw.as
+;=1740/1719/1779/1775/1638/1637/1220
+	ORG	25000
+
+	.GLOB	cplCSR cplOLD
+	.GLOB	`MODEL,`LINE UP_STR
+	.GLOB	viewID textID strtID curID
+
+Ewcsr	EQU	10
+Scroll	EQU	-1 ; 1,2,4,8
+X_COOR	EQU	0
+Y_COOR	EQU	1
+Y_SIZE	EQU	2
+X_SIZE	EQU	3
+ATTR	EQU	4
+x_coor	EQU	6
+x_size	EQU	7 ;OKNA
+X_skip	EQU	9;char skip
+SWT	EQU	11
+edcsr	EQU	17
+
+;-----
+ANFANG
+	JR	VIEW
+	DEFW	#FFFF ;$VERSN-ANFANG
+;-----
+	DEFB	0,8
+$EDVEC
+; X,Y,YS,XS,ATTR,SHADE :
+	DEFB	-1,1,24,34,7,#80,0,0
+; ,unused,Xskp
+;TYCHN DEFB 8
+	NOP
+	NOP	;9
+; csr, unused
+	DEFB	#61 ; Ewcsr
+	DEFB	6 ; CHAR SIZE
+	DEFS	2 ; RESERVED
+STEP	DEFB	8
+R_mrgn	DEFB	-1
+
+$VWCSR	DEFB	-1
+; 4 - "2"/normal
+
+$EDCSR	DEFB	8
+; 0 - text/wet
+; 7 - view/edit
+
+; Pointers (Up,Edit,Down)
+; PTR+3 - CSR of pointer:
+; 0 - OUT/IN rest block
+
+$E_PTR	DEFS	5
+$T_PTR	DEFS	5
+$U_PTR	DEFS	3
+$linnu	DEFW	0
+$D_PTR	DEFS	5
+; Rest size
+	NOP	; RS TMP
+$R_SIZ	DEFB	0
+; FILE:
+$F_LEN	DEFW	0
+	NOP	;f_siz
+$FTYPE	DEFS	3
+STAMP	DEFS	3
+$EVBOT	EQU	$
+;-----
+; current type channel
+$BORD	DEFB	0
+$P_ADR	DEFW	0 ;PTR ADDRESS
+$len	DEFB	0
+
+	DEFM	|UnCo|
+	DEFB	COLSZ
+COLOR	DEFB	#38,1,7,#38,1
+COLSZ	EQU	$-COLOR
+
+VIEW
+	LD	C,#A0
+	NOP
+
+	LD	HL,(COLOR)
+	LD	(`ERROR+4),HL
+	LD	A,(COLOR+2)
+	LD	(`MODEL+4),A
+	LD	HL,(COLOR+3)
+	LD	(`LINE+4),HL
+	LD	HL,$EDVEC
+	LD	DE,$SAVVA
+	LD	BC,4
+	LDIR
+
+	LD	HL,EXIT
+	PUSH	HL
+	LD	(STACK+1),SP
+
+	LD	IX,strtID
+	LD	C,$p_sta
+	XOR	A
+	LD	($EDVEC+X_skip),A
+	RST	16
+
+	LD	C,$g_typ
+	RST	16
+	LD	($SYSCH),A
+	LD	($TYCHN),A
+
+	LD	C,$oparm
+	RST	16
+	RET	C
+;+8 byte:
+	JR	Z,VIEW_1
+G_CURS
+	LD	SP,(STACK+1)
+	LD	C,$g_cur
+	RST	16
+	LD	C,$opnum
+	RST	16
+	RET	C
+VIEW_1
+	CALL	P_TXID
+
+	LD	C,$g_com
+	RST	16
+	EXX
+	LD	A,(HL)
+	LD	BC,#FFF7
+	ADD	HL,BC
+	LD	DE,viewID
+	LD	BC,4
+	LDIR
+	CP	#D
+	JR	Z,start
+
+	LD	E,(HL)
+	INC	HL
+	LD	D,(HL)
+	EX	DE,HL
+1$
+	LD	A,(HL)
+	INC	HL
+	CP	#D
+	JR	Z,start
+	CP	"""
+	JR	Z,2$
+	RES	5,A
+	CP	"T"
+	JR	NZ,1$
+
+	LD	(TUNCSR+1),A
+	JR	1$
+;-----
+2$
+	CALL	$FIND
+start
+STACK	LD	SP,0
+	CALL	$WETST
+	RET	C
+
+	LD	A,#F4
+	LD	(AQUI+1),A
+	CALL	$MARK
+$F_CSR	LD	A,0
+	OR	A
+	CALL	NZ,$FIND1
+	CALL	C,$ERROR
+
+;Try to swap to cursor
+;length of WET or TV:
+	LD	IX,$EDVEC
+	LD	A,(IX+SWT)
+	LD	(CURLEN+1),A
+	LD	C,$g_typ
+	RST	16
+	LD	(CURCH+1),A
+RETRY
+	LD	C,$g_typ
+	RST	16
+	EXX
+	LD	A,(HL)
+CURLEN	CP	0
+	JR	Z,NOswap
+
+	CALL	$swap
+	RET	C
+	LD	A,($TYCHN)
+CURCH	CP	0
+	JR	NZ,RETRY
+NOswap
+RSTRT
+	LD	SP,(STACK+1)
+;      LD   HL,TABLE
+;      LD   (TABULA+1),HL
+	CALL	$EWINI
+	LD	IX,$EDVEC
+	CALL	$WT_TU
+	CALL	$CONVR
+	CALL	$UP_WT
+	LD	IX,$EDVEC
+	CALL	CORNER
+
+	XOR	A
+	CALL	SCROLL
+RSTR_1
+	LD	IX,$EDVEC
+	CALL	$LnPRT
+	CALL	$COLPR
+	CALL	$WISE2
+	LD	A,($BORD)
+	OUT	(#FE),A
+$Rstr2
+	LD	SP,(STACK+1)
+	CALL	UP_STR
+	CALL	$D\SET
+	CALL	$U\SET
+	CALL	$UEDWT
+	CALL	C,$ERROR
+EDT_1
+	CALL	KKK
+	JR	EDT_1
+;-----
+NxFILE
+	CALL	$NxMaF
+	RET	C
+
+	CALL	NZ,$NxMaF
+	RET	C
+
+	JR	$Rstr2
+;-----
+CMP_3
+	LD	B,3
+1$
+	LD	A,(DE)
+	CP	(HL)
+	RET	NZ
+
+	INC	HL
+	INC	DE
+	DJNZ	1$
+	RET
+;-----
+swap
+	CALL	$swap
+RSTRT1	JP	RSTRT
+;-----
+WISE
+	LD	A,1
+	LD	HL,$EDVEC+Ewcsr
+	XOR	(HL)
+	LD	(HL),A
+	JR	RSTRT1
+;-----
+RETLA
+	LD	HL,$VWCSR
+	SET	4,(HL)
+	JR	RSTRT1
+;-----
+$F_SIZ	DEFS	3
+ALTER
+	LD	A,($EDCSR)
+	AND	1
+	RET	NZ
+
+	LD	HL,$BOTTM
+	LD	DE,#700
+	ADD	HL,DE
+	CALL	EDADR
+	SBC	HL,DE
+	ADD	HL,DE
+	CCF
+	CALL	C,CRE_1
+	RET	C
+
+	LD	HL,$VWCSR
+	RES	4,(HL)
+;      LD   HL,ALTAB
+;      LD   (TABULA+1),HL
+READ
+	XOR	A
+	LD	A,($U_PTR+2)
+	LD	B,A
+	LD	DE,($U_PTR)
+	LD	HL,($F_SIZ)
+	LD	A,($F_SIZ+2)
+	SBC	HL,DE
+	SBC	A,B
+	JR	C,XOREX
+
+	LD	BC,#600
+	PUSH	HL
+	SBC	HL,BC
+	SBC	A,0
+	POP	HL
+	JR	C,RPART
+
+	LD	H,B
+	LD	L,C
+RPART
+	EX	DE,HL
+	LD	A,D
+	OR	E
+	JR	Z,XOREX
+
+	LD	A,($U_PTR+2)
+	LD	IX,$BOTTM+#100
+	LD	C,$rpart
+	RST	16
+	RET	C
+
+	ADD	IX,DE
+	LD	(IX-1),3
+	LD	HL,$BOTTM+#100
+	LD	IX,$EDVEC
+	LD	C,$lenwt
+	RST	16
+XOREX
+	XOR	A
+	RET
+;-----
+ALTAB
+	DEFB	"a"
+	DEFW	A_DOWN
+	DEFB	"6"
+	DEFW	A_DOWN
+	DEFB	#A
+	DEFW	A_DOWN
+
+	DEFB	"q"
+	DEFW	A_UP
+	DEFB	"7"
+	DEFW	A_UP
+	DEFB	#B
+	DEFW	A_UP
+
+	DEFB	"2"
+	DEFW	RETLA ;RSTRT
+	DEFB	#10
+	DEFW	EXIT0
+;+
+	DEFB	"z"
+	DEFW	SWAP
+;-
+	DEFB	-1
+	DEFW	ELSE
+;-----
+A_UP
+	CALL	$U\PRV
+	JP	C,q_err
+AUP_EX
+	CALL	$LnPRT
+	JR	READ
+;-----
+A_DOWN
+	CALL	$U\NXT
+	JP	C,a_err
+	JR	AUP_EX
+;-----
+KTEST
+	LD	C,$ktest
+	RST	16
+	RET	Z
+
+	LD	C,$key
+	RST	16
+	OR	A
+	RET
+;-----
+pusk
+	LD	A,1
+	JR	s_put
+;-----
+slow
+	LD	A,(IX+Scroll)
+	RRA
+	RET	C
+s_put
+	LD	(IX+Scroll),A
+	XOR	A
+	JP	SCROLL
+;-----
+fast
+	LD	A,(IX+Scroll)
+	RLA
+	AND	15
+	RET	Z
+	JR	s_put
+;-----
+stop
+	LD	A,8
+	JR	s_put
+;-----
+ss
+	CALL	fast
+	JR	s_1
+;-----
+s
+	CALL	pusk
+	LD	C,$kwait
+	RST	16
+s_1
+	CALL	a__
+	JR	C,stop
+	CALL	KTEST
+	JR	Z,s_1
+
+	CP	"s"
+	JR	Z,ss
+	CP	"w"
+	JR	NZ,stop
+	CALL	slow
+	JR	C,stop
+	JR	s_1
+;-----
+ww
+	CALL	fast
+	JR	w_1
+;-----
+w
+	CALL	pusk
+	LD	C,$kwait
+	RST	16
+w_1
+	CALL	q
+	JR	C,stop
+	CALL	KTEST
+	JR	Z,w_1
+
+	CP	"w"
+	JR	Z,ww
+	CP	"s"
+	JR	NZ,stop
+	CALL	slow
+	JR	C,stop
+	JR	w_1
+;-----
+o
+	LD	A,(STEP)
+	LD	B,A
+	LD	A,(IX+X_skip)
+	OR	A
+	JP	Z,L_BEEP
+	SUB	B
+	JR	NC,o_1
+oo
+	XOR	A
+o_1
+	LD	(IX+X_skip),A
+	CALL	$COLPR
+	CALL	$UEDWT
+	CALL	C,$ERROR
+ELSE
+	XOR	A
+	RET
+;-----
+p
+	LD	A,(STEP)
+	LD	B,A
+	LD	A,(R_mrgn)
+	LD	C,(IX+x_size)
+	SUB	C
+	LD	C,A
+
+	LD	A,(IX+X_skip)
+	CP	C
+	JP	Z,R_BEEP
+	RET	NC
+
+	ADD	A,B
+	JR	C,p_max
+	CP	C
+	JR	C,o_1
+p_max
+	LD	A,C
+	JR	o_1
+;-----
+pp
+	LD	A,(R_mrgn)
+	LD	C,(IX+x_size)
+	SUB	C
+	JR	o_1
+;-----
+KKK
+	LD	C,$key
+	RST	16
+;+
+	LD	HL,$VWCSR
+	BIT	4,(HL)
+	LD	HL,TABLE
+	JR	NZ,$+5
+	LD	HL,ALTAB
+;-
+	LD	C,$analy
+	RST	16
+	CALL	C,$ERROR
+	JR	KKK
+;-----
+TABLE
+	DEFB	"s"
+	DEFW	s
+
+	DEFB	"a"
+	DEFW	a__
+	DEFB	"6"
+	DEFW	a__
+	DEFB	#A
+	DEFW	a__
+
+	DEFB	#B
+	DEFW	q
+	DEFB	"7"
+	DEFW	q
+	DEFB	"q"
+	DEFW	q
+
+	DEFB	"1"
+	DEFW	swap
+	DEFB	"w"
+	DEFW	w
+
+	DEFB	"o"
+	DEFW	o
+	DEFB	"5"
+	DEFW	o
+	DEFB	8
+	DEFW	o
+
+	DEFB	9
+	DEFW	p
+	DEFB	"8"
+	DEFW	p
+	DEFB	"p"
+	DEFW	p
+
+	DEFB	"W"
+	DEFW	qq
+;      DEFB #15 ;Ss/Q
+;      DEFW PgUp
+;      DEFB #18 ;ibm
+;      DEFW PgDn
+	DEFB	"Q"
+	DEFW	PgUp
+	DEFB	"A"
+	DEFW	PgDn
+	DEFB	"S"
+	DEFW	aa
+	DEFB	"O"
+	DEFW	oo
+	DEFB	"P"
+	DEFW	pp
+
+	DEFB	"9"
+	DEFW	HELP
+	DEFB	#12; SS+SP
+	DEFW	tune
+	DEFB	"?"
+	DEFW	CREATE
+	DEFB	#10; SS+A
+	DEFW	EXIT0
+	DEFB	"0"
+	DEFW	WISE
+	DEFB	"2"
+	DEFW	ALTER
+;+
+	DEFB	"f"
+	DEFW	$MODEL
+	DEFB	"n"
+	DEFW	$FNEXT
+	DEFB	"N"
+	DEFW	NxFILE
+	DEFB	"b"
+	DEFW	$FPREV
+	DEFB	"l"
+	DEFW	$SETLN
+	DEFB	"i"
+	DEFW	ISDOS
+
+	DEFB	"z"
+	DEFW	SWAP
+	DEFB	"U"
+	DEFW	VEC_U
+	DEFB	"D"
+	DEFW	VEC_D
+	DEFB	"L"
+	DEFW	VEC_L
+	DEFB	"R"
+	DEFW	VEC_R
+	DEFB	#C
+	DEFW	OLDVEC
+;+
+	DEFB	-1
+	DEFW	ELSE
+;-----
+EXIT0
+	LD	HL,INHLP
+	LD	A,(HL)
+	OR	A
+	JR	Z,EXIT
+HLPEX
+	XOR	A
+	LD	(HL),A
+	LD	IX,helpID ; textID
+	LD	C,$g_sta
+	RST	16
+	RET	C
+	JP	start
+;-----
+QUIT
+	XOR	A
+EXIT
+	LD	SP,(STACK+1)
+	POP	HL
+	PUSH	AF
+	CALL	TY_42
+EXITER
+	POP	HL
+	RET	C
+
+	PUSH	HL
+
+	LD	IX,strtID
+	LD	C,$g_sta
+	XOR	A
+	RST	16
+	JR	C,EXITER
+
+	POP	AF
+	RET	C
+
+	XOR	A
+AQUI	LD	A,0
+	RET
+;-----
+TY_42
+$SYSCH	EQU	$+2
+	LD	BC,$swtyp
+	RST	16
+	RET
+;-----
+a__
+	CALL	$D\NXT
+	JR	C,a_err
+	CALL	$U\NXT
+	JR	C,a_err
+	CALL	$LnPRT
+	LD	A,1
+	CALL	SCROLL
+	JP	$D\PRT
+;-----
+a_err
+	CP	$EOT
+	JP	Z,D_BEEP
+$ERROR
+	CP	$EOT
+	RET	Z
+
+	LD	E,A
+	LD	HL,ERR
+	CALL	D_A3
+
+	LD	IX,`ERROR
+	LD	A,2
+	LD	C,$wt
+	RST	16
+
+	CALL	TY_42
+
+	LD	C,$adrwt
+	RST	16
+
+	LD	C,$clear
+	RST	16
+
+	LD	C,$key
+	RST	16
+	CP	#10
+	JP	Z,EXIT
+EREX
+	CALL	TY_CUR
+
+	JP	RSTR_1
+;-----
+`ERROR
+	DEFB	11,11,3,9,48,0,16,9
+	DEFM	/ERROR /
+ERR	DEFS	3
+;-----
+q
+	CALL	$U\PRV
+	JR	C,q_err
+	CALL	$D\PRV
+	JR	C,q_err
+	CALL	$LnPRT
+	LD	A,2
+	CALL	SCROLL
+	JP	$U\PRT
+;-----
+q_err
+	CALL	C,$ERROR
+
+	PUSH	AF
+	CALL	$LnPRT
+	POP	AF
+	JP	U_BEEP
+;-----
+PgDn
+	LD	B,(IX+Y_SIZE)
+	DEC	B
+	DEC	B
+pgdn_1
+	PUSH	BC
+	CALL	$D\NXT
+	POP	BC
+	JR	C,aa_err
+	PUSH	BC
+	LD	HL,($linnu)
+	INC	HL
+	LD	($linnu),HL
+	CALL	$Ln_Q
+	POP	BC
+	DJNZ	pgdn_1
+	JR	aa_ex
+;-----
+PgUp
+	LD	B,(IX+Y_SIZE)
+	DEC	B
+	DEC	B
+pgup_1
+	PUSH	BC
+	CALL	$U\PRV
+	POP	BC
+	JR	C,qq_err
+	PUSH	BC
+	CALL	$Ln_Q
+	POP	BC
+	DJNZ	pgup_1
+	JR	qq_ex
+;-----
+aa
+	LD	C,$kwait
+	RST	16
+aa_1
+	LD	C,$ktest
+	RST	16
+	JR	NZ,aa_ex
+
+	CALL	$D\NXT
+	JR	C,aa_err
+
+;9.6.99: % indication:
+	LD	HL,$D_PTR
+	LD	DE,$U_PTR
+	LD	BC,3
+	LDIR
+
+	LD	HL,($linnu)
+	INC	HL
+	LD	($linnu),HL
+	CALL	$Ln_Q8
+	JR	aa_1
+;-----
+aa_err
+	PUSH	AF
+	CALL	$U\SET
+	POP	AF
+aa_er1
+	CALL	C,$ERROR
+aa_ex
+	CALL	$U\SET
+aa_ex1
+	CALL	$LnPRT
+	CALL	$UEDWT
+	CALL	C,$ERROR
+	RET
+;-----
+qq_err
+	PUSH	AF
+	CALL	$D\SET
+	POP	AF
+	CALL	C,$ERROR
+qq_ex
+	CALL	$D\SET
+	JR	aa_ex1
+;-----
+qq
+	LD	C,$kwait
+	RST	16
+qq_1
+	LD	C,$ktest
+	RST	16
+	JR	NZ,qq_ex
+
+	CALL	$U\PRV
+	JR	C,qq_err
+	CALL	$Ln_Q8
+	JR	qq_1
+;-----
+HLPATH	DEFM	/S:SHELL\HELP\tv.hlp/
+	DEFB	13
+helpID	DEFS	4
+INHLP	NOP
+HELP
+	LD	HL,INHLP
+	LD	A,(HL)
+	OR	A
+	JP	NZ,HLPEX
+
+	LD	IX,helpID ; 21.9.99
+	LD	C,$p_sta
+	RST	16
+
+	LD	HL,HLPATH
+	LD	C,$comst
+	RST	16
+	RET	C
+	RET	NZ
+	EXX
+	LD	C,$find
+	RST	16
+	RET	C
+
+	LD	A,-1
+	LD	(INHLP),A
+	JP	start
+;-----
+tunlin	DEFM	/viewtune/
+	DEFB	13
+tune
+TUNCSR	LD	A,0
+	OR	A
+	RET	NZ
+
+	LD	IX,curID
+	CALL	P_STA
+
+; open SHELL or smth
+	LD	IX,viewID
+	INC	C
+	XOR	A
+	RST	16
+	RET	C
+
+	CALL	TY_42
+	RET	C
+
+	LD	HL,tunlin
+	LD	BC,#8800+$run
+	LD	IX,viewID
+	RST	16
+	RET	C
+
+	LD	IX,curID
+TUNEX
+	LD	C,$g_sta
+	XOR	A
+	RST	16
+	RET	C
+TUNEX1
+	CALL	TY_CUR
+	RET	C
+
+	JP	RSTRT
+;-----
+TY_CUR
+$TYCHN	EQU	$+2
+	LD	BC,$swtyp
+	RST	16
+	RET
+;-----
+CORNER
+;"podfarniki"
+	LD	HL,#5800
+	LD	B,L ; 0
+	LD	C,(IX); X
+	INC	C
+	ADD	HL,BC
+	LD	A,(IX+1); Y
+	INC	A
+	CALL	A_32
+	LD	(ULcorn+1),HL
+	LD	C,(IX+3)
+	DEC	C
+	DEC	C
+	DEC	C
+	LD	B,0
+	ADD	HL,BC
+	LD	(URcorn+1),HL
+	LD	A,(IX+2)
+	SUB	3
+	CALL	A_32
+	LD	(DRcorn+1),HL
+	LD	HL,(ULcorn+1)
+	ADD	HL,BC
+	LD	(DLcorn+1),HL
+	RET
+;-----
+U_BEEP
+	LD	HL,(ULcorn+1)
+URcorn	LD	DE,0
+	JR	BEEP
+;-----
+D_BEEP
+	LD	HL,(DRcorn+1)
+DLcorn	LD	DE,0
+	JR	BEEP
+;-----
+L_BEEP
+	LD	HL,(DLcorn+1)
+ULcorn	LD	DE,0
+	JR	BEEP
+;-----
+R_BEEP
+	LD	HL,(URcorn+1)
+DRcorn	LD	DE,0
+BEEP
+	CALL	INVER
+	LD	B,0
+	LD	A,($BORD)
+1$
+;      LD   C,A
+;      LD   A,($VWCSR)
+;      RLA
+;      JR   NC,2$
+
+;      LD   A,C
+	OUT	(-2),A
+	XOR	#10
+2$
+	PUSH	BC
+	LD	B,#80
+	DJNZ	$
+	POP	BC
+	DJNZ	1$
+
+	CALL	INVER
+	LD	A,$EOT
+	SCF
+	RET
+;-----
+INVER
+;      LD   A,($VWCSR)
+;      RRA
+;      RET  NC
+
+	LD	A,(HL)
+	AND	7
+	RLA
+	RLA
+	RLA
+	LD	B,A
+	LD	A,(HL)
+	RRA
+	RRA
+	RRA
+	AND	7
+	OR	B
+	LD	B,A
+	LD	A,(HL)
+	AND	#C0
+	OR	B
+	LD	(HL),A
+	LD	(DE),A
+	RET
+;-----
+A_32
+	RRCA
+	RRCA
+	RRCA
+	LD	C,A
+	AND	#1F
+	LD	B,A
+	LD	A,C
+	AND	#E0
+	LD	C,A
+	ADD	HL,BC
+	RET
+;-----
+FILE	DEFM	|12345678.123D|
+LC_VEC	DEFB	0,0,3,0,0,#80,0,0
+LIN	DEFM	|L:    0|
+COL	DEFM	| C:  0|
+PER100	DEFM	| 100%|
+	DEFB	13
+$UP_WT
+	LD	HL,LC_VEC
+	LD	A,(IX)
+	LD	(HL),A
+	INC	HL
+	LD	A,(IX+1) ; YC
+	DEC	A
+	DEC	A
+	LD	(HL),A
+	LD	HL,($EDVEC+3)
+	LD	(LC_VEC+3),HL
+	LD	HL,($EDVEC+6)
+	LD	(LC_VEC+6),HL
+
+;      LD   A,($VWCSR)
+;      BIT  6,A
+;      RET  Z
+
+	LD	IX,LC_VEC
+	XOR	A
+	JP	$WISE
+;-----
+UP_STR
+	CALL	LN_TST
+;      JR   NC,UPSEX
+
+	LD	IX,LC_VEC
+	LD	C,$adrwt
+	RST	16
+
+WTPOS	LD	HL,#100
+	LD	C,$wtpos
+	RST	16
+	LD	HL,FILE
+	INC	C ; $str
+	RST	16
+UPSEX
+	LD	IX,$EDVEC
+	RET
+;-----
+$Ln_Q8
+	LD	A,($linnu)
+	AND	#F
+	RET	NZ
+$Ln_Q
+	PUSH	IX
+	LD	IX,LC_VEC
+	LD	HL,#102
+	LD	C,$wtpos
+	RST	16
+	POP	IX
+
+	CALL	LN_TST
+;      RET  NC
+
+;      LD   HL,LIN+2
+;      LD   BC,#500+$lnstr
+	LD	C,$str
+	RST	16
+	RET
+;-----
+LN_TST
+;      LD   A,($VWCSR)
+;      AND  #40;BIT 6
+;      RET  Z ; NC
+
+;      LD   A,(LC_VEC+1)
+;      INC  A
+;      JR   Z,1$
+
+;      CP   23
+;      RET  NC
+;1$
+;      SCF
+
+;percent:
+;% = $U_PTR *100 / $F_LEN
+
+; % TEST
+
+	LD	HL,($U_PTR)
+	LD	A,($U_PTR+2)
+;*100 = *25*4, 25=16+8+1
+;var 1:AHL=DE*100:
+;var 2:HL'HL=DE'DE*100:
+	LD	E,L
+	LD	D,H
+	EXX
+	LD	L,A
+	LD	E,A
+	EX	AF,AF'
+	XOR	A
+	LD	H,A
+	LD	D,A
+	EX	AF,AF'
+	EXX
+;E'DE*8:  (E'=A, D'=A')
+	SLA	E
+	RL	D
+	RLA
+	EX	AF,AF'
+	RLA
+	EX	AF,AF'
+
+	SLA	E
+	RL	D
+	RLA
+	EX	AF,AF'
+	RLA
+	EX	AF,AF'
+
+	SLA	E
+	RL	D
+	RLA
+	EX	AF,AF'
+	RLA
+	EXX
+	LD	D,A
+	EX	AF,AF'
+	LD	E,A
+	EXX
+
+;9: HL'HL += DE'DE
+
+	ADD	HL,DE
+	EXX
+	ADC	HL,DE
+	EXX
+;16:
+	SLA	E
+	RL	D
+	EXX
+	RL	E
+	RL	D
+	EXX
+;25:
+	ADD	HL,DE
+	EXX
+	ADC	HL,DE
+	EXX
+;100:
+	SLA	L
+	RL	H
+	EXX
+	RL	L
+	RL	H
+	EXX
+
+	SLA	L
+	RL	H
+	EXX
+	RL	L
+	RL	H
+	EXX
+
+;DIV:
+	LD	DE,($F_LEN-1)
+	LD	A,($F_LEN+1)
+	EXX
+	LD	E,A
+	LD	D,0
+	EXX
+	OR	D
+	OR	E
+	JR	Z,9$
+
+;B = HL'HL / DE'DE:
+
+	LD	B,-1
+	OR	A
+0$
+	SBC	HL,DE
+	EXX
+	SBC	HL,DE
+	EXX
+	INC	B
+	JR	NC,0$
+
+2$
+	LD	E,B
+	LD	HL,PER100+1
+	CALL	D_A3
+9$
+	LD	DE,($linnu)
+	LD	HL,LIN+2
+	LD	A,5
+	OR	A
+	JR	D_A
+;-----
+$LnPRT
+	CALL	LN_TST
+;      RET  NC
+LNP_1
+	PUSH	IX
+	LD	IX,LC_VEC
+	LD	HL,#100
+	LD	C,$wtpos
+	RST	16
+	LD	HL,LC_VEC+8
+	INC	C ; $str
+	RST	16
+	POP	IX
+	RET
+;-----
+$COLPR
+	LD	DE,($EDVEC+X_skip)
+	LD	HL,COL+3
+	CALL	D_A3
+	JR	$LnPRT;LNP_1
+;-----
+D_A3
+	XOR	A
+	LD	D,A
+	LD	A,3
+D_A
+	LD	BC,#A00+$d_a
+	RST	16
+	RET
+;-----
+EDADR
+	PUSH	HL
+	LD	C,$g_cnf
+	RST	16
+
+	EXX
+	LD	BC,5
+	ADD	HL,BC
+	LD	E,(HL)
+	INC	HL
+	LD	D,(HL)
+	INC	HL
+	LD	A,(HL)
+	POP	HL
+	RET
+;-----
+CREATE
+	LD	HL,$BOTTM+#200
+CRE_1
+	CALL	EDADR
+;A=EDSIZ, DE=ADCAT
+
+	EX	DE,HL
+	OR	A
+	SBC	HL,DE
+	LD	DE,(TUNCSR+1)
+	INC	E
+	DEC	E
+	JR	NZ,CRE_2
+
+	ADD	A,H
+CRE_2
+	LD	C,B ;0
+	RST	16
+
+	LD	A,#F6
+	LD	(AQUI+1),A
+	RET
+;-----
+SCROLL
+; increasing the window
+	EX	AF,AF'
+	LD	HL,#5A0
+	LD	D,(IX+X_COOR)
+	LD	A,(IX+X_SIZE)
+	ADD	A,D
+	SUB	33
+	LD	E,A
+	JR	Z,1$
+
+	INC	(IX+X_SIZE)
+	JR	2$
+;-----
+1$
+	LD	HL,0
+2$
+	INC	D
+	JR	Z,3$
+
+	DEC	(IX+X_COOR)
+	INC	(IX+X_SIZE)
+	JR	4$
+;-----
+3$
+	LD	HL,0
+4$
+	EX	AF,AF'
+	LD	C,$scrol
+	RST	16
+
+	INC	E
+	DEC	E
+	JR	Z,5$
+	
+	DEC	(IX+X_SIZE)
+5$
+	INC	D
+	DEC	D
+	RET	Z
+
+	INC	(IX+X_COOR)
+	DEC	(IX+X_SIZE)
+	RET
+;-----
+ISDOS
+	CALL	P_TXID
+	CALL	TY_42
+;      XOR  A
+;      LD   ($CLS+1),A
+	JR	PANEL
+;-----
+G_DEV
+	LD	C,$g_curs
+	RST	16
+	EXX
+	LD	A,7
+	SUB	B
+	LD	C,$shsubr
+	RST	16
+	RET	C
+	CP	#F1
+	JR	NZ,GSH_FF
+
+	LD	A,#F0
+	JR	GSH_00
+;-----
+PANEL	LD	A,3
+	AND	3
+	LD	A,3
+	LD	(PANEL+1),A
+	LD	A,#F0
+	JR	Z,$+4
+
+	LD	A,#F8
+GSH_0
+	LD	C,$shsubr
+	RST	16
+	RET	C
+GSH_FF
+	LD	A,-1
+	LD	C,$shsubr
+	RST	16
+	RET	C
+
+	CP	8
+	JR	C,G_DEV
+	CP	#17
+	JR	Z,GSH_00
+	CP	#10
+	JR	NZ,1$
+
+	LD	HL,PANEL+1
+	RES	1,(HL)
+	CALL	$MARK
+	CALL	clPAN
+	LD	IX,textID
+	JP	TUNEX
+;-----
+1$
+	CP	#D
+	JR	NZ,GSH_FF
+;ENTER
+	LD	C,$g_curs
+	RST	16
+	LD	C,$opnum
+	RST	16
+	RET	C
+
+	EXX
+	LD	BC,11
+	ADD	HL,BC
+	BIT	5,(HL)
+	JR	Z,G_FILE
+;Open cat:
+
+	LD	A,#D
+	LD	C,$shsubr
+	RST	16
+	RET	C
+GSH_00
+	LD	HL,PANEL+1
+	RES	0,(HL)
+	JR	GSH_0
+;-----
+G_FILE
+	LD	HL,cplCSR+1
+	LD	A,(HL)
+	LD	(cplOLD+1),A
+	XOR	A
+	LD	(HL),A
+
+	LD	(SWAP+1),A
+	LD	($F_CSR+1),A
+
+	LD	HL,textID
+	LD	DE,$swpID
+	LD	C,4
+	LDIR
+
+	LD	HL,$EDVEC
+;      LD   DE,$SWVEC
+	LD	C,$SWPSZ
+	LDIR
+
+	CALL	clPAN
+	JP	G_CURS
+;-----
+SWAP	LD	A,7
+	OR	A
+	RET	NZ
+
+	LD	DE,$swpID
+	PUSH	DE
+	POP	IX
+	LD	C,$g_sta
+	RST	16
+	RET	C
+
+	LD	HL,textID
+	LD	BC,4
+	CALL	CAMBIO
+
+	LD	HL,$EDVEC
+;      LD   DE,$SWVEC
+	LD	C,$SWPSZ
+	CALL	CAMBIO
+
+	LD	HL,cplCSR+1
+	LD	A,(HL)
+cplOLD	LD	(HL),0
+	LD	(cplOLD+1),A
+
+	JP	TUNEX1
+;-----
+CAMBIO
+1$
+	LD	A,(DE)
+	LDI
+	DEC	HL
+	LD	(HL),A
+	INC	HL
+	JP	PE,1$
+
+	RET
+;-----
+OLDVEC
+	LD	HL,$SAVVA
+	JR	UDLR
+VEC_U
+	LD	HL,U_VEC
+	JR	UDLR
+VEC_D
+	LD	HL,D_VEC
+	JR	UDLR
+VEC_L
+	LD	HL,L_VEC
+	JR	UDLR
+VEC_R
+	LD	HL,R_VEC
+UDLR
+	LD	DE,$EDVEC
+	LD	BC,4
+	LDIR
+	JP	RSTRT
+;-----
+wet	DEFM	|wet|
+edt	DEFM	|edt|
+U_VEC	DEFB	-1,1,12,34
+D_VEC	DEFB	-1,13,12,34
+L_VEC	DEFB	-1,1,24,17
+R_VEC	DEFB	16,1,24,17
+;-----
+clPAN
+	LD	C,$g_cur
+	RST	16
+	EXX
+	PUSH	HL
+	POP	IX
+	LD	C,$box
+	XOR	A
+	LD	D,A
+	LD	E,A
+	DEC	A
+	RST	16
+	LD	DE,#202
+	LD	A,-1
+	RST	16
+;+
+	XOR	A
+	LD	(#477F),A
+	LD	(#457F),A
+;-
+	RET
+;-----
+$WETST
+	LD	C,$bkfcb
+	RST	16
+	EXX
+	LD	BC,8
+	ADD	HL,BC
+	LD	A,C ; 8
+	LD	($EDCSR),A
+	LD	DE,wet
+	CALL	CMP_3
+	JR	NZ,2$
+
+	LD	IX,$EDCSR
+	XOR	A
+	LD	HL,#80+edcsr
+	LD	DE,$EVBOT-$EDCSR
+	LD	C,$rpart
+	RST	16
+	RET	C
+
+	LD	HL,STAMP
+	PUSH	HL
+	LD	DE,wet
+	CALL	CMP_3
+	POP	HL
+	JR	Z,1$
+
+	LD	DE,edt
+	CALL	CMP_3
+	JP	NZ,QUIT
+1$
+	RES	7,(IX) ;view
+	LD	IX,$EDVEC
+2$
+	LD	HL,$U_PTR
+	LD	B,5
+
+	LD	(HL),0
+	INC	HL
+	DJNZ	$-3
+
+	CALL	P_TXID
+	LD	IX,$EDVEC
+	JP	$gflen
+;-----
+$CONVR
+	LD	C,$bkfcb
+	RST	16
+	EXX
+	LD	DE,FILE
+	LD	C,$convr
+	RST	16
+	PUSH	DE
+	EXX
+	DEC	DE
+	POP	HL
+	EX	DE,HL
+	XOR	A
+	SBC	HL,DE
+	LD	B,L
+;+
+	PUSH	HL
+	LD	HL,WTPOS+2
+	LD	(HL),1
+	LD	A,($EDVEC+7)
+	SUB	B
+	DEC	A
+	LD	(WTPOS+1),A
+	CP	#D
+	JR	NC,$+3
+
+	INC	(HL)
+
+	POP	HL
+;+
+	LD	A,($EDCSR)
+	RRA
+	JR	NC,3$
+
+	ADD	HL,DE
+2$
+	DEC	HL
+	LD	A,(HL)
+	CP	"."
+	JR	NZ,2$
+
+	EX	DE,HL
+	INC	DE
+	LD	HL,$FTYPE
+	LD	BC,3
+	LDIR
+	LD	A,#D
+	LD	(DE),A
+3$
+	LD	A,-1
+	LD	($BLOCK+2),A
+	RET
+;-----
+P_TXID
+	LD	IX,textID
+P_STA
+	XOR	A
+	LD	C,$p_sta
+	RST	16
+	RET
+;**;**

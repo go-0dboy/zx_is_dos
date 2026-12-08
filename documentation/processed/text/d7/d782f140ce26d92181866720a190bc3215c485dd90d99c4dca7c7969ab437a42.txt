@@ -1,0 +1,46 @@
+	DEFM	|BHY6|
+	DEFM	|5TGV|
+	DEFM	|NJU7|
+	DEFM	|4RFC|
+	DEFM	|MKI8|
+	DEFM	|3EDX|
+	DEFB	#E,"L","O","9"
+	DEFM	|2WSZ|
+	DEFB	" ",#D,"P","0"
+	DEFM	|1QA|
+	DEFB	0,1
+
+; Cs/DIG
+	DEFB	#C,7,6,4,5,8,#A,#B,9,#F
+; Ss/DIG-ђ“‘
+	DEFB	"љ","Ѓ","†","‰","ќ",8,#A,#B,9,"ћ"
+	DEFM	|0123456789| ;    DIG-ђ“‘
+	DEFM	|_!@#$%&'()| ; Ss/DIG-LAT
+
+; Ss/LAT
+	DEFB	16
+	DEFM	Ы*?\Ы
+	DEFB	20
+	DEFM	Ы{}^-+=.,;"Ы
+	DEFB	21
+	DEFM	Ы<|>]/Ы
+	DEFB	19
+	DEFM	Ы`[:Ы
+
+; Ss/ђ“‘
+	DEFB	16
+	DEFM	Ы*?\Ы
+	DEFB	20
+	DEFM	Ы{}^-+=.,;"Ы
+	DEFB	21
+	DEFM	Ы<|>]/Ы
+	DEFB	19
+	DEFM	Ы`[:Ы
+
+ђ“‘	DEFM	|”€‘‚ЉЂЏђ™Ћ‹„њ’‡•–…›Ќ�Њ“—ѓџ|
+Cs_GRF	DEFM	"іФЅЧТ¶сЖёШµєѕПНуД·ЗрСтЦРХУ"
+GRF	DEFM	"іИЩЕВґЯМ»О№єјКНЭДїГЮЛЬЪБЙА"
+
+GrCDig	DEFB	#C,"ф","х",4,5,8,#A,#B,9,#F
+GrfDig	DEFB	12,"°","±","І","Ы",8,#A,#B,9,#F
+

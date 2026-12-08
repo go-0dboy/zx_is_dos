@@ -1,0 +1,21 @@
+scr:Q:SHELL\exescr /w
+txt:Q:SHELL\tv
+bat:Q:SHELL\tv
+doc:Q:SHELL\tv
+dpr:Q:SHELL\tv
+wet:Q:SHELL\tv
+hlp:Q:SHELL\tv
+shw:Q:SHELL\tv
+mnu:Q:SHELL\tv
+c  :Q:SHELL\tv
+cpp:Q:SHELL\tv
+asm:Q:SHELL\tv
+kar:Q:SHELL\tv
+cat:Q:SHELL\tv
+pas:Q:SHELL\tv
+bak:Q:SHELL\tv
+cod:Q:UTIL\menu Q:UTIL\UTIL_2\view_.mnu
+com:Q:UTIL\menu Q:UTIL\UTIL_2\view_.mnu
+res:Q:UTIL\menu Q:UTIL\UTIL_2\view_.mnu
+ovr:Q:UTIL\menu Q:UTIL\UTIL_2\view_.mnu
+obj:Q:UTIL\menu Q:UTIL\UTIL_2\view_.mnu

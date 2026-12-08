@@ -1,0 +1,73 @@
+;... программа сделана опять-таки "по
+;заказу" Сергея Колотова. Это процедура
+;заполнения экрана заданным атрибутом.
+;Закрашивание идет по закрученной по
+;часовой стрелки спирали. Скорость работы
+;программы регулируется в широких
+;пределах.
+;(c) Командин И. (ZX-MANIACS), г. Калуга.
+;Источник: "ZX-Ревю" N7-8-9-10/1997 г.
+;Доработка для iS-DOS:
+;Евгений Илясов, 11.3.04.
+
+       ORG  24000
+
+COLOUR EQU  9        ;Заливаемый атрибут
+PAUSE  EQU  500      ;Скорость заливки
+       LD   HL,22528
+       LD   B,12
+LOOP   PUSH HL
+       LD   A,B
+       ADD  A,A
+       ADD  A,8
+L1     LD   (HL),COLOUR
+       INC  HL
+       DEC  A
+       CALL WAIT
+       JR   NZ,L1
+       LD   A,B
+       ADD  A,A
+       DEC  HL
+       LD   DE,32
+L2     LD   (HL),COLOUR
+       ADD  HL,DE
+       DEC  A
+       CALL WAIT
+       JR   NZ,L2
+       SBC  HL,DE
+       LD   A,B
+       ADD  A,A
+       ADD  A,8
+L3     LD   (HL),COLOUR
+       DEC  HL
+       DEC  A
+       CALL WAIT
+       JR   NZ,L3
+       INC  HL
+       LD   A,B
+       ADD  A,A
+L4     LD   (HL),COLOUR
+       SBC  HL,DE
+       DEC  A
+       CALL WAIT
+       JR   NZ,L4
+       POP  HL
+       LD   DE,33
+       ADD  HL,DE
+       DJNZ LOOP
+
+       XOR  A
+       LD   A,#F4    ;Возврат в iS-DOS
+       RET           ;с перерисовкой панелей
+
+WAIT   PUSH BC       ;Подпрограммы
+       PUSH AF
+       LD   BC,PAUSE
+WAIT1  DEC  BC
+       LD   A,B
+       OR   C
+       JR   NZ,WAIT1
+       POP  AF
+       POP  BC
+       RET
+

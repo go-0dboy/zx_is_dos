@@ -1,0 +1,129 @@
+; % TEST
+
+	ORG	24000
+
+	LD	C,#A0
+	NOP
+
+	LD	HL,($E_PTR)
+	LD	A,($E_PTR+2)
+;*100 = *25*4, 25=16+8+1
+;var 1:AHL=DE*100:
+;var 2:HL'HL=DE'DE*100:
+	LD	E,L
+	LD	D,H
+	EXX
+	LD	L,A
+	LD	E,A
+	EX	AF,AF'
+	XOR	A
+	LD	H,A
+	LD	D,A
+	EX	AF,AF'
+	EXX
+;E'DE*8:  (E'=A, D'=A')
+	SLA	E
+	RL	D
+	RLA
+	EX	AF,AF'
+	RLA
+	EX	AF,AF'
+
+	SLA	E
+	RL	D
+	RLA
+	EX	AF,AF'
+	RLA
+	EX	AF,AF'
+
+	SLA	E
+	RL	D
+	RLA
+	EX	AF,AF'
+	RLA
+	EXX
+	LD	D,A
+	EX	AF,AF'
+	LD	E,A
+	EXX
+
+;9: HL'HL += DE'DE
+
+	ADD	HL,DE
+	EXX
+	ADC	HL,DE
+	EXX
+;16:
+	SLA	E
+	RL	D
+	EXX
+	RL	E
+	RL	D
+	EXX
+;25:
+	ADD	HL,DE
+	EXX
+	ADC	HL,DE
+	EXX
+;100:
+	SLA	L
+	RL	H
+	EXX
+	RL	L
+	RL	H
+	EXX
+
+	SLA	L
+	RL	H
+	EXX
+	RL	L
+	RL	H
+	EXX
+
+;DIV:
+
+	LD	DE,($F_LEN-1)
+	LD	A,($F_LEN+1)
+	EXX
+	LD	E,A
+	LD	D,0
+	EXX
+	OR	D
+	OR	E
+	JR	Z,9$
+
+;B = HL'HL / DE'DE:
+
+	LD	B,0
+	OR	A
+0$
+	SBC	HL,DE
+	EXX
+	SBC	HL,DE
+	EXX
+	INC	B
+	JR	NC,0$
+
+	LD	E,B
+	LD	HL,#126
+	LD	C,$typos
+	RST	16
+
+	LD	HL,PER100
+	LD	BC,#A00+$d_a
+	XOR	A
+	LD	D,A
+	LD	A,3
+	RST	16
+
+	LD	C,$str
+	RST	16
+9$
+	XOR	A
+	RET
+
+PER100	DEFM	|100%|
+	DEFB	13
+	DEFB	#77
+$F_LEN	DEFW	#A12
+$E_PTR	DEFB	#11,#11,5

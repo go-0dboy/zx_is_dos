@@ -1,0 +1,53 @@
+;(14.1.96   -g_type)
+;24.12.95   PRN
+; 28.7.94   RET if BREAK
+; 26.9.93   KOI_7
+; 19.5.92
+
+	ORG	#10
+
+g_type	EQU	18
+
+	DEFW	$INI
+	DEFW	MAIN
+	DEFW	$EMPTY
+PRN	DEFW	$PRINT
+WILD	DEFB	3,1
+	DEFS	3
+	DEFB	1
+	DEFS	2
+*******
+MAIN
+	LD	HL,PRN+2
+	CP	#D
+	JR	NZ,Print
+
+	BIT	0,(HL)
+	JR	Z,Print
+
+	CALL	Print
+	RET	C
+
+	LD	A,#A
+Print
+	CP	5
+	JR	NZ,1$
+
+0$	LD	HL,0
+       LD   DE,#1B2A
+	SBC	HL,DE
+	JR	NZ,1$
+
+	LD	A,(WILD+1)
+1$
+	LD	HL,0$+1
+	EX	AF,AF'
+	LD	A,(HL)
+	INC	HL
+	LD	(HL),A
+	DEC	HL
+	EX	AF,AF'
+	LD	(HL),A
+	LD	HL,(PRN)
+	JP	(HL)
+;**;**

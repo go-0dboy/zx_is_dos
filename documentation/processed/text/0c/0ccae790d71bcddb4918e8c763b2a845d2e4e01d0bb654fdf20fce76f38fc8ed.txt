@@ -1,0 +1,62 @@
+key	EQU	7
+ktest	EQU	9
+
+$PRINT
+	LD	E,A
+WAIT
+	EI
+	LD	C,ktest
+	RST	16
+	JR	Z,READY
+
+	LD	C,key
+	RST	16
+	CP	#10
+	JR	Z,BREAK
+	CP	#16
+	JR	Z,BREAK
+READY
+	DI
+	LD	C,E
+1$
+	IN	A,(#FE)
+	RLCA
+	JP	C,1$
+
+	LD	B,#08
+	CALL	Out_5
+2$
+	RRC	C
+	CALL	C,Out_8F
+	CALL	NC,Out_5
+	DEC	B
+	JR	NZ,2$
+
+	CALL	Out_8F
+	CALL	Out_8F
+	XOR	A
+$LPEND
+	EI
+$EMPTY
+$INI
+	RET
+;--------
+Out_8F
+	LD	A,#8F
+       JR   out
+Out_5
+	LD	A,#05
+out
+	OUT	(#FE),A
+	LD	A,#28
+4$
+	DEC	A
+	JR	NZ,4$
+;      DEFS ?
+	RET	; ??
+;--------------------
+BREAK
+	LD	A,151 ;Erbrk
+	SCF
+	RET
+;**;**

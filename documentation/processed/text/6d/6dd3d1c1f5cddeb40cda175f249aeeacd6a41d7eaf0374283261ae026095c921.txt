@@ -1,0 +1,152 @@
+;МОДУЛЬ RST.AS
+;Линкуется к программам на Ассемблере,
+;использующим системные функции
+
+$creat  EQU     0       ;Управление
+$clear  EQU     1       ;устройствами
+$flush  EQU     2
+$modwr  EQU     3
+$unird  EQU     4
+$mltrd  EQU     5
+$quard  EQU     6
+$ttyin  EQU     7
+
+$kwait  EQU     8
+$ktest  EQU     9
+$ttyou  EQU     10
+$prcpl  EQU     11
+$prapd  EQU     12
+$dread  EQU     13
+$write  EQU     14
+$binit  EQU     15
+
+$g_cnf  EQU     16
+$g_ked  EQU     17
+$g_tyd  EQU     18
+$g_bld  EQU     19
+$g_drv  EQU     20
+$stchn  EQU     22
+$delch  EQU     23
+
+$crchn  EQU     24
+$newch  EQU     25
+$swkey  EQU     26
+$swtyp  EQU     27
+$swblk  EQU     28
+$ldnew  EQU     29
+$l_im2  EQU     30
+$erdrv  EQU     31
+;------------------------------
+$open   EQU     32      ;Файловая служба
+$open1  EQU     33
+$mkdir  EQU     34
+$crfil  EQU     35
+$erfil  EQU     36
+$fopen  EQU     37
+$opnum  EQU     38
+$gname  EQU     39
+
+$putf   EQU     40
+$rpart  EQU     41
+$wpart  EQU     42
+$rifle  EQU     43
+$wifle  EQU     44
+$grvbl  EQU     45
+$modo   EQU     46
+$fadd   EQU     47
+
+$fcut   EQU     48
+$eadd   EQU     49
+$ecut   EQU     50
+$g_cat  EQU     51
+$find   EQU     52
+$bkfcd  EQU     53
+$p_sta  EQU     54
+$g_sta  EQU     55
+
+$distr  EQU     56
+$retrn  EQU     57
+$paste  EQU     58
+$crf__  EQU     59
+$erf__  EQU     60
+$rvblk  EQU     61
+$wvblk  EQU     62
+$free   EQU     63
+;-------------------------------
+$oparm  EQU     64      ;Работа с коман-
+$fmrst  EQU     65      ;дной строкой
+$comst  EQU     66
+$opcat  EQU     67
+$exeba  EQU     68
+$g_com  EQU     69
+$trans  EQU     70
+$g_way  EQU     71
+
+$run    EQU     72
+$p_com  EQU     73
+$dvtrn  EQU     74
+$newco  EQU     75
+$newca  EQU     76
+$rcdel  EQU     77
+$cp_ir  EQU     78
+$convr  EQU     79
+
+$fncor  EQU     80
+$fndev  EQU     81
+$opres  EQU     82
+$exere  EQU     83
+$swrun  EQU     84
+;----------------------------
+                    ;Оконная служба
+$wt     EQU     97
+$box    EQU     98
+$awt    EQU     99
+$awtc   EQU     100
+$lwt    EQU     101
+$adrwt  EQU     102
+$lenwt  EQU     103
+
+$prstr  EQU     104
+$iniwt  EQU     105
+$panel  EQU     106
+$wtpos  EQU     107
+$str    EQU     108
+$lnstr  EQU     109
+$smbgt  EQU     110
+$beep   EQU     111
+
+$scrol  EQU     112
+$tylin  EQU     113
+$g_scr  EQU     114
+$cls    EQU     115
+$y___   EQU     118
+$n___   EQU     119
+
+$cr^on  EQU     120
+$cr^of  EQU     121
+$d_a    EQU     124
+$a_d    EQU     125
+$analy  EQU     126
+$edstr  EQU     127
+;------------------------------
+$shel0  EQU     128     ;Оболочка
+$shel1  EQU     129
+$shel2  EQU     130
+$pnvie  EQU     131
+$shout  EQU     132
+$p^csr  EQU     133
+$g_csr  EQU     134
+$g_mpa  EQU     135
+
+$ed_di  EQU     136
+$mmenu  EQU     137
+$g_cur  EQU     138
+$mwait  EQU     139
+$g_dev  EQU     140
+$shsub  EQU     142
+$cpfil  EQU     143
+$shpan  EQU     144
+
+$menu   EQU     145
+$funct  EQU     146
+;----------------------------

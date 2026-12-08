@@ -1,0 +1,656 @@
+;24.11.95   $MARK
+; 13.9.95   cplCSR=0 when next file
+; U_PTR=F_LI1 if on the screen
+;  6.9.95   cplCSR
+;  5.9.95   find in marked files
+;  3.9.95   ignore CASE
+;  9.3.95   $UP_WT
+;  6.2.95   $WISE2, $SETLN
+;  2.1.95   LAPSA: TAB: DEC (HL)
+;  6.12.94  INXS
+; 22.11.94  $WISE
+; 27.10.94  17:38 MODEL
+; 17.11.92  16:15 -linnu
+; 27.4.92   22:24
+; 16.1.92   18:17
+
+; vwfnd.as
+; view find
+
+x_size	EQU	7
+x_skip	EQU	9
+Ewcsr	EQU	10
+
+BUFF	EQU	#5B00
+MODLN	EQU	BUFF+2
+MODEL	EQU	BUFF+4
+MODSZ	EQU	38
+BUFSZ	EQU	MODSZ*2
+SUBST	EQU	MODEL+MODSZ
+DBUF	EQU	SUBST+MODSZ
+
+	.GLOB	`MODEL,`LINE UP_STR
+	.GLOB	cplCSR cplOLD
+;-----
+`LINE	DEFB	1,2,3,14,#38,1,5,5
+	DEFM	|line:|
+;-----
+SET_U
+; HL=needed line Number
+; set E_PTR on it
+	EX	DE,HL
+SL_0
+	PUSH	DE
+	CALL	$Ln_Q8;$LnPRT
+	POP	DE
+
+	LD	HL,($EDVEC+31)
+	XOR	A
+	SBC	HL,DE
+	RET	Z
+
+	PUSH	DE
+	CALL	$uN_P
+	POP	DE
+	RET	C
+
+	LD	C,$ktest
+	RST	16
+	JR	Z,SL_0
+
+	LD	C,$key
+	RST	16
+	CP	" "
+	RET	Z
+
+	JR	SL_0
+;-----
+$MODEL
+	LD	IX,`MODEL
+	LD	C,$wt
+	LD	A,($EDVEC+Ewcsr)
+	BIT	3,A
+	LD	A,2
+	JR	Z,$+3
+
+	XOR	A
+	RST	16
+	LD	C,$adrwt
+	RST	16
+
+	LD	HL,(BUFF)
+	XOR	A
+	LD	DE,#C9C9
+	SBC	HL,DE
+	JR	Z,INMOD
+;SAUBER
+	LD	HL,MODLN
+	XOR	A
+	LD	(HL),A
+	LD	B,MODSZ*2+1
+CLEAR
+	INC	HL
+	LD	(HL),A
+	LD	A," "
+	DJNZ	CLEAR
+INMOD
+	LD	HL,#300
+	LD	C,$wtpos
+	RST	16
+
+	LD	HL,MODEL
+0$	LD	DE,#300
+	LD	BC,#4100+$smbgt
+	LD	A,MODSZ
+	RST	16
+	EXX
+	LD	(0$+1),DE
+	JR	Z,1$
+
+	CP	16
+	JR	Z,INXS
+;Case:
+	LD	A,8
+	LD	HL,$EDVEC+Ewcsr
+	XOR	(HL)
+	LD	(HL),A
+	AND	8
+	LD	C,$box
+	LD	DE,#202
+	JR	Z,$+4
+	LD	A,-1
+	RST	16
+	JR	INMOD
+;-----
+1$
+	CALL	INPEX
+	LD	HL,#C9C9
+	LD	(BUFF),HL
+INXS
+	LD	IX,$EDVEC
+	CALL	$WISE2
+	JR	EXIT
+;-----
+$SETLN
+	LD	IX,`LINE
+	LD	A,2
+	LD	C,$wt
+	RST	16
+START
+	LD	IX,`LINE
+	LD	C,$adrwt
+	RST	16
+
+	LD	DE,#107
+	LD	HL,($EDVEC+31)
+	LD	A,5
+	LD	C,$ed_dig
+	RST	16
+	LD	IX,$EDVEC
+	JR	NZ,LINEX
+
+	EXX
+	CALL	SET_U
+
+	JR	NC,LINEX
+ERREX
+	CP	101 ; EOF
+	SCF
+	RET	NZ
+LINEX
+	CALL	$UP_WT
+	JR	INXS
+;-----
+`MODEL	DEFB	1,16,6,30,7,-1,2,MODSZ
+	DEFM	|Модель:|
+	DEFB	3
+;-----
+$FPREV
+	XOR	A
+	LD	(EOF+1),A
+	CALL	FPREV
+	JR	C,EXIT
+
+	LD	A,(EOF+1)
+	OR	A
+	JR	NZ,EXIT
+FNDEX
+	CALL	X_SET
+EXIT
+;      LD   IX,$EDVEC
+;      CALL $D\SET
+;      CALL $U\SET
+;      CALL $LnPRT
+	JP	$Rstr2
+;-----
+$FNEXT
+;+
+	LD	A,(cplCSR)
+	OR	A
+	JR	Z,0$
+
+	LD	HL,($F_LI1+1)
+	LD	DE,($U_PTR+3)
+	SBC	HL,DE
+	JR	C,0$
+	JR	Z,0$
+
+	INC	H
+	DEC	H
+	JR	NZ,0$
+
+	LD	A,($EDVEC+2)
+	DEC	A
+	DEC	A
+	CP	L
+	JR	C,0$
+
+	LD	B,L
+10$
+	PUSH	BC
+	CALL	$U\NXT
+	POP	BC
+	RET	C
+
+	DJNZ	10$
+0$
+FNEX_1
+	XOR	A
+	LD	(EOF+1),A
+	CALL	FNEXT
+	JR	C,EXIT
+
+EOF	LD	A,0
+	OR	A
+	JP	Z,FNDEX
+
+	CALL	$NxMaF
+	RET	C
+
+	JR	Z,FNEX_1
+EXIT1	JR	EXIT
+;-----
+$NxMaF
+; Next MARKED file:
+	CALL	^_CSR
+
+	PUSH	HL
+	ADD	HL,BC
+	LD	E,(HL)
+	INC	HL
+	LD	A,(HL)
+	POP	HL
+
+	AND	2
+	JR	Z,EXIT1
+
+	INC	E
+;HL=array, E=searched file:
+	LD	C,$gmpan
+	RST	16
+	CP	E
+	JR	C,NOMORE
+1$
+	LD	A,(HL)
+	CP	E
+	JR	Z,2$
+
+	INC	HL
+	INC	HL
+	INC	B
+	JR	NZ,1$
+2$
+	LD	A,B
+	LD	C,$opnum
+	RST	16
+	RET	C
+
+	CALL	$WETST
+	RET	C
+	CALL	$CONVR
+	CALL	UP_STR
+	XOR	A
+	LD	(cplCSR+1),A
+	RET
+;-----
+NOMORE
+	CALL	$MARK
+	OR	-1
+	RET
+;-----
+$FIND1
+	CALL	FNEXT
+X_SET
+	LD	HL,($U_PTR+3)
+	LD	($F_LI1+1),HL
+	LD	A,(IX+xc)
+	LD	($F_X01+1),A
+	CP	(IX+x_skip)
+	JR	NC,1$
+
+	LD	(IX+x_skip),A
+1$
+	LD	HL,MODLN
+	ADD	A,(HL)
+	LD	($F_X11+1),A
+	SUB	(IX+x_size);xc+MODLN-x_size
+	JR	C,2$
+
+	LD	HL,$EDVEC+x_skip
+	CP	(HL)
+	JR	C,2$
+
+	LD	(HL),A
+2$
+	XOR	A
+	LD	(cplOLD+1),A
+	CPL
+	LD	(cplCSR+1),A
+	CALL	$LnPRT
+	JP	$COLPR
+;-----
+$FIND
+; HL=model; (HL-1)="
+	LD	DE,MODEL
+	LD	BC,#8000
+0$
+	LD	A,(HL)
+	LD	(DE),A
+	CP	#22   ;"
+	JR	Z,1$
+
+	CP	#D
+	RET	Z
+
+	INC	C
+	INC	HL
+	INC	DE
+	DJNZ	0$
+	RET
+;-----
+1$
+	LD	A,C
+INPEX
+	LD	(MODLN),A
+	LD	($F_CSR+1),A
+	RET
+;-----
+xc	EQU	8
+L_XC
+	LD	HL,$L_BUF
+	LD	C,(IX+xc)
+	LD	B,0
+	ADD	HL,BC
+	RET
+;-----
+COMPAR
+	CALL	L_XC
+	LD	DE,MODEL
+	LD	A,(MODLN)
+	LD	B,A
+CMP_R
+	LD	A,(DE)
+;+
+	BIT	3,(IX+Ewcsr)
+	JR	Z,1$
+; ignore UP/low case:
+	CALL	CASE
+	LD	C,A
+	LD	A,(HL)
+	CALL	CASE
+	CP	C
+	JR	2$
+;---
+1$
+;+
+	CP	(HL)
+2$
+	RET	NZ
+
+	INC	HL
+	INC	DE
+	DJNZ	CMP_R
+	RET
+;-----
+CASE
+;in:A=any character. Out:A=UPPER CASE
+	CP	"a"
+	RET	C
+	CP	"z"+1
+	JR	NC,2$
+1$
+	RES	5,A
+	RET
+2$
+	CP	"Я"+1
+	RET	C
+	CP	"п"+1
+	JR	C,1$
+
+	CP	"р"
+	RET	C
+	CP	"я"+1
+	RET	NC
+
+	XOR	#70
+	RET
+;-----
+FNEXT
+	CALL	ELG\L
+	RET	C
+
+	LD	HL,$F_CSR+1
+	LD	A,(HL)
+	LD	(HL),0
+	OR	A
+	JR	Z,FN_1
+
+	LD	A,1
+	ADD	A,(IX+xc)
+	LD	(IX+xc),A
+FN_1
+	LD	A,($len)
+	SUB	(IX+xc)
+	JR	C,FN_LIN
+	JR	Z,FN_LIN
+
+	LD	HL,MODLN
+	CP	(HL)
+	JR	C,FN_LIN
+
+	CALL	COMPAR
+	JR	Z,FOUND
+
+	INC	(IX+xc)
+	JR	FN_1
+FN_LIN
+	CALL	$U\NXT
+	JR	NC,FNL_1
+FN_ERR
+	CP	101
+	SCF
+	RET	NZ
+;FINISH
+	LD	(EOF+1),A
+	XOR	A
+	RET
+;-----
+FNL_1
+	XOR	A
+	LD	(IX+xc),A
+	CALL	$Ln_Q8 ;next
+	CALL	ELG\L
+
+	CALL	KTEST
+	JR	Z,FN_1
+FOUND
+	LD	HL,$F_CSR+1
+	SET	0,(HL)
+	RET
+;-----
+FPREV
+	LD	HL,$F_CSR+1
+	LD	A,(HL)
+	OR	A
+	LD	(HL),0
+	JR	Z,FP_0
+
+	LD	A,(IX+xc)
+	OR	A
+	JR	Z,FP_LIN
+	DEC	(IX+xc)
+FP_0
+	LD	A,($len)
+	LD	HL,MODLN
+	SUB	(HL)
+	JR	C,FP_LIN
+
+	CP	(IX+xc)
+	JR	NC,FP_1
+
+	LD	(IX+xc),A
+FP_1
+	CALL	COMPAR
+	JR	Z,FOUND
+
+	LD	A,(IX+xc)
+	OR	A
+	JR	Z,FP_LIN
+	DEC	(IX+xc)
+	JR	FP_1
+FP_LIN
+	CALL	$U\PRV
+	JR	C,FN_ERR
+
+	CALL	ELG\L
+	RET	C
+
+	LD	A,($len)
+	LD	(IX+xc),A
+	CALL	$Ln_Q8 ;prev
+	CALL	KTEST
+	JR	Z,FP_0
+KTEST
+	LD	A,#7F
+	IN	A,(#FE)
+	CPL
+	AND	1
+	RET	Z
+
+	LD	C,$g_key
+	RST	16
+	EXX
+	RES	3,(HL)
+	LD	C,$kwait
+	RST	16
+
+	JP	$Rstr2
+;-----
+ELG\L
+	LD	HL,$U_PTR
+	LD	DE,$L_BUF+#100
+	CALL	$G\LIN
+	RET	C
+
+;Convert:
+	EXX
+	LD	HL,$len
+	EXX
+	LD	L,E
+	LD	H,D
+	DEC	D
+;HL=L_BUF+100, DE=L_BUF
+CONVEY
+	LD	BC,-1
+CONVER
+	LD	A,(HL)
+	LD	(DE),A
+	CP	#D
+	RET	Z
+
+	CP	9
+	JR	Z,TAB
+	CP	#A
+	JR	Z,LFEED
+
+	LDI
+	JR	CONVER
+;-----
+LFEED
+	INC	HL
+	JR	CONVER
+;-----
+TAB
+	LD	A,C
+	AND	7
+	LD	B,A
+	INC	B
+	LD	A," "
+
+	LD	(DE),A
+	INC	DE
+	EXX
+	INC	(HL) ; len
+	EXX
+	DJNZ	$-5
+;+
+	EXX
+	DEC	(HL)
+	EXX
+;+
+	INC	HL
+	JR	CONVEY
+;-----
+^_CSR
+	LD	C,$bkfcb
+	RST	16
+	EXX
+	DEC	HL
+	LD	D,(HL)
+	LD	E,0
+	LD	C,$^_csr
+	RST	16
+	PUSH	DE
+	EXX
+	POP	DE
+	LD	A,D
+	ADD	A,A
+	LD	C,A
+	LD	B,0
+	DEC	HL
+	RET
+;HL=array, D=cur file Nr., BC=shift
+;-----
+$MARK
+; renumber marked and current files:
+	LD	C,$gmpan
+	RST	16
+	OR	A
+	RET	Z
+
+	PUSH	AF
+	CALL	^_CSR
+	POP	AF
+
+	PUSH	HL
+	ADD	HL,BC
+	LD	E,(HL)
+	LD	(6$+1),HL
+	INC	HL
+	INC	A
+	LD	B,A
+	LD	A,(HL)
+	AND	2
+	LD	(HL),3
+	POP	HL
+
+	DEC	E
+	RET	Z
+
+	INC	E
+	INC	HL
+	LD	D,A
+;find 1st:
+1$
+	LD	A,(HL)
+	AND	2
+	JR	NZ,3$
+2$
+	INC	HL
+	INC	HL
+	JR	1$
+;-----
+3$
+	DEC	HL
+	LD	A,(HL)
+	DEC	A
+	JR	Z,4$
+
+	INC	HL
+	DJNZ	2$
+
+	LD	A,80
+	SCF
+	RET
+;-----
+4$
+	INC	D
+	DEC	D
+	JR	NZ,5$
+
+	LD	C,$gmpan
+	RST	16
+	INC	A
+	LD	E,A
+
+	EXX
+	LD	HL,18
+	ADD	HL,DE
+	LD	(HL),A
+	EXX
+5$
+	LD	(HL),E
+6$	LD	HL,0
+	LD	(HL),1
+	RET
+;**;**

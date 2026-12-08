@@ -1,0 +1,39 @@
+	DEFM	|BHY65TGVNJU74RFCMKI83EDX|
+	DEFB	#E,"L","O","9"
+	DEFM	|2WSZ|
+	DEFB	" ",#D,"P","0"
+	DEFM	|1QA|
+	DEFB	0,1
+
+CSDIG	DEFB	#C,7,6,4,5,8,#A,#B,9,#F
+SRD	DEFB	"_","—","@","�","™","љ","ќ","ћ","(",")"
+
+_RD	DEFM	|0123456789|
+SLD	DEFM	|_!@#$%&'()|
+
+SLC	DEFB	16
+	DEFM	Ы*?\Ы
+	DEFB	20
+	DEFM	Ы{}^-+=.,;"Ы
+	DEFB	21
+	DEFM	Ы<|>]/Ы
+	DEFB	19
+	DEFM	Ы`[:Ы
+
+SRC	DEFB	16
+	DEFM	Ы*?\Ы
+	DEFB	20
+	DEFM	Ы{}^-+=.,;"Ы
+	DEFB	21
+	DEFM	Ы<|>]/Ы
+	DEFB	19
+	DEFM	Ы`[:Ы
+
+;            ABCDEFGHIJKLMNOPQRSTUVWXYZ
+_RC	DEFM	|ЂЃ–„…”ѓ•€‰Љ‹ЊЌЋЏџђ‘’“†‚њ›‡|
+CGC	DEFM	"іФЅЧТ¶сЖёШµєѕПНуД·ЗрСтЦРХУ"
+_GC	DEFM	"іИЩЕВґЯМ»О№єјКНЭДїГЮЛЬЪБЙА"
+
+CGD	DEFB	#C,"ф","х",4,5,8,#A,#B,9,#F
+	DEFB	12,"°","±","І","Ы",8,#A,#B,9,#F
+;**;**

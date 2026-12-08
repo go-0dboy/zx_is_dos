@@ -1,0 +1,9 @@
+В данном каталоге - несколько драйверов
+с исходниками. Подробней:
+e74374.lpr   - бывший eir23
+eZonov.lpr   - для Classic ZS-256
+eZonov_r.lpr - для Chic ZS-256
+eLazyKay.lpr - для KAY в углу комнаты ;)
+
+(C) Мichael Kondratyev
+
