@@ -1,0 +1,319 @@
+
+	      История дистрибутивов OS TASiS v5.40
+
+Дистрибутив v1.04 (релиз 19.05.2007):
+
+Изменения по сравнению с v1.03:
+
+Чтобы дополнить систему на вашем жестком диске с v1.03 до
+v1.04 без переустановки всей системы, необходимо:
+
+В каталоге:
+SHELL\ добавить	echo.com
+		shell.com
+		treepart.com (утилита переключения разделов на HDD)
+		treepart.txt
+       заменить	menu.com
+		menu.mnu
+		extkey.txt
+
+SHELL\HELP\ добавить treepart.hlp
+
+SHELL\MNU\ заменить  about.mnu
+
+SHELL\GRAFICA\ заменить	bmp.com
+			bmpconv.com
+
+SHELL\GRAFICA\HELP\ добавить bmpconv.hlp
+
+UTIL\ заменить	date.com
+		ask.com
+
+UTIL\DSKUTILS\ заменить	to_msdos.com
+               удалить	coca.com
+			copy.com
+			copy25.com
+
+SERVICE\ добавить ispack.com
+                  unispack.com
+
+SERVICE\HELP\ добавить	ispack.hlp
+			unispack.hlp
+
+EDIT\HELP\ На дистрибутивной дискете в этом подкаталоге
+для экономии места файлы помощи были упакованы новым упаков-
+щиком ispack в архивный IPC-файл для высвобождения дополни-
+тельного места. Изменений ф файлах нет. Так что если система
+только обновляется, этот файл на винт копировать не нужно.
+Есл система ставится с нуля, то архив необходимо перекинуть
+в данный подкаталог и распаковать утилитой unispack.
+
+BOOT\ заменить	cr_boot.com
+
+BOOT\HELP\ заменить cr_boot.hlp
+
+BOOT\HDD\ удалить  bootuni.sys
+          добавить bootlba.sys
+          заменить set_boot.com
+                   boot.sys *
+* после замены boot.sys еще раз пересоздать загрузочную запись
+на винте поочерездым вызовом в текущем каталоге утилит
+turbocon.com и set_boot.com соответственно.
+
+Создать подкаталог BOOT\HDD\HELP\ и добавить туда:
+					set_boot.hlp
+					bootlba.hlp
+
+HELP\ заменить	hot_key.txt
+		syshelp.mnu *
+		install.txt
+      удалить	nedopc.txt *
+* на винте необязательно.
+
+RES\BLK\ заменить hddblk_1.bat
+		  hddblk_2.bat
+		  hddblk_3.bat
+	 удалить  TASi_HDD.blk *
+		  TASi_HDo.blk *
+		  slv1_HDD.blk *
+		  hdT_tune.com
+		  hdd_tune.com
+	 заменить vtrdos.blk
+	 добавить mchs_tas.blk *
+		  mlba_tas.blk *
+		  schs_tas.blk *
+		  slba_tas.blk *
+		  chs_tune.com *
+		  lba_tune.com *
+		  test_ide.com
+* Как видно, полностьюменяется вся система драйверов винта
+и утилит их настройки.Так что прежде чем удалять старые
+драйвера, запомните их настроечные данные и внимательно
+почитайте файлы помощи к прилагаемым новым утилитам
+настройки и драйверам.
+
+RES\BLK\HELP\  удалить	TASi_HDD.hlp
+			TASi_HDo.hlp
+			hdT_tune.hlp
+			hdd_tune.hlp
+			slv1_HDD.hlp
+	       добавить	chs_tune.hlp
+			mchs_tas.hlp
+			schs_tas.hlp
+			slba_tas.hlp
+			test_ide.hlp
+
+RES\BLK\HDDPAGES\ удалить  hddpage1.mnu
+		  заменить hddpages.mnu
+		  добавить part_f.mnu
+			   part_g.mnu
+			   part_h.mnu
+
+MY_PROGS\ добавить cdboot.com
+		   cdcopy.com
+		   cdplayer.bat
+	  заменить cdplayer.com
+
+MY_PROGS\HELP\ добавить	cdboot.hlp
+			cdcopy.hlp
+
+MY_PROGS\VTRDOS\ добавить scl2img.com
+MY_PROGS\VTRDOS\HELP\ добавить	scl2img.hlp
+
+Корневой каталог:
+Заменить: start.mnu
+	  extent.txt
+	  autoexec.bat
+
+----------------------------------------------------------
+
+Дистрибутив v1.03 (релиз 22.05.2006):
+
+Изменения по сравнению с v1.02:
+
+Чтобы дополнить систему на вашем жестком диске с v1.02 до
+v1.03 без переустановки всей системы, необходимо:
+
+В каталоге:
+SHELL\ переименовать файл scrsave.com в scrsave2.com
+       и добавить новый файл scrsave.com (электронные часы)
+SHELL\HELP\переименовать scrsave.hlp в scrsave2.hlp
+           и добавить новый файл scrsave.hlp
+Это - новый хранитель экрана, написанный мной...
+
+SHELL\GRAFICA\добавить grfview.hlp
+SHELL\GRAFICA\HELP\добавить grfview.hlp
+Просмотрщик картинок редактора GRAF из CP/M.
+Написано мной.
+
+SHELL\MNU\удалить format.bat
+                  ms-dos.mnu
+                  tr-dos.mnu
+
+          добавить format1.bat
+                   format2.bat
+                   doct_ch.mnu
+                   form_ch.mnu
+                   ms-dos_l.mnu
+                   ms-dos_r.mnu
+                   tr-dos_l.mnu
+                   tr-dos_r.mnu
+
+          заменить about.mnu
+                   commands.mnu
+                   edit.mnu
+                   format.mnu
+                   left.mnu
+                   right.mnu
+
+UTIL\заменить coca.com
+
+UTIL\DSKUTILS\добавить doctor.com
+                       trdoctor.com
+                       format.com
+                       msdos.com
+                       msd_form.com
+                       from_msd.com
+                       to_msdos.com
+
+UTIL\DSKUTILS\HELP\добавить doctor.hlp
+                            trdoctor.hlp
+                            format.hlp
+                            msdos.hlp
+                            msd_form.hlp
+                            from_msd.hlp
+                            to_msdos.hlp
+Теперь и в TASiS можно форматировать!
+
+
+EDIT\добавить cut.com
+
+HELP\заменить syshelp.mnu
+
+RES\BLK\заменить ramblk_b.bat
+
+корневой каталог: заменить start.mnu
+                           extent.txt
+
+--------------------------------------------------------------
+
+Дистрибутив v1.02 (релиз 31.12.2005):
+
+Изменения по сравнению с v1.01:
+
+Чтобы дополнить систему на вашем жестком диске с v1.01 до
+v1.02 без переустановки всей системы, необходимо:
+
+В каталогах:
+BOOT\HDD\ и BOOT\FLOPPY\заменить is_dos.rom на новый
+(здесь ускорена процедура печати на экран).
+
+Чтобы при этом не переустанавливать систему, сначала
+удалите один старый файл, а потом сразу же запишите на его
+место новый. Потом повторите операцию в другом каталоге...
+
+Заменить:
+SHELL\coca.com - старая версию была глючная. Спасибо за патч
+Сиротенко Сергею!
+
+SHELL\GRAFICA\bmsview.com - утилита ускорена.
+
+SHELL\MNU\about.mnu
+          norton.hlp
+
+SERVICE\new_cats.com - в прошлые разы забыл подправить
+вектора окон. Сделал это сейчас.
+
+UTIL\DSKUTILS\ заменить from_msd.com
+               добавить from_msd.ink
+
+UTIL\DSKUTILS\HELP\from_msd.hlp
+
+RES\BLK\  удалить FLP_HDU.blk
+         записать FLP_HD.blk
+
+RES\BLK\HELP\  удалить FLP_HDU.hlp
+              записать FLP_HD.hlp
+
+Корневой каталог: заменить start.mnu
+
+--------------------------------------------------------------
+
+Дистрибутив v1.01 (релиз 27.11.2005):
+
+Добавлен драйвер HDD, предназначенный для работы со SLAVE-уст-
+ройствами и информация по нему.
+
+Дополнена документация по установке системы на винчестер, а
+также в текстах поизведен поиск и исправление различных опеча-
+ток.
+
+Расширено число функций контекстного меню и добавлены новые
+горячие клавиши. Также ликвидированы некоторые ошибки в тексто-
+вых настройках.
+
+Удалены некоторые избыточные файлы и добавлены вкачестве примера
+новые музыкальные модули.
+
+
+Те, кто уже утановил систему на винчетер и не желает ее переус-
+танавливать, для превращения дистрибутива v1.00 в v1.01, могут
+произвести следующие изменения:
+
+Удалить (если изменения производите на дискете!):
+
+В каталоге BOOT\HDD\
+файл is_dos.sys - он лишний. Главный расположен в каталогк
+BOOT\FLOPPY\
+
+Заменить:
+
+В каталогах - 
+BOOT\HDD\ и BOOT\FLOPPY\
+файл is_dos.rom на новый.
+Так как это системный файл, то удалив один, надо сразу же скопи-
+ровать новый. Тогда он запишется на место прежнего и заново при-
+соединять систему к устройству не потребуется.
+
+Также заменить на новые - 
+SHELL\extkey.com
+
+SHELL\MNU\blk_drv.mnu
+
+HELP\adapt.txt
+     hot_key.txt
+     install.txt
+
+RES\BLK\ramblk_a.bat
+        ramblk_b.bat
+        ramblk_c.bat
+        ramblk_h.bat
+        tr-dos.bat
+        vtrdos.bat
+
+В корневом каталоге - 
+extent.txt
+start.mnu
+
+Добавить:
+В каталог RES\BLK\ файл slv1_HDD.blk
+
+В каталог RES\BLK\HELP\ файл slv1_HDD.hlp
+
+Создать в каталоге RES\BLK\ подкаталог HDDPAGES\
+и записать в него файлы hddpages.mnu и hddpage1.bat
+
+По желанию добавить - 
+в каталог MY_DOCS\MUSIC\sh_holms.stp
+                         ww_gift.psc
+
+---------------------------------------------------------------
+
+Дистрибутив v1.00 (релиз 4.11.2005):
+
+Первый, официально вышедший в свет. Является базовым для всех
+последующих версий.
+
+====================================================
+(C) 4.11.2005 Максагор/NedoPC group
+====================================================

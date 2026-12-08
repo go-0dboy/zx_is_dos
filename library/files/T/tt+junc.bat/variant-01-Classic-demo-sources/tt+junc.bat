@@ -1,0 +1,1 @@
+junc /m tt+.tab tt+.key

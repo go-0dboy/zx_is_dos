@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\IS-ASSM\saveload.txt*E@bat T:SHELL\BAT\iS-Assm.bat

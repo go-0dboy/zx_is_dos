@@ -1,0 +1,1 @@
+*L-T:SHELL\cls+ /0T:SHELL\path T:SHELL\path.txtT:SHELL\exescr /w T:IS-FILES\iS-files.scr@bat T:SHELL\BAT\shell.bat

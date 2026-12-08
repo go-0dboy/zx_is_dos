@@ -1,0 +1,1 @@
+T:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F8 T:SHELL\MENU\iS-проги.mnu

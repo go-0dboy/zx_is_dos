@@ -1,0 +1,1 @@
+Q:RES\set Q:RES\univ.resQ:RES\set Q:RES\del.res@univ del T:SERVICE\*.dskQ:SERVICE\sv_headQ:RES\set univ.res /eQ:RES\set del.res /eQ:UTIL\ask Q:UTIL\ask.txtQ:UTIL\exit_trd

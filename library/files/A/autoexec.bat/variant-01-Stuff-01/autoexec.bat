@@ -1,0 +1,1 @@
+;A:SERVICE\format1clsS:UTIL\date+3aidstest.comCAT S:RES\A:SERVICE\atom A:SERVICE\sh_new.inkjunc /m яверты.tab ttyin.key;S:RES\set S:DRIVERS\*****\****.lpr;S:RES\set S:RES\ed_ips80.blkS:SERVICE\RAM_COPY\ram_copy.com S:SERVICE\RAM_COPY\qb__data.### /e /YL_Q /ECAT Q:

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ASSM\(C)ISOFT\A_Leo_3.txtT:IS-èêéÉà\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F5 T:SHELL\MENU\iS-Assm.mnu

@@ -1,0 +1,1 @@
+Q:UTIL\delete /i Picasso.comQ:SHELL\copy Picasso.ld Picasso.comPicassoQ:UTIL\delete /i Picasso.com

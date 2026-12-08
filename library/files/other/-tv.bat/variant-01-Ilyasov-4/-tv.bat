@@ -1,0 +1,1 @@
+Q:AS\as tv /autoQ:AS\as edvw /autoQ:AS\as edip /autoQ:AS\as vwfin /autoQ:AS\as edwt1 /autoQ:AS\link tv edvw edip vwfin edwt1 Q:AS\rstQ:RES\calc tv.com

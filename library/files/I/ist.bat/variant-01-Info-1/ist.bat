@@ -1,0 +1,1 @@
+*L-T:SHELL\exescr T:IS-FILES\iS-title.scrT:SHELL\menu T:SHELL\MENU\ist.mnu*E@bat T:SHELL\BAT\‘ ¬iS¤ â.bat

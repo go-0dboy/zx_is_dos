@@ -1,0 +1,1 @@
+;S:RES\set S:RES\bat.resS:UTIL\menu S:mainmenu.txt

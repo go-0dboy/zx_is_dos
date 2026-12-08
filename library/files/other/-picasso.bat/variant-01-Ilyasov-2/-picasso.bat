@@ -1,0 +1,1 @@
+Q:AS\as lpsco /.ke0 /obj LQ:AS\link e_picass L /ou e_sc_pic.lpr /resQ:AS\as lpsco /.ke1 /obj LQ:AS\link e_picass L /ou e_zs_pic.lpr /resQ:UTIL\delete /i L.objQ:RES\calc e_sc_pic.lprQ:RES\calc e_zs_pic.lpr

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\IST\Œ ª à7-9.frg*E@bat T:SHELL\BAT\— á_¯à®¡.bat

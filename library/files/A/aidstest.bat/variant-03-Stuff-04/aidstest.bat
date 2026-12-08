@@ -1,0 +1,1 @@
+                                         A:SHELL\tv A:RES\vir1.txt                                         A:SHELL\exebat A:RES\kill_vir.bat

@@ -1,0 +1,1 @@
+Q:RES\set S:RES\scan.resQ:RES\set S:RES\coder.res@scan coder *.wet /dQ:RES\set S:RES\scan.res /eQ:RES\set S:RES\coder.res /e

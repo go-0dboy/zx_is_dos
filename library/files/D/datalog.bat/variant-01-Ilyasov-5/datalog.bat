@@ -1,0 +1,1 @@
+Q:RES\set S:DATALOG\dat.syschannel /2000;set S:RES\bat.res;set /e gmen.res;set /e mkdir.resQ:UTIL\menu S:DATALOG\menu.txt

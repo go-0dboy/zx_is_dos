@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ASSM\A_Leo_2.txtT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F5 T:SHELL\MENU\iS-Assm.mnu

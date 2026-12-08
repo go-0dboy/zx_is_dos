@@ -1,0 +1,1 @@
+S:AS\link tv edvw edip vwfin edwt1 Q:AS\rstS:RES\calc tv.com

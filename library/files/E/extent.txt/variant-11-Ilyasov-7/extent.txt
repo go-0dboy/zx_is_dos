@@ -1,0 +1,1 @@
+com:bat:Q:SHELL\exebatpac:Q:SHELL\exepacscr:Q:SHELL\exescr /wtxt:Q:SHELL\tvhlp:Q:SHELL\tvmnu:Q:SHELL\menu.comimg:Q:SERVICE\imagelpr:Q:RES\settyp:Q:RES\setres:Q:RES\setblk:Q:RES\setwet:Q:EDIT\editorbas:@bas;as :Q:ASSM2\as2;asm:Q:ASSM2\as2;obj:Q:ASSM2\link;fnt:Q:LOTUS\f_e_unitshw:Q:SHOW\exeshow

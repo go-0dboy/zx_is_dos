@@ -1,0 +1,1 @@
+ME       EQU $         LD HL,FILE         LD C,#23         RST 16         RETFILE     DEFM "cr_file txt"         DEFB %00000001         DEFW ME         DEFB 159,0,0

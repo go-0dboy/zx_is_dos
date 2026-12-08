@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as /+l /+t /cut eprofQ:IS-ASM\ASM\link   /a50000   /res   /out eprof.lpr eprof

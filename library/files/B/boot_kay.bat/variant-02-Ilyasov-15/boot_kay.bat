@@ -1,0 +1,1 @@
+bootsc A:\ A:BOOT\is_dos.romA:BOOT\con A:BOOT\is_dos.sys

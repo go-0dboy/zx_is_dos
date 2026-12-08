@@ -1,0 +1,1 @@
+S:RES\set ty42.typ /eS:RES\set new.typ ty42 /r

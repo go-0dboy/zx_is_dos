@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\D_BASE\картотек.inf*E@bat T:SHELL\BAT\iS-help.bat

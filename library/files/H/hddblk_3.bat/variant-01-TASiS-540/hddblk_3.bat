@@ -1,0 +1,1 @@
+Q:RES\set Q:RES\BLK\mchs_tas.blk /rQ:UTIL\dev mchs_tas.blk /+d /+e /+f /+g /+h

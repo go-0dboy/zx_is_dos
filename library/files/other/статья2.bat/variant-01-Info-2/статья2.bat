@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:САМISДАТ\ЛУН1&KO\СТАТЬЯ2.txtT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F7 T:SHELL\MENU\СамiSдат.mnu

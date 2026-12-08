@@ -1,0 +1,1 @@
+CAT S:RESjunc /m S:SERVICE\KEY\TT\tt_яверт.tab tt.key

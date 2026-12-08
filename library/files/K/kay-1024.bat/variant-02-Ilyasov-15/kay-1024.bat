@@ -1,0 +1,1 @@
+;Настройка iS-DOS Chic под KAY-1024.put kay_1n.rom is_dos.romput kay_1m.rom is_dos.romQ:UTIL\calc is_dos.rom;Перезагрузитесь после запуска этого;bat-файла.

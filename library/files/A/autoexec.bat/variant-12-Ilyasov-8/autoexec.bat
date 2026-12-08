@@ -1,0 +1,1 @@
+channel /2000set Q:RES\bat.resset T:DBF\dbf8.sysmenu T:menu.mnu

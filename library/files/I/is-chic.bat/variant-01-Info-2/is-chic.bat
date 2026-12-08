@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:САМISДАТ\С_БАГАН\iS-Chic.sttT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F6 T:SHELL\MENU\СамiSдат.mnu

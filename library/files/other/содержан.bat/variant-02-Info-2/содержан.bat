@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-FILES\содержан.txtT:SHELL\cls+ /0T:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F3 T:SHELL\MENU\shell.mnu

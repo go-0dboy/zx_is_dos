@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-FILES\авторы.txtT:SHELL\cls+ /0*E@bat T:SHELL\BAT\shell.bat

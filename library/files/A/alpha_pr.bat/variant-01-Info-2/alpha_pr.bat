@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\alpha_pr.inf*E@bat T:SHELL\BAT\iS-help.bat

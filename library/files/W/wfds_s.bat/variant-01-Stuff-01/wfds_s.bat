@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as /l+ /t+ /cut wfds_s.asmQ:IS-ASM\ASM\link /a24000 wfds_s.objunicolor wfds_s.ink wfds_s.com

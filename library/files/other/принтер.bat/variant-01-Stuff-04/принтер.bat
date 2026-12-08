@@ -1,0 +1,1 @@
+                                          Q:SHELL\menu T:TEXT\принтер.mnu                                          Q:SHELL\menu T:TEXT\перечень.mnu                                          Q:UTIL\cls                                          Q:SHELL\menu T:journal.mnu

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\exebat.hlpT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F5 T:SHELL\MENU\iS-help.mnu

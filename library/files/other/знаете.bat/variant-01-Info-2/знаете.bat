@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:РЕКЛАМА\знаете.infT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F8 T:SHELL\MENU\реклама.mnu

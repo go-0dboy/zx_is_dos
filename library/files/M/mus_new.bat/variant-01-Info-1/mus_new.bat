@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\MUS_NEW\mus_new.hlp*E@bat T:SHELL\BAT\iS-help.bat

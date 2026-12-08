@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\IST\graf_prn.stt*E@bat T:SHELL\BAT\ist.bat

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\EXIT_TRD\exit_trd.hlp*E@bat T:SHELL\BAT\iS-проги.bat

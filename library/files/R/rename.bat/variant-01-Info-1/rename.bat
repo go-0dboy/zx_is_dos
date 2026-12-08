@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\rename.inf*E@bat T:SHELL\BAT\iS-help.bat

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\notabene.inf*E@bat T:SHELL\BAT\iS-проги.bat

@@ -1,0 +1,1 @@
+clsS:UTIL\date+3S:RES\set S:RES\ty64.typCAT S:RES\junc /m яверты.tab ttyin.key;S:RES\set S:DRIVERS\*****\****.lpr;;S:RES\set S:RES\ed_ips80.blk;S:SERVICE\RAM_COPY\ram_copy.com S:SERVICE\RAM_COPY\qb__data.### /e /YL_Q /ECAT Q:

@@ -1,0 +1,1 @@
+*L-T:SHELL\exescr T:IS-FILES\iS-titl2.scrT:SHELL\menu T:SHELL\MENU\Testing.mnu*E@bat T:SHELL\BAT\iS-проги.bat

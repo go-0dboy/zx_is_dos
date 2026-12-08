@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ƒˆ\TRF&SCL\tune_scl.hlpT:IS-ƒˆ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F7 T:SHELL\MENU\Testing.mnu

@@ -1,0 +1,1 @@
+set ttyin.key /eset Q:RES\ttyin48.key ttyin /r

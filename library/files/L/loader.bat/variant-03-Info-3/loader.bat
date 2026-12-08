@@ -1,0 +1,1 @@
+*L-T:SHELL\cls+ /0T:SHELL\path T:SHELL\path.txtT:IS-ƒˆ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-file2.ipsT:IS-ƒˆ\AY_PLAY\AY_play /w T:IS-ƒˆ\AY_PLAY\nUOtrk17.mus@bat T:SHELL\BAT\shell.bat

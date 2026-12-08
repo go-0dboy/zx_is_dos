@@ -1,0 +1,26 @@
+# dump.res
+
+Тип: резидент/модуль (по расширению).
+Имена в источниках: dump.res.
+
+Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
+
+## Варианты
+
+| № | Оригинал | Размер | Текст / состояние |
+|---|---|---:|---|
+| 1 | [dump.res](variant-01-TASiS-540/dump.res) | 652 | не исследовано |
+
+### Вариант 1 — TASiS-540
+
+SHA-256: 8e52827f3f88b6916b3c3fc56a62454a46580ba1349396da1cedbabd20f5d8f3
+
+Происхождение:
+- TASiS.ver.5.40 D1.04.Russian.rar::tasis540.fdi::RES/dump.res
+- distributions/ch51_101.zip::ch51_101.fdi::RES/dump.res
+- distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk1.fdi::RES/dump.res
+- distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk2.fdi::RES/dump.res
+- isdos_Ilyasov_old.zip::1.TD0::RES/RARE/dump.res
+- isdos_Ilyasov_old.zip::2.TD0::RES/RARE/dump.res
+- tas_541_200atm.zip::tasis541_v200_01_atm_disk1.fdi::RES/dump.res
+- tas_541_200atm.zip::tasis541_v200_01_atm_disk2.fdi::RES/dump.res

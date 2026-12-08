@@ -1,0 +1,1 @@
+Q:RES\set Q:RES\bat.resQ:RES\set Q:DBF\dbf.sysQ:UTIL\menu Q:menu.mnu

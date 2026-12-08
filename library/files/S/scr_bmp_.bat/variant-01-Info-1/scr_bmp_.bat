@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\IST\scr_bmp.stt*E@bat T:SHELL\BAT\ist.bat

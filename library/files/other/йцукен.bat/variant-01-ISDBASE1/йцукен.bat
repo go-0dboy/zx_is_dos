@@ -1,0 +1,1 @@
+CAT S:RESset ttin.key /ejunc /m йцукен.tab ttyin.key

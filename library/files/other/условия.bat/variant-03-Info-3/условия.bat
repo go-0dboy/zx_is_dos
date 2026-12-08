@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-FILES\γα«®Ά¨ο.txtT:SHELL\cls+ /0T:IS-ƒ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F5 T:SHELL\MENU\shell.mnu

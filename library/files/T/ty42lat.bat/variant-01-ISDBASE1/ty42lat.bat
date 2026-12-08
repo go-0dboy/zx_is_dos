@@ -1,0 +1,1 @@
+S:RES\set ty42.typ /eS:RES\set S:UPGRADE\RES\TYP\ty42lat.typ ty42 /r

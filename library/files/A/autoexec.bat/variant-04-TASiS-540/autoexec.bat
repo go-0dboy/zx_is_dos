@@ -1,0 +1,1 @@
+clsQ:MY_PROGS\zastavkadate;cache /45Q:SHELL\menu.com Q:start.mnucls

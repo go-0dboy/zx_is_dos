@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as /t+ /cut c_music.asmQ:IS-ASM\ASM\link /a50000 c_music.obj

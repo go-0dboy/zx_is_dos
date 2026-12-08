@@ -1,0 +1,1 @@
+                                          ;Q:SHELL\menu Q:TEXT\игры.mnu                                          Q:SHELL\tv T:TEXT\конквест.txt                                          Q:UTIL\cls                                          Q:SHELL\menu T:journal.mnu

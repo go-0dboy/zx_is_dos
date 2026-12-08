@@ -1,0 +1,1 @@
+;  Настройка драйвера IDE LBA masterclsrename S:RES\BLK\mlba_tas.blk S:RES\BLK\zlba_sys.blklba_tunerename S:RES\BLK\zlba_sys.blk S:RES\BLK\mlba_tas.blkcls

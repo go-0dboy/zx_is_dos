@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-HELP\unicolor.hlpT:IS-èêéÉà\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu T:SHELL\MENU\iS-help.mnu

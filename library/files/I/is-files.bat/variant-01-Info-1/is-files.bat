@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-Äçéçë\iS-files.txt*E@bat T:SHELL\BAT\iS-†≠Æ≠·.bat

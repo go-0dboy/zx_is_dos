@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-Žƒˆ\UPGRADE\SCRCOPY\scrcopy.hlpT:SHELL\tv T:IS-Žƒˆ\UPGRADE\SCRCOPY\scrcopy.hisT:IS-Žƒˆ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F8 T:SHELL\MENU\Upgrade.mnu

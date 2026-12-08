@@ -1,0 +1,1 @@
+;**** Создание RAM-диска для ZX-128k ****;Q:RES\set Q:RES\ed_ips80.blk;;   Выбери драйвер 'С' или 'Е':;;A:SERVICE\create RAM_DISK /-c/d320;L_Q /CQ:SERVICE\create RAM_DISK /-e/d320L_Q /E

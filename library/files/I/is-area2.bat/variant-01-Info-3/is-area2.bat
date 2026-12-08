@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПОЧТА\iS-area2.infT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/s T:IS-ПОЧТА\iS-area2.ips*E@bat T:SHELL\BAT\iS-почта.bat

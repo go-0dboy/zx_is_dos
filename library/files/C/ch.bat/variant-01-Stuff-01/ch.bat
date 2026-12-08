@@ -1,0 +1,1 @@
+set S:RES\univ.res unset S:RES\ch.res@un ch *.* /F

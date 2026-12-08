@@ -1,0 +1,1 @@
+K/A5/t0/H15/K%00101000/J%01001110/I2/G10/B0A*** Š€’’…Š€-7 ***C@ Q:Š€’_Š7\main.batA*** Š€’’…Š€ ***C@ Q:Š€’_Š€\main.batAŠ€’’…Š€ 128 Š¡ ©âCQ:SHELL\exebat Q:SERVICE\BLK\ed128Š.batAŠ€’’…Š€ 256 Š¡ ©âCQ:SHELL\exebat Q:SERVICE\BLK\ed256Š.batA „€‰‚…› ˆ’…€CQ:UTIL\menu Q:PRINT\DRIVE\menu.mnuA     UTIL MENUCQ:UTIL\menu Q:SHELL\MNU\menu.mnuA       QUITCCAT S:

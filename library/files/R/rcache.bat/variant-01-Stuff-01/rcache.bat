@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as /l+ /t+ /cut rcache.asmQ:IS-ASM\ASM\link /a24000 rcache.obj

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-èêéÉà\SVIEWER\sviewer.hlpT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F3 T:SHELL\MENU\Upgrade.mnu

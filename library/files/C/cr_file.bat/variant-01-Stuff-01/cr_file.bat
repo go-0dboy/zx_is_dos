@@ -1,0 +1,1 @@
+Q:IS-ASM\ASM\as.com /l+ /cut cr_file.asmQ:IS-ASM\ASM\link.com /a25000 cr_file.obj

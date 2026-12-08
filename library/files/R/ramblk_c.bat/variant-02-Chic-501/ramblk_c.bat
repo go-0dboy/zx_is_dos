@@ -1,0 +1,1 @@
+;Q:UTIL\dev FLP_mART.blk /-cQ:RES\set Q:RES\BLK\CH_RAM.blkQ:SERVICE\create RAM_DISK /-C /d3200 /c0 /s2 /b2 /v0CAT C:

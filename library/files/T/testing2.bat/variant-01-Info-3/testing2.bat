@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\‹“1&KO\testin~2.txtT:SHELL\tv T:IS-ƒˆ\testin_2.infT:IS-ƒˆ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F9 T:SHELL\MENU\Testing.mnu

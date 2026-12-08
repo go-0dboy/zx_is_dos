@@ -1,0 +1,1 @@
+$PRINT	LD	E,A1$	EI	LD	C,9	RST	16	JR	Z,2$	LD	C,7	RST	16	CP	#10	JR	Z,BREAK	CP	#16	JR	Z,BREAK2$	DI	IN	A,(#4F)	CPL	AND	#0A	JR	NZ,1$	LD	A,E	OUT	(#2F),A	XOR	A	EI$EMPTY	RET;------BREAK	LD	A,151	SCF	RET;------$INI	CP	-2	RET	NC	LD	A,#95	OUT	(#6F),A	XOR	A	RET;**;**

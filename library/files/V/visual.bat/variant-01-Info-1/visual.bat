@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\VISUAL\visual.hlpT:SHELL\tv T:IS-ПРОГИ\VISUAL\visual-.inf*E@bat T:SHELL\BAT\iS-проги.bat

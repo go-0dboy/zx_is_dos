@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\MORE_CLS\more_cls.infT:SHELL\exescr T:IS-FILES\iS-titl2.scr*ET:SHELL\menu /F3 T:SHELL\MENU\iS-проги.mnu

@@ -1,0 +1,1 @@
+Q:UTIL\dev TASi_FLP.blk /-a /-bQ:RES\set Q:RES\BLK\vtrdos.blkQ:UTIL\dev vtrdos.blk /+a /+b

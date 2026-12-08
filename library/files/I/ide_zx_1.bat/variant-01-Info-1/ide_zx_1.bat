@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\IST\IDE_ZX_1.stt*E@bat T:SHELL\BAT\ist.bat

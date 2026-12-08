@@ -1,0 +1,1 @@
+;***************************;        з@ийкно()_        *;junc /m cont.tab ttyin.key;***************************;        ийнозк'()_        *set ttin.key /ejunc /m sti.tab ttyin.key

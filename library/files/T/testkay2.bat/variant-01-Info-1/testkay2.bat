@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\TESTKAY2\testKAY2.hlpT:SHELL\tv T:IS-ПРОГИ\TESTKAY2\testKAY2.inf*E@bat T:SHELL\BAT\iS-проги.bat

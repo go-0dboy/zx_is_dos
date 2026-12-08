@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:IS-ПРОГИ\CALENDAR\calendar.hlpT:SHELL\tv T:IS-ПРОГИ\CALENDAR\calendar.inf*E@bat T:SHELL\BAT\iS-проги.bat

@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:РЕКЛАМА\iS_price.txtT:IS-ПРОГИ\UPGRADE\ACDSEE\ACDSee /i/n T:IS-FILES\iS-titl3.ips*ET:SHELL\menu /F3 T:SHELL\MENU\реклама.mnu

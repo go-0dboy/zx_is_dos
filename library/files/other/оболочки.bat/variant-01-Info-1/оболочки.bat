@@ -1,0 +1,1 @@
+*L-T:SHELL\tv T:‘€ŒIS„€’\(C)NEMO\Ž¡®«®çª¨.stt*E@bat T:SHELL\BAT\(c)Nemo.bat

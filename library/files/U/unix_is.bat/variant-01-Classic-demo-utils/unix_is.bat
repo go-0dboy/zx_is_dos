@@ -1,0 +1,1 @@
+S:RES\set S:RES\TRANS\tran.resS:RES\set S:RES\univ.resS:RES\TRANS\junc /m S:RES\TRANS\a_d.tab tran.res@univ tran /z

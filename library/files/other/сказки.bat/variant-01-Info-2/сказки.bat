@@ -1,0 +1,1 @@
+*L-T:SHELL\cls+ /7T:SHELL\exescr /w T:САМISДАТ\(C)NEMO\Пятрович.scrT:SHELL\cls+ /0T:SHELL\tv T:САМISДАТ\(C)NEMO\Сказки.txt*E@bat T:SHELL\BAT\СамiSдат.bat

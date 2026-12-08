@@ -1,0 +1,1 @@
+CAT S:RESset /e ty42.typset typ42_f.typ

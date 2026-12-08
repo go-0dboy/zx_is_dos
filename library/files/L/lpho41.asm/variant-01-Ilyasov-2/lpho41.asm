@@ -1,0 +1,1 @@
+; 30.7.94   18:10; 12.1.94   16:36; lpho41.as;        *hob41.lpr; for HOBBIT using I=#41$PRINT	LD	E,A1$	EI	LD	C,9	RST	16	JR	Z,2$	LD	C,7	RST	16	CP	#10	JR	Z,BREAK	CP	#10	JR	Z,BREAK2$	DI	LD	A,I	PUSH	AF	IM	1	LD	A,#41	LD	I,A	CALL	#12AC	POP	AF	LD	I,A	IM	2$INI	XOR	ALPEND	EI$EMPTY	RET*******BREAK	LD	A,151	SCF	RET;**;**
