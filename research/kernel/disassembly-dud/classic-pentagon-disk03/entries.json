@@ -1,0 +1,297 @@
+[
+  {
+    "number": "36",
+    "address": "ED69",
+    "names_from_all_versions": [
+      "p_stat",
+      "p_sta"
+    ],
+    "decoded": true,
+    "first_instruction": "AND A"
+  },
+  {
+    "number": "22",
+    "address": "ED8C",
+    "names_from_all_versions": [
+      "wiri",
+      "mkdir"
+    ],
+    "decoded": true,
+    "first_instruction": "RET"
+  },
+  {
+    "number": "3A",
+    "address": "ED8C",
+    "names_from_all_versions": [
+      "wrp",
+      "paste"
+    ],
+    "decoded": true,
+    "first_instruction": "RET"
+  },
+  {
+    "number": "37",
+    "address": "ED8D",
+    "names_from_all_versions": [
+      "g_stat",
+      "g_sta"
+    ],
+    "decoded": true,
+    "first_instruction": "AND A"
+  },
+  {
+    "number": "33",
+    "address": "EDBC",
+    "names_from_all_versions": [
+      "g_cat"
+    ],
+    "decoded": true,
+    "first_instruction": "LD BC,($EEC6)"
+  },
+  {
+    "number": "3B",
+    "address": "EDD0",
+    "names_from_all_versions": [
+      "crf__"
+    ],
+    "decoded": true,
+    "first_instruction": "LD ($EE96),HL"
+  },
+  {
+    "number": "38",
+    "address": "EDD6",
+    "names_from_all_versions": [
+      "distr"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $EFE3"
+  },
+  {
+    "number": "35",
+    "address": "EDDB",
+    "names_from_all_versions": [
+      "bkfcb",
+      "bkfcd"
+    ],
+    "decoded": true,
+    "first_instruction": "LD HL,$EE9A"
+  },
+  {
+    "number": "3D",
+    "address": "EDE1",
+    "names_from_all_versions": [
+      "rvblk"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F250"
+  },
+  {
+    "number": "3E",
+    "address": "EDE8",
+    "names_from_all_versions": [
+      "wvblk"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F250"
+  },
+  {
+    "number": "26",
+    "address": "EDEF",
+    "names_from_all_versions": [
+      "opnum"
+    ],
+    "decoded": true,
+    "first_instruction": "LD E,A"
+  },
+  {
+    "number": "2D",
+    "address": "EE08",
+    "names_from_all_versions": [
+      "qrvbl",
+      "grvbl"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $EE1A"
+  },
+  {
+    "number": "2E",
+    "address": "EE10",
+    "names_from_all_versions": [
+      "modo"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $EE76"
+  },
+  {
+    "number": "27",
+    "address": "EE24",
+    "names_from_all_versions": [
+      "gname"
+    ],
+    "decoded": true,
+    "first_instruction": "LD A,E"
+  },
+  {
+    "number": "28",
+    "address": "EE3C",
+    "names_from_all_versions": [
+      "putf"
+    ],
+    "decoded": true,
+    "first_instruction": "LD A,($EE99)"
+  },
+  {
+    "number": "34",
+    "address": "EE45",
+    "names_from_all_versions": [
+      "find"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F40B"
+  },
+  {
+    "number": "25",
+    "address": "EE52",
+    "names_from_all_versions": [
+      "fopen"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $EE45"
+  },
+  {
+    "number": "3F",
+    "address": "F0B6",
+    "names_from_all_versions": [
+      "free"
+    ],
+    "decoded": true,
+    "first_instruction": "LD ($EF7F),SP"
+  },
+  {
+    "number": "20",
+    "address": "F16E",
+    "names_from_all_versions": [
+      "open"
+    ],
+    "decoded": true,
+    "first_instruction": "LD DE,$0000"
+  },
+  {
+    "number": "21",
+    "address": "F1A8",
+    "names_from_all_versions": [
+      "open1"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F208"
+  },
+  {
+    "number": "24",
+    "address": "F471",
+    "names_from_all_versions": [
+      "erfil"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F40B"
+  },
+  {
+    "number": "3C",
+    "address": "F47B",
+    "names_from_all_versions": [
+      "erf__"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F246"
+  },
+  {
+    "number": "2F",
+    "address": "F4B2",
+    "names_from_all_versions": [
+      "fadd"
+    ],
+    "decoded": true,
+    "first_instruction": "OR A"
+  },
+  {
+    "number": "30",
+    "address": "F4E4",
+    "names_from_all_versions": [
+      "fcut"
+    ],
+    "decoded": true,
+    "first_instruction": "OR A"
+  },
+  {
+    "number": "31",
+    "address": "F4F2",
+    "names_from_all_versions": [
+      "eadd"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F4DB"
+  },
+  {
+    "number": "32",
+    "address": "F518",
+    "names_from_all_versions": [
+      "ecut"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F4DB"
+  },
+  {
+    "number": "23",
+    "address": "F55E",
+    "names_from_all_versions": [
+      "crfil"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $F40B"
+  },
+  {
+    "number": "2C",
+    "address": "F5E2",
+    "names_from_all_versions": [
+      "wifle"
+    ],
+    "decoded": true,
+    "first_instruction": "PUSH HL"
+  },
+  {
+    "number": "2B",
+    "address": "F5ED",
+    "names_from_all_versions": [
+      "rifle"
+    ],
+    "decoded": true,
+    "first_instruction": "PUSH HL"
+  },
+  {
+    "number": "2A",
+    "address": "F637",
+    "names_from_all_versions": [
+      "wpart"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $EE76"
+  },
+  {
+    "number": "29",
+    "address": "F64A",
+    "names_from_all_versions": [
+      "rpart"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $EE67"
+  },
+  {
+    "number": "39",
+    "address": "F703",
+    "names_from_all_versions": [
+      "rtran",
+      "retrn"
+    ],
+    "decoded": true,
+    "first_instruction": "LD C,A"
+  }
+]

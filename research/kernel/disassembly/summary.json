@@ -2,13 +2,18 @@
   "classic-pentagon-disk03": {
     "kernel_sha256": "b8501c840d68561cfd500f84b766c45dadbabd6c4f8765895cae785f9bfbebf2",
     "rom_sha256": null,
+    "levels": [
+      "DOS"
+    ],
+    "entry_slots": 32,
     "dos_slots": 32,
     "distinct_entry_addresses": 32,
     "decoded_entry_slots": 32,
     "instructions": 1508,
-    "edges": 1650,
+    "edges": 1652,
     "edge_status": {
       "follow": 1648,
+      "unresolved-halt-resume": 2,
       "external": 2
     },
     "stops": {
@@ -29,13 +34,18 @@
   "classic-demo": {
     "kernel_sha256": "96b62c992ab07867bdcab2debd971944c70277f09ff8b784fb02bd5efdf156bf",
     "rom_sha256": null,
+    "levels": [
+      "DOS"
+    ],
+    "entry_slots": 32,
     "dos_slots": 32,
     "distinct_entry_addresses": 32,
     "decoded_entry_slots": 32,
     "instructions": 1508,
-    "edges": 1650,
+    "edges": 1652,
     "edge_status": {
       "follow": 1648,
+      "unresolved-halt-resume": 2,
       "external": 2
     },
     "stops": {
@@ -56,13 +66,18 @@
   "chic-501": {
     "kernel_sha256": "a18e5c4760ff0dada913965a6d8274231ef6fea0622501a24b1574c2bebbc0f8",
     "rom_sha256": "ab222e8e517f1b22a128d0727b7ed9dd91c244614f274c70299621baa16bb095",
+    "levels": [
+      "DOS"
+    ],
+    "entry_slots": 32,
     "dos_slots": 32,
     "distinct_entry_addresses": 32,
     "decoded_entry_slots": 32,
     "instructions": 2519,
-    "edges": 2860,
+    "edges": 2862,
     "edge_status": {
       "follow": 2829,
+      "unresolved-halt-resume": 2,
       "dynamic-rst": 27,
       "protected": 1,
       "external": 3
@@ -94,13 +109,18 @@
   "tasis-541-atm": {
     "kernel_sha256": "8a129c5571c106566bb6c0df692f7dc03e05e5d8b0952fbbd62d1c2e4898e72a",
     "rom_sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+    "levels": [
+      "DOS"
+    ],
+    "entry_slots": 32,
     "dos_slots": 32,
     "distinct_entry_addresses": 32,
     "decoded_entry_slots": 32,
     "instructions": 1642,
-    "edges": 1816,
+    "edges": 1818,
     "edge_status": {
       "follow": 1802,
+      "unresolved-halt-resume": 2,
       "dynamic-rst": 14
     },
     "stops": {
@@ -128,13 +148,18 @@
   "tasis-541-evo": {
     "kernel_sha256": "06b955b3821556b5a63261b0f8b249c31111f1962f9310dab10b87115592cf28",
     "rom_sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+    "levels": [
+      "DOS"
+    ],
+    "entry_slots": 32,
     "dos_slots": 32,
     "distinct_entry_addresses": 32,
     "decoded_entry_slots": 32,
     "instructions": 1654,
-    "edges": 1829,
+    "edges": 1831,
     "edge_status": {
       "follow": 1815,
+      "unresolved-halt-resume": 2,
       "dynamic-rst": 14
     },
     "stops": {

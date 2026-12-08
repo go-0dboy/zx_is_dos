@@ -1,0 +1,32 @@
+{
+  "kernel_sha256": "96b62c992ab07867bdcab2debd971944c70277f09ff8b784fb02bd5efdf156bf",
+  "rom_sha256": null,
+  "levels": [
+    "DUD"
+  ],
+  "entry_slots": 32,
+  "dos_slots": null,
+  "distinct_entry_addresses": 31,
+  "decoded_entry_slots": 32,
+  "instructions": 1651,
+  "edges": 1849,
+  "edge_status": {
+    "follow": 1838,
+    "other-api-entry": 9,
+    "dynamic-rst": 1,
+    "external": 1
+  },
+  "stops": {
+    "return": 177,
+    "indirect": 1
+  },
+  "regions": {
+    "sys": {
+      "bytes": 22784,
+      "instruction_bytes": 2721,
+      "unclassified_bytes": 20063,
+      "sha256": "96b62c992ab07867bdcab2debd971944c70277f09ff8b784fb02bd5efdf156bf",
+      "byte_exact": true
+    }
+  }
+}

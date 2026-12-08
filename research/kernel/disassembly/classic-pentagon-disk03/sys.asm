@@ -1901,15 +1901,15 @@ ORG $9E00
     DEFB $F9,$9E,$F9,$F5,$F7,$4F,$FB,$83,$FB,$7D,$F9,$78,$F9,$CC,$F9,$D6 ; F756 F99EF9F5F74FFB83FB7DF978F9CCF9D6
     DEFB $F9,$E0,$F9,$51,$FA,$80,$FA,$0B,$FB,$E2,$4A,$00,$00,$FD,$F8,$6F ; F766 F9E0F951FA80FA0BFBE24A0000FDF86F
     DEFB $F7,$00,$00,$10                     ; F776 F7000010
-; DOS entries $07
+; API entries $07
     JP $B04D                                 ; F77A C34DB0
-; DOS entries $08
+; API entries $08
     JP $B018                                 ; F77D C318B0
-; DOS entries $09
+; API entries $09
     JP $B039                                 ; F780 C339B0
     DEFB $00,$01,$00,$1D,$01,$8B,$B0,$3E,$08 ; F783 0001001D018BB03E08
     JP $BC20                                 ; F78C C320BC
-; DOS entries $0B
+; API entries $0B
     JP $BBF9                                 ; F78F C3F9BB
     JP $BC06                                 ; F792 C306BC
     DEFB $06,$1A,$02,$53,$42,$00,$00,$00,$00 ; F795 061A02534200000000
@@ -1921,7 +1921,7 @@ ORG $9E00
     DEFB $C9,$C4,$00,$00,$00,$00,$00,$00,$02,$00,$00,$00,$00,$00,$00,$00 ; F7C7 C9C40000000000000200000000000000
     DEFB $C2,$9F,$92,$A7,$5C,$A2,$E5,$D0,$90,$D1,$00,$00,$00,$1D,$19,$FB ; F7D7 C29F92A75CA2E5D090D10000001D19FB
     DEFB $A8,$63,$A8,$64,$9B,$04,$00,$CD,$3F,$F9,$33,$33,$33,$33 ; F7E7 A863A8649B0400CD3FF933333333
-; DOS entries $15
+; API entries $15
     RET                                      ; F7F5 C9
     RRA                                      ; F7F6 1F
     NOP                                      ; F7F7 00
@@ -1967,12 +1967,12 @@ ORG $9E00
     DEFB $D9,$CD,$31,$FB,$C5,$D9,$C1,$08,$3E,$1F,$A1,$47,$A9,$07,$07,$07 ; F93F D9CD31FBC5D9C1083E1FA147A9070707
     DEFB $4F,$78,$06,$00,$21,$BF,$F7,$09,$09,$5E,$23,$56,$EB,$4F,$09,$09 ; F94F 4F78060021BFF709095E2356EB4F0909
     DEFB $5E,$23,$56,$D5,$08,$D9,$C9         ; F95F 5E2356D508D9C9
-; DOS entries $10
+; API entries $10
     LD A,($F7B6)                             ; F966 3AB6F7
     LD HL,$F7B7                              ; F969 21B7F7
     EXX                                      ; F96C D9
     RET                                      ; F96D C9
-; DOS entries $06
+; API entries $06
     CALL $FD75                               ; F96E CD75FD
     RET C                                    ; F971 D8
     PUSH IX                                  ; F972 DDE5
@@ -1980,30 +1980,30 @@ ORG $9E00
     LD A,C                                   ; F975 79
     EXX                                      ; F976 D9
     RET                                      ; F977 C9
-; DOS entries $19
+; API entries $19
     CALL $FBA0                               ; F978 CDA0FB
     JR $F980                                 ; F97B 1803
-; DOS entries $18
+; API entries $18
     CALL $FBB9                               ; F97D CDB9FB
     PUSH IX                                  ; F980 DDE5
     POP HL                                   ; F982 E1
     EXX                                      ; F983 D9
     RET                                      ; F984 C9
-; DOS entries $11
+; API entries $11
     LD DE,$F779                              ; F985 1179F7
     LD HL,$F783                              ; F988 2183F7
     JR $F993                                 ; F98B 1806
-; DOS entries $12
+; API entries $12
     LD DE,$F78B                              ; F98D 118BF7
     LD HL,$F795                              ; F990 2195F7
     LD A,(DE)                                ; F993 1A
     EXX                                      ; F994 D9
     RET                                      ; F995 C9
-; DOS entries $13
+; API entries $13
     LD DE,$F79D                              ; F996 119DF7
     LD HL,$F7A7                              ; F999 21A7F7
     JR $F993                                 ; F99C 18F5
-; DOS entries $14
+; API entries $14
     CALL $FB4F                               ; F99E CD4FFB
     RET C                                    ; F9A1 D8
     EXX                                      ; F9A2 D9
@@ -2014,7 +2014,7 @@ ORG $9E00
     LD H,(IX+$05)                            ; F9AB DD6605
     EXX                                      ; F9AE D9
     RET                                      ; F9AF C9
-; DOS entries $0A
+; API entries $0A
     LD DE,($F798)                            ; F9B0 ED5B98F7
     LD HL,$F796                              ; F9B4 2196F7
     INC (HL)                                 ; F9B7 34
@@ -2023,23 +2023,23 @@ ORG $9E00
     EXX                                      ; F9BC D9
     LD ($F798),DE                            ; F9BD ED5398F7
     RET                                      ; F9C1 C9
-; DOS entries $0C
+; API entries $0C
     LD ($F796),HL                            ; F9C2 2296F7
     LD C,L                                   ; F9C5 4D
     LD B,H                                   ; F9C6 44
     CALL $F792                               ; F9C7 CD92F7
     JR $F9BC                                 ; F9CA 18F0
-; DOS entries $1A
+; API entries $1A
     LD HL,$F77A                              ; F9CC 217AF7
     LD DE,$F779                              ; F9CF 1179F7
     LD C,$10                                 ; F9D2 0E10
     JR $F9E8                                 ; F9D4 1812
-; DOS entries $1B
+; API entries $1B
     LD HL,$F78C                              ; F9D6 218CF7
     LD DE,$F78B                              ; F9D9 118BF7
     LD C,$08                                 ; F9DC 0E08
     JR $F9E8                                 ; F9DE 1808
-; DOS entries $1C
+; API entries $1C
     LD DE,$F79D                              ; F9E0 119DF7
     LD C,$00                                 ; F9E3 0E00
     LD HL,$F79E                              ; F9E5 219EF7
@@ -2105,7 +2105,7 @@ ORG $9E00
     RET Z                                    ; FA4E C8
     SCF                                      ; FA4F 37
     RET                                      ; FA50 C9
-; DOS entries $1D
+; API entries $1D
     LD ($F7E6),A                             ; FA51 32E6F7
     LD ($F7E7),HL                            ; FA54 22E7F7
     CALL $FB4F                               ; FA57 CD4FFB
@@ -2131,7 +2131,7 @@ ORG $9E00
     LD BC,$0009                              ; FA7A 010900
     ADD HL,BC                                ; FA7D 09
     JR $FA46                                 ; FA7E 18C6
-; DOS entries $1E
+; API entries $1E
     AND A                                    ; FA80 A7
     JR Z,$FAAA                               ; FA81 2827
     CALL $FA91                               ; FA83 CD91FA
@@ -2202,24 +2202,24 @@ ORG $9E00
     LD D,(HL)                                ; FB07 56
     EX DE,HL                                 ; FB08 EB
     JR $FB0E                                 ; FB09 1803
-; DOS entries $1F
+; API entries $1F
     LD HL,($F7DD)                            ; FB0B 2ADDF7
     LD A,L                                   ; FB0E 7D
     OR H                                     ; FB0F B4
     LD A,C                                   ; FB10 79
     RET Z                                    ; FB11 C8
     JP (HL)                                  ; FB12 E9
-; DOS entries $0F
+; API entries $0F
     CALL $F91B                               ; FB13 CD1BF9
     JP $F7A4                                 ; FB16 C3A4F7
-; DOS entries $0D
+; API entries $0D
     CALL $F91B                               ; FB19 CD1BF9
     BIT 5,C                                  ; FB1C CB69
     JP NZ,$F79E                              ; FB1E C29EF7
     LD A,$42                                 ; FB21 3E42
     SCF                                      ; FB23 37
     RET                                      ; FB24 C9
-; DOS entries $0E
+; API entries $0E
     CALL $F91B                               ; FB25 CD1BF9
     BIT 6,C                                  ; FB28 CB71
     JP NZ,$F7A1                              ; FB2A C2A1F7
@@ -2246,7 +2246,7 @@ ORG $9E00
     POP DE                                   ; FB47 D1
     RET                                      ; FB48 C9
     DEFB $D1,$C1,$DD,$E1,$E1,$C9             ; FB49 D1C1DDE1E1C9
-; DOS entries $16
+; API entries $16
     CALL $FB5A                               ; FB4F CD5AFB
     RET C                                    ; FB52 D8
     SBC HL,BC                                ; FB53 ED42
@@ -2282,7 +2282,7 @@ ORG $9E00
     EXX                                      ; FB80 D9
     SCF                                      ; FB81 37
     RET                                      ; FB82 C9
-; DOS entries $17
+; API entries $17
     CALL $FB5A                               ; FB83 CD5AFB
     RET C                                    ; FB86 D8
     PUSH HL                                  ; FB87 E5
@@ -2358,7 +2358,7 @@ ORG $9E00
     JR $FB97                                 ; FBF0 18A5
     LD A,$82                                 ; FBF2 3E82
     RET                                      ; FBF4 C9
-; DOS entries $00
+; API entries $00
     LD H,$00                                 ; FBF5 2600
     LD C,H                                   ; FBF7 4C
     LD L,A                                   ; FBF8 6F
@@ -2392,7 +2392,7 @@ ORG $9E00
     LD (HL),A                                ; FC2B 77
     LDIR                                     ; FC2C EDB0
     RET                                      ; FC2E C9
-; DOS entries $01
+; API entries $01
     LD A,($F79D)                             ; FC2F 3A9DF7
     SET 5,A                                  ; FC32 CBEF
     LD C,A                                   ; FC34 4F
@@ -2455,7 +2455,7 @@ ORG $9E00
     DJNZ $FC5B                               ; FC93 10C6
     XOR A                                    ; FC95 AF
     RET                                      ; FC96 C9
-; DOS entries $05
+; API entries $05
     PUSH HL                                  ; FC97 E5
     CALL $FFE4                               ; FC98 CDE4FF
     POP HL                                   ; FC9B E1
@@ -2561,7 +2561,7 @@ ORG $9E00
     POP BC                                   ; FD57 C1
     RET                                      ; FD58 C9
     DEFB $21,$ED,$F7,$34,$AF,$C9             ; FD59 21EDF734AFC9
-; DOS entries $04
+; API entries $04
     LD B,$01                                 ; FD5F 0601
     LD A,($F7A7)                             ; FD61 3AA7F7
     RLCA                                     ; FD64 07
@@ -2697,7 +2697,7 @@ ORG $9E00
     POP HL                                   ; FE45 E1
     RET                                      ; FE46 C9
     DEFB $CD,$31,$FB                         ; FE47 CD31FB
-; DOS entries $03
+; API entries $03
     LD B,$01                                 ; FE4A 0601
     LD A,($F7A7)                             ; FE4C 3AA7F7
     RLCA                                     ; FE4F 07
@@ -2738,7 +2738,7 @@ ORG $9E00
     CP L                                     ; FE95 BD
     LD A,B                                   ; FE96 78
     RET NC                                   ; FE97 D0
-; DOS entries $02
+; API entries $02
     CALL $FEA4                               ; FE98 CDA4FE
     RET C                                    ; FE9B D8
     LD HL,$F7A8                              ; FE9C 21A8F7

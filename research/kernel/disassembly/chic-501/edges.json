@@ -1614,6 +1614,12 @@
     "status": "follow"
   },
   {
+    "from": "E96A",
+    "to": "E96B",
+    "kind": "post-interrupt-halt",
+    "status": "unresolved-halt-resume"
+  },
+  {
     "from": "E972",
     "to": "E973",
     "kind": "fallthrough",
@@ -4114,6 +4120,12 @@
     "to": "E9C2",
     "kind": "fallthrough",
     "status": "follow"
+  },
+  {
+    "from": "E986",
+    "to": "E987",
+    "kind": "post-interrupt-halt",
+    "status": "unresolved-halt-resume"
   },
   {
     "from": "E9C5",

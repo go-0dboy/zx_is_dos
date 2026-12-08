@@ -1584,6 +1584,12 @@
     "status": "follow"
   },
   {
+    "from": "F007",
+    "to": "F008",
+    "kind": "post-interrupt-halt",
+    "status": "unresolved-halt-resume"
+  },
+  {
     "from": "F00F",
     "to": "F010",
     "kind": "fallthrough",
@@ -4126,6 +4132,12 @@
     "to": "F05F",
     "kind": "fallthrough",
     "status": "follow"
+  },
+  {
+    "from": "F023",
+    "to": "F024",
+    "kind": "post-interrupt-halt",
+    "status": "unresolved-halt-resume"
   },
   {
     "from": "F062",

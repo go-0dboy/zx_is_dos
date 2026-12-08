@@ -1,13 +1,18 @@
 {
   "kernel_sha256": "b8501c840d68561cfd500f84b766c45dadbabd6c4f8765895cae785f9bfbebf2",
   "rom_sha256": null,
+  "levels": [
+    "DOS"
+  ],
+  "entry_slots": 32,
   "dos_slots": 32,
   "distinct_entry_addresses": 32,
   "decoded_entry_slots": 32,
   "instructions": 1508,
-  "edges": 1650,
+  "edges": 1652,
   "edge_status": {
     "follow": 1648,
+    "unresolved-halt-resume": 2,
     "external": 2
   },
   "stops": {

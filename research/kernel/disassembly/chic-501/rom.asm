@@ -1007,12 +1007,12 @@ ORG $0000
     EX AF,AF'                                ; 316F 08
     EXX                                      ; 3170 D9
     RET                                      ; 3171 C9
-; DOS entries $10
+; API entries $10
     LD A,($FE6B)                             ; 3172 3A6BFE
     LD HL,$FE6C                              ; 3175 216CFE
     EXX                                      ; 3178 D9
     RET                                      ; 3179 C9
-; DOS entries $06
+; API entries $06
     CALL $3581                               ; 317A CD8135
     RET C                                    ; 317D D8
     PUSH IX                                  ; 317E DDE5
@@ -1020,30 +1020,30 @@ ORG $0000
     LD A,C                                   ; 3181 79
     EXX                                      ; 3182 D9
     RET                                      ; 3183 C9
-; DOS entries $19
+; API entries $19
     CALL $33AC                               ; 3184 CDAC33
     JR $318C                                 ; 3187 1803
-; DOS entries $18
+; API entries $18
     CALL $33C5                               ; 3189 CDC533
     PUSH IX                                  ; 318C DDE5
     POP HL                                   ; 318E E1
     EXX                                      ; 318F D9
     RET                                      ; 3190 C9
-; DOS entries $11
+; API entries $11
     LD DE,$FE2E                              ; 3191 112EFE
     LD HL,$FE38                              ; 3194 2138FE
     JR $319F                                 ; 3197 1806
-; DOS entries $12
+; API entries $12
     LD DE,$FE40                              ; 3199 1140FE
     LD HL,$FE4A                              ; 319C 214AFE
     LD A,(DE)                                ; 319F 1A
     EXX                                      ; 31A0 D9
     RET                                      ; 31A1 C9
-; DOS entries $13
+; API entries $13
     LD DE,$FE52                              ; 31A2 1152FE
     LD HL,$FE5C                              ; 31A5 215CFE
     JR $319F                                 ; 31A8 18F5
-; DOS entries $14
+; API entries $14
     CALL $335B                               ; 31AA CD5B33
     RET C                                    ; 31AD D8
     EXX                                      ; 31AE D9
@@ -1054,7 +1054,7 @@ ORG $0000
     LD H,(IX+$05)                            ; 31B7 DD6605
     EXX                                      ; 31BA D9
     RET                                      ; 31BB C9
-; DOS entries $0A
+; API entries $0A
     LD DE,($FE4D)                            ; 31BC ED5B4DFE
     LD HL,$FE4B                              ; 31C0 214BFE
     INC (HL)                                 ; 31C3 34
@@ -1063,23 +1063,23 @@ ORG $0000
     EXX                                      ; 31C8 D9
     LD ($FE4D),DE                            ; 31C9 ED534DFE
     RET                                      ; 31CD C9
-; DOS entries $0C
+; API entries $0C
     LD ($FE4B),HL                            ; 31CE 224BFE
     LD C,L                                   ; 31D1 4D
     LD B,H                                   ; 31D2 44
     CALL $FE47                               ; 31D3 CD47FE
     JR $31C8                                 ; 31D6 18F0
-; DOS entries $1A
+; API entries $1A
     LD HL,$FE2F                              ; 31D8 212FFE
     LD DE,$FE2E                              ; 31DB 112EFE
     LD C,$10                                 ; 31DE 0E10
     JR $31F4                                 ; 31E0 1812
-; DOS entries $1B
+; API entries $1B
     LD HL,$FE41                              ; 31E2 2141FE
     LD DE,$FE40                              ; 31E5 1140FE
     LD C,$08                                 ; 31E8 0E08
     JR $31F4                                 ; 31EA 1808
-; DOS entries $1C
+; API entries $1C
     LD DE,$FE52                              ; 31EC 1152FE
     LD C,$00                                 ; 31EF 0E00
     LD HL,$FE53                              ; 31F1 2153FE
@@ -1145,7 +1145,7 @@ ORG $0000
     RET Z                                    ; 325A C8
     SCF                                      ; 325B 37
     RET                                      ; 325C C9
-; DOS entries $1D
+; API entries $1D
     LD ($FE9B),A                             ; 325D 329BFE
     LD ($FE9C),HL                            ; 3260 229CFE
     CALL $335B                               ; 3263 CD5B33
@@ -1171,7 +1171,7 @@ ORG $0000
     LD BC,$0009                              ; 3286 010900
     ADD HL,BC                                ; 3289 09
     JR $3252                                 ; 328A 18C6
-; DOS entries $1E
+; API entries $1E
     AND A                                    ; 328C A7
     JR Z,$32B6                               ; 328D 2827
     CALL $329D                               ; 328F CD9D32
@@ -1242,24 +1242,24 @@ ORG $0000
     LD D,(HL)                                ; 3313 56
     EX DE,HL                                 ; 3314 EB
     JR $331A                                 ; 3315 1803
-; DOS entries $1F
+; API entries $1F
     LD HL,($FE92)                            ; 3317 2A92FE
     LD A,L                                   ; 331A 7D
     OR H                                     ; 331B B4
     LD A,C                                   ; 331C 79
     RET Z                                    ; 331D C8
     JP (HL)                                  ; 331E E9
-; DOS entries $0F
+; API entries $0F
     CALL $FFD0                               ; 331F CDD0FF
     JP $FE59                                 ; 3322 C359FE
-; DOS entries $0D
+; API entries $0D
     CALL $FFD0                               ; 3325 CDD0FF
     BIT 5,C                                  ; 3328 CB69
     JP NZ,$FE53                              ; 332A C253FE
     LD A,$42                                 ; 332D 3E42
     SCF                                      ; 332F 37
     RET                                      ; 3330 C9
-; DOS entries $0E
+; API entries $0E
     CALL $FFD0                               ; 3331 CDD0FF
     BIT 6,C                                  ; 3334 CB71
     JP NZ,$FE56                              ; 3336 C256FE
@@ -1286,7 +1286,7 @@ ORG $0000
     POP DE                                   ; 3353 D1
     RET                                      ; 3354 C9
     DEFB $D1,$C1,$DD,$E1,$E1,$C9             ; 3355 D1C1DDE1E1C9
-; DOS entries $16
+; API entries $16
     CALL $3366                               ; 335B CD6633
     RET C                                    ; 335E D8
     SBC HL,BC                                ; 335F ED42
@@ -1322,7 +1322,7 @@ ORG $0000
     EXX                                      ; 338C D9
     SCF                                      ; 338D 37
     RET                                      ; 338E C9
-; DOS entries $17
+; API entries $17
     CALL $3366                               ; 338F CD6633
     RET C                                    ; 3392 D8
     PUSH HL                                  ; 3393 E5
@@ -1398,7 +1398,7 @@ ORG $0000
     JR $33A3                                 ; 33FC 18A5
     LD A,$82                                 ; 33FE 3E82
     RET                                      ; 3400 C9
-; DOS entries $00
+; API entries $00
     LD H,$00                                 ; 3401 2600
     LD C,H                                   ; 3403 4C
     LD L,A                                   ; 3404 6F
@@ -1432,7 +1432,7 @@ ORG $0000
     LD (HL),A                                ; 3437 77
     LDIR                                     ; 3438 EDB0
     RET                                      ; 343A C9
-; DOS entries $01
+; API entries $01
     LD A,($FE52)                             ; 343B 3A52FE
     SET 5,A                                  ; 343E CBEF
     LD C,A                                   ; 3440 4F
@@ -1495,7 +1495,7 @@ ORG $0000
     DJNZ $3467                               ; 349F 10C6
     XOR A                                    ; 34A1 AF
     RET                                      ; 34A2 C9
-; DOS entries $05
+; API entries $05
     PUSH HL                                  ; 34A3 E5
     CALL $37F0                               ; 34A4 CDF037
     POP HL                                   ; 34A7 E1
@@ -1601,7 +1601,7 @@ ORG $0000
     POP BC                                   ; 3563 C1
     RET                                      ; 3564 C9
     DEFB $21,$A2,$FE,$34,$AF,$C9             ; 3565 21A2FE34AFC9
-; DOS entries $04
+; API entries $04
     LD B,$01                                 ; 356B 0601
     LD A,($FE5C)                             ; 356D 3A5CFE
     RLCA                                     ; 3570 07
@@ -1737,7 +1737,7 @@ ORG $0000
     POP HL                                   ; 3651 E1
     RET                                      ; 3652 C9
     DEFB $CD,$3D,$33                         ; 3653 CD3D33
-; DOS entries $03
+; API entries $03
     LD B,$01                                 ; 3656 0601
     LD A,($FE5C)                             ; 3658 3A5CFE
     RLCA                                     ; 365B 07
@@ -1778,7 +1778,7 @@ ORG $0000
     CP L                                     ; 36A1 BD
     LD A,B                                   ; 36A2 78
     RET NC                                   ; 36A3 D0
-; DOS entries $02
+; API entries $02
     CALL $36B0                               ; 36A4 CDB036
     RET C                                    ; 36A7 D8
     LD HL,$FE5D                              ; 36A8 215DFE

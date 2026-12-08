@@ -1237,15 +1237,15 @@ ORG $D700
     DEFB $31,$AA,$31,$AA,$FE,$5B,$33,$8F,$33,$89,$31,$84,$31,$D8,$31,$E2 ; FE0B 31AA31AAFE5B338F3389318431D831E2
     DEFB $31,$EC,$31,$5D,$32,$8C,$32,$17,$33,$04,$3C,$0B,$00,$B2,$FF,$24 ; FE1B 31EC315D328C321733043C0B00B2FF24
     DEFB $FE,$00,$00,$10                     ; FE2B FE000010
-; DOS entries $07
+; API entries $07
     JP $E9A0                                 ; FE2F C3A0E9
-; DOS entries $08
+; API entries $08
     JP $E96B                                 ; FE32 C36BE9
-; DOS entries $09
+; API entries $09
     JP $E98C                                 ; FE35 C38CE9
     DEFB $00,$01,$00,$1D,$01,$E5,$E9,$00,$08 ; FE38 0001001D01E5E90008
     JP $F2E2                                 ; FE41 C3E2F2
-; DOS entries $0B
+; API entries $0B
     JP $F2BB                                 ; FE44 C3BBF2
     JP $F2C8                                 ; FE47 C3C8F2
     DEFB $06,$29,$04,$9E,$41,$00,$00,$00,$00 ; FE4A 0629049E4100000000
@@ -1262,7 +1262,7 @@ ORG $D700
     INC SP                                   ; FEA7 33
     INC SP                                   ; FEA8 33
     INC SP                                   ; FEA9 33
-; DOS entries $15
+; API entries $15
     RET                                      ; FEAA C9
     SUB $03                                  ; FEAB D603
     RET                                      ; FEAD C9

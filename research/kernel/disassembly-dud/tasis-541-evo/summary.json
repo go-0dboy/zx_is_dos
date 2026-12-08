@@ -1,0 +1,44 @@
+{
+  "kernel_sha256": "06b955b3821556b5a63261b0f8b249c31111f1962f9310dab10b87115592cf28",
+  "rom_sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+  "levels": [
+    "DUD"
+  ],
+  "entry_slots": 32,
+  "dos_slots": null,
+  "distinct_entry_addresses": 32,
+  "decoded_entry_slots": 32,
+  "instructions": 5792,
+  "edges": 6607,
+  "edge_status": {
+    "follow": 6067,
+    "other-api-entry": 12,
+    "dynamic-rst": 520,
+    "external": 3,
+    "unresolved-halt-resume": 1,
+    "protected": 4
+  },
+  "stops": {
+    "return": 245,
+    "indirect": 1,
+    "undecoded": 1,
+    "halt": 1,
+    "overlap": 4
+  },
+  "regions": {
+    "rom": {
+      "bytes": 16384,
+      "instruction_bytes": 6165,
+      "unclassified_bytes": 10219,
+      "sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+      "byte_exact": true
+    },
+    "sys": {
+      "bytes": 10496,
+      "instruction_bytes": 1474,
+      "unclassified_bytes": 9022,
+      "sha256": "06b955b3821556b5a63261b0f8b249c31111f1962f9310dab10b87115592cf28",
+      "byte_exact": true
+    }
+  }
+}

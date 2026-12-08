@@ -1,0 +1,297 @@
+[
+  {
+    "number": "3A",
+    "address": "08FD",
+    "names_from_all_versions": [
+      "wrp",
+      "paste"
+    ],
+    "decoded": true,
+    "first_instruction": "LD C,A"
+  },
+  {
+    "number": "22",
+    "address": "090E",
+    "names_from_all_versions": [
+      "wiri",
+      "mkdir"
+    ],
+    "decoded": true,
+    "first_instruction": "OR A"
+  },
+  {
+    "number": "2C",
+    "address": "2070",
+    "names_from_all_versions": [
+      "wifle"
+    ],
+    "decoded": true,
+    "first_instruction": "PUSH HL"
+  },
+  {
+    "number": "2B",
+    "address": "207B",
+    "names_from_all_versions": [
+      "rifle"
+    ],
+    "decoded": true,
+    "first_instruction": "PUSH HL"
+  },
+  {
+    "number": "2A",
+    "address": "20C5",
+    "names_from_all_versions": [
+      "wpart"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2EA8"
+  },
+  {
+    "number": "29",
+    "address": "20D2",
+    "names_from_all_versions": [
+      "rpart"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2E99"
+  },
+  {
+    "number": "24",
+    "address": "2B6B",
+    "names_from_all_versions": [
+      "erfil"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2B05"
+  },
+  {
+    "number": "3C",
+    "address": "2B75",
+    "names_from_all_versions": [
+      "erf__"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2940"
+  },
+  {
+    "number": "20",
+    "address": "2BA5",
+    "names_from_all_versions": [
+      "open"
+    ],
+    "decoded": true,
+    "first_instruction": "LD DE,$0000"
+  },
+  {
+    "number": "21",
+    "address": "2BDF",
+    "names_from_all_versions": [
+      "open1"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2C3F"
+  },
+  {
+    "number": "2F",
+    "address": "2C5B",
+    "names_from_all_versions": [
+      "fadd"
+    ],
+    "decoded": true,
+    "first_instruction": "OR A"
+  },
+  {
+    "number": "30",
+    "address": "2C8D",
+    "names_from_all_versions": [
+      "fcut"
+    ],
+    "decoded": true,
+    "first_instruction": "OR A"
+  },
+  {
+    "number": "31",
+    "address": "2C9B",
+    "names_from_all_versions": [
+      "eadd"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2C84"
+  },
+  {
+    "number": "32",
+    "address": "2CC1",
+    "names_from_all_versions": [
+      "ecut"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2C84"
+  },
+  {
+    "number": "23",
+    "address": "2D07",
+    "names_from_all_versions": [
+      "crfil"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2B05"
+  },
+  {
+    "number": "39",
+    "address": "2D6F",
+    "names_from_all_versions": [
+      "rtran",
+      "retrn"
+    ],
+    "decoded": true,
+    "first_instruction": "LD C,A"
+  },
+  {
+    "number": "36",
+    "address": "2D9B",
+    "names_from_all_versions": [
+      "p_stat",
+      "p_sta"
+    ],
+    "decoded": true,
+    "first_instruction": "AND A"
+  },
+  {
+    "number": "37",
+    "address": "2DBF",
+    "names_from_all_versions": [
+      "g_stat",
+      "g_sta"
+    ],
+    "decoded": true,
+    "first_instruction": "AND A"
+  },
+  {
+    "number": "33",
+    "address": "2DEE",
+    "names_from_all_versions": [
+      "g_cat"
+    ],
+    "decoded": true,
+    "first_instruction": "LD BC,($FC8D)"
+  },
+  {
+    "number": "3B",
+    "address": "2E02",
+    "names_from_all_versions": [
+      "crf__"
+    ],
+    "decoded": true,
+    "first_instruction": "LD ($FC5D),HL"
+  },
+  {
+    "number": "38",
+    "address": "2E08",
+    "names_from_all_versions": [
+      "distr"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2FC6"
+  },
+  {
+    "number": "35",
+    "address": "2E0D",
+    "names_from_all_versions": [
+      "bkfcb",
+      "bkfcd"
+    ],
+    "decoded": true,
+    "first_instruction": "LD HL,$FC61"
+  },
+  {
+    "number": "3D",
+    "address": "2E13",
+    "names_from_all_versions": [
+      "rvblk"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $294A"
+  },
+  {
+    "number": "3E",
+    "address": "2E1A",
+    "names_from_all_versions": [
+      "wvblk"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $294A"
+  },
+  {
+    "number": "26",
+    "address": "2E21",
+    "names_from_all_versions": [
+      "opnum"
+    ],
+    "decoded": true,
+    "first_instruction": "LD E,A"
+  },
+  {
+    "number": "2D",
+    "address": "2E3A",
+    "names_from_all_versions": [
+      "qrvbl",
+      "grvbl"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2E4C"
+  },
+  {
+    "number": "2E",
+    "address": "2E42",
+    "names_from_all_versions": [
+      "modo"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2EA8"
+  },
+  {
+    "number": "27",
+    "address": "2E56",
+    "names_from_all_versions": [
+      "gname"
+    ],
+    "decoded": true,
+    "first_instruction": "LD A,E"
+  },
+  {
+    "number": "28",
+    "address": "2E6E",
+    "names_from_all_versions": [
+      "putf"
+    ],
+    "decoded": true,
+    "first_instruction": "LD A,($FC60)"
+  },
+  {
+    "number": "34",
+    "address": "2E77",
+    "names_from_all_versions": [
+      "find"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2B05"
+  },
+  {
+    "number": "25",
+    "address": "2E84",
+    "names_from_all_versions": [
+      "fopen"
+    ],
+    "decoded": true,
+    "first_instruction": "CALL $2E77"
+  },
+  {
+    "number": "3F",
+    "address": "309A",
+    "names_from_all_versions": [
+      "free"
+    ],
+    "decoded": true,
+    "first_instruction": "LD ($FDD9),SP"
+  }
+]

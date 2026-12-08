@@ -1368,6 +1368,12 @@
     "status": "follow"
   },
   {
+    "from": "B015",
+    "to": "B016",
+    "kind": "post-interrupt-halt",
+    "status": "unresolved-halt-resume"
+  },
+  {
     "from": "B01D",
     "to": "B01E",
     "kind": "fallthrough",
@@ -3928,6 +3934,12 @@
     "to": "B06D",
     "kind": "fallthrough",
     "status": "follow"
+  },
+  {
+    "from": "B031",
+    "to": "B032",
+    "kind": "post-interrupt-halt",
+    "status": "unresolved-halt-resume"
   },
   {
     "from": "B070",
