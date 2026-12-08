@@ -1,0 +1,135 @@
+{
+  "classic-demo": {
+    "kernel_sha256": "96b62c992ab07867bdcab2debd971944c70277f09ff8b784fb02bd5efdf156bf",
+    "rom_sha256": null,
+    "dos_slots": 32,
+    "distinct_entry_addresses": 32,
+    "decoded_entry_slots": 32,
+    "instructions": 1508,
+    "edges": 1650,
+    "edge_status": {
+      "follow": 1648,
+      "external": 2
+    },
+    "stops": {
+      "return": 105,
+      "halt": 2,
+      "indirect": 2
+    },
+    "regions": {
+      "sys": {
+        "bytes": 22784,
+        "instruction_bytes": 2619,
+        "unclassified_bytes": 20165,
+        "sha256": "96b62c992ab07867bdcab2debd971944c70277f09ff8b784fb02bd5efdf156bf",
+        "byte_exact": true
+      }
+    }
+  },
+  "chic-501": {
+    "kernel_sha256": "a18e5c4760ff0dada913965a6d8274231ef6fea0622501a24b1574c2bebbc0f8",
+    "rom_sha256": "ab222e8e517f1b22a128d0727b7ed9dd91c244614f274c70299621baa16bb095",
+    "dos_slots": 32,
+    "distinct_entry_addresses": 32,
+    "decoded_entry_slots": 32,
+    "instructions": 2519,
+    "edges": 2860,
+    "edge_status": {
+      "follow": 2829,
+      "dynamic-rst": 27,
+      "protected": 1,
+      "external": 3
+    },
+    "stops": {
+      "return": 200,
+      "indirect": 1,
+      "halt": 2,
+      "overlap": 27,
+      "undecoded": 1
+    },
+    "regions": {
+      "rom": {
+        "bytes": 16384,
+        "instruction_bytes": 2736,
+        "unclassified_bytes": 13648,
+        "sha256": "ab222e8e517f1b22a128d0727b7ed9dd91c244614f274c70299621baa16bb095",
+        "byte_exact": true
+      },
+      "sys": {
+        "bytes": 10496,
+        "instruction_bytes": 1231,
+        "unclassified_bytes": 9265,
+        "sha256": "a18e5c4760ff0dada913965a6d8274231ef6fea0622501a24b1574c2bebbc0f8",
+        "byte_exact": true
+      }
+    }
+  },
+  "tasis-541-atm": {
+    "kernel_sha256": "8a129c5571c106566bb6c0df692f7dc03e05e5d8b0952fbbd62d1c2e4898e72a",
+    "rom_sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+    "dos_slots": 32,
+    "distinct_entry_addresses": 32,
+    "decoded_entry_slots": 32,
+    "instructions": 1642,
+    "edges": 1816,
+    "edge_status": {
+      "follow": 1802,
+      "dynamic-rst": 14
+    },
+    "stops": {
+      "return": 126,
+      "indirect": 1,
+      "halt": 2
+    },
+    "regions": {
+      "rom": {
+        "bytes": 16384,
+        "instruction_bytes": 1876,
+        "unclassified_bytes": 14508,
+        "sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+        "byte_exact": true
+      },
+      "sys": {
+        "bytes": 10496,
+        "instruction_bytes": 975,
+        "unclassified_bytes": 9521,
+        "sha256": "8a129c5571c106566bb6c0df692f7dc03e05e5d8b0952fbbd62d1c2e4898e72a",
+        "byte_exact": true
+      }
+    }
+  },
+  "tasis-541-evo": {
+    "kernel_sha256": "06b955b3821556b5a63261b0f8b249c31111f1962f9310dab10b87115592cf28",
+    "rom_sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+    "dos_slots": 32,
+    "distinct_entry_addresses": 32,
+    "decoded_entry_slots": 32,
+    "instructions": 1654,
+    "edges": 1829,
+    "edge_status": {
+      "follow": 1815,
+      "dynamic-rst": 14
+    },
+    "stops": {
+      "return": 126,
+      "indirect": 1,
+      "halt": 2
+    },
+    "regions": {
+      "rom": {
+        "bytes": 16384,
+        "instruction_bytes": 1876,
+        "unclassified_bytes": 14508,
+        "sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+        "byte_exact": true
+      },
+      "sys": {
+        "bytes": 10496,
+        "instruction_bytes": 1001,
+        "unclassified_bytes": 9495,
+        "sha256": "06b955b3821556b5a63261b0f8b249c31111f1962f9310dab10b87115592cf28",
+        "byte_exact": true
+      }
+    }
+  }
+}
