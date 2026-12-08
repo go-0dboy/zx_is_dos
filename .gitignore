@@ -1,0 +1,5 @@
+/catalog/
+/inputs/
+/*.zip
+/__pycache__/
+**/__pycache__/
