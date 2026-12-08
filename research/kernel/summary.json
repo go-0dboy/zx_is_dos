@@ -1,12 +1,11 @@
 {
   "sys_variants": 22,
   "rom_variants_in_manifests": 5,
-  "rom_variants_stored": 2,
+  "rom_variants_stored": 5,
   "statuses": {
-    "config cross-checked by g_cnfg": 18,
-    "config identified; lower ROM unavailable": 4
+    "config cross-checked by g_cnfg": 22
   },
-  "anlz_direct_verified": 16,
+  "anlz_direct_verified": 20,
   "slots": 3014,
   "regions": {
     "lower 16K": 1016,

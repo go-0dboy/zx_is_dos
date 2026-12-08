@@ -1,0 +1,28 @@
+[
+  {
+    "sha256": "e76d560eb880e93bc4777173b537ba0bc04fec4f19f2baec7888d302fbef5bac",
+    "stored": "research/kernel/recovered-roms/e76d560eb880e93bc4777173b537ba0bc04fec4f19f2baec7888d302fbef5bac/is_dos.rom",
+    "size": 16384,
+    "origins": [
+      "isdos-classic-demo-util.fdi::BOOT/is_dos.rom",
+      "isdos_Ilyasov_old.zip::9.TD0::BOOT/is_dos.rom"
+    ]
+  },
+  {
+    "sha256": "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437",
+    "stored": "research/kernel/recovered-roms/816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437/is_dos.rom",
+    "size": 16384,
+    "origins": [
+      "isdos_Ilyasov_old.zip::15.TD0::BOOT/is_dos.rom",
+      "isdos_Ilyasov_old.zip::16.TD0::BOOT/is_dos.rom"
+    ]
+  },
+  {
+    "sha256": "c73763d86bcd13e931da89280b15e19f61ee707a194a6f87efd034a68c7cd625",
+    "stored": "research/kernel/recovered-roms/c73763d86bcd13e931da89280b15e19f61ee707a194a6f87efd034a68c7cd625/is_dos.rom",
+    "size": 16384,
+    "origins": [
+      "TASiS.ver.5.40 D1.04.Russian.rar::tasis540.fdi::BOOT/FLOPPY/is_dos.rom"
+    ]
+  }
+]

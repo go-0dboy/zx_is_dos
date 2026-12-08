@@ -157,7 +157,9 @@
       "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
     ],
     "load": "CF00",
-    "available_rom_hashes": [],
+    "available_rom_hashes": [
+      "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+    ],
     "tail_signature": true,
     "gateway_jump": "32C8",
     "candidates": [
@@ -174,16 +176,20 @@
           0
         ],
         "g_cnfg": 12658,
-        "g_cnfg_verified": false,
-        "g_cnfg_roms": [],
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+        ],
         "anlz_call": 12619,
-        "anlz_direct_verified": false,
-        "anlz_roms": [],
-        "pending_rom": true,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+        ],
+        "pending_rom": false,
         "config_level_max_raw": 4
       }
     ],
-    "status": "config identified; lower ROM unavailable"
+    "status": "config cross-checked by g_cnfg"
   },
   {
     "sha256": "418d7e4fdc3816461b381c0e1899fcb3c05f439b15e54a271f5420eae940dc7c",
@@ -252,7 +258,9 @@
       "e76d560eb880e93bc4777173b537ba0bc04fec4f19f2baec7888d302fbef5bac"
     ],
     "load": "D300",
-    "available_rom_hashes": [],
+    "available_rom_hashes": [
+      "e76d560eb880e93bc4777173b537ba0bc04fec4f19f2baec7888d302fbef5bac"
+    ],
     "tail_signature": true,
     "gateway_jump": "32C8",
     "candidates": [
@@ -269,16 +277,20 @@
           0
         ],
         "g_cnfg": 12658,
-        "g_cnfg_verified": false,
-        "g_cnfg_roms": [],
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "e76d560eb880e93bc4777173b537ba0bc04fec4f19f2baec7888d302fbef5bac"
+        ],
         "anlz_call": 12619,
-        "anlz_direct_verified": false,
-        "anlz_roms": [],
-        "pending_rom": true,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "e76d560eb880e93bc4777173b537ba0bc04fec4f19f2baec7888d302fbef5bac"
+        ],
+        "pending_rom": false,
         "config_level_max_raw": 4
       }
     ],
-    "status": "config identified; lower ROM unavailable"
+    "status": "config cross-checked by g_cnfg"
   },
   {
     "sha256": "53144aa7214b4bd6f4eabaa048462d2a5b1bc93216fd43901494b40cd8a46722",
@@ -784,7 +796,9 @@
       "c73763d86bcd13e931da89280b15e19f61ee707a194a6f87efd034a68c7cd625"
     ],
     "load": "D900",
-    "available_rom_hashes": [],
+    "available_rom_hashes": [
+      "c73763d86bcd13e931da89280b15e19f61ee707a194a6f87efd034a68c7cd625"
+    ],
     "tail_signature": true,
     "gateway_jump": "32C8",
     "candidates": [
@@ -801,16 +815,20 @@
           32310
         ],
         "g_cnfg": 12658,
-        "g_cnfg_verified": false,
-        "g_cnfg_roms": [],
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "c73763d86bcd13e931da89280b15e19f61ee707a194a6f87efd034a68c7cd625"
+        ],
         "anlz_call": 12619,
-        "anlz_direct_verified": false,
-        "anlz_roms": [],
-        "pending_rom": true,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "c73763d86bcd13e931da89280b15e19f61ee707a194a6f87efd034a68c7cd625"
+        ],
+        "pending_rom": false,
         "config_level_max_raw": 4
       }
     ],
-    "status": "config identified; lower ROM unavailable"
+    "status": "config cross-checked by g_cnfg"
   },
   {
     "sha256": "d64ac536491225b88001563a1ac5f565f8df3a194a7a8fa740251090557e4cfd",
@@ -990,7 +1008,9 @@
       "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
     ],
     "load": "D300",
-    "available_rom_hashes": [],
+    "available_rom_hashes": [
+      "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+    ],
     "tail_signature": true,
     "gateway_jump": "32C8",
     "candidates": [
@@ -1007,16 +1027,20 @@
           0
         ],
         "g_cnfg": 12658,
-        "g_cnfg_verified": false,
-        "g_cnfg_roms": [],
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+        ],
         "anlz_call": 12619,
-        "anlz_direct_verified": false,
-        "anlz_roms": [],
-        "pending_rom": true,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+        ],
+        "pending_rom": false,
         "config_level_max_raw": 4
       }
     ],
-    "status": "config identified; lower ROM unavailable"
+    "status": "config cross-checked by g_cnfg"
   },
   {
     "sha256": "ecbe0d78b15a2c4caa0da4d6c768da2d5c3efc057ddc5d03d2db1f5085dca2b4",
