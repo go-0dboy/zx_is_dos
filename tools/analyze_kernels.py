@@ -21,6 +21,10 @@ def main():
         objects[r['sha256']]='catalog/'+r['stored']
     for r in new:
         objects[r['sha256']]=r['stored']
+    restored=OUT/'recovered-roms/manifest.json'
+    if restored.exists():
+        for r in json.loads(restored.read_text(encoding='utf-8')):
+            objects[r['sha256']]=r['stored']
     for r in old['all_files']:
         name=r['path'].rsplit('/',1)[-1].lower()
         if name in ('is_dos.sys','is_dos.rom'):
