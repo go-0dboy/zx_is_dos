@@ -1,0 +1,35 @@
+hex	observed_names	interpretation
+07	key, ttyin	alias, typo or version conflict: manual review
+0A	type, ttyou	alias, typo or version conflict: manual review
+0B	tycpl, prcpl	alias, typo or version conflict: manual review
+0C	typos, prapd	alias, typo or version conflict: manual review
+0D	read, dread	alias, typo or version conflict: manual review
+10	g_cnfg, g_cnf	alias, typo or version conflict: manual review
+11	g_key, g_ked	alias, typo or version conflict: manual review
+12	g_typ, g_tyd	alias, typo or version conflict: manual review
+13	g_blk, g_bld	alias, typo or version conflict: manual review
+17	dlchn, delch	alias, typo or version conflict: manual review
+22	wiri, mkdir	alias, typo or version conflict: manual review
+2D	qrvbl, grvbl	alias, typo or version conflict: manual review
+35	bkfcb, bkfcd	alias, typo or version conflict: manual review
+36	p_stat, p_sta	alias, typo or version conflict: manual review
+37	g_stat, g_sta	alias, typo or version conflict: manual review
+39	rtran, retrn	alias, typo or version conflict: manual review
+3A	wrp, paste	alias, typo or version conflict: manual review
+44	exbat, exeba	alias, typo or version conflict: manual review
+4B	newcom, newco	alias, typo or version conflict: manual review
+4C	newcat, newca	alias, typo or version conflict: manual review
+53	exres, exere	alias, typo or version conflict: manual review
+6F	line_at, beep	alias, typo or version conflict: manual review
+76	y, y___	alias, typo or version conflict: manual review
+77	n, n___	alias, typo or version conflict: manual review
+78	line_chr, cr^on	alias, typo or version conflict: manual review
+79	pal, cr^of	alias, typo or version conflict: manual review
+7E	analys, analy	alias, typo or version conflict: manual review
+83	pnview, pnvie, pnvw	alias, typo or version conflict: manual review
+86	^csr, g_csr, ^_csr	alias, typo or version conflict: manual review
+87	g_mpan, g_mpa, gmpan	alias, typo or version conflict: manual review
+88	ed_dig, ed_di	alias, typo or version conflict: manual review
+8A	g_curs, g_cur	alias, typo or version conflict: manual review
+8E	shsubr, shsub	alias, typo or version conflict: manual review
+90	shpanl, shpan	alias, typo or version conflict: manual review

@@ -1,0 +1,598 @@
+edition	hex	number	name	line	source	printed_decimal	warning
+iS-DOS manual	00	0	creat	57	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	01	1	clear	107	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	02	2	flush	134	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	03	3	modwr	188	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	04	4	unird	207	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	05	5	mltrd	219	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	06	6	quard	253	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	07	7	key	305	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	08	8	kwait	357	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	09	9	ktest	366	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt		
+iS-DOS manual	0A	10	type	385	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	10	
+iS-DOS manual	0B	11	tycpl	398	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	11	
+iS-DOS manual	0C	12	typos	405	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	12	
+iS-DOS manual	0D	13	read	447	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	13	
+iS-DOS manual	0E	14	write	481	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	14	
+iS-DOS manual	0F	15	binit	487	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	15	
+iS-DOS manual	10	16	g_cnfg	500	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	16	
+iS-DOS manual	11	17	g_key	539	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	17	
+iS-DOS manual	12	18	g_typ	586	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	18	
+iS-DOS manual	13	19	g_blk	646	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	19	
+iS-DOS manual	14	20	g_drv	650	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	20	
+iS-DOS manual	16	22	stchn	686	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	22	
+iS-DOS manual	17	23	dlchn	729	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	23	
+iS-DOS manual	18	24	crchn	755	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	24	
+iS-DOS manual	19	25	newch	765	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	25	
+iS-DOS manual	1A	26	swkey	794	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	26	
+iS-DOS manual	1B	27	swtyp	798	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	27	
+iS-DOS manual	1C	28	swblk	802	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	28	
+iS-DOS manual	1D	29	ldnew	813	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	29	
+iS-DOS manual	1E	30	l_im2	831	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	30	
+iS-DOS manual	1F	31	erdrv	871	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	31	
+iS-DOS manual	20	32	open	933	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	32	
+iS-DOS manual	21	33	open1	969	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	33	
+iS-DOS manual	23	35	crfil	1018	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	35	
+iS-DOS manual	24	36	erfil	1067	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	36	
+iS-DOS manual	25	37	fopen	1107	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	37	
+iS-DOS manual	26	38	opnum	1206	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	38	
+iS-DOS manual	27	39	gname	1260	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	39	
+iS-DOS manual	28	40	putf	1303	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	40	
+iS-DOS manual	29	41	rpart	1332	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	41	
+iS-DOS manual	2A	42	wpart	1399	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	42	
+iS-DOS manual	2B	43	rifle	1469	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	43	
+iS-DOS manual	2C	44	wifle	1516	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	44	
+iS-DOS manual	2D	45	qrvbl	1572	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	45	
+iS-DOS manual	2E	46	modo	1635	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	46	
+iS-DOS manual	2F	47	fadd	1694	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	47	
+iS-DOS manual	30	48	fcut	1745	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	48	
+iS-DOS manual	31	49	eadd	1771	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	49	
+iS-DOS manual	32	50	ecut	1809	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	50	
+iS-DOS manual	33	51	g_cat	1855	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	51	
+iS-DOS manual	34	52	find	1882	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	52	
+iS-DOS manual	35	53	bkfcb	1896	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	53	
+iS-DOS manual	36	54	p_stat	1930	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	54	
+iS-DOS manual	37	55	g_stat	1966	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	55	
+iS-DOS manual	38	56	distr	2011	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	56	
+iS-DOS manual	39	57	rtran	2080	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	57	
+iS-DOS manual	3B	59	crf__	2087	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	59	
+iS-DOS manual	3C	60	erf__	2145	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	60	
+iS-DOS manual	3D	61	rvblk	2205	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	61	
+iS-DOS manual	3E	62	wvblk	2217	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	62	
+iS-DOS manual	3F	63	free	2226	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	63	
+iS-DOS manual	40	64	oparm	2320	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	64	
+iS-DOS manual	41	65	fmrst	2375	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	65	
+iS-DOS manual	42	66	comst	2417	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	66	
+iS-DOS manual	43	67	opcat	2471	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	67	
+iS-DOS manual	44	68	exbat	2524	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	68	
+iS-DOS manual	45	69	g_com	2630	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	69	
+iS-DOS manual	46	70	trans	2730	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	70	
+iS-DOS manual	47	71	g_way	2796	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	71	
+iS-DOS manual	48	72	run	2863	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	72	
+iS-DOS manual	49	73	p_com	2903	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	73	
+iS-DOS manual	4A	74	dvtrn	2924	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	74	
+iS-DOS manual	4B	75	newcom	2987	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	75	
+iS-DOS manual	4C	76	newcat	3046	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	76	
+iS-DOS manual	4D	77	rcdel	3071	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	77	
+iS-DOS manual	4E	78	cp_ir	3124	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	78	
+iS-DOS manual	4F	79	convr	3182	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	79	
+iS-DOS manual	50	80	fncor	3233	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	80	
+iS-DOS manual	51	81	fndev	3271	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	81	
+iS-DOS manual	52	82	opres	3348	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	82	
+iS-DOS manual	53	83	exres	3368	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	83	
+iS-DOS manual	54	84	swrun	3416	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	84	
+iS-DOS manual	61	97	wt	3489	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	97	
+iS-DOS manual	62	98	box	3642	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	98	
+iS-DOS manual	63	99	awt	3868	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	99	
+iS-DOS manual	64	100	awtc	3868	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	100	
+iS-DOS manual	65	101	lwt	3965	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	101	
+iS-DOS manual	66	102	adrwt	4059	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	102	
+iS-DOS manual	67	103	lenwt	4159	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	103	
+iS-DOS manual	68	104	prstr	4253	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	104	
+iS-DOS manual	6A	106	panel	4715	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	106	
+iS-DOS manual	6B	107	wtpos	4721	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	107	
+iS-DOS manual	6C	108	str	4817	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	108	
+iS-DOS manual	6D	109	lnstr	4861	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	109	
+iS-DOS manual	6E	110	smbgt	4896	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	110	
+iS-DOS manual	70	112	scrol	4917	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	112	
+iS-DOS manual	71	113	tylin	5128	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	113	
+iS-DOS manual	72	114	g_scr	5135	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	114	
+iS-DOS manual	73	115	cls	5140	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	115	
+iS-DOS manual	76	118	y	5225	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	118	
+iS-DOS manual	77	119	n	5225	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	119	
+iS-DOS manual	7C	124	d_a	5343	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	124	
+iS-DOS manual	7D	125	a_d	5343	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	125	
+iS-DOS manual	7E	126	analys	5708	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	126	
+iS-DOS manual	7F	127	edstr	5817	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	127	
+iS-DOS manual	80	128	shel0	5832	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	128	
+iS-DOS manual	81	129	shel1	5838	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	129	
+iS-DOS manual	82	130	shel2	5844	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	130	
+iS-DOS manual	83	131	pnview	5850	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	131	
+iS-DOS manual	84	132	shout	5914	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	132	
+iS-DOS manual	85	133	p^csr	6005	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	133	
+iS-DOS manual	86	134	^csr	6011	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	134	
+iS-DOS manual	87	135	g_mpan	6016	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	135	
+iS-DOS manual	88	136	ed_dig	6024	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	136	
+iS-DOS manual	89	137	mmenu	6035	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	137	
+iS-DOS manual	8A	138	g_curs	6039	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	138	
+iS-DOS manual	8B	139	mwait	6047	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	139	
+iS-DOS manual	8C	140	g_dev	6051	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	140	
+iS-DOS manual	8E	142	shsubr	6064	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	142	
+iS-DOS manual	8F	143	cpfil	6069	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	143	
+iS-DOS manual	90	144	shpanl	6073	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	144	
+iS-DOS manual	91	145	menu	6080	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	145	
+iS-DOS manual	92	146	funct	6113	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	146	
+iS-DOS manual	93	147	shexe	6120	documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt	147	
+iS-DOS/TASiS manual	00	0	creat	57	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	01	1	clear	107	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	02	2	flush	134	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	03	3	modwr	188	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	04	4	unird	207	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	05	5	mltrd	219	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	06	6	quard	253	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	07	7	key	305	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	08	8	kwait	357	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	09	9	ktest	366	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt		
+iS-DOS/TASiS manual	0A	10	type	385	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	10	
+iS-DOS/TASiS manual	0B	11	tycpl	398	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	11	
+iS-DOS/TASiS manual	0C	12	typos	405	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	12	
+iS-DOS/TASiS manual	0D	13	read	447	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	13	
+iS-DOS/TASiS manual	0E	14	write	482	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	14	
+iS-DOS/TASiS manual	0F	15	binit	489	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	15	
+iS-DOS/TASiS manual	10	16	g_cnfg	503	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	16	
+iS-DOS/TASiS manual	11	17	g_key	542	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	17	
+iS-DOS/TASiS manual	12	18	g_typ	589	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	18	
+iS-DOS/TASiS manual	13	19	g_blk	649	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	19	
+iS-DOS/TASiS manual	14	20	g_drv	656	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	20	
+iS-DOS/TASiS manual	16	22	stchn	692	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	22	
+iS-DOS/TASiS manual	17	23	dlchn	735	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	23	
+iS-DOS/TASiS manual	18	24	crchn	761	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	24	
+iS-DOS/TASiS manual	19	25	newch	771	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	25	
+iS-DOS/TASiS manual	1A	26	swkey	800	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	26	
+iS-DOS/TASiS manual	1B	27	swtyp	804	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	27	
+iS-DOS/TASiS manual	1C	28	swblk	808	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	28	
+iS-DOS/TASiS manual	1D	29	ldnew	819	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	29	
+iS-DOS/TASiS manual	1E	30	l_im2	837	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	30	
+iS-DOS/TASiS manual	1F	31	erdrv	877	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	31	
+iS-DOS/TASiS manual	40	64	oparm	916	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	64	
+iS-DOS/TASiS manual	41	65	fmrst	971	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	65	
+iS-DOS/TASiS manual	42	66	comst	1013	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	66	
+iS-DOS/TASiS manual	43	67	opcat	1067	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	67	
+iS-DOS/TASiS manual	44	68	exbat	1120	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	68	
+iS-DOS/TASiS manual	45	69	g_com	1226	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	69	
+iS-DOS/TASiS manual	46	70	trans	1326	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	70	
+iS-DOS/TASiS manual	47	71	g_way	1392	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	71	
+iS-DOS/TASiS manual	48	72	run	1459	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	72	
+iS-DOS/TASiS manual	49	73	p_com	1499	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	73	
+iS-DOS/TASiS manual	4A	74	dvtrn	1520	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	74	
+iS-DOS/TASiS manual	4B	75	newcom	1585	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	75	
+iS-DOS/TASiS manual	4C	76	newcat	1644	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	76	
+iS-DOS/TASiS manual	4D	77	rcdel	1669	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	77	
+iS-DOS/TASiS manual	4E	78	cp_ir	1722	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	78	
+iS-DOS/TASiS manual	4F	79	convr	1780	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	79	
+iS-DOS/TASiS manual	50	80	fncor	1831	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	80	
+iS-DOS/TASiS manual	51	81	fndev	1874	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	81	
+iS-DOS/TASiS manual	52	82	opres	1951	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	82	
+iS-DOS/TASiS manual	53	83	exres	1971	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	83	
+iS-DOS/TASiS manual	54	84	swrun	2019	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	84	
+iS-DOS/TASiS manual	60	96	findpg	2091	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	97	decimal mismatch
+iS-DOS/TASiS manual	61	97	wt	2105	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	97	
+iS-DOS/TASiS manual	62	98	box	2258	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	98	
+iS-DOS/TASiS manual	63	99	awt	2484	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	99	
+iS-DOS/TASiS manual	64	100	awtc	2484	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	100	
+iS-DOS/TASiS manual	65	101	lwt	2581	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	101	
+iS-DOS/TASiS manual	66	102	adrwt	2675	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	102	
+iS-DOS/TASiS manual	67	103	lenwt	2775	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	103	
+iS-DOS/TASiS manual	68	104	prstr	2869	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	104	
+iS-DOS/TASiS manual	6A	106	panel	3366	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	106	
+iS-DOS/TASiS manual	6B	107	wtpos	3372	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	107	
+iS-DOS/TASiS manual	6C	108	str	3468	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	108	
+iS-DOS/TASiS manual	6D	109	lnstr	3512	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	109	
+iS-DOS/TASiS manual	6E	110	smbgt	3547	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	110	
+iS-DOS/TASiS manual	70	112	scrol	3580	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	112	
+iS-DOS/TASiS manual	71	113	tylin	3792	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	113	
+iS-DOS/TASiS manual	72	114	g_scr	3799	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	114	
+iS-DOS/TASiS manual	73	115	cls	3804	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	115	
+iS-DOS/TASiS manual	76	118	y	3897	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	118	
+iS-DOS/TASiS manual	77	119	n	3897	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	119	
+iS-DOS/TASiS manual	7C	124	d_a	4078	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	124	
+iS-DOS/TASiS manual	7D	125	a_d	4078	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	125	
+iS-DOS/TASiS manual	7E	126	analys	4443	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	126	
+iS-DOS/TASiS manual	7F	127	edstr	4552	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	127	
+iS-DOS/TASiS manual	80	128	shel0	4567	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	128	
+iS-DOS/TASiS manual	81	129	shel1	4573	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	129	
+iS-DOS/TASiS manual	82	130	shel2	4579	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	130	
+iS-DOS/TASiS manual	83	131	pnview	4585	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	131	
+iS-DOS/TASiS manual	84	132	shout	4650	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	132	
+iS-DOS/TASiS manual	85	133	p^csr	4744	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	133	
+iS-DOS/TASiS manual	86	134	^csr	4750	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	134	
+iS-DOS/TASiS manual	87	135	g_mpan	4755	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	135	
+iS-DOS/TASiS manual	88	136	ed_dig	4763	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	136	
+iS-DOS/TASiS manual	89	137	mmenu	4774	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	137	
+iS-DOS/TASiS manual	8A	138	g_curs	4778	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	138	
+iS-DOS/TASiS manual	8B	139	mwait	4786	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	139	
+iS-DOS/TASiS manual	8C	140	g_dev	4790	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	140	
+iS-DOS/TASiS manual	8E	142	shsubr	4803	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	142	
+iS-DOS/TASiS manual	8F	143	cpfil	4808	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	143	
+iS-DOS/TASiS manual	90	144	shpanl	4812	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	144	
+iS-DOS/TASiS manual	91	145	menu	4819	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	145	
+iS-DOS/TASiS manual	92	146	funct	4852	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	146	
+iS-DOS/TASiS manual	93	147	shexe	4859	documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt	147	
+TASiS 5.1.0	6F	111	line_at	27	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+TASiS 5.1.0	78	120	line_chr	32	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+TASiS 5.1.0	74	116	get_ch	33	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+TASiS 5.1.0	75	117	get_at	37	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+TASiS 5.3.0 beta	79	121	pal	130	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+TASiS 5.3.0 beta	7B	123	set_pg	172	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+TASiS 5.4.0	3A	58	wrp	267	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+TASiS 5.4.0	22	34	wiri	267	documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt		version history; line is a locator, not necessarily heading
+EQU 6dd3d1c1f5cddeb4	00	0	creat	5	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	01	1	clear	6	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	02	2	flush	7	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	03	3	modwr	8	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	04	4	unird	9	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	05	5	mltrd	10	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	06	6	quard	11	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	07	7	ttyin	12	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	08	8	kwait	14	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	09	9	ktest	15	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	0A	10	ttyou	16	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	0B	11	prcpl	17	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	0C	12	prapd	18	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	0D	13	dread	19	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	0E	14	write	20	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	0F	15	binit	21	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	10	16	g_cnf	23	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	11	17	g_ked	24	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	12	18	g_tyd	25	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	13	19	g_bld	26	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	14	20	g_drv	27	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	16	22	stchn	28	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	17	23	delch	29	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	18	24	crchn	31	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	19	25	newch	32	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	1A	26	swkey	33	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	1B	27	swtyp	34	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	1C	28	swblk	35	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	1D	29	ldnew	36	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	1E	30	l_im2	37	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	1F	31	erdrv	38	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	20	32	open	40	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	21	33	open1	41	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	22	34	mkdir	42	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	23	35	crfil	43	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	24	36	erfil	44	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	25	37	fopen	45	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	26	38	opnum	46	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	27	39	gname	47	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	28	40	putf	49	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	29	41	rpart	50	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	2A	42	wpart	51	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	2B	43	rifle	52	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	2C	44	wifle	53	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	2D	45	grvbl	54	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	2E	46	modo	55	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	2F	47	fadd	56	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	30	48	fcut	58	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	31	49	eadd	59	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	32	50	ecut	60	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	33	51	g_cat	61	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	34	52	find	62	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	35	53	bkfcd	63	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	36	54	p_sta	64	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	37	55	g_sta	65	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	38	56	distr	67	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	39	57	retrn	68	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	3A	58	paste	69	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	3B	59	crf__	70	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	3C	60	erf__	71	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	3D	61	rvblk	72	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	3E	62	wvblk	73	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	3F	63	free	74	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	40	64	oparm	76	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	41	65	fmrst	77	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	42	66	comst	78	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	43	67	opcat	79	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	44	68	exeba	80	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	45	69	g_com	81	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	46	70	trans	82	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	47	71	g_way	83	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	48	72	run	85	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	49	73	p_com	86	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	4A	74	dvtrn	87	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	4B	75	newco	88	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	4C	76	newca	89	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	4D	77	rcdel	90	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	4E	78	cp_ir	91	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	4F	79	convr	92	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	50	80	fncor	94	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	51	81	fndev	95	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	52	82	opres	96	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	53	83	exere	97	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	54	84	swrun	98	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	61	97	wt	101	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	62	98	box	102	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	63	99	awt	103	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	64	100	awtc	104	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	65	101	lwt	105	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	66	102	adrwt	106	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	67	103	lenwt	107	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	68	104	prstr	109	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	69	105	iniwt	110	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	6A	106	panel	111	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	6B	107	wtpos	112	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	6C	108	str	113	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	6D	109	lnstr	114	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	6E	110	smbgt	115	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	6F	111	beep	116	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	70	112	scrol	118	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	71	113	tylin	119	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	72	114	g_scr	120	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	73	115	cls	121	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	76	118	y___	122	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	77	119	n___	123	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	78	120	cr^on	125	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	79	121	cr^of	126	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	7C	124	d_a	127	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	7D	125	a_d	128	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	7E	126	analy	129	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	7F	127	edstr	130	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	80	128	shel0	132	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	81	129	shel1	133	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	82	130	shel2	134	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	83	131	pnvie	135	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	84	132	shout	136	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	85	133	p^csr	137	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	86	134	g_csr	138	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	87	135	g_mpa	139	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	88	136	ed_di	141	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	89	137	mmenu	142	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	8A	138	g_cur	143	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	8B	139	mwait	144	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	8C	140	g_dev	145	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	8E	142	shsub	146	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	8F	143	cpfil	147	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	90	144	shpan	148	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	91	145	menu	150	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU 6dd3d1c1f5cddeb4	92	146	funct	151	documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	00	0	creat	8	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	01	1	clear	9	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	02	2	flush	10	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	03	3	modwr	11	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	04	4	unird	12	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	05	5	mltrd	13	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	06	6	quard	14	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	07	7	key	15	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	08	8	kwait	16	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	09	9	ktest	17	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	0A	10	type	18	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	0B	11	tycpl	19	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	0C	12	typos	20	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	0D	13	dread	21	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	0E	14	write	22	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	0F	15	binit	23	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	10	16	g_cnf	24	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	11	17	g_key	25	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	12	18	g_typ	26	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	13	19	g_blk	27	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	14	20	g_drv	28	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	16	22	stchn	30	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	17	23	dlchn	31	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	18	24	crchn	32	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	19	25	newch	33	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	1A	26	swkey	34	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	1B	27	swtyp	35	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	1C	28	swblk	36	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	1D	29	ldnew	37	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	1E	30	l_im2	38	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	1F	31	erdrv	39	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	20	32	open	43	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	21	33	open1	44	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	22	34	mkdir	45	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	23	35	crfil	46	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	24	36	erfil	47	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	25	37	fopen	48	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	26	38	opnum	49	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	27	39	gname	50	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	28	40	putf	51	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	29	41	rpart	52	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	2A	42	wpart	53	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	2B	43	rifle	54	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	2C	44	wifle	55	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	2D	45	qrvbl	56	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	2E	46	modo	57	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	2F	47	fadd	58	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	30	48	fcut	59	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	31	49	eadd	60	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	32	50	ecut	61	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	33	51	g_cat	62	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	34	52	find	63	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	35	53	bkfcb	64	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	36	54	p_sta	65	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	37	55	g_sta	66	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	38	56	distr	67	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	39	57	retrn	68	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	3A	58	paste	69	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	3B	59	crf__	70	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	3C	60	erf__	71	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	3D	61	rvblk	72	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	3E	62	wvblk	73	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	3F	63	free	74	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	40	64	oparm	78	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	41	65	fmrst	79	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	42	66	comst	80	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	43	67	opcat	81	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	44	68	exeba	82	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	45	69	g_com	83	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	46	70	trans	84	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	47	71	g_way	85	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	48	72	run	86	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	49	73	p_com	87	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	4A	74	dvtrn	88	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	4B	75	newco	89	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	4C	76	newca	90	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	4D	77	rcdel	91	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	4E	78	cp_ir	92	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	4F	79	convr	93	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	50	80	fncor	94	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	51	81	fndev	95	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	52	82	opres	96	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	53	83	exere	97	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	54	84	swrun	98	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	61	97	wt	102	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	62	98	box	103	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	63	99	awt	104	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	64	100	awtc	105	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	65	101	lwt	106	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	66	102	adrwt	107	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	67	103	lenwt	108	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	68	104	prstr	109	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	6A	106	panel	111	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	6B	107	wtpos	112	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	6C	108	str	113	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	6D	109	lnstr	114	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	6E	110	smbgt	115	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	70	112	scrol	117	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	71	113	tylin	118	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	72	114	g_scr	119	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	73	115	cls	120	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	76	118	y___	122	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	77	119	n___	123	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	7C	124	d_a	125	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	7D	125	a_d	126	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	7E	126	analy	127	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	7F	127	edstr	128	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	80	128	shel0	132	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	81	129	shel1	133	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	82	130	shel2	134	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	83	131	pnvw	135	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	84	132	shout	136	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	85	133	p^csr	137	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	86	134	^_csr	138	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	87	135	gmpan	139	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	88	136	ed_di	141	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	89	137	mmenu	142	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	8A	138	g_cur	143	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	8B	139	mwait	144	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	8C	140	g_dev	145	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	8E	142	shsub	147	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	8F	143	cpfil	148	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	90	144	shpan	149	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	91	145	menu	151	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	92	146	funct	152	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU f46cb5fc72e60df1	93	147	shexe	153	documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	00	0	creat	1	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	01	1	clear	2	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	02	2	flush	3	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	07	7	ttyin	4	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	08	8	kwait	6	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	09	9	ktest	7	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	0A	10	ttyou	8	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	0B	11	prcpl	9	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	0C	12	prapd	10	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	0F	15	binit	11	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	10	16	g_cnf	13	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	12	18	g_tyd	14	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	16	22	stchn	15	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	17	23	delch	16	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	19	25	newch	18	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	1B	27	swtyp	19	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	1D	29	ldnew	20	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	1E	30	l_im2	21	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	1F	31	erdrv	22	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	20	32	open	26	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	21	33	open1	27	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	22	34	mkdir	28	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	23	35	crfil	29	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	24	36	erfil	30	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	25	37	fopen	31	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	26	38	opnum	32	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	27	39	gname	33	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	28	40	putf	35	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	29	41	rpart	36	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	2A	42	wpart	37	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	2B	43	rifle	38	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	2C	44	wifle	39	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	2F	47	fadd	40	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	30	48	fcut	42	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	31	49	eadd	43	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	32	50	ecut	44	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	33	51	g_cat	45	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	34	52	find	46	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	35	53	bkfcb	47	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	36	54	p_sta	48	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	37	55	g_sta	49	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	38	56	distr	51	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	39	57	retrn	52	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	3A	58	paste	53	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	3B	59	crf__	54	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	3C	60	erf__	55	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	3D	61	rvblk	56	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	3E	62	wvblk	57	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	3F	63	free	58	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	40	64	oparm	62	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	41	65	fmrst	63	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	42	66	comst	64	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	43	67	opcat	65	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	44	68	exeba	66	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	45	69	g_com	67	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	46	70	trans	68	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	47	71	g_way	69	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	48	72	run	71	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	49	73	p_com	72	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	4A	74	dvtrn	73	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	4B	75	newco	74	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	4C	76	newca	75	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	4D	77	rcdel	76	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	4E	78	cp_ir	77	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	4F	79	convr	78	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	50	80	fncor	80	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	51	81	fndev	81	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	52	82	opres	82	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	53	83	exere	83	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	54	84	swrun	84	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	61	97	wt	89	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	62	98	box	90	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	63	99	awt	91	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	64	100	awtc	92	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	65	101	lwt	93	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	66	102	adrwt	94	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	67	103	lenwt	95	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	68	104	prstr	97	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	69	105	iniwt	98	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	6A	106	panel	99	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	6B	107	wtpos	100	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	6C	108	str	101	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	6D	109	lnstr	102	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	6E	110	smbgt	103	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	6F	111	beep	104	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	70	112	scrol	106	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	71	113	tylin	107	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	72	114	g_scr	108	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	73	115	cls	109	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	76	118	y___	112	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	77	119	n___	113	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	78	120	cr^on	115	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	79	121	cr^of	116	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	7C	124	d_a	119	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	7D	125	a_d	120	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	7E	126	analy	121	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	7F	127	edstr	122	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	80	128	shel0	126	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	81	129	shel1	127	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	82	130	shel2	128	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	83	131	pnvie	129	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	84	132	shout	130	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	85	133	p^csr	131	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	86	134	g_csr	132	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	87	135	g_mpa	133	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	88	136	ed_di	135	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	89	137	mmenu	136	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	8A	138	g_cur	137	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	8B	139	mwait	138	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	8C	140	g_dev	139	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	8E	142	shsub	141	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	8F	143	cpfil	142	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	90	144	shpan	143	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	91	145	menu	145	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred
+EQU 38c8607ac964104e	92	146	funct	146	documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt		symbol declaration; version not inferred

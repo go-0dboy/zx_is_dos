@@ -1,0 +1,5424 @@
+[
+  {
+    "hex": "00",
+    "number": 0,
+    "names": [
+      "creat"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "creat",
+        "line": 57,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "creat",
+        "line": 57,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "creat",
+        "line": 5,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "creat",
+        "line": 8,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "creat",
+        "line": 1,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "01",
+    "number": 1,
+    "names": [
+      "clear"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "clear",
+        "line": 107,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "clear",
+        "line": 107,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "clear",
+        "line": 6,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "clear",
+        "line": 9,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "clear",
+        "line": 2,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "02",
+    "number": 2,
+    "names": [
+      "flush"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "flush",
+        "line": 134,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "flush",
+        "line": 134,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "flush",
+        "line": 7,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "flush",
+        "line": 10,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "flush",
+        "line": 3,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "03",
+    "number": 3,
+    "names": [
+      "modwr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "modwr",
+        "line": 188,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "modwr",
+        "line": 188,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "modwr",
+        "line": 8,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "modwr",
+        "line": 11,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "04",
+    "number": 4,
+    "names": [
+      "unird"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "unird",
+        "line": 207,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "unird",
+        "line": 207,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "unird",
+        "line": 9,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "unird",
+        "line": 12,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "05",
+    "number": 5,
+    "names": [
+      "mltrd"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "mltrd",
+        "line": 219,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "mltrd",
+        "line": 219,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "mltrd",
+        "line": 10,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "mltrd",
+        "line": 13,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "06",
+    "number": 6,
+    "names": [
+      "quard"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "quard",
+        "line": 253,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "quard",
+        "line": 253,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "quard",
+        "line": 11,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "quard",
+        "line": 14,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "07",
+    "number": 7,
+    "names": [
+      "key",
+      "ttyin"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "key",
+        "line": 305,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "key",
+        "line": 305,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "ttyin",
+        "line": 12,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "key",
+        "line": 15,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "ttyin",
+        "line": 4,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "08",
+    "number": 8,
+    "names": [
+      "kwait"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "kwait",
+        "line": 357,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "kwait",
+        "line": 357,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "kwait",
+        "line": 14,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "kwait",
+        "line": 16,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "kwait",
+        "line": 6,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "09",
+    "number": 9,
+    "names": [
+      "ktest"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "ktest",
+        "line": 366,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "ktest",
+        "line": 366,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "ktest",
+        "line": 15,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "ktest",
+        "line": 17,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "ktest",
+        "line": 7,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "0A",
+    "number": 10,
+    "names": [
+      "type",
+      "ttyou"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "type",
+        "line": 385,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "type",
+        "line": 385,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "ttyou",
+        "line": 16,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "type",
+        "line": 18,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "ttyou",
+        "line": 8,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "0B",
+    "number": 11,
+    "names": [
+      "tycpl",
+      "prcpl"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "tycpl",
+        "line": 398,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "tycpl",
+        "line": 398,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "prcpl",
+        "line": 17,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "tycpl",
+        "line": 19,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "prcpl",
+        "line": 9,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "0C",
+    "number": 12,
+    "names": [
+      "typos",
+      "prapd"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "typos",
+        "line": 405,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "typos",
+        "line": 405,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "prapd",
+        "line": 18,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "typos",
+        "line": 20,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "prapd",
+        "line": 10,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "0D",
+    "number": 13,
+    "names": [
+      "read",
+      "dread"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "read",
+        "line": 447,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "read",
+        "line": 447,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "dread",
+        "line": 19,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "dread",
+        "line": 21,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "0E",
+    "number": 14,
+    "names": [
+      "write"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "write",
+        "line": 481,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "write",
+        "line": 482,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "write",
+        "line": 20,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "write",
+        "line": 22,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "0F",
+    "number": 15,
+    "names": [
+      "binit"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "binit",
+        "line": 487,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "binit",
+        "line": 489,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "binit",
+        "line": 21,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "binit",
+        "line": 23,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "binit",
+        "line": 11,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "10",
+    "number": 16,
+    "names": [
+      "g_cnfg",
+      "g_cnf"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_cnfg",
+        "line": 500,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_cnfg",
+        "line": 503,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_cnf",
+        "line": 23,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_cnf",
+        "line": 24,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_cnf",
+        "line": 13,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "11",
+    "number": 17,
+    "names": [
+      "g_key",
+      "g_ked"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_key",
+        "line": 539,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_key",
+        "line": 542,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_ked",
+        "line": 24,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_key",
+        "line": 25,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "12",
+    "number": 18,
+    "names": [
+      "g_typ",
+      "g_tyd"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_typ",
+        "line": 586,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_typ",
+        "line": 589,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_tyd",
+        "line": 25,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_typ",
+        "line": 26,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_tyd",
+        "line": 14,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "13",
+    "number": 19,
+    "names": [
+      "g_blk",
+      "g_bld"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_blk",
+        "line": 646,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_blk",
+        "line": 649,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_bld",
+        "line": 26,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_blk",
+        "line": 27,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "14",
+    "number": 20,
+    "names": [
+      "g_drv"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_drv",
+        "line": 650,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_drv",
+        "line": 656,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_drv",
+        "line": 27,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_drv",
+        "line": 28,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "16",
+    "number": 22,
+    "names": [
+      "stchn"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "stchn",
+        "line": 686,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "stchn",
+        "line": 692,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "stchn",
+        "line": 28,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "stchn",
+        "line": 30,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "stchn",
+        "line": 15,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "17",
+    "number": 23,
+    "names": [
+      "dlchn",
+      "delch"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "dlchn",
+        "line": 729,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "dlchn",
+        "line": 735,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "delch",
+        "line": 29,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "dlchn",
+        "line": 31,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "delch",
+        "line": 16,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "18",
+    "number": 24,
+    "names": [
+      "crchn"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "crchn",
+        "line": 755,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "crchn",
+        "line": 761,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "crchn",
+        "line": 31,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "crchn",
+        "line": 32,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "19",
+    "number": 25,
+    "names": [
+      "newch"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "newch",
+        "line": 765,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "newch",
+        "line": 771,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "newch",
+        "line": 32,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "newch",
+        "line": 33,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "newch",
+        "line": 18,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "1A",
+    "number": 26,
+    "names": [
+      "swkey"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "swkey",
+        "line": 794,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "swkey",
+        "line": 800,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "swkey",
+        "line": 33,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "swkey",
+        "line": 34,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "1B",
+    "number": 27,
+    "names": [
+      "swtyp"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "swtyp",
+        "line": 798,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "swtyp",
+        "line": 804,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "swtyp",
+        "line": 34,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "swtyp",
+        "line": 35,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "swtyp",
+        "line": 19,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "1C",
+    "number": 28,
+    "names": [
+      "swblk"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "swblk",
+        "line": 802,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "swblk",
+        "line": 808,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "swblk",
+        "line": 35,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "swblk",
+        "line": 36,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "1D",
+    "number": 29,
+    "names": [
+      "ldnew"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "ldnew",
+        "line": 813,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "ldnew",
+        "line": 819,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "ldnew",
+        "line": 36,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "ldnew",
+        "line": 37,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "ldnew",
+        "line": 20,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "1E",
+    "number": 30,
+    "names": [
+      "l_im2"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "l_im2",
+        "line": 831,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "l_im2",
+        "line": 837,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "l_im2",
+        "line": 37,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "l_im2",
+        "line": 38,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "l_im2",
+        "line": 21,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "1F",
+    "number": 31,
+    "names": [
+      "erdrv"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "erdrv",
+        "line": 871,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "erdrv",
+        "line": 877,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "erdrv",
+        "line": 38,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "erdrv",
+        "line": 39,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "erdrv",
+        "line": 22,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "20",
+    "number": 32,
+    "names": [
+      "open"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "open",
+        "line": 933,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "open",
+        "line": 40,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "open",
+        "line": 43,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "open",
+        "line": 26,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "21",
+    "number": 33,
+    "names": [
+      "open1"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "open1",
+        "line": 969,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "open1",
+        "line": 41,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "open1",
+        "line": 44,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "open1",
+        "line": 27,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "22",
+    "number": 34,
+    "names": [
+      "wiri",
+      "mkdir"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.4.0",
+        "name": "wiri",
+        "line": 267,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "mkdir",
+        "line": 42,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "mkdir",
+        "line": 45,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "mkdir",
+        "line": 28,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "23",
+    "number": 35,
+    "names": [
+      "crfil"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "crfil",
+        "line": 1018,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "crfil",
+        "line": 43,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "crfil",
+        "line": 46,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "crfil",
+        "line": 29,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "24",
+    "number": 36,
+    "names": [
+      "erfil"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "erfil",
+        "line": 1067,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "erfil",
+        "line": 44,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "erfil",
+        "line": 47,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "erfil",
+        "line": 30,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "25",
+    "number": 37,
+    "names": [
+      "fopen"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "fopen",
+        "line": 1107,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "fopen",
+        "line": 45,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "fopen",
+        "line": 48,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "fopen",
+        "line": 31,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "26",
+    "number": 38,
+    "names": [
+      "opnum"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "opnum",
+        "line": 1206,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "opnum",
+        "line": 46,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "opnum",
+        "line": 49,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "opnum",
+        "line": 32,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "27",
+    "number": 39,
+    "names": [
+      "gname"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "gname",
+        "line": 1260,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "gname",
+        "line": 47,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "gname",
+        "line": 50,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "gname",
+        "line": 33,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "28",
+    "number": 40,
+    "names": [
+      "putf"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "putf",
+        "line": 1303,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "putf",
+        "line": 49,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "putf",
+        "line": 51,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "putf",
+        "line": 35,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "29",
+    "number": 41,
+    "names": [
+      "rpart"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "rpart",
+        "line": 1332,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "rpart",
+        "line": 50,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "rpart",
+        "line": 52,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "rpart",
+        "line": 36,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "2A",
+    "number": 42,
+    "names": [
+      "wpart"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "wpart",
+        "line": 1399,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "wpart",
+        "line": 51,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "wpart",
+        "line": 53,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "wpart",
+        "line": 37,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "2B",
+    "number": 43,
+    "names": [
+      "rifle"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "rifle",
+        "line": 1469,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "rifle",
+        "line": 52,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "rifle",
+        "line": 54,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "rifle",
+        "line": 38,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "2C",
+    "number": 44,
+    "names": [
+      "wifle"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "wifle",
+        "line": 1516,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "wifle",
+        "line": 53,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "wifle",
+        "line": 55,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "wifle",
+        "line": 39,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "2D",
+    "number": 45,
+    "names": [
+      "qrvbl",
+      "grvbl"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "qrvbl",
+        "line": 1572,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "grvbl",
+        "line": 54,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "qrvbl",
+        "line": 56,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "2E",
+    "number": 46,
+    "names": [
+      "modo"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "modo",
+        "line": 1635,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "modo",
+        "line": 55,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "modo",
+        "line": 57,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "2F",
+    "number": 47,
+    "names": [
+      "fadd"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "fadd",
+        "line": 1694,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "fadd",
+        "line": 56,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "fadd",
+        "line": 58,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "fadd",
+        "line": 40,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "30",
+    "number": 48,
+    "names": [
+      "fcut"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "fcut",
+        "line": 1745,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "fcut",
+        "line": 58,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "fcut",
+        "line": 59,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "fcut",
+        "line": 42,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "31",
+    "number": 49,
+    "names": [
+      "eadd"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "eadd",
+        "line": 1771,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "eadd",
+        "line": 59,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "eadd",
+        "line": 60,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "eadd",
+        "line": 43,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "32",
+    "number": 50,
+    "names": [
+      "ecut"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "ecut",
+        "line": 1809,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "ecut",
+        "line": 60,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "ecut",
+        "line": 61,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "ecut",
+        "line": 44,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "33",
+    "number": 51,
+    "names": [
+      "g_cat"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_cat",
+        "line": 1855,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_cat",
+        "line": 61,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_cat",
+        "line": 62,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_cat",
+        "line": 45,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "34",
+    "number": 52,
+    "names": [
+      "find"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "find",
+        "line": 1882,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "find",
+        "line": 62,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "find",
+        "line": 63,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "find",
+        "line": 46,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "35",
+    "number": 53,
+    "names": [
+      "bkfcb",
+      "bkfcd"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "bkfcb",
+        "line": 1896,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "bkfcd",
+        "line": 63,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "bkfcb",
+        "line": 64,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "bkfcb",
+        "line": 47,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "36",
+    "number": 54,
+    "names": [
+      "p_stat",
+      "p_sta"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "p_stat",
+        "line": 1930,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "p_sta",
+        "line": 64,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "p_sta",
+        "line": 65,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "p_sta",
+        "line": 48,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "37",
+    "number": 55,
+    "names": [
+      "g_stat",
+      "g_sta"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_stat",
+        "line": 1966,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_sta",
+        "line": 65,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_sta",
+        "line": 66,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_sta",
+        "line": 49,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "38",
+    "number": 56,
+    "names": [
+      "distr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "distr",
+        "line": 2011,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "distr",
+        "line": 67,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "distr",
+        "line": 67,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "distr",
+        "line": 51,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "39",
+    "number": 57,
+    "names": [
+      "rtran",
+      "retrn"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "rtran",
+        "line": 2080,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "retrn",
+        "line": 68,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "retrn",
+        "line": 68,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "retrn",
+        "line": 52,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "3A",
+    "number": 58,
+    "names": [
+      "wrp",
+      "paste"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.4.0",
+        "name": "wrp",
+        "line": 267,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "paste",
+        "line": 69,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "paste",
+        "line": 69,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "paste",
+        "line": 53,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "3B",
+    "number": 59,
+    "names": [
+      "crf__"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "crf__",
+        "line": 2087,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "crf__",
+        "line": 70,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "crf__",
+        "line": 70,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "crf__",
+        "line": 54,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "3C",
+    "number": 60,
+    "names": [
+      "erf__"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "erf__",
+        "line": 2145,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "erf__",
+        "line": 71,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "erf__",
+        "line": 71,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "erf__",
+        "line": 55,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "3D",
+    "number": 61,
+    "names": [
+      "rvblk"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "rvblk",
+        "line": 2205,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "rvblk",
+        "line": 72,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "rvblk",
+        "line": 72,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "rvblk",
+        "line": 56,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "3E",
+    "number": 62,
+    "names": [
+      "wvblk"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "wvblk",
+        "line": 2217,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "wvblk",
+        "line": 73,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "wvblk",
+        "line": 73,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "wvblk",
+        "line": 57,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "3F",
+    "number": 63,
+    "names": [
+      "free"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "free",
+        "line": 2226,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "free",
+        "line": 74,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "free",
+        "line": 74,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "free",
+        "line": 58,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "40",
+    "number": 64,
+    "names": [
+      "oparm"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "oparm",
+        "line": 2320,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "oparm",
+        "line": 916,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "oparm",
+        "line": 76,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "oparm",
+        "line": 78,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "oparm",
+        "line": 62,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "41",
+    "number": 65,
+    "names": [
+      "fmrst"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "fmrst",
+        "line": 2375,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "fmrst",
+        "line": 971,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "fmrst",
+        "line": 77,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "fmrst",
+        "line": 79,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "fmrst",
+        "line": 63,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "42",
+    "number": 66,
+    "names": [
+      "comst"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "comst",
+        "line": 2417,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "comst",
+        "line": 1013,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "comst",
+        "line": 78,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "comst",
+        "line": 80,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "comst",
+        "line": 64,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "43",
+    "number": 67,
+    "names": [
+      "opcat"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "opcat",
+        "line": 2471,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "opcat",
+        "line": 1067,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "opcat",
+        "line": 79,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "opcat",
+        "line": 81,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "opcat",
+        "line": 65,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "44",
+    "number": 68,
+    "names": [
+      "exbat",
+      "exeba"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "exbat",
+        "line": 2524,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "exbat",
+        "line": 1120,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "exeba",
+        "line": 80,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "exeba",
+        "line": 82,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "exeba",
+        "line": 66,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "45",
+    "number": 69,
+    "names": [
+      "g_com"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_com",
+        "line": 2630,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_com",
+        "line": 1226,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_com",
+        "line": 81,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_com",
+        "line": 83,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_com",
+        "line": 67,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "46",
+    "number": 70,
+    "names": [
+      "trans"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "trans",
+        "line": 2730,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "trans",
+        "line": 1326,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "trans",
+        "line": 82,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "trans",
+        "line": 84,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "trans",
+        "line": 68,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "47",
+    "number": 71,
+    "names": [
+      "g_way"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_way",
+        "line": 2796,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_way",
+        "line": 1392,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_way",
+        "line": 83,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_way",
+        "line": 85,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_way",
+        "line": 69,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "48",
+    "number": 72,
+    "names": [
+      "run"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "run",
+        "line": 2863,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "run",
+        "line": 1459,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "run",
+        "line": 85,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "run",
+        "line": 86,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "run",
+        "line": 71,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "49",
+    "number": 73,
+    "names": [
+      "p_com"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "p_com",
+        "line": 2903,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "p_com",
+        "line": 1499,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "p_com",
+        "line": 86,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "p_com",
+        "line": 87,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "p_com",
+        "line": 72,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "4A",
+    "number": 74,
+    "names": [
+      "dvtrn"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "dvtrn",
+        "line": 2924,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "dvtrn",
+        "line": 1520,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "dvtrn",
+        "line": 87,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "dvtrn",
+        "line": 88,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "dvtrn",
+        "line": 73,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "4B",
+    "number": 75,
+    "names": [
+      "newcom",
+      "newco"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "newcom",
+        "line": 2987,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "newcom",
+        "line": 1585,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "newco",
+        "line": 88,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "newco",
+        "line": 89,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "newco",
+        "line": 74,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "4C",
+    "number": 76,
+    "names": [
+      "newcat",
+      "newca"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "newcat",
+        "line": 3046,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "newcat",
+        "line": 1644,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "newca",
+        "line": 89,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "newca",
+        "line": 90,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "newca",
+        "line": 75,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "4D",
+    "number": 77,
+    "names": [
+      "rcdel"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "rcdel",
+        "line": 3071,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "rcdel",
+        "line": 1669,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "rcdel",
+        "line": 90,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "rcdel",
+        "line": 91,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "rcdel",
+        "line": 76,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "4E",
+    "number": 78,
+    "names": [
+      "cp_ir"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "cp_ir",
+        "line": 3124,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "cp_ir",
+        "line": 1722,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "cp_ir",
+        "line": 91,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "cp_ir",
+        "line": 92,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "cp_ir",
+        "line": 77,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "4F",
+    "number": 79,
+    "names": [
+      "convr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "convr",
+        "line": 3182,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "convr",
+        "line": 1780,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "convr",
+        "line": 92,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "convr",
+        "line": 93,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "convr",
+        "line": 78,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "50",
+    "number": 80,
+    "names": [
+      "fncor"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "fncor",
+        "line": 3233,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "fncor",
+        "line": 1831,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "fncor",
+        "line": 94,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "fncor",
+        "line": 94,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "fncor",
+        "line": 80,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "51",
+    "number": 81,
+    "names": [
+      "fndev"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "fndev",
+        "line": 3271,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "fndev",
+        "line": 1874,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "fndev",
+        "line": 95,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "fndev",
+        "line": 95,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "fndev",
+        "line": 81,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "52",
+    "number": 82,
+    "names": [
+      "opres"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "opres",
+        "line": 3348,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "opres",
+        "line": 1951,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "opres",
+        "line": 96,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "opres",
+        "line": 96,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "opres",
+        "line": 82,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "53",
+    "number": 83,
+    "names": [
+      "exres",
+      "exere"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "exres",
+        "line": 3368,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "exres",
+        "line": 1971,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "exere",
+        "line": 97,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "exere",
+        "line": 97,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "exere",
+        "line": 83,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "54",
+    "number": 84,
+    "names": [
+      "swrun"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "swrun",
+        "line": 3416,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "swrun",
+        "line": 2019,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "swrun",
+        "line": 98,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "swrun",
+        "line": 98,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "swrun",
+        "line": 84,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "60",
+    "number": 96,
+    "names": [
+      "findpg"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "findpg",
+        "line": 2091,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": "decimal mismatch"
+      }
+    ]
+  },
+  {
+    "hex": "61",
+    "number": 97,
+    "names": [
+      "wt"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "wt",
+        "line": 3489,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "wt",
+        "line": 2105,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "wt",
+        "line": 101,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "wt",
+        "line": 102,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "wt",
+        "line": 89,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "62",
+    "number": 98,
+    "names": [
+      "box"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "box",
+        "line": 3642,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "box",
+        "line": 2258,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "box",
+        "line": 102,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "box",
+        "line": 103,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "box",
+        "line": 90,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "63",
+    "number": 99,
+    "names": [
+      "awt"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "awt",
+        "line": 3868,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "awt",
+        "line": 2484,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "awt",
+        "line": 103,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "awt",
+        "line": 104,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "awt",
+        "line": 91,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "64",
+    "number": 100,
+    "names": [
+      "awtc"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "awtc",
+        "line": 3868,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "awtc",
+        "line": 2484,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "awtc",
+        "line": 104,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "awtc",
+        "line": 105,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "awtc",
+        "line": 92,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "65",
+    "number": 101,
+    "names": [
+      "lwt"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "lwt",
+        "line": 3965,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "lwt",
+        "line": 2581,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "lwt",
+        "line": 105,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "lwt",
+        "line": 106,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "lwt",
+        "line": 93,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "66",
+    "number": 102,
+    "names": [
+      "adrwt"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "adrwt",
+        "line": 4059,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "adrwt",
+        "line": 2675,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "adrwt",
+        "line": 106,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "adrwt",
+        "line": 107,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "adrwt",
+        "line": 94,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "67",
+    "number": 103,
+    "names": [
+      "lenwt"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "lenwt",
+        "line": 4159,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "lenwt",
+        "line": 2775,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "lenwt",
+        "line": 107,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "lenwt",
+        "line": 108,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "lenwt",
+        "line": 95,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "68",
+    "number": 104,
+    "names": [
+      "prstr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "prstr",
+        "line": 4253,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "prstr",
+        "line": 2869,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "prstr",
+        "line": 109,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "prstr",
+        "line": 109,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "prstr",
+        "line": 97,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "69",
+    "number": 105,
+    "names": [
+      "iniwt"
+    ],
+    "evidence": [
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "iniwt",
+        "line": 110,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "iniwt",
+        "line": 98,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "6A",
+    "number": 106,
+    "names": [
+      "panel"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "panel",
+        "line": 4715,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "panel",
+        "line": 3366,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "panel",
+        "line": 111,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "panel",
+        "line": 111,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "panel",
+        "line": 99,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "6B",
+    "number": 107,
+    "names": [
+      "wtpos"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "wtpos",
+        "line": 4721,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "wtpos",
+        "line": 3372,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "wtpos",
+        "line": 112,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "wtpos",
+        "line": 112,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "wtpos",
+        "line": 100,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "6C",
+    "number": 108,
+    "names": [
+      "str"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "str",
+        "line": 4817,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "str",
+        "line": 3468,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "str",
+        "line": 113,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "str",
+        "line": 113,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "str",
+        "line": 101,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "6D",
+    "number": 109,
+    "names": [
+      "lnstr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "lnstr",
+        "line": 4861,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "lnstr",
+        "line": 3512,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "lnstr",
+        "line": 114,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "lnstr",
+        "line": 114,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "lnstr",
+        "line": 102,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "6E",
+    "number": 110,
+    "names": [
+      "smbgt"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "smbgt",
+        "line": 4896,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "smbgt",
+        "line": 3547,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "smbgt",
+        "line": 115,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "smbgt",
+        "line": 115,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "smbgt",
+        "line": 103,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "6F",
+    "number": 111,
+    "names": [
+      "line_at",
+      "beep"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.1.0",
+        "name": "line_at",
+        "line": 27,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "beep",
+        "line": 116,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "beep",
+        "line": 104,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "70",
+    "number": 112,
+    "names": [
+      "scrol"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "scrol",
+        "line": 4917,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "scrol",
+        "line": 3580,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "scrol",
+        "line": 118,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "scrol",
+        "line": 117,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "scrol",
+        "line": 106,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "71",
+    "number": 113,
+    "names": [
+      "tylin"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "tylin",
+        "line": 5128,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "tylin",
+        "line": 3792,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "tylin",
+        "line": 119,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "tylin",
+        "line": 118,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "tylin",
+        "line": 107,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "72",
+    "number": 114,
+    "names": [
+      "g_scr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_scr",
+        "line": 5135,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_scr",
+        "line": 3799,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_scr",
+        "line": 120,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_scr",
+        "line": 119,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_scr",
+        "line": 108,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "73",
+    "number": 115,
+    "names": [
+      "cls"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "cls",
+        "line": 5140,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "cls",
+        "line": 3804,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "cls",
+        "line": 121,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "cls",
+        "line": 120,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "cls",
+        "line": 109,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "74",
+    "number": 116,
+    "names": [
+      "get_ch"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.1.0",
+        "name": "get_ch",
+        "line": 33,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      }
+    ]
+  },
+  {
+    "hex": "75",
+    "number": 117,
+    "names": [
+      "get_at"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.1.0",
+        "name": "get_at",
+        "line": 37,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      }
+    ]
+  },
+  {
+    "hex": "76",
+    "number": 118,
+    "names": [
+      "y",
+      "y___"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "y",
+        "line": 5225,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "y",
+        "line": 3897,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "y___",
+        "line": 122,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "y___",
+        "line": 122,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "y___",
+        "line": 112,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "77",
+    "number": 119,
+    "names": [
+      "n",
+      "n___"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "n",
+        "line": 5225,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "n",
+        "line": 3897,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "n___",
+        "line": 123,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "n___",
+        "line": 123,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "n___",
+        "line": 113,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "78",
+    "number": 120,
+    "names": [
+      "line_chr",
+      "cr^on"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.1.0",
+        "name": "line_chr",
+        "line": 32,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "cr^on",
+        "line": 125,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "cr^on",
+        "line": 115,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "79",
+    "number": 121,
+    "names": [
+      "pal",
+      "cr^of"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.3.0 beta",
+        "name": "pal",
+        "line": 130,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "cr^of",
+        "line": 126,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "cr^of",
+        "line": 116,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "7B",
+    "number": 123,
+    "names": [
+      "set_pg"
+    ],
+    "evidence": [
+      {
+        "edition": "TASiS 5.3.0 beta",
+        "name": "set_pg",
+        "line": 172,
+        "source": "documentation/processed/text/ed/ed515040b1ae1a62f3ff6eae2b2dfc2e0afb2b798858457c9193801de7cbbc2a.txt",
+        "warning": "version history; line is a locator, not necessarily heading"
+      }
+    ]
+  },
+  {
+    "hex": "7C",
+    "number": 124,
+    "names": [
+      "d_a"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "d_a",
+        "line": 5343,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "d_a",
+        "line": 4078,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "d_a",
+        "line": 127,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "d_a",
+        "line": 125,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "d_a",
+        "line": 119,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "7D",
+    "number": 125,
+    "names": [
+      "a_d"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "a_d",
+        "line": 5343,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "a_d",
+        "line": 4078,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "a_d",
+        "line": 128,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "a_d",
+        "line": 126,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "a_d",
+        "line": 120,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "7E",
+    "number": 126,
+    "names": [
+      "analys",
+      "analy"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "analys",
+        "line": 5708,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "analys",
+        "line": 4443,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "analy",
+        "line": 129,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "analy",
+        "line": 127,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "analy",
+        "line": 121,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "7F",
+    "number": 127,
+    "names": [
+      "edstr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "edstr",
+        "line": 5817,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "edstr",
+        "line": 4552,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "edstr",
+        "line": 130,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "edstr",
+        "line": 128,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "edstr",
+        "line": 122,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "80",
+    "number": 128,
+    "names": [
+      "shel0"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "shel0",
+        "line": 5832,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "shel0",
+        "line": 4567,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "shel0",
+        "line": 132,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "shel0",
+        "line": 132,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "shel0",
+        "line": 126,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "81",
+    "number": 129,
+    "names": [
+      "shel1"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "shel1",
+        "line": 5838,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "shel1",
+        "line": 4573,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "shel1",
+        "line": 133,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "shel1",
+        "line": 133,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "shel1",
+        "line": 127,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "82",
+    "number": 130,
+    "names": [
+      "shel2"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "shel2",
+        "line": 5844,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "shel2",
+        "line": 4579,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "shel2",
+        "line": 134,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "shel2",
+        "line": 134,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "shel2",
+        "line": 128,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "83",
+    "number": 131,
+    "names": [
+      "pnview",
+      "pnvie",
+      "pnvw"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "pnview",
+        "line": 5850,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "pnview",
+        "line": 4585,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "pnvie",
+        "line": 135,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "pnvw",
+        "line": 135,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "pnvie",
+        "line": 129,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "84",
+    "number": 132,
+    "names": [
+      "shout"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "shout",
+        "line": 5914,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "shout",
+        "line": 4650,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "shout",
+        "line": 136,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "shout",
+        "line": 136,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "shout",
+        "line": 130,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "85",
+    "number": 133,
+    "names": [
+      "p^csr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "p^csr",
+        "line": 6005,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "p^csr",
+        "line": 4744,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "p^csr",
+        "line": 137,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "p^csr",
+        "line": 137,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "p^csr",
+        "line": 131,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "86",
+    "number": 134,
+    "names": [
+      "^csr",
+      "g_csr",
+      "^_csr"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "^csr",
+        "line": 6011,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "^csr",
+        "line": 4750,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_csr",
+        "line": 138,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "^_csr",
+        "line": 138,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_csr",
+        "line": 132,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "87",
+    "number": 135,
+    "names": [
+      "g_mpan",
+      "g_mpa",
+      "gmpan"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_mpan",
+        "line": 6016,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_mpan",
+        "line": 4755,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_mpa",
+        "line": 139,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "gmpan",
+        "line": 139,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_mpa",
+        "line": 133,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "88",
+    "number": 136,
+    "names": [
+      "ed_dig",
+      "ed_di"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "ed_dig",
+        "line": 6024,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "ed_dig",
+        "line": 4763,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "ed_di",
+        "line": 141,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "ed_di",
+        "line": 141,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "ed_di",
+        "line": 135,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "89",
+    "number": 137,
+    "names": [
+      "mmenu"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "mmenu",
+        "line": 6035,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "mmenu",
+        "line": 4774,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "mmenu",
+        "line": 142,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "mmenu",
+        "line": 142,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "mmenu",
+        "line": 136,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "8A",
+    "number": 138,
+    "names": [
+      "g_curs",
+      "g_cur"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_curs",
+        "line": 6039,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_curs",
+        "line": 4778,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_cur",
+        "line": 143,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_cur",
+        "line": 143,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_cur",
+        "line": 137,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "8B",
+    "number": 139,
+    "names": [
+      "mwait"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "mwait",
+        "line": 6047,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "mwait",
+        "line": 4786,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "mwait",
+        "line": 144,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "mwait",
+        "line": 144,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "mwait",
+        "line": 138,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "8C",
+    "number": 140,
+    "names": [
+      "g_dev"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "g_dev",
+        "line": 6051,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "g_dev",
+        "line": 4790,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "g_dev",
+        "line": 145,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "g_dev",
+        "line": 145,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "g_dev",
+        "line": 139,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "8E",
+    "number": 142,
+    "names": [
+      "shsubr",
+      "shsub"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "shsubr",
+        "line": 6064,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "shsubr",
+        "line": 4803,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "shsub",
+        "line": 146,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "shsub",
+        "line": 147,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "shsub",
+        "line": 141,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "8F",
+    "number": 143,
+    "names": [
+      "cpfil"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "cpfil",
+        "line": 6069,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "cpfil",
+        "line": 4808,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "cpfil",
+        "line": 147,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "cpfil",
+        "line": 148,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "cpfil",
+        "line": 142,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "90",
+    "number": 144,
+    "names": [
+      "shpanl",
+      "shpan"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "shpanl",
+        "line": 6073,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "shpanl",
+        "line": 4812,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "shpan",
+        "line": 148,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "shpan",
+        "line": 149,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "shpan",
+        "line": 143,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "91",
+    "number": 145,
+    "names": [
+      "menu"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "menu",
+        "line": 6080,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "menu",
+        "line": 4819,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "menu",
+        "line": 150,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "menu",
+        "line": 151,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "menu",
+        "line": 145,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "92",
+    "number": 146,
+    "names": [
+      "funct"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "funct",
+        "line": 6113,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "funct",
+        "line": 4852,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU 6dd3d1c1f5cddeb4",
+        "name": "funct",
+        "line": 151,
+        "source": "documentation/processed/text/6d/6dd3d1c1f5cddeb40cda175f249aeeacd6a41d7eaf0374283261ae026095c921.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "funct",
+        "line": 152,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      },
+      {
+        "edition": "EQU 38c8607ac964104e",
+        "name": "funct",
+        "line": 146,
+        "source": "documentation/processed/text/38/38c8607ac964104ed5d56770c44c0a98994144e0ef11a06b2b7f4a3b359b84df.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  },
+  {
+    "hex": "93",
+    "number": 147,
+    "names": [
+      "shexe"
+    ],
+    "evidence": [
+      {
+        "edition": "iS-DOS manual",
+        "name": "shexe",
+        "line": 6120,
+        "source": "documentation/processed/text/1a/1a4f70dd1068e02b025295f5f0726c0d3c1a5e5db50e81e07b179176217b6a19.txt",
+        "warning": ""
+      },
+      {
+        "edition": "iS-DOS/TASiS manual",
+        "name": "shexe",
+        "line": 4859,
+        "source": "documentation/processed/text/09/09a89120bc1b557721f72ad3961ae747ed14f62ddaa409268d412c9f93abfa99.txt",
+        "warning": ""
+      },
+      {
+        "edition": "EQU f46cb5fc72e60df1",
+        "name": "shexe",
+        "line": 153,
+        "source": "documentation/processed/text/f4/f46cb5fc72e60df13a246bdcf6e88f57446fb62906d5316b95b1d598f58401eb.txt",
+        "warning": "symbol declaration; version not inferred"
+      }
+    ]
+  }
+]

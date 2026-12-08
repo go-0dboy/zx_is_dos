@@ -1,0 +1,13 @@
+name	start_line	end_line	classification	source
+calc	2	81	listing; absolute address labels	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+diskname	83	254	listing with alternative patch table	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+e_prof	256	333	printer driver listing	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+ide+5sby-standby	336	392	partial fragment with omissions	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+gmen	393	629	annotated menu example	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+mon	631	801	annotated command-line monitor	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+unicolor	804	859	documentation and example	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+uni_con	862	1179	listing plus device-header documentation	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+uni_clas	1182	1282	annotated disassembly	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+uni_chic	1284	1400	annotated disassembly	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+hdd_boot	1402	1825	annotated ROM-loader disassembly	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
+ide_tune	1827	2544	annotated disassembly; non-ASCII string bytes unverified	documentation/processed/text/96/9601427df6a21922c90bb301abbf11a8e01634d747637ab71dc08b617de5faca.txt
