@@ -1,0 +1,1065 @@
+[
+  {
+    "sha256": "06b955b3821556b5a63261b0f8b249c31111f1962f9310dab10b87115592cf28",
+    "origins": [
+      {
+        "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk1.fdi::BOOT/FLOPPY/is_dos.sys",
+        "entry": "69735f646f7320207379734100d70029005800a3fe8000000000eab00000014f",
+        "directory": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk1.fdi::BOOT/FLOPPY"
+      }
+    ],
+    "path": "documentation/processed/objects/06/06b955b3821556b5a63261b0f8b249c31111f1962f9310dab10b87115592cf28/is_dos.sys",
+    "size": 10496,
+    "descriptor_load_addresses": [
+      55040
+    ],
+    "rom_hashes": [
+      "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+    ],
+    "load": "D700",
+    "available_rom_hashes": [
+      "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+    ],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          33186
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+        ],
+        "anlz_call": 12619,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+        ],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "1b18b7e0c209e73c95d463c2a428be2b05aec0e5f63977b3dea6daea2b0b4b16",
+    "origins": [
+      {
+        "origin": "iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 1 of 3)[iS-DOS].zip::iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 1 of 3)[iS-DOS].fdi::is_dos.sys",
+        "entry": "69735f646f732020737973d300a2005e001400eef7803b00000073e200009e24",
+        "directory": "iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 1 of 3)[iS-DOS].zip::iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 1 of 3)[iS-DOS].fdi"
+      }
+    ],
+    "path": "catalog/reference/1b18b7e0c209e73c/is_dos.sys",
+    "size": 24064,
+    "descriptor_load_addresses": [
+      41472
+    ],
+    "rom_hashes": [],
+    "load": "A200",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "24f62bba578021471b79a717de89a257ee2928eb09db33a92106e5f31115afc1",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::15.TD0::BOOT/CLASSIC/is_dos.sys",
+        "entry": "69735f646f73202073797341009e006200610aeef7803b0000004a7d00004127",
+        "directory": "isdos_Ilyasov_old.zip::15.TD0::BOOT/CLASSIC"
+      }
+    ],
+    "path": "catalog/reference/24f62bba57802147/is_dos.sys",
+    "size": 25088,
+    "descriptor_load_addresses": [
+      40448
+    ],
+    "rom_hashes": [],
+    "load": "9E00",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58494,
+          54813,
+          50377,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "338cb025d19f020b6d0125eac84bde962f0bebc4a37af868e66dd1d697bf140b",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::15.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100cf003100300aa3fe800600000074df00004427",
+        "directory": "isdos_Ilyasov_old.zip::15.TD0::BOOT"
+      }
+    ],
+    "path": "catalog/reference/338cb025d19f020b/is_dos.sys",
+    "size": 12544,
+    "descriptor_load_addresses": [
+      52992
+    ],
+    "rom_hashes": [
+      "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+    ],
+    "load": "CF00",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": false,
+        "g_cnfg_roms": [],
+        "anlz_call": 12619,
+        "anlz_direct_verified": false,
+        "anlz_roms": [],
+        "pending_rom": true,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config identified; lower ROM unavailable"
+  },
+  {
+    "sha256": "418d7e4fdc3816461b381c0e1899fcb3c05f439b15e54a271f5420eae940dc7c",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::12.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f73202073797341009a006600a007eef7803b000000b3b70000cc26",
+        "directory": "isdos_Ilyasov_old.zip::12.TD0::BOOT"
+      }
+    ],
+    "path": "catalog/reference/418d7e4fdc381646/is_dos.sys",
+    "size": 26112,
+    "descriptor_load_addresses": [
+      39424
+    ],
+    "rom_hashes": [],
+    "load": "9A00",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          48537,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 5
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "4e37708ffa0697684d9786ac6064f85374df6716655b513463a2fd6eec18a4e1",
+    "origins": [
+      {
+        "origin": "isdos-classic-demo-util.fdi::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100d3002d004904a3fe8006000000cc930000bb26",
+        "directory": "isdos-classic-demo-util.fdi::BOOT"
+      },
+      {
+        "origin": "isdos_Ilyasov_old.zip::9.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100d3002d00e802a3fe8006000000cc930000bb26",
+        "directory": "isdos_Ilyasov_old.zip::9.TD0::BOOT"
+      }
+    ],
+    "path": "catalog/reference/4e37708ffa069768/is_dos.sys",
+    "size": 11520,
+    "descriptor_load_addresses": [
+      54016
+    ],
+    "rom_hashes": [
+      "e76d560eb880e93bc4777173b537ba0bc04fec4f19f2baec7888d302fbef5bac"
+    ],
+    "load": "D300",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": false,
+        "g_cnfg_roms": [],
+        "anlz_call": 12619,
+        "anlz_direct_verified": false,
+        "anlz_roms": [],
+        "pending_rom": true,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config identified; lower ROM unavailable"
+  },
+  {
+    "sha256": "53144aa7214b4bd6f4eabaa048462d2a5b1bc93216fd43901494b40cd8a46722",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::11.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f73202073797341009f0061008e07eef7803b00000021590000cc26",
+        "directory": "isdos_Ilyasov_old.zip::11.TD0::BOOT"
+      },
+      {
+        "origin": "isdos_Ilyasov_old.zip::11A.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f73202073797341009f0061008e07eef7803b00000021590000cc26",
+        "directory": "isdos_Ilyasov_old.zip::11A.TD0::BOOT"
+      }
+    ],
+    "path": "catalog/reference/53144aa7214b4bd6/is_dos.sys",
+    "size": 24832,
+    "descriptor_load_addresses": [
+      40704
+    ],
+    "rom_hashes": [],
+    "load": "9F00",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          48537,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 5
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "594ee39704c3c5c185f17514eabe8f4cf20373353fc6705827cf7739e71f8aac",
+    "origins": [
+      {
+        "origin": "iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 3 of 3)[iS-DOS].zip::iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 3 of 3)[iS-DOS].fdi::is_dos.sys",
+        "entry": "69735f646f732020737973d100a1005f001400eef7803b00000051dd00007932",
+        "directory": "iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 3 of 3)[iS-DOS].zip::iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 3 of 3)[iS-DOS].fdi"
+      }
+    ],
+    "path": "catalog/reference/594ee39704c3c5c1/is_dos.sys",
+    "size": 24320,
+    "descriptor_load_addresses": [
+      41216
+    ],
+    "rom_hashes": [],
+    "load": "A100",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 45750,
+        "anlz_direct_verified": false,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "5be730ece700c6f6fe3a2ff60b17cf2c446c2d3fabe140aeda716f7259202548",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::7.TD0::SERVICE/is_dos.sys",
+        "entry": "69735f646f7320207379734100a2005e00300008f8803b00000087300000ed1e",
+        "directory": "isdos_Ilyasov_old.zip::7.TD0::SERVICE"
+      }
+    ],
+    "path": "catalog/reference/5be730ece700c6f6/is_dos.sys",
+    "size": 24064,
+    "descriptor_load_addresses": [
+      41472
+    ],
+    "rom_hashes": [],
+    "load": "A200",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FA90",
+    "candidates": [
+      {
+        "config": 63441,
+        "tables": [
+          63305,
+          60749,
+          58495,
+          54738,
+          50340,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63802,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63507,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "6a855e1e472c799b48979cc67a8ff4ff4b9e0824a81ac8234bc02d76063cbee3",
+    "origins": [
+      {
+        "origin": "IS-DOS Stuff Collection 01 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 01 (19xx)(-)(RU).fdi::SERVICE/is_dos.sys",
+        "entry": "69735f646f732020737973c100a4005c00bb0351f8803b00000000000000481d",
+        "directory": "IS-DOS Stuff Collection 01 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 01 (19xx)(-)(RU).fdi::SERVICE"
+      },
+      {
+        "origin": "IS-DOS Stuff Collection 03 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 03 (19xx)(-)(RU).fdi::SERVICE/is_dos.sys",
+        "entry": "69735f646f732020737973c100a4005c00bb0351f8803b00000000000000481d",
+        "directory": "IS-DOS Stuff Collection 03 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 03 (19xx)(-)(RU).fdi::SERVICE"
+      },
+      {
+        "origin": "IS-DOS Stuff Collection 04 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 04 (19xx)(-)(RU).fdi::SERVICE/is_dos.sys",
+        "entry": "69735f646f732020737973c100a4005c008c0651f8803b00000000000000481d",
+        "directory": "IS-DOS Stuff Collection 04 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 04 (19xx)(-)(RU).fdi::SERVICE"
+      },
+      {
+        "origin": "IS-DOS Stuff Collection 05 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 05 (19xx)(-)(RU).fdi::SERVICE/is_dos.sys",
+        "entry": "69735f646f732020737973c100a4005c00700b51f8803b00000000000000481d",
+        "directory": "IS-DOS Stuff Collection 05 (19xx)(-)(RU).zip::IS-DOS Stuff Collection 05 (19xx)(-)(RU).fdi::SERVICE"
+      }
+    ],
+    "path": "catalog/reference/6a855e1e472c799b/is_dos.sys",
+    "size": 23552,
+    "descriptor_load_addresses": [
+      41984
+    ],
+    "rom_hashes": [],
+    "load": "A400",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FAD9",
+    "candidates": [
+      {
+        "config": 63514,
+        "tables": [
+          63378,
+          60823,
+          58569,
+          54801,
+          50400,
+          0,
+          0,
+          32310
+        ],
+        "g_cnfg": 63875,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63580,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "6c2ca0090a40be5a4d319d0fce77647cacfd8b21b4157107fa1ee6d633f0d707",
+    "origins": [
+      {
+        "origin": "ISDBASE1.zip::ISDBASE1.FDI::SERVICE/is_dos.sys",
+        "entry": "69735f646f7320207379734300a2005e00220151f8803b000000000000004b1b",
+        "directory": "ISDBASE1.zip::ISDBASE1.FDI::SERVICE"
+      }
+    ],
+    "path": "catalog/reference/6c2ca0090a40be5a/is_dos.sys",
+    "size": 24064,
+    "descriptor_load_addresses": [
+      41472
+    ],
+    "rom_hashes": [],
+    "load": "A200",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FAD9",
+    "candidates": [
+      {
+        "config": 63514,
+        "tables": [
+          63378,
+          60823,
+          58569,
+          54801,
+          50400,
+          0,
+          0,
+          32310
+        ],
+        "g_cnfg": 63875,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63580,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "81d0feb7a410600413c5512187849a8eb1c09a7e41a6769e39fad02ebd6125a8",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::16.TD0::BOOT/CLASSIC/is_dos.sys",
+        "entry": "69735f646f7320207379734100a3005d00cb09eef7803b000000c8c500008428",
+        "directory": "isdos_Ilyasov_old.zip::16.TD0::BOOT/CLASSIC"
+      }
+    ],
+    "path": "catalog/reference/81d0feb7a4106004/is_dos.sys",
+    "size": 23808,
+    "descriptor_load_addresses": [
+      41728
+    ],
+    "rom_hashes": [],
+    "load": "A300",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58494,
+          54813,
+          50377,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "8a129c5571c106566bb6c0df692f7dc03e05e5d8b0952fbbd62d1c2e4898e72a",
+    "origins": [
+      {
+        "origin": "tas_541_200atm.zip::tasis541_v200_01_atm_disk1.fdi::BOOT/FLOPPY/is_dos.sys",
+        "entry": "69735f646f7320207379734100d70029005800a3fe800000000060fc0000dd4e",
+        "directory": "tas_541_200atm.zip::tasis541_v200_01_atm_disk1.fdi::BOOT/FLOPPY"
+      },
+      {
+        "origin": "tas_541_200atm.zip::tasis541_v200_01_atm_disk2.fdi::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100d70029005800a3fe800000000060fc0000dd4e",
+        "directory": "tas_541_200atm.zip::tasis541_v200_01_atm_disk2.fdi::BOOT"
+      }
+    ],
+    "path": "catalog/reference/8a129c5571c10656/is_dos.sys",
+    "size": 10496,
+    "descriptor_load_addresses": [
+      55040
+    ],
+    "rom_hashes": [
+      "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+    ],
+    "load": "D700",
+    "available_rom_hashes": [
+      "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+    ],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          33186
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+        ],
+        "anlz_call": 12619,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+        ],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "96b62c992ab07867bdcab2debd971944c70277f09ff8b784fb02bd5efdf156bf",
+    "origins": [
+      {
+        "origin": "isdos-classic-demo-util.fdi::BOOT/CLASSIC/is_dos.sys",
+        "entry": "69735f646f7320207379734100a7005900540aeef7803b000000204300009d5b",
+        "directory": "isdos-classic-demo-util.fdi::BOOT/CLASSIC"
+      },
+      {
+        "origin": "isdos-classisc-demo-src.fdi::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100a7005900ca02eef7803b000000204300009d5b",
+        "directory": "isdos-classisc-demo-src.fdi::BOOT"
+      }
+    ],
+    "path": "catalog/reference/96b62c992ab07867/is_dos.sys",
+    "size": 22784,
+    "descriptor_load_addresses": [
+      42752
+    ],
+    "rom_hashes": [],
+    "load": "A700",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "a18e5c4760ff0dada913965a6d8274231ef6fea0622501a24b1574c2bebbc0f8",
+    "origins": [
+      {
+        "origin": "distributions/ch51_101.zip::ch51_101.fdi::BOOT/FLOPPY/is_dos.sys",
+        "entry": "69735f646f7320207379734100d70029006a08a3fe80060000001f3200008b4c",
+        "directory": "distributions/ch51_101.zip::ch51_101.fdi::BOOT/FLOPPY"
+      }
+    ],
+    "path": "documentation/processed/objects/a1/a18e5c4760ff0dada913965a6d8274231ef6fea0622501a24b1574c2bebbc0f8/is_dos.sys",
+    "size": 10496,
+    "descriptor_load_addresses": [
+      55040
+    ],
+    "rom_hashes": [
+      "ab222e8e517f1b22a128d0727b7ed9dd91c244614f274c70299621baa16bb095"
+    ],
+    "load": "D700",
+    "available_rom_hashes": [
+      "ab222e8e517f1b22a128d0727b7ed9dd91c244614f274c70299621baa16bb095"
+    ],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          33104
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "ab222e8e517f1b22a128d0727b7ed9dd91c244614f274c70299621baa16bb095"
+        ],
+        "anlz_call": 12619,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "ab222e8e517f1b22a128d0727b7ed9dd91c244614f274c70299621baa16bb095"
+        ],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "b8501c840d68561cfd500f84b766c45dadbabd6c4f8765895cae785f9bfbebf2",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::3.TD0::BOOT/CLASSIC/is_dos.sys",
+        "entry": "69735f646f73202073797341009e0062004201eef7803b00000085930000432a",
+        "directory": "isdos_Ilyasov_old.zip::3.TD0::BOOT/CLASSIC"
+      }
+    ],
+    "path": "catalog/reference/b8501c840d68561c/is_dos.sys",
+    "size": 25088,
+    "descriptor_load_addresses": [
+      40448
+    ],
+    "rom_hashes": [],
+    "load": "9E00",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58494,
+          54813,
+          50377,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "c91b13e814ad6ae5a558142c4fb61681e5a87da304d3d7c40bf88c262d4bde39",
+    "origins": [
+      {
+        "origin": "TASiS.ver.5.40 D1.04.Russian.rar::tasis540.fdi::BOOT/FLOPPY/is_dos.sys",
+        "entry": "69735f646f7320207379734100d9002700fd01a3fe800000000013c300006433",
+        "directory": "TASiS.ver.5.40 D1.04.Russian.rar::tasis540.fdi::BOOT/FLOPPY"
+      }
+    ],
+    "path": "catalog/reference/c91b13e814ad6ae5/is_dos.sys",
+    "size": 9984,
+    "descriptor_load_addresses": [
+      55552
+    ],
+    "rom_hashes": [
+      "c73763d86bcd13e931da89280b15e19f61ee707a194a6f87efd034a68c7cd625"
+    ],
+    "load": "D900",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          32310
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": false,
+        "g_cnfg_roms": [],
+        "anlz_call": 12619,
+        "anlz_direct_verified": false,
+        "anlz_roms": [],
+        "pending_rom": true,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config identified; lower ROM unavailable"
+  },
+  {
+    "sha256": "d64ac536491225b88001563a1ac5f565f8df3a194a7a8fa740251090557e4cfd",
+    "origins": [
+      {
+        "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk2.fdi::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100d70029005800a3fe800000000025b00000014f",
+        "directory": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk2.fdi::BOOT"
+      }
+    ],
+    "path": "documentation/processed/objects/d6/d64ac536491225b88001563a1ac5f565f8df3a194a7a8fa740251090557e4cfd/is_dos.sys",
+    "size": 10496,
+    "descriptor_load_addresses": [
+      55040
+    ],
+    "rom_hashes": [
+      "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+    ],
+    "load": "D700",
+    "available_rom_hashes": [
+      "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+    ],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          33186
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [
+          "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+        ],
+        "anlz_call": 12619,
+        "anlz_direct_verified": true,
+        "anlz_roms": [
+          "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998"
+        ],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "da49b26f7c3751335b5313e542652e2f7e07168642310935b4ed67a36163a57d",
+    "origins": [
+      {
+        "origin": "iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 2 of 3)[iS-DOS].zip::iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 2 of 3)[iS-DOS].fdi::is_dos.sys",
+        "entry": "69735f646f732020737973d100a2005e001400eef7803b000000666c00008c30",
+        "directory": "iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 2 of 3)[iS-DOS].zip::iS-DOS Info Collection (19xx)(Iljasov, Evgenij)(RU)(Part 2 of 3)[iS-DOS].fdi"
+      }
+    ],
+    "path": "catalog/reference/da49b26f7c375133/is_dos.sys",
+    "size": 24064,
+    "descriptor_load_addresses": [
+      41472
+    ],
+    "rom_hashes": [],
+    "load": "A200",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 42571,
+        "anlz_direct_verified": false,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "de6383c876f6eaf5bdcd6caa3bb0a6282c48f9195ad03f828739f9f7cf92e5b3",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::1.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100a8005800e507eef7803b0000001fed0000de24",
+        "directory": "isdos_Ilyasov_old.zip::1.TD0::BOOT"
+      },
+      {
+        "origin": "isdos_Ilyasov_old.zip::2.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100a8005800e507eef7803b0000001fed0000de24",
+        "directory": "isdos_Ilyasov_old.zip::2.TD0::BOOT"
+      },
+      {
+        "origin": "isdos_Ilyasov_old.zip::4.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100a8005800d903eef7803b0000001fed0000de24",
+        "directory": "isdos_Ilyasov_old.zip::4.TD0::BOOT"
+      },
+      {
+        "origin": "isdos_Ilyasov_old.zip::4B.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100a8005800d903eef7803b0000001fed0000de24",
+        "directory": "isdos_Ilyasov_old.zip::4B.TD0::BOOT"
+      },
+      {
+        "origin": "isdos_Ilyasov_old.zip::9.TD0::BOOT/CLASSIC/is_dos.sys",
+        "entry": "69735f646f7320207379734100a80058009002eef7803b0000001fed0000de24",
+        "directory": "isdos_Ilyasov_old.zip::9.TD0::BOOT/CLASSIC"
+      }
+    ],
+    "path": "catalog/reference/de6383c876f6eaf5/is_dos.sys",
+    "size": 22528,
+    "descriptor_load_addresses": [
+      43008
+    ],
+    "rom_hashes": [],
+    "load": "A800",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  },
+  {
+    "sha256": "ea709ca6b95ac246ccfe785e151de41240d13910437d9b46ef19e94a9bf66eda",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::16.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100d3002d009e09a3fe8006000000dac000008428",
+        "directory": "isdos_Ilyasov_old.zip::16.TD0::BOOT"
+      }
+    ],
+    "path": "catalog/reference/ea709ca6b95ac246/is_dos.sys",
+    "size": 11520,
+    "descriptor_load_addresses": [
+      54016
+    ],
+    "rom_hashes": [
+      "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437"
+    ],
+    "load": "D300",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "32C8",
+    "candidates": [
+      {
+        "config": 65132,
+        "tables": [
+          64996,
+          64521,
+          64139,
+          63375,
+          62312,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 12658,
+        "g_cnfg_verified": false,
+        "g_cnfg_roms": [],
+        "anlz_call": 12619,
+        "anlz_direct_verified": false,
+        "anlz_roms": [],
+        "pending_rom": true,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config identified; lower ROM unavailable"
+  },
+  {
+    "sha256": "ecbe0d78b15a2c4caa0da4d6c768da2d5c3efc057ddc5d03d2db1f5085dca2b4",
+    "origins": [
+      {
+        "origin": "isdos_Ilyasov_old.zip::8.TD0::BOOT/is_dos.sys",
+        "entry": "69735f646f7320207379734100a80058004c00eef7803b000000c53d0000ca26",
+        "directory": "isdos_Ilyasov_old.zip::8.TD0::BOOT"
+      }
+    ],
+    "path": "catalog/reference/ecbe0d78b15a2c4c/is_dos.sys",
+    "size": 22528,
+    "descriptor_load_addresses": [
+      43008
+    ],
+    "rom_hashes": [],
+    "load": "A800",
+    "available_rom_hashes": [],
+    "tail_signature": true,
+    "gateway_jump": "FABC",
+    "candidates": [
+      {
+        "config": 63415,
+        "tables": [
+          63279,
+          60713,
+          58492,
+          54811,
+          50375,
+          0,
+          0,
+          0
+        ],
+        "g_cnfg": 63846,
+        "g_cnfg_verified": true,
+        "g_cnfg_roms": [],
+        "anlz_call": 63807,
+        "anlz_direct_verified": true,
+        "anlz_roms": [],
+        "pending_rom": false,
+        "config_level_max_raw": 4
+      }
+    ],
+    "status": "config cross-checked by g_cnfg"
+  }
+]
