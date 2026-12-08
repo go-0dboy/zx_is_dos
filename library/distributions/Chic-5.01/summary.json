@@ -1,0 +1,35 @@
+{
+  "folder": "Chic-5.01",
+  "title": "iS-DOS Chic 5.01, дистрибутив 1.01",
+  "origin": "distributions/ch51_101.zip::ch51_101.fdi",
+  "media_sha256": "77e95bb268cc705f7c6079de711f979a2c4ec1ac04f48366eb40e4083c6309a9",
+  "entries": 456,
+  "available": 456,
+  "directories": {
+    "SHELL": 123,
+    "UTIL": 63,
+    "SERVICE": 32,
+    "EDIT": 36,
+    "HELP": 11,
+    "BOOT": 23,
+    "RES": 132,
+    "MY_PROGS": 25,
+    "MY_DOCS": 4,
+    "MY_GAMES": 4,
+    "(корень)": 3
+  },
+  "renamed_paths": [
+    {
+      "original": "RES/PRINT/k7_ir23.lpr",
+      "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/k8_ir23.lpr",
+      "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/m_ir23.lpr",
+      "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Q:UTIL\dev FLP_mART.blk /-a /-bQ:RES\set Q:RES\BLK\tr-dos+.blkQ:UTIL\dev tr-dos+.blk /+a /+b

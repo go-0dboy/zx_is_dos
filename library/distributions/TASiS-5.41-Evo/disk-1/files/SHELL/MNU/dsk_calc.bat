@@ -1,0 +1,1 @@
+CAT Q:Q:RES\set Q:RES\scan.resQ:RES\set Q:RES\calc.res@scan calc *.*Q:RES\set scan.res /eQ:RES\set Q:RES\calc.res /e

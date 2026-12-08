@@ -1,0 +1,7072 @@
+[
+  {
+    "path": "SHELL/MNU/cat_calc.bat",
+    "size": 98,
+    "sha256": "581b5a348fce06d863522fb9f8601ac87a5b15193e27a38229cd4d34daca9a8a",
+    "descriptor": "6361745f63616c6362617443000062000063020000000000000081e20e006233",
+    "extents": [
+      [
+        611,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/cat_calc.bat"
+  },
+  {
+    "path": "SHELL/MNU/cat_ch.bat",
+    "size": 143,
+    "sha256": "adf21f8132fa9a9bfac49a4862aaa9a1ca36d9835150ffaed723f3df3a8b64a5",
+    "descriptor": "6361745f636820206261744300008f000064020000000000000050d50d006233",
+    "extents": [
+      [
+        612,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/cat_ch.bat"
+  },
+  {
+    "path": "SHELL/MNU/cd.bat",
+    "size": 76,
+    "sha256": "ba1e4c80611b842b1c6aaa4fe198c780ea66f16821fdf759b9339ebd79ff0e92",
+    "descriptor": "63642020202020206261744300004c0000650200000000000000f7eb05002321",
+    "extents": [
+      [
+        613,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/cd.bat"
+  },
+  {
+    "path": "SHELL/MNU/dry.bat",
+    "size": 131,
+    "sha256": "573a93350a7c1d214a653391ee7bfb0e53402a51a55ed20c52cb6ae46b8d46bb",
+    "descriptor": "64727920202020206261744300008300006602000000000000003ed605004220",
+    "extents": [
+      [
+        614,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/dry.bat"
+  },
+  {
+    "path": "SHELL/MNU/dsk_calc.bat",
+    "size": 123,
+    "sha256": "38444e6a3bded7fed227d71dfb4b8c3dd582ec785bc79b6a1fe15036b02a0df3",
+    "descriptor": "64736b5f63616c636261744300007b0000670200000000000000d3d90e006233",
+    "extents": [
+      [
+        615,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/dsk_calc.bat"
+  },
+  {
+    "path": "SHELL/MNU/dsk_ch.bat",
+    "size": 123,
+    "sha256": "38444e6a3bded7fed227d71dfb4b8c3dd582ec785bc79b6a1fe15036b02a0df3",
+    "descriptor": "64736b5f636820206261744300007b0000680200000000000000d3d90d005233",
+    "extents": [
+      [
+        616,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/dsk_ch.bat"
+  },
+  {
+    "path": "SHELL/MNU/format1.bat",
+    "size": 288,
+    "sha256": "04206ce5abb0302b808cf8cf6c679e800c6dc8cbb4266d4ff93661d2978742c9",
+    "descriptor": "666f726d61743120626174030000200100690200000000000000019f16004834",
+    "extents": [
+      [
+        618,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/format1.bat"
+  },
+  {
+    "path": "SHELL/MNU/format2.bat",
+    "size": 294,
+    "sha256": "8cf92854689b23f281980fd881b2bd18601ddb17c98a9d5bc24debebc69d6fd3",
+    "descriptor": "666f726d617432206261740300002601006c0200000000000000ed9c17004834",
+    "extents": [
+      [
+        621,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/format2.bat"
+  },
+  {
+    "path": "SHELL/MNU/hidden.bat",
+    "size": 148,
+    "sha256": "9a0169746f3ac383ca7d1d1b658f2a23727cdd5a552838d16eff1884f868a5df",
+    "descriptor": "68696464656e20206261744300009400006f020000000000000003d009004120",
+    "extents": [
+      [
+        623,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/hidden.bat"
+  },
+  {
+    "path": "SHELL/MNU/protect.bat",
+    "size": 148,
+    "sha256": "5942d9b16f2d45ea06b09d46f3276ee63cf8b8be4f8229e935942f1f5d6b6f7b",
+    "descriptor": "70726f7465637420626174430000940000700200000000000000fbcf0c004120",
+    "extents": [
+      [
+        624,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/protect.bat"
+  },
+  {
+    "path": "SHELL/MNU/read_no.bat",
+    "size": 148,
+    "sha256": "bae28b25618256ec3b080b9b3f467bd0f9b34cc0dd0bfe559934980847b14004",
+    "descriptor": "726561645f6e6f20626174430000940000710200000000000000fdcf09004120",
+    "extents": [
+      [
+        625,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/read_no.bat"
+  },
+  {
+    "path": "SHELL/MNU/read_yes.bat",
+    "size": 148,
+    "sha256": "2737b93493de996573493f24167a184dec7555030cc299a18b879fd29abcd84e",
+    "descriptor": "726561645f796573626174430000940000720200000000000000f9cf09004120",
+    "extents": [
+      [
+        626,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/read_yes.bat"
+  },
+  {
+    "path": "SHELL/MNU/setcolor.bat",
+    "size": 37,
+    "sha256": "f624e639d9798bb3d7dc1856bcb7dc1befd2c91c68cdd3012c211092f67bdb42",
+    "descriptor": "736574636f6c6f726261744100002500007302000000000000002df41300d04e",
+    "extents": [
+      [
+        627,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/setcolor.bat"
+  },
+  {
+    "path": "SHELL/MNU/unprotec.bat",
+    "size": 148,
+    "sha256": "af72b736ea73cf970a2898f214d8bbd2fd6de2e643a56a459a7344ab10dbe8fe",
+    "descriptor": "756e70726f746563626174430000940000740200000000000000f6cf0a004120",
+    "extents": [
+      [
+        628,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/unprotec.bat"
+  },
+  {
+    "path": "SHELL/MNU/visible.bat",
+    "size": 149,
+    "sha256": "0e4a255133acbe0b46f89c550ff802a0938465962c8ceb6f8f2ea0ce11b7cdd2",
+    "descriptor": "76697369626c65206261744300009500007502000000000000001cd008004120",
+    "extents": [
+      [
+        629,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/visible.bat"
+  },
+  {
+    "path": "SHELL/MNU/writ_yes.bat",
+    "size": 148,
+    "sha256": "566230f19bd877de0747c6d418bb9728de1cca238bd9b119cf574f98a87578d0",
+    "descriptor": "777269745f796573626174430000940000760200000000000000f4cf09004120",
+    "extents": [
+      [
+        630,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/writ_yes.bat"
+  },
+  {
+    "path": "SHELL/MNU/write_no.bat",
+    "size": 148,
+    "sha256": "de01754cadac1009392138779ceab04287c4e0a0f8e43785fcf04c8ad0aa8bad",
+    "descriptor": "77726974655f6e6f62617443000094000077020000000000000005d009004120",
+    "extents": [
+      [
+        631,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/write_no.bat"
+  },
+  {
+    "path": "SHELL/MNU/exebat+.com",
+    "size": 245,
+    "sha256": "6ae5157a5d56c7dfca65d478e9d230d52ebad7485a48622799c0d078bf2faaed",
+    "descriptor": "6578656261742b20636f6d43005bf50000780200000000000000a18f0800281e",
+    "extents": [
+      [
+        632,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/exebat+.com"
+  },
+  {
+    "path": "SHELL/MNU/free+.com",
+    "size": 191,
+    "sha256": "4ec29f3f781bf20b84ed521be0dfe7a1cf87dcc3bbe011fe1e6ee996d33f43d1",
+    "descriptor": "667265652b202020636f6d43c05dbf0000790200000000000000acbe0300b020",
+    "extents": [
+      [
+        633,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/free+.com"
+  },
+  {
+    "path": "SHELL/MNU/ltdev.com",
+    "size": 8,
+    "sha256": "c8ac7c7bb6aa33c9966f2f157ffce3a094d585821d4db94e89183fa817a0f83b",
+    "descriptor": "6c74646576202020636f6d43a8610800007a0200000000000000e2fc0000db20",
+    "extents": [
+      [
+        634,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/ltdev.com"
+  },
+  {
+    "path": "SHELL/MNU/renam.com",
+    "size": 361,
+    "sha256": "ffb5a5678bce43039b50c0620245e7b26b3c00ee71b9a9d8d87a785b039eae40",
+    "descriptor": "72656e616d202020636f6d43c05d6901007b0200000000000000228a0000411d",
+    "extents": [
+      [
+        635,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/renam.com"
+  },
+  {
+    "path": "SHELL/MNU/rtdev.com",
+    "size": 8,
+    "sha256": "96dabefdbe82fca79f584d39f79bba563729c40bd9b47461a0ec0647c3d9a96e",
+    "descriptor": "7274646576202020636f6d43a8610800007d0200000000000000e3fc0000db20",
+    "extents": [
+      [
+        637,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/rtdev.com"
+  },
+  {
+    "path": "SHELL/MNU/norton.hlp",
+    "size": 13229,
+    "sha256": "5fd5db45b063982e1f3ee9044c53545217aa749154c7e261772cb27f272e6170",
+    "descriptor": "6e6f72746f6e2020686c70030000ad33007e02000000000000006b62f7b39c33",
+    "extents": [
+      [
+        639,
+        52
+      ]
+    ],
+    "stored": "files/SHELL/MNU/norton.hlp"
+  },
+  {
+    "path": "SHELL/MNU/about.mnu",
+    "size": 278,
+    "sha256": "7e403e58649e97b62d0b8e60820c5d84ee3e1cd32a1dd84642564594e62fa22d",
+    "descriptor": "61626f75742020206d6e75410000160100b40200000000000000a19d3700d74e",
+    "extents": [
+      [
+        692,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/about.mnu"
+  },
+  {
+    "path": "SHELL/MNU/blk_drv.mnu",
+    "size": 1041,
+    "sha256": "256074d27ce0aebec7ae178ead8cf0e881b0830483424d57b64a11990af788dd",
+    "descriptor": "626c6b5f647276206d6e75414aa4110400b60200000000000000d3104100de4e",
+    "extents": [
+      [
+        694,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/MNU/blk_drv.mnu"
+  },
+  {
+    "path": "SHELL/MNU/commands.mnu",
+    "size": 598,
+    "sha256": "f7453a7900ff9e5334defb979219802f9817d7212664ff6c223c03afdc103225",
+    "descriptor": "636f6d6d616e64736d6e75410000560200bb02000000000000006e3a3e00d14e",
+    "extents": [
+      [
+        699,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/commands.mnu"
+  },
+  {
+    "path": "SHELL/MNU/configur.mnu",
+    "size": 651,
+    "sha256": "53a78b57886de500be10342a724acfb216d5c0fc61555fe2ee5b3e160938931d",
+    "descriptor": "636f6e66696775726d6e754100008b0200be0200000000000000610c4000d14e",
+    "extents": [
+      [
+        702,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/configur.mnu"
+  },
+  {
+    "path": "SHELL/MNU/copy.mnu",
+    "size": 203,
+    "sha256": "a0171bfe1c3c299a59dad395dc8a73e5479d8ab4ffa6b4dc196bd2b9f4a6dd53",
+    "descriptor": "636f7079202020206d6e75430000cb0000c102000000000000005dba1d005233",
+    "extents": [
+      [
+        705,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/copy.mnu"
+  },
+  {
+    "path": "SHELL/MNU/cs_cat.mnu",
+    "size": 240,
+    "sha256": "55415757c8ce8a8441931032d0fe30515153ed70ddf894b27def2624fca440a6",
+    "descriptor": "63735f63617420206d6e75434aa4f00000c2020000000000000068a944000123",
+    "extents": [
+      [
+        706,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/cs_cat.mnu"
+  },
+  {
+    "path": "SHELL/MNU/cs_dsk.mnu",
+    "size": 228,
+    "sha256": "803d143cb6b0476bdb7eca95cd47feb04e4940e25fa7e465c58cec0127110a62",
+    "descriptor": "63735f64736b20206d6e75434aa4e40000c3020000000000000012ae4200fc22",
+    "extents": [
+      [
+        707,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/cs_dsk.mnu"
+  },
+  {
+    "path": "SHELL/MNU/doct_ch.mnu",
+    "size": 206,
+    "sha256": "b97905eb6871858bc2fb88d0e78e7f70daa309d7428faa41211962a916c9d494",
+    "descriptor": "646f63745f6368206d6e75430000ce0000c4020000000000000060b929004834",
+    "extents": [
+      [
+        708,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/doct_ch.mnu"
+  },
+  {
+    "path": "SHELL/MNU/edit.mnu",
+    "size": 306,
+    "sha256": "eb140599b6dc855c9ba7f3e788c3c0e586b5f2bd8eabd14b7a9d81c9ed3863d4",
+    "descriptor": "65646974202020206d6e75410000320100c602000000000000002d9c1200bb4e",
+    "extents": [
+      [
+        710,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/edit.mnu"
+  },
+  {
+    "path": "SHELL/MNU/files.mnu",
+    "size": 536,
+    "sha256": "3f185feac674a163497ccc0dc9bb85f7bf21638dee53a2e905d3c1e78d6ce45d",
+    "descriptor": "66696c65732020206d6e75010000180200c802000000000000007a564c00d14e",
+    "extents": [
+      [
+        713,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/files.mnu"
+  },
+  {
+    "path": "SHELL/MNU/form_ch.mnu",
+    "size": 239,
+    "sha256": "a2376495a019c960d8830cfc183706448a23e23246df6862c664d7e0a5c4f4fe",
+    "descriptor": "666f726d5f6368206d6e75430000ef0000cc0200000000000000e9ad25004834",
+    "extents": [
+      [
+        716,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/form_ch.mnu"
+  },
+  {
+    "path": "SHELL/MNU/format.mnu",
+    "size": 268,
+    "sha256": "aa5b044f7bb20b2fa19a60eee8ac8c7404a8d118ee15e30151c4ae61dba9ea05",
+    "descriptor": "666f726d617420206d6e754300000c0100cd0200000000000000c69123004834",
+    "extents": [
+      [
+        717,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/format.mnu"
+  },
+  {
+    "path": "SHELL/MNU/hddsetcm.mnu",
+    "size": 411,
+    "sha256": "7a76e25da1d8404a26909158a15b7795ef6267cf310cad03cb88be765579e282",
+    "descriptor": "686464736574636d6d6e75414aa49b0100cf020000000000000089544600de4e",
+    "extents": [
+      [
+        719,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/hddsetcm.mnu"
+  },
+  {
+    "path": "SHELL/MNU/hddsetcs.mnu",
+    "size": 412,
+    "sha256": "35568c81e49a7956e09ef3d169778c9af46316d74ad8759c893bb1b9b8518cfc",
+    "descriptor": "68646473657463736d6e75414aa49c0100a7000000000000000057544600de4e",
+    "extents": [
+      [
+        167,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/hddsetcs.mnu"
+  },
+  {
+    "path": "SHELL/MNU/hddsetlm.mnu",
+    "size": 411,
+    "sha256": "5e5b4ed53b3aa15effedccb5337807f204609b818b9290029fc18677e56773dd",
+    "descriptor": "6864647365746c6d6d6e75414aa49b0100a30000000000000000b6544500de4e",
+    "extents": [
+      [
+        163,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/hddsetlm.mnu"
+  },
+  {
+    "path": "SHELL/MNU/hddsetls.mnu",
+    "size": 411,
+    "sha256": "9a0583b50f7ce54f2d45199ffa463079d28738e63786a9cde7bb96d1420216b2",
+    "descriptor": "6864647365746c736d6e75414aa49b01009f0000000000000000a4544700de4e",
+    "extents": [
+      [
+        159,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/hddsetls.mnu"
+  },
+  {
+    "path": "SHELL/MNU/hddtype.mnu",
+    "size": 514,
+    "sha256": "c09f3bda4f1b7d46acdb0e2c0e9fae07ac891f1cb99417c921ea169b173db4f9",
+    "descriptor": "68646474797065206d6e75014aa40202001c0100000000000000f8434400de4e",
+    "extents": [
+      [
+        2455,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/hddtype.mnu"
+  },
+  {
+    "path": "SHELL/MNU/left.mnu",
+    "size": 518,
+    "sha256": "37488a92202ae2c3bc5b197d8ee007d7d33d6e8788a2afbb2b675248a60dba40",
+    "descriptor": "6c656674202020206d6e75010000060200d10200000000000000e2555400d14e",
+    "extents": [
+      [
+        722,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/left.mnu"
+  },
+  {
+    "path": "SHELL/MNU/lpt_ir23.mnu",
+    "size": 1056,
+    "sha256": "e5cb2c290486aa357d5c170793e9fa013491df1e9683718b82d27817ccc22672",
+    "descriptor": "6c70745f697232336d6e75030000200400d50200000000000000473014006333",
+    "extents": [
+      [
+        726,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/MNU/lpt_ir23.mnu"
+  },
+  {
+    "path": "SHELL/MNU/ms-dos_l.mnu",
+    "size": 263,
+    "sha256": "9f60384aa7d383ea2927cc946b0367245c95dc7f5cfb71e063a0899fa34da166",
+    "descriptor": "6d732d646f735f6c6d6e75430000070100db0200000000000000bca51f004634",
+    "extents": [
+      [
+        731,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/ms-dos_l.mnu"
+  },
+  {
+    "path": "SHELL/MNU/ms-dos_r.mnu",
+    "size": 264,
+    "sha256": "8a7e6d50dedcb6455cf91f3d050f4f94b5cb06ab8ecf7c7da70acc5476c60393",
+    "descriptor": "6d732d646f735f726d6e75430000080100de020000000000000049a520004834",
+    "extents": [
+      [
+        734,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/ms-dos_r.mnu"
+  },
+  {
+    "path": "SHELL/MNU/nowork.mnu",
+    "size": 608,
+    "sha256": "92dc00b3f0dd999c9fdb5614bcfa9de3c601a9d325ca54c2f7c6bdaa7d2dea4d",
+    "descriptor": "6e6f776f726b20206d6e75410000600200e1020000000000000019c65100fa4e",
+    "extents": [
+      [
+        737,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/nowork.mnu"
+  },
+  {
+    "path": "SHELL/MNU/options.mnu",
+    "size": 711,
+    "sha256": "aa540dc542dc37c1c50acd38c72d1c53e5306f9205f58f106c44f67bbb94b443",
+    "descriptor": "6f7074696f6e73206d6e75410000c70200e40200000000000000370e2c00f44e",
+    "extents": [
+      [
+        740,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/options.mnu"
+  },
+  {
+    "path": "SHELL/MNU/pal_pk.mnu",
+    "size": 408,
+    "sha256": "e1dff866aceda92169ae58614a39345c9e0b851845b3bf705223db8bc2d6d333",
+    "descriptor": "70616c5f706b20206d6e75410000980100e702000000000000005a517c00dd4e",
+    "extents": [
+      [
+        743,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/pal_pk.mnu"
+  },
+  {
+    "path": "SHELL/MNU/pal_rgb.mnu",
+    "size": 1125,
+    "sha256": "a4efe8b4df00873b16066a877576752e6bf3436c36a5de5ee4ae178221be3743",
+    "descriptor": "70616c5f726762206d6e75410000650400e902000000000000006a118800dd4e",
+    "extents": [
+      [
+        745,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/MNU/pal_rgb.mnu"
+  },
+  {
+    "path": "SHELL/MNU/palitra.mnu",
+    "size": 1001,
+    "sha256": "dff5663432140ddae434c29e20338b79557b3d980b8d8028f74a5e2b64bb349d",
+    "descriptor": "70616c69747261206d6e75010000e90300ee02000000000000006f007500dd4e",
+    "extents": [
+      [
+        751,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/MNU/palitra.mnu"
+  },
+  {
+    "path": "SHELL/MNU/ren_mov.mnu",
+    "size": 191,
+    "sha256": "ac76facc0229003b44d91648960e1f994bbf680d228db95209d2e2fa84714bf7",
+    "descriptor": "72656e5f6d6f76206d6e75430000bf0000f50200000000000000d3bb18002321",
+    "extents": [
+      [
+        757,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/ren_mov.mnu"
+  },
+  {
+    "path": "SHELL/MNU/resident.mnu",
+    "size": 515,
+    "sha256": "349e395bce1186053539e8e1792f9833d6fdbf189e0e64282accd54c8fe57882",
+    "descriptor": "7265736964656e746d6e75014aa4030200f60200000000000000bd354000d14e",
+    "extents": [
+      [
+        759,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/resident.mnu"
+  },
+  {
+    "path": "SHELL/MNU/right.mnu",
+    "size": 504,
+    "sha256": "d11147871725e91f0b26e8e857025aee5d64584dfb53ff66a9e0a2daa31701a5",
+    "descriptor": "72696768742020206d6e75410000f80100fb020000000000000092575c00d14e",
+    "extents": [
+      [
+        763,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/right.mnu"
+  },
+  {
+    "path": "SHELL/MNU/scrvsave.mnu",
+    "size": 659,
+    "sha256": "4c232fd63967185a60859e45de03cca4cbf69fbf484d82e9f49614f9bbdf5ad4",
+    "descriptor": "73637276736176656d6e75410000930200fd020000000000000045be5e00d44e",
+    "extents": [
+      [
+        765,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/scrvsave.mnu"
+  },
+  {
+    "path": "SHELL/MNU/set_attr.mnu",
+    "size": 490,
+    "sha256": "c7f370304cdc6797b8c822036d2d166680aaa73df5decb27631748fdc94a874d",
+    "descriptor": "7365745f617474726d6e75430000ea0100000300000000000000ec590800371e",
+    "extents": [
+      [
+        768,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/set_attr.mnu"
+  },
+  {
+    "path": "SHELL/MNU/sv_image.mnu",
+    "size": 241,
+    "sha256": "886dd8fc5ba19f860bda98be5d9d67d3b7a944bae15d0baae5184f7e5cd511be",
+    "descriptor": "73765f696d6167656d6e75410000f1000002030000000000000039972e00c94e",
+    "extents": [
+      [
+        770,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/sv_image.mnu"
+  },
+  {
+    "path": "SHELL/MNU/tr-dos_l.mnu",
+    "size": 180,
+    "sha256": "c0c11d4c0a0449b8bbe2749d63553eabf490016a9caaee34341d87c48cd9cdc9",
+    "descriptor": "74722d646f735f6c6d6e75430000b4000003030000000000000066c11a005833",
+    "extents": [
+      [
+        771,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/tr-dos_l.mnu"
+  },
+  {
+    "path": "SHELL/MNU/tr-dos_r.mnu",
+    "size": 181,
+    "sha256": "622271aa9d0abdfaffd47df75366617c6eb17fa3b858057909b1471e78647135",
+    "descriptor": "74722d646f735f726d6e75430000b50000040300000000000000f3c01b004834",
+    "extents": [
+      [
+        772,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/MNU/tr-dos_r.mnu"
+  },
+  {
+    "path": "SHELL/MNU/unicolor.mnu",
+    "size": 672,
+    "sha256": "bde9247d57e924e680e4e05e52376a56913cd2812b4789d8e35743d1b96a6ec7",
+    "descriptor": "756e69636f6c6f726d6e75010000a0020005030000000000000004d45500d04e",
+    "extents": [
+      [
+        774,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/MNU/unicolor.mnu"
+  },
+  {
+    "path": "SHELL/MNU/version.mnu",
+    "size": 270,
+    "sha256": "18d30ab657b40b8bcec36c2f3a8adea04539f4a82d3acd5c32e9d7f58b79d203",
+    "descriptor": "76657273696f6e206d6e754100000e0100090300000000000000c7a23000d74e",
+    "extents": [
+      [
+        777,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/MNU/version.mnu"
+  },
+  {
+    "path": "SHELL/GRAFICA/bmp.com",
+    "size": 1137,
+    "sha256": "16312a29a9c3776d18e86f1f013ae291d8d565344845d0fcc8475a0382d5f6c6",
+    "descriptor": "626d702020202020636f6d4300407104000b0300000000000000e71e00000235",
+    "extents": [
+      [
+        779,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/GRAFICA/bmp.com"
+  },
+  {
+    "path": "SHELL/GRAFICA/bmpconv.com",
+    "size": 1006,
+    "sha256": "abdcee3d2bf0adf826a5ac41bff4e47ddac1e00a3fe9490ac9ec38748062da9b",
+    "descriptor": "626d70636f6e7620636f6d030040ee0300100300000000000000bb60a966fa34",
+    "extents": [
+      [
+        785,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/GRAFICA/bmpconv.com"
+  },
+  {
+    "path": "SHELL/GRAFICA/bmsview.com",
+    "size": 610,
+    "sha256": "c4d6320b27ede91b2e964ab0df1c5052f5d937f484ea3e4b657208768979b923",
+    "descriptor": "626d737669657720636f6d03004062020015030000000000000091ee12b78333",
+    "extents": [
+      [
+        790,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/GRAFICA/bmsview.com"
+  },
+  {
+    "path": "SHELL/GRAFICA/crscr2.com",
+    "size": 80,
+    "sha256": "87d003df1bfac06ccc79208f26cd1bdea9f9016ac71049cb7df650383d0a15ae",
+    "descriptor": "6372736372322020636f6d43c05d500000190300000000000000dae800000433",
+    "extents": [
+      [
+        793,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/GRAFICA/crscr2.com"
+  },
+  {
+    "path": "SHELL/GRAFICA/grfview.com",
+    "size": 1195,
+    "sha256": "b34fe2a9eebad520badaa3aec8615f51d4256de3bebcf9e3fee95a1e2c3598a2",
+    "descriptor": "6772667669657720636f6d41c05dab04001a0300000000000000cb176200224e",
+    "extents": [
+      [
+        794,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/GRAFICA/grfview.com"
+  },
+  {
+    "path": "SHELL/GRAFICA/scr.com",
+    "size": 235,
+    "sha256": "ace4e9de422fb01ad6874fcf97aaab6f30232cc390182b3b1242286cc83fd304",
+    "descriptor": "7363722020202020636f6d43c05deb00001f0300000000000000bd9aba490b33",
+    "extents": [
+      [
+        799,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/GRAFICA/scr.com"
+  },
+  {
+    "path": "SHELL/GRAFICA/scr_bmp.com",
+    "size": 750,
+    "sha256": "ead4b97b0ae9e96bd1809dfef1e5e34e9c0d0ef9b4ccd2f6db3b25bd33db4306",
+    "descriptor": "7363725f626d7020636f6d43c05dee0200200300000000000000c210687dd532",
+    "extents": [
+      [
+        800,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/GRAFICA/scr_bmp.com"
+  },
+  {
+    "path": "SHELL/cache.com",
+    "size": 47,
+    "sha256": "c3dd9b5776968aa520b439abf6f406b6ac2cced8a40b150f61b9c245b1d767de",
+    "descriptor": "6361636865202020636f6d43a8612f0000b3010000000000000051ec0200c426",
+    "extents": [
+      [
+        435,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/cache.com"
+  },
+  {
+    "path": "SHELL/ch+2.com",
+    "size": 1184,
+    "sha256": "3d77dd73863ccae7d3cd990519359b530fd19a146cbbbab694d43d9707896c47",
+    "descriptor": "63682b3220202020636f6d411e5ea00400b40100000000000000b73439007b3f",
+    "extents": [
+      [
+        436,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/ch+2.com"
+  },
+  {
+    "path": "SHELL/cls.com",
+    "size": 8,
+    "sha256": "65ccf1d1ba825df19c2118e84f15a889cb4e58bf15a46548422b95fe555b5cd6",
+    "descriptor": "636c732020202020636f6d43a861080000b9010000000000000051fb0000141b",
+    "extents": [
+      [
+        441,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/cls.com"
+  },
+  {
+    "path": "SHELL/coca.com",
+    "size": 511,
+    "sha256": "01b8e908e0e0cb91f897dd6f084ac2276cef848f10d69f3284f1f5ce668c9b2c",
+    "descriptor": "636f636120202020636f6d41c45dff0100ba01000000000000001f3c00009633",
+    "extents": [
+      [
+        442,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/coca.com"
+  },
+  {
+    "path": "SHELL/copy.com",
+    "size": 1953,
+    "sha256": "b8dce73e34b57dffd60e99178f8827968715058650a7321f6ce9c9362111f58c",
+    "descriptor": "636f707920202020636f6d43c05da10700bc0100000000000000c0c003008c1f",
+    "extents": [
+      [
+        444,
+        8
+      ]
+    ],
+    "stored": "files/SHELL/copy.com"
+  },
+  {
+    "path": "SHELL/copy25.com",
+    "size": 1952,
+    "sha256": "7320d314bb469ab4759349b9f9635f704c425d3009eebccddc6157a185bffc99",
+    "descriptor": "636f707932352020636f6d43a861a00700c401000000000000004cb803008c1f",
+    "extents": [
+      [
+        452,
+        8
+      ]
+    ],
+    "stored": "files/SHELL/copy25.com"
+  },
+  {
+    "path": "SHELL/copytune.com",
+    "size": 1011,
+    "sha256": "9ea7f9db729013fa1a0eb5f8132f46a332029ae9d0ca6bfe1f5b2c3368386d06",
+    "descriptor": "636f707974756e65636f6d43c05df30300cc010000000000000027930b000731",
+    "extents": [
+      [
+        460,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/copytune.com"
+  },
+  {
+    "path": "SHELL/cr_tag.com",
+    "size": 751,
+    "sha256": "1eda8f4fb5ab1a67d5bdd74dce001041bc5a88e0778b71504fa8d68f57e06f40",
+    "descriptor": "63725f7461672020636f6d43c05def0200d0010000000000000045467d580433",
+    "extents": [
+      [
+        464,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/cr_tag.com"
+  },
+  {
+    "path": "SHELL/delete.com",
+    "size": 709,
+    "sha256": "9a327cc3fe065814625d9e003f597aab96bfed5f7fe79a30a1992e8b28918e71",
+    "descriptor": "64656c6574652020636f6dc3c05dc50200d3010000000000000061ec1c005d25",
+    "extents": [
+      [
+        467,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/delete.com"
+  },
+  {
+    "path": "SHELL/echo.com",
+    "size": 51,
+    "sha256": "00c85ba4fd45592db5ada00837f1740cb11c022d904d9afb0bcfee7b8dd47b03",
+    "descriptor": "6563686f20202020636f6d43c05d330000d601000000000000008eec0000d74e",
+    "extents": [
+      [
+        470,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/echo.com"
+  },
+  {
+    "path": "SHELL/echo0.com",
+    "size": 51,
+    "sha256": "29a3f25527ed582fc31528b7c2ddfa9c56439ac81ea8a264ed078e73d5bacc74",
+    "descriptor": "6563686f30202020636f6d43c05d3300009400000000000000008fec0000d74e",
+    "extents": [
+      [
+        148,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/echo0.com"
+  },
+  {
+    "path": "SHELL/exebat.com",
+    "size": 245,
+    "sha256": "4a17562c4d3235c44376b950782b750fb0865d0f9acb6de5453d242bd4bf3a06",
+    "descriptor": "6578656261742020636f6d43005bf50000d70100000000000000a58f0800281e",
+    "extents": [
+      [
+        471,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/exebat.com"
+  },
+  {
+    "path": "SHELL/exenew.com",
+    "size": 1232,
+    "sha256": "39f52b5c7237fe5aa9dd7be15e8620ee3711f70db719173578daf638677f2596",
+    "descriptor": "6578656e65772020636f6d43c05dd00400d801000000000000002bffcd820133",
+    "extents": [
+      [
+        472,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/exenew.com"
+  },
+  {
+    "path": "SHELL/exetag.com",
+    "size": 228,
+    "sha256": "ea9d42599c9182f05e137b5d89bd2f5f3e204101615162add5fb9bbdc322c06f",
+    "descriptor": "6578657461672020636f6d43005be40000dd0100000000000000b095625f9432",
+    "extents": [
+      [
+        477,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/exetag.com"
+  },
+  {
+    "path": "SHELL/filecopy.com",
+    "size": 2757,
+    "sha256": "56e5a4536262282dca95b74a4a05002cbe435be32ad3ba3e431c7bebba7ac759",
+    "descriptor": "66696c65636f7079636f6d43c05dc50a00de010000000000000075b800001a1b",
+    "extents": [
+      [
+        478,
+        11
+      ]
+    ],
+    "stored": "files/SHELL/filecopy.com"
+  },
+  {
+    "path": "SHELL/help.com",
+    "size": 129,
+    "sha256": "ce7ddc5442fe9bb18ce8db56e96c3444bfbbc842f8a244692e3743d7f06f2e16",
+    "descriptor": "68656c7020202020636f6d430060810000e90100000000000000d4d10000b818",
+    "extents": [
+      [
+        489,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/help.com"
+  },
+  {
+    "path": "SHELL/isunzjr3.com",
+    "size": 4244,
+    "sha256": "6532bb9107516f1714ed8878c8854e564db4b4e738075bd072931a80a19c20f9",
+    "descriptor": "6973756e7a6a7233636f6d830060941000ea01000000000000005e6900005f33",
+    "extents": [
+      [
+        491,
+        17
+      ]
+    ],
+    "stored": "files/SHELL/isunzjr3.com"
+  },
+  {
+    "path": "SHELL/magic.com",
+    "size": 1088,
+    "sha256": "662afcd3abc0c984a465203cebf13de6b872f73375f2c4c5fbe6bc4f35855bc6",
+    "descriptor": "6d61676963202020636f6d43c05d400400fc0100000000000000672600003d33",
+    "extents": [
+      [
+        508,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/magic.com"
+  },
+  {
+    "path": "SHELL/mask.com",
+    "size": 323,
+    "sha256": "54d7c0f7a7d5125f52e1a13a404d661d2c26582e8685d6ddea3aac2383ee0bf4",
+    "descriptor": "6d61736b20202020636f6d43c05d430100010200000000000000329905008820",
+    "extents": [
+      [
+        513,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/mask.com"
+  },
+  {
+    "path": "SHELL/menu.com",
+    "size": 1333,
+    "sha256": "7885e9a4d7101cf092b293831d841e2cae70edbf6f091f8f7f3262124769762b",
+    "descriptor": "6d656e7520202020636f6d43005c3505000302000000000000006bb7077e1e35",
+    "extents": [
+      [
+        515,
+        6
+      ]
+    ],
+    "stored": "files/SHELL/menu.com"
+  },
+  {
+    "path": "SHELL/mkdir.com",
+    "size": 480,
+    "sha256": "00f5d660fdd1b56ab135523f93474db060c4b45e08f81d67aee46efd62a3fc77",
+    "descriptor": "6d6b646972202020636f6d43a861e00100090200000000000000ee480c009f21",
+    "extents": [
+      [
+        521,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/mkdir.com"
+  },
+  {
+    "path": "SHELL/move.com",
+    "size": 327,
+    "sha256": "ab51617d22ddc08f5506b224d53380c506df4fab0cf62bf7b327f0d800833b01",
+    "descriptor": "6d6f766520202020636f6d43cc5d4701000c02000000000000008c6d0000a31c",
+    "extents": [
+      [
+        524,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/move.com"
+  },
+  {
+    "path": "SHELL/palitra.com",
+    "size": 1020,
+    "sha256": "dd626f010215ae8213765cba9591e31def10e023d08924c04048a8c7f0e9d0bf",
+    "descriptor": "70616c6974726120636f6d43c05dfc03000e02000000000000003631415e5532",
+    "extents": [
+      [
+        526,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/palitra.com"
+  },
+  {
+    "path": "SHELL/pan.com",
+    "size": 146,
+    "sha256": "05c0863793d069b38a39a8f119294afd433503649f400216d6d1abb80643ea6d",
+    "descriptor": "70616e2020202020636f6d43c05d9200001202000000000000008ebc0000971d",
+    "extents": [
+      [
+        530,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/pan.com"
+  },
+  {
+    "path": "SHELL/qu.com",
+    "size": 732,
+    "sha256": "5a7c3bdee9dabea1c73783653887f39cd18ed8cecbb9689247ab11f9ab0e8e30",
+    "descriptor": "7175202020202020636f6d43c05ddc020013020000000000000010fb0b007f20",
+    "extents": [
+      [
+        531,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/qu.com"
+  },
+  {
+    "path": "SHELL/quit.com",
+    "size": 885,
+    "sha256": "5b9f55fd5d3734676ee71fd67e9fd42467d946c0aa0f11385f03c7a895e5a80d",
+    "descriptor": "7175697420202020636f6d43c05d750300160200000000000000ba755574fa32",
+    "extents": [
+      [
+        534,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/quit.com"
+  },
+  {
+    "path": "SHELL/remove.com",
+    "size": 160,
+    "sha256": "d49984766654e444a07c4b5f8095ccabff8fdbd9cf7d31b6f46a25fb2ae5b930",
+    "descriptor": "72656d6f76652020636f6d43c05da000001a0200000000000000abc70000ce1a",
+    "extents": [
+      [
+        538,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/remove.com"
+  },
+  {
+    "path": "SHELL/rename.com",
+    "size": 2528,
+    "sha256": "b8f32b353f59bf6b3a5cf16ecefdb60088498faf78cf5317e6444776b91727a2",
+    "descriptor": "72656e616d652020636f6d43a861e009001b0200000000000000ed2f16005c25",
+    "extents": [
+      [
+        539,
+        10
+      ]
+    ],
+    "stored": "files/SHELL/rename.com"
+  },
+  {
+    "path": "SHELL/resident.com",
+    "size": 490,
+    "sha256": "9701751cfe1f622f2c92fb39b23901a534fa660aff596835384d3d166bf56c7b",
+    "descriptor": "7265736964656e74636f6d43c05dea0100250200000000000000501800000633",
+    "extents": [
+      [
+        549,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/resident.com"
+  },
+  {
+    "path": "SHELL/scrsave.com",
+    "size": 3695,
+    "sha256": "bfc5a05eb839c318b2126d59e5c48f6406df07285b09fde0d3b8809a8189ff3c",
+    "descriptor": "7363727361766520636f6d43c05d6f0e002802080000000000008e7acb00b84e",
+    "extents": [
+      [
+        552,
+        15
+      ]
+    ],
+    "stored": "files/SHELL/scrsave.com"
+  },
+  {
+    "path": "SHELL/shell.com",
+    "size": 457,
+    "sha256": "60924015f9bb4425a0ef536fb4b02cddb6d5d6b47334ecfeb6c699e4cda8b9c9",
+    "descriptor": "7368656c6c202020636f6d43a861c901003702000000000000005c8c0000561b",
+    "extents": [
+      [
+        567,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/shell.com"
+  },
+  {
+    "path": "SHELL/treepart.com",
+    "size": 1225,
+    "sha256": "05de74f9fc9d7e66eb8e5a40c2926f9b32ea6248ef8511cdf1d884b971f03c21",
+    "descriptor": "7472656570617274636f6d43c05dc90400390208000000000000db0400005835",
+    "extents": [
+      [
+        569,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/treepart.com"
+  },
+  {
+    "path": "SHELL/tv.com",
+    "size": 3087,
+    "sha256": "f4d088e3162d8557124ad08a26ff97e4681a5e91d0e72b6f5c26ee383b8753f9",
+    "descriptor": "7476202020202020636f6d43a8610f0c003e0200000000000000daea0000771c",
+    "extents": [
+      [
+        574,
+        13
+      ]
+    ],
+    "stored": "files/SHELL/tv.com"
+  },
+  {
+    "path": "SHELL/viewtune.com",
+    "size": 996,
+    "sha256": "2ccc0e5f05adba23c82785c8d0ef24e6a556c116896b87e63af2199d74f07380",
+    "descriptor": "7669657774756e65636f6dc3c05de403004b0200000000000000d38c0000ad24",
+    "extents": [
+      [
+        587,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/viewtune.com"
+  },
+  {
+    "path": "SHELL/wait.com",
+    "size": 111,
+    "sha256": "66d24fe55419459eb8a3ef81087a6607d99a1728cf847cb17ac2779be6f4911d",
+    "descriptor": "7761697420202020636f6d43a8616f00004f020000000000000064cd00007618",
+    "extents": [
+      [
+        591,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/wait.com"
+  },
+  {
+    "path": "SHELL/menu.mnu",
+    "size": 611,
+    "sha256": "09ce74a6192a6041a8372639967c21a6771925ea3c1e45fc5f78619d8b45c033",
+    "descriptor": "6d656e75202020206d6e75430000630200500200000000000000a65a4c005c35",
+    "extents": [
+      [
+        592,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/menu.mnu"
+  },
+  {
+    "path": "SHELL/notadapt.mnu",
+    "size": 275,
+    "sha256": "5283cfdf14e526c985d1590960fbb4211331ab92ea38a4d33a6a183947ec4d39",
+    "descriptor": "6e6f7461646170746d6e754300001301005302000000000000003d894c005c33",
+    "extents": [
+      [
+        595,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/notadapt.mnu"
+  },
+  {
+    "path": "SHELL/extkey.txt",
+    "size": 1475,
+    "sha256": "5537664850ad70b88074f0096d99dd4264eea63cdbc9b3d0f10e938be63a115b",
+    "descriptor": "6578746b65792020747874410000c30500bb0a00000000000000352f8d00ff4e",
+    "extents": [
+      [
+        2747,
+        6
+      ]
+    ],
+    "stored": "files/SHELL/extkey.txt"
+  },
+  {
+    "path": "SHELL/extprint.txt",
+    "size": 197,
+    "sha256": "56b076944218cdb7691ffeae3163b00cffc74502849c4c54c109c5a53397ce33",
+    "descriptor": "6578747072696e7474787443bca1c500005c020000000000000064bd05002321",
+    "extents": [
+      [
+        604,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/extprint.txt"
+  },
+  {
+    "path": "SHELL/extview.txt",
+    "size": 422,
+    "sha256": "f5eb905de2aef6f02244492441448565e3e46e08c2f5aee5afcdb84cb88402be",
+    "descriptor": "657874766965772074787441bca1a601005d0200000000000000e5791000d74e",
+    "extents": [
+      [
+        605,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/extview.txt"
+  },
+  {
+    "path": "SHELL/treepart.txt",
+    "size": 698,
+    "sha256": "ea402e058b7042883b8097a3bf614e9f51dcb27c36f91f8d872a8e858693fc84",
+    "descriptor": "7472656570617274747874010000ba02005f0200000000000000e2fe1c00d74e",
+    "extents": [
+      [
+        608,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/treepart.txt"
+  },
+  {
+    "path": "UTIL/DSKUTILS/doctor.com",
+    "size": 4326,
+    "sha256": "ca12c76b6ecf950a31098402ae8cdb178f2d320ef8ae398f0a483f091d8f05d9",
+    "descriptor": "646f63746f722020636f6d03c05de61000a2030000000000000088cc3f004734",
+    "extents": [
+      [
+        931,
+        17
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/doctor.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/format.com",
+    "size": 4965,
+    "sha256": "d0922d86709f0bde526c578ff2be23ec62778dbcc3fc8220b17fcddc3ee1a51a",
+    "descriptor": "666f726d61742020636f6d03c05d651300b4030000000000000083ee55004634",
+    "extents": [
+      [
+        949,
+        20
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/format.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/from_msd.com",
+    "size": 4990,
+    "sha256": "06f3167d1adcead3dce05d17f7ff414b87e454abdfa50a2d1a720a27f09926d8",
+    "descriptor": "66726f6d5f6d7364636f6d43004c7e1300c9030000000000000004b100003134",
+    "extents": [
+      [
+        969,
+        20
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/from_msd.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/from_trd.com",
+    "size": 4301,
+    "sha256": "800545e170fd0ae0896ac988811d5e7f1344a5eb803118d062399bb2f60f1a5a",
+    "descriptor": "66726f6d5f747264636f6d43c45ecd1000dd0300000000000000f4655f00f826",
+    "extents": [
+      [
+        989,
+        17
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/from_trd.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/msd_form.com",
+    "size": 4522,
+    "sha256": "f29b4af842c64a0e1436fa1386c64b14bb8897c4abee54aacfc8a6d238df0cc8",
+    "descriptor": "6d73645f666f726d636f6d03c05daa1100ee0300000000000000c29600004634",
+    "extents": [
+      [
+        1007,
+        18
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/msd_form.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/msdos.com",
+    "size": 4324,
+    "sha256": "f00fec26ea24eebb4ce9d40cba8b117cdbe15fbf194b77caea9f016c5ab9d342",
+    "descriptor": "6d73646f73202020636f6d430041e41000010400000000000000866800003234",
+    "extents": [
+      [
+        1025,
+        17
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/msdos.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/sv_trd.com",
+    "size": 950,
+    "sha256": "dd907b0196642baf5055ca76f5e84ec469f2c7e8c434827162a665842ff1f7bb",
+    "descriptor": "73765f7472642020636f6d43d35db60300120400000000000000a1a71300833f",
+    "extents": [
+      [
+        1042,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/sv_trd.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/to_msdos.com",
+    "size": 3843,
+    "sha256": "cc971d935daf8b493158e4f0c094ca258d2296c40ad1f424058e0b3895e5476c",
+    "descriptor": "746f5f6d73646f73636f6d430058030f0016040000000000000051110000d334",
+    "extents": [
+      [
+        1046,
+        16
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/to_msdos.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/to_trdos.com",
+    "size": 3158,
+    "sha256": "035588af99ced7692771d39340bfc365d76d75be729a010d503a6436cbac2566",
+    "descriptor": "746f5f7472646f73636f6d43c161560c00260400000000000000e5ea3900f826",
+    "extents": [
+      [
+        1062,
+        13
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/to_trdos.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/trdoctor.com",
+    "size": 4239,
+    "sha256": "e353b59830b259412dc8605d425417d1fa851876863580f2cfe5bb8ed12d326e",
+    "descriptor": "7472646f63746f72636f6d03c05d8f10003304000000000000001ce630004834",
+    "extents": [
+      [
+        1076,
+        17
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/trdoctor.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/uns_trd.com",
+    "size": 690,
+    "sha256": "d7369f41ae94cf457609649652f345b1d17a3170ffcbfed967a2027ec55f50df",
+    "descriptor": "756e735f74726420636f6d43d35db20200450400000000000000260a1d00913f",
+    "extents": [
+      [
+        1093,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/uns_trd.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/zsd.com",
+    "size": 21637,
+    "sha256": "57e85f5f2e14bc0887c3e9be87821071b5816717cb91aaf41b0e5151eb6f8b44",
+    "descriptor": "7a73642020202020636f6d4100408554002009000000000000000ea20000d44e",
+    "extents": [
+      [
+        2336,
+        85
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/zsd.com"
+  },
+  {
+    "path": "UTIL/DSKUTILS/from_msd.ink",
+    "size": 96,
+    "sha256": "e3892843fd417812b4c687718787a1140a2a4b9d2572e1dea3654fbdd065fa35",
+    "descriptor": "66726f6d5f6d7364696e6b43000060000048040000000000000099f800006433",
+    "extents": [
+      [
+        1096,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/DSKUTILS/from_msd.ink"
+  },
+  {
+    "path": "UTIL/abc.com",
+    "size": 1090,
+    "sha256": "b4caad420e15dba08a99a3d3bdcba8c0cd3a87cddb3970e87cf31e239217f121",
+    "descriptor": "6162632020202020636f6d43c45d4204002303000000000000001d5923000a27",
+    "extents": [
+      [
+        803,
+        5
+      ]
+    ],
+    "stored": "files/UTIL/abc.com"
+  },
+  {
+    "path": "UTIL/arzt+.com",
+    "size": 3724,
+    "sha256": "9dd0d94abf74f50ca8dc80861afbeebf271c6f2e1d41f96f51b557facddc7bd5",
+    "descriptor": "61727a742b202020636f6d43045f8c0e00280300000000000000cf760b01bd26",
+    "extents": [
+      [
+        808,
+        15
+      ]
+    ],
+    "stored": "files/UTIL/arzt+.com"
+  },
+  {
+    "path": "UTIL/ask.com",
+    "size": 175,
+    "sha256": "cd0a3646afe4c1a7b9ffa74440cc50f6c9fa1171002fbb3df4822deb1377bed1",
+    "descriptor": "61736b2020202020636f6dc3c05daf00003703000000000000007fbe0000d226",
+    "extents": [
+      [
+        823,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/ask.com"
+  },
+  {
+    "path": "UTIL/cd+.com",
+    "size": 803,
+    "sha256": "f9847226cb71a10f59df175750b166c4ccd0bb5eb00cac037743db25b9e045b7",
+    "descriptor": "63642b2020202020636f6d43c05d230300380300000000000000aff81f00a924",
+    "extents": [
+      [
+        824,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/cd+.com"
+  },
+  {
+    "path": "UTIL/cutter.com",
+    "size": 2036,
+    "sha256": "d2d59d59e6c06aae7280cf92127b401910ac4e6dd1a5c992dce5f8900d534a01",
+    "descriptor": "6375747465722020636f6d41ce83f407003c0300000000000000c4c57b015040",
+    "extents": [
+      [
+        828,
+        8
+      ]
+    ],
+    "stored": "files/UTIL/cutter.com"
+  },
+  {
+    "path": "UTIL/date.com",
+    "size": 1382,
+    "sha256": "f036fa97640cc608239b14b484188bf424e0e9c838e29b95e23020dfac54e8ef",
+    "descriptor": "6461746520202020636f6d43a8616605004403000000000000004eba06001635",
+    "extents": [
+      [
+        836,
+        6
+      ]
+    ],
+    "stored": "files/UTIL/date.com"
+  },
+  {
+    "path": "UTIL/dev.com",
+    "size": 712,
+    "sha256": "5cf9d3fc0592d6ac643909de90c8c06a327e73ffdf536a52b8bf8e1e23515ea0",
+    "descriptor": "6465762020202020636f6dc3a861c802004a030000000000000076041100ba1e",
+    "extents": [
+      [
+        842,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/dev.com"
+  },
+  {
+    "path": "UTIL/diskname.com",
+    "size": 275,
+    "sha256": "604eb46b7603f32034ef6c69057a2a956e5c3c3e70063d29253bd146404e3fd4",
+    "descriptor": "6469736b6e616d65636f6d43a8611301004d0300000000000000b7a20c005233",
+    "extents": [
+      [
+        845,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/diskname.com"
+  },
+  {
+    "path": "UTIL/eliminat.com",
+    "size": 741,
+    "sha256": "a9cb81d4b963887f93bbcfe5c8a64cbb1b81f9ed76a11a8ce7c923149555256f",
+    "descriptor": "656c696d696e6174636f6dc3c05de502004f0300000000000000bbe70200331e",
+    "extents": [
+      [
+        847,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/eliminat.com"
+  },
+  {
+    "path": "UTIL/exhumer.com",
+    "size": 577,
+    "sha256": "720322c00ce81ee6a0de09c18c907c5b01e8f1f2d97794d7ec3ba67e6255b39a",
+    "descriptor": "657868756d657220636f6d43c45d410200520300000000000000cf230000611b",
+    "extents": [
+      [
+        850,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/exhumer.com"
+  },
+  {
+    "path": "UTIL/fdir.com",
+    "size": 1011,
+    "sha256": "5fbb4e717193f6e8395aa04c21a436b4938c5e6af21dfa90e0fc6f1badbda10d",
+    "descriptor": "6664697220202020636f6d43e85df303005503000000000000009a7f0f003e1e",
+    "extents": [
+      [
+        853,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/fdir.com"
+  },
+  {
+    "path": "UTIL/fileshow.com",
+    "size": 1107,
+    "sha256": "44c450eac6714027925b4dff5575b8045a27181103730ba2ec3d67f70456b311",
+    "descriptor": "66696c6573686f77636f6d43c05d5304005903000000000000003d828100cd26",
+    "extents": [
+      [
+        857,
+        5
+      ]
+    ],
+    "stored": "files/UTIL/fileshow.com"
+  },
+  {
+    "path": "UTIL/find.com",
+    "size": 1439,
+    "sha256": "70d3c5ffb06134cae4507b5591157529856725a5b4e09c244998090348fcc360",
+    "descriptor": "66696e6420202020636f6d43125e9f05005e0300000000000000e1cd5a000f27",
+    "extents": [
+      [
+        862,
+        6
+      ]
+    ],
+    "stored": "files/UTIL/find.com"
+  },
+  {
+    "path": "UTIL/freenew.com",
+    "size": 3137,
+    "sha256": "68b89adc2f9fb590b261a7dc26a8b0aa7088b634d219bee19e5fa537d83cb1bf",
+    "descriptor": "667265656e657720636f6d43c05d410c006403000000000000000f890000c51c",
+    "extents": [
+      [
+        868,
+        13
+      ]
+    ],
+    "stored": "files/UTIL/freenew.com"
+  },
+  {
+    "path": "UTIL/kit-kat.com",
+    "size": 426,
+    "sha256": "88f1371e67ca58ef9272a886aba6edf340079d96e429b34142a9b10dde3435bb",
+    "descriptor": "6b69742d6b617420636f6d43c05daa0100710300000000000000ce5f1c00e220",
+    "extents": [
+      [
+        881,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/kit-kat.com"
+  },
+  {
+    "path": "UTIL/mark.com",
+    "size": 606,
+    "sha256": "b5bd74e491229e0b277b4585097699a5a0073d4af5774450fbd0b9d885570f16",
+    "descriptor": "6d61726b20202020636f6d43c05d5e02007303000000000000001b290300461e",
+    "extents": [
+      [
+        883,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/mark.com"
+  },
+  {
+    "path": "UTIL/path.com",
+    "size": 108,
+    "sha256": "34201df5b7cd3c3de61b31a371c0b0e17c30a344beae17f97ab30864c6f15beb",
+    "descriptor": "7061746820202020636f6d41c05d6c000076030000000000000040c70000681b",
+    "extents": [
+      [
+        886,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/path.com"
+  },
+  {
+    "path": "UTIL/protect.com",
+    "size": 545,
+    "sha256": "01f63022ede2d71f690c3bf6821f041e8f7cb6508e7fbcad6c24a5136f08cfe3",
+    "descriptor": "70726f7465637420636f6d41c05d210200770300000000000000092b7a00683e",
+    "extents": [
+      [
+        887,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/protect.com"
+  },
+  {
+    "path": "UTIL/saw.com",
+    "size": 485,
+    "sha256": "b5b5cbcf192c31c26a765920acd418ff14a65f242b4665b4d038741062fe6897",
+    "descriptor": "7361772020202020636f6d43c05de501007a03000000000000009b3e1f00971f",
+    "extents": [
+      [
+        890,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/saw.com"
+  },
+  {
+    "path": "UTIL/set_cl.com",
+    "size": 117,
+    "sha256": "61bcdf70e558f92c834515ab9521e5509ae3ca395c9e8135e37d75350faa1cc4",
+    "descriptor": "7365745f636c2020636f6d43c05d7500007c0300000000000000b2d678856932",
+    "extents": [
+      [
+        892,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/set_cl.com"
+  },
+  {
+    "path": "UTIL/show.com",
+    "size": 1269,
+    "sha256": "0dab02d166a196b927ef85597483312a733e5f8fc341ba53068503f2ef28a070",
+    "descriptor": "73686f7720202020636f6d43c05df504007d0300000000000000295c1400c730",
+    "extents": [
+      [
+        893,
+        5
+      ]
+    ],
+    "stored": "files/UTIL/show.com"
+  },
+  {
+    "path": "UTIL/sort.com",
+    "size": 453,
+    "sha256": "a53bbb067794b308e984f64069aabc6533d65f991e19b203351c36b5c54f1625",
+    "descriptor": "736f727420202020636f6d43c05dc50100830300000000000000d93d19006320",
+    "extents": [
+      [
+        899,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/sort.com"
+  },
+  {
+    "path": "UTIL/sv.com",
+    "size": 578,
+    "sha256": "f3d13c7bb01d997fdb7f7305ee9d7ec7f4ab80eaa8fb9013df11f9aabf915b68",
+    "descriptor": "7376202020202020636f6d43a861420200850300000000000000e31d04005122",
+    "extents": [
+      [
+        901,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/sv.com"
+  },
+  {
+    "path": "UTIL/treecat.com",
+    "size": 503,
+    "sha256": "34384f631572cd85eb483669c3f9515e894b4f9c9aaaac1f45e77df3f1513564",
+    "descriptor": "7472656563617420636f6d43fc5df70100880300000000000000293f20005c20",
+    "extents": [
+      [
+        904,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/treecat.com"
+  },
+  {
+    "path": "UTIL/treefile.com",
+    "size": 1020,
+    "sha256": "1c80554b2e6fd3f15e39b95d75a864236e48c78af7f44e6bed5dd8b75c70865c",
+    "descriptor": "7472656566696c65636f6d43c05dfc03008a0300000000000000128700009019",
+    "extents": [
+      [
+        906,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/treefile.com"
+  },
+  {
+    "path": "UTIL/treetas.com",
+    "size": 700,
+    "sha256": "926b5f16b2da7f996a12cdbfb0f46f013130b31c6f9c527d624008053e818190",
+    "descriptor": "7472656574617320636f6d43fc5dbc02008e030000000000000007c500003a33",
+    "extents": [
+      [
+        910,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/treetas.com"
+  },
+  {
+    "path": "UTIL/unicolor.com",
+    "size": 2016,
+    "sha256": "9314ea3740420802140af8d3d1ef6f2e18e7653dcef71a864e6b1e58148bbfe4",
+    "descriptor": "756e69636f6c6f72636f6d43245ee0070091030000000000000007ed3a00ca4e",
+    "extents": [
+      [
+        913,
+        8
+      ]
+    ],
+    "stored": "files/UTIL/unicolor.com"
+  },
+  {
+    "path": "UTIL/wfds_s.com",
+    "size": 1400,
+    "sha256": "a461c012217f3907e34bd11c7ca23c59bad1041f8dc931435e004d4ec11d8bdd",
+    "descriptor": "776664735f732020636f6d41c05d780500990300000000000000abe38f007a3f",
+    "extents": [
+      [
+        921,
+        6
+      ]
+    ],
+    "stored": "files/UTIL/wfds_s.com"
+  },
+  {
+    "path": "UTIL/ask.txt",
+    "size": 40,
+    "sha256": "344603d1465a56d018598dfcefb710659cc0bf378538a4dcea2a96465131c342",
+    "descriptor": "61736b20202020207478744300002800009f0300000000000000f3e80300e830",
+    "extents": [
+      [
+        927,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/ask.txt"
+  },
+  {
+    "path": "UTIL/path.txt",
+    "size": 178,
+    "sha256": "9511e38f4ac95d664b91db48ad2e83309d0de6528041a59a4d8cec8c01269770",
+    "descriptor": "7061746820202020747874410000b20000a10300000000000000becd0700d44e",
+    "extents": [
+      [
+        929,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/path.txt"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/black+05.bat",
+    "size": 85,
+    "sha256": "c3e690de97f486d00a496a96ea36ec4567cc918d2bd429834603c12f4cfb2ff8",
+    "descriptor": "626c61636b2b3035626174410000550000d3040000000000000088e30400ca4e",
+    "extents": [
+      [
+        1235,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/black+05.bat"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/black+07.bat",
+    "size": 85,
+    "sha256": "d001d6bb3b8c442225f06d26a199c8c401e53fa26041e214524f9ca9cdfd231e",
+    "descriptor": "626c61636b2b3037626174410000550000d4040000000000000086e30400ca4e",
+    "extents": [
+      [
+        1236,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/black+07.bat"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/blue+.bat",
+    "size": 82,
+    "sha256": "082663b40112fea701458c04ed6fdcba208f65a8a71bd1e12f330814ad95f00e",
+    "descriptor": "626c75652b202020626174410000520000d5040000000000000042e40400ca4e",
+    "extents": [
+      [
+        1237,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/blue+.bat"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/chic.bat",
+    "size": 81,
+    "sha256": "2966dc3d5069c91adf8e285a93aa9222112353e0dd584bd4c8109670523983dc",
+    "descriptor": "6368696320202020626174410000510000d604000000000000007ee40400ca4e",
+    "extents": [
+      [
+        1238,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/chic.bat"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/classic.bat",
+    "size": 84,
+    "sha256": "8ab05c9997140e5414379745d7fbb284d585b0c2b4d292b6cccbc88d6f2ceb08",
+    "descriptor": "636c617373696320626174410000540000d7040000000000000033e30400ca4e",
+    "extents": [
+      [
+        1239,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/classic.bat"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/tasis.bat",
+    "size": 82,
+    "sha256": "549a248062d60ec534d7bc6bd31895708b49c53ac62951a09b4e95d4144cf68a",
+    "descriptor": "7461736973202020626174410000520000d80400000000000000f1e30300ca4e",
+    "extents": [
+      [
+        1240,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/tasis.bat"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/black+05.ink",
+    "size": 25,
+    "sha256": "a272d289b03915cc836dd72c272a0b46e2e0665383f476e8b8dd1f535a6773ec",
+    "descriptor": "626c61636b2b3035696e6b430000190000d90400000000000000a1fb00007a20",
+    "extents": [
+      [
+        1241,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/black+05.ink"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/black+07.ink",
+    "size": 25,
+    "sha256": "afe77055aa0c26ae76f36699fcefc7f0ff8e3f0732324333acc9b15ae5f98897",
+    "descriptor": "626c61636b2b3037696e6b430000190000da040000000000000009fb00007a20",
+    "extents": [
+      [
+        1242,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/black+07.ink"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/blue+.ink",
+    "size": 25,
+    "sha256": "d27f4b6a38e3b54f7b32f93b3a6e8149babb238f13a79dad901a94ef86a641eb",
+    "descriptor": "626c75652b202020696e6b430000190000db0400000000000000cffb00007a20",
+    "extents": [
+      [
+        1243,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/blue+.ink"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/chic.ink",
+    "size": 96,
+    "sha256": "641298da546a53f401893439e824b0264f452a1efafef06f31f314ce2133a527",
+    "descriptor": "6368696320202020696e6b430000600000dc0400000000000000f5e200006832",
+    "extents": [
+      [
+        1244,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/chic.ink"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/classic.ink",
+    "size": 25,
+    "sha256": "e16e8955f1a177ca8c56d8f7bed992c9666228d0376b0e3defc3729dfaaa59e8",
+    "descriptor": "636c617373696320696e6b430000190000dd040000000000000059fb00005d23",
+    "extents": [
+      [
+        1245,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/classic.ink"
+  },
+  {
+    "path": "SERVICE/ЦВЕТА/tasis.ink",
+    "size": 25,
+    "sha256": "2037f693c93dcf88f619a9c37c709700d1f5167fb629f81d42ef5b97eb04688e",
+    "descriptor": "7461736973202020696e6b410000190000de040000000000000094f90000bb4e",
+    "extents": [
+      [
+        1246,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЦВЕТА/tasis.ink"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal0bk10.bat",
+    "size": 80,
+    "sha256": "a6b48fc5122ea56c7b4812a5e7185a934a75c78c7001305372662144c49d5bb0",
+    "descriptor": "70616c30626b3130626174410000500000df0408000000000000d4e60a002e4e",
+    "extents": [
+      [
+        1247,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal0bk10.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal1bk10.bat",
+    "size": 80,
+    "sha256": "3cf23838605ebc9cab3335a7ed902bfb83d258ae07c12282fc752892d3408df7",
+    "descriptor": "70616c31626b3130626174410000500000e0040800000000000093e60b002e4e",
+    "extents": [
+      [
+        1248,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal1bk10.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_2res.bat",
+    "size": 53,
+    "sha256": "5482975606252a5ef6d15030399035119aa6591d599575b7eb5c56e28dadbcc6",
+    "descriptor": "70616c5f32726573626174410000350000e104080000000000006be20800d14e",
+    "extents": [
+      [
+        1249,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_2res.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_b01.bat",
+    "size": 75,
+    "sha256": "9e6a2f20c8adcec4bcbeb11d9416155d090ff5bdcfbafc889eff86cc8895a33f",
+    "descriptor": "70616c5f623031206261744100004b0000e204080000000000001ae61500d04e",
+    "extents": [
+      [
+        1250,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_b01.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_b02.bat",
+    "size": 75,
+    "sha256": "8b15758df1f0406f2c885f86688ed3e23e662e3b2fcc6f61f5ad38b6bce1e2ea",
+    "descriptor": "70616c5f623032206261744100004b0000e3040800000000000017e60d00d04e",
+    "extents": [
+      [
+        1251,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_b02.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_blcy.bat",
+    "size": 71,
+    "sha256": "d41aaef8cf1930f08379c36927cfda96bd5a60fbfeab80d9a9af73a38ffd7d47",
+    "descriptor": "70616c5f626c6379626174410000470000e404080000000000007be71800d04e",
+    "extents": [
+      [
+        1252,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_blcy.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_blue.bat",
+    "size": 80,
+    "sha256": "be7cce9e2e440fc3c1f49aa16d993d9ded97270503283deeb6617df2eb05418a",
+    "descriptor": "70616c5f626c7565626174410000500000e50408000000000000fbe31200d04e",
+    "extents": [
+      [
+        1253,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_blue.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_brgh.bat",
+    "size": 69,
+    "sha256": "3d18e572bccecd7c12bcc206f0876811efdd427df64feaadb7ed2744e746fcf1",
+    "descriptor": "70616c5f62726768626174410000450000e6040800000000000076eb0800d04e",
+    "extents": [
+      [
+        1254,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_brgh.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_bw01.bat",
+    "size": 81,
+    "sha256": "1186d083a325dc19f6b7513ac29f663f19d367402c17d22ce1e4b51da44f640d",
+    "descriptor": "70616c5f62773031626174410000510000e704080000000000005ae209002e4e",
+    "extents": [
+      [
+        1255,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_bw01.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_bw02.bat",
+    "size": 81,
+    "sha256": "d18c8aa8144f1d9e3f4e7a3545e9c99bb2c9b9a7907ef59709a5ba7309f8a4c0",
+    "descriptor": "70616c5f62773032626174410000510000e804080000000000004be20a002e4e",
+    "extents": [
+      [
+        1256,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_bw02.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_c64.bat",
+    "size": 74,
+    "sha256": "ee500a8770620943caec2bb7d03abc15b29b97949c57485324f37abf13494219",
+    "descriptor": "70616c5f633634206261744100004a0000e9040800000000000012ea1000d14e",
+    "extents": [
+      [
+        1257,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_c64.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_drk0.bat",
+    "size": 91,
+    "sha256": "f7c118efcc6cec76737f4a5d83005312a46d50cdb82340dda9e5652d7f332670",
+    "descriptor": "70616c5f64726b306261744100005b0000ea04080000000000002bdd0800d04e",
+    "extents": [
+      [
+        1258,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_drk0.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_drk1.bat",
+    "size": 84,
+    "sha256": "e9df6f83fc3ac8d9b1ce5ce986c2dd3adb383dbd53c8a20d659b91e69e9751b3",
+    "descriptor": "70616c5f64726b31626174410000540000eb04080000000000004ae10700d04e",
+    "extents": [
+      [
+        1259,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_drk1.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_g01.bat",
+    "size": 77,
+    "sha256": "4b8f2a77cf04bf2ce707b2ab5f5adfa66feaa87ecfb641df39b6f5902080c620",
+    "descriptor": "70616c5f673031206261744100004d0000ec040800000000000026e50c00d04e",
+    "extents": [
+      [
+        1260,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_g01.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_g02.bat",
+    "size": 77,
+    "sha256": "c1d459763820968b9a6109a2203eccf0f07af113329563931ca6cfd8559b8edf",
+    "descriptor": "70616c5f673032206261744100004d0000ed04080000000000001de50b00d04e",
+    "extents": [
+      [
+        1261,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_g02.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_grn.bat",
+    "size": 82,
+    "sha256": "0eb1ebf1a784b3b93526a28c9817e381c06edabe1d547dcdfdc3773c2a692aba",
+    "descriptor": "70616c5f67726e20626174410000520000ee0408000000000000bbe21000d04e",
+    "extents": [
+      [
+        1262,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_grn.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_gy01.bat",
+    "size": 87,
+    "sha256": "f6f8fa74a91f50b9a728c370a5684adfb82bd1bf3458e8b38c8fcb4d0da4f49a",
+    "descriptor": "70616c5f67793031626174410000570000ef0408000000000000ade11100d04e",
+    "extents": [
+      [
+        1263,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_gy01.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_gy02.bat",
+    "size": 88,
+    "sha256": "98f7ea97d6378cd9d7263e0f4b2fd1075aef9fcb9d233ff59c7e9ce71878a57a",
+    "descriptor": "70616c5f67793032626174410000580000f0040800000000000052e10e00d04e",
+    "extents": [
+      [
+        1264,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_gy02.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_ibm.bat",
+    "size": 79,
+    "sha256": "59bbde5e062a3fbd27dc36266a6a15c33b2e0e3121a681db447a69802ccab28f",
+    "descriptor": "70616c5f69626d206261744100004f0000f1040800000000000013e512002e4e",
+    "extents": [
+      [
+        1265,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_ibm.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_norm.bat",
+    "size": 57,
+    "sha256": "0c8f10c6e2110ee415b8b3230e9a0657fc3fc434855a8d9fa54fcdca4fc1f61a",
+    "descriptor": "70616c5f6e6f726d626174410000390000f20408000000000000f1e404002e4e",
+    "extents": [
+      [
+        1266,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_norm.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_off.bat",
+    "size": 79,
+    "sha256": "0e1ea35212a801d8f2473855e4e6053f822df502c93194a9f4d9fb89d9ad9df6",
+    "descriptor": "70616c5f6f6666206261744100004f0000f3040800000000000002e40a002e4e",
+    "extents": [
+      [
+        1267,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_off.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_r01.bat",
+    "size": 77,
+    "sha256": "ccaa388dcc884c9470349322108955b16c15576834f2c7a9d03cf29fee89bd70",
+    "descriptor": "70616c5f723031206261744100004d0000f40408000000000000d7e41300d04e",
+    "extents": [
+      [
+        1268,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_r01.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_r02.bat",
+    "size": 77,
+    "sha256": "f3ea03b9593c938cc1a5d1336e5e030347d0bbba3b5f90ca005570d676496ee9",
+    "descriptor": "70616c5f723032206261744100004d0000f50408000000000000d2e40c00d04e",
+    "extents": [
+      [
+        1269,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_r02.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_red.bat",
+    "size": 82,
+    "sha256": "d69cbcdfd0ba783aec3a887530070ff57d2df30b8252317d1aa9cccdf008b144",
+    "descriptor": "70616c5f72656420626174410000520000f7040800000000000064e21b00d04e",
+    "extents": [
+      [
+        1271,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_red.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_y01.bat",
+    "size": 76,
+    "sha256": "fc0d514562a73ef42954a0d4a703e55261d07685cb707b86d0a143525f7052ed",
+    "descriptor": "70616c5f793031206261744100004c0000f8040800000000000077e51600d04e",
+    "extents": [
+      [
+        1272,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_y01.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_y02.bat",
+    "size": 76,
+    "sha256": "8d4f53361e0da83cd4d2bba80c5da4c853aa33414652634729cb9e5f3313018f",
+    "descriptor": "70616c5f793032206261744100004c0000f904080000000000006ae50e00d04e",
+    "extents": [
+      [
+        1273,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_y02.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_yell.bat",
+    "size": 81,
+    "sha256": "3c52e7e6dba89279dee52ed8057d7dfcd86f5e33c7b3371d4d2b42ec1cfb3b32",
+    "descriptor": "70616c5f79656c6c626174410000510000fa040800000000000014e31100d04e",
+    "extents": [
+      [
+        1274,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_yell.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_zx15.bat",
+    "size": 87,
+    "sha256": "dd53af4cf61c9c2c76256a1073be43f481a7a84ff24ca441f0181d2ff38606d2",
+    "descriptor": "70616c5f7a783135626174410000570000fb040800000000000000000800d14e",
+    "extents": [
+      [
+        1275,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_zx15.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/pal_zx16.bat",
+    "size": 89,
+    "sha256": "1892bb6458d29109bb9d6a75d6629bc87bdbb93e0ff8f925e050b0273c5a14bc",
+    "descriptor": "70616c5f7a783136626174410000590000fc0408000000000000f3df08002e4e",
+    "extents": [
+      [
+        1276,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/pal_zx16.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/palinv15.bat",
+    "size": 89,
+    "sha256": "a47136a8d0b6f496394a7ea7407a971d10182b56b0e669947715e5688f4571ae",
+    "descriptor": "70616c696e763135626174410000590000fd0408000000000000fedd0d00d04e",
+    "extents": [
+      [
+        1277,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/palinv15.bat"
+  },
+  {
+    "path": "SERVICE/ПАЛИТРЫ/palinv16.bat",
+    "size": 89,
+    "sha256": "5888f245894d3c944ac16cb3a61040c602b3fd3b861ef2683646bb5766a2a752",
+    "descriptor": "70616c696e763136626174410000590000fe040800000000000004de0d00d04e",
+    "extents": [
+      [
+        1278,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ПАЛИТРЫ/palinv16.bat"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/3d_fig.bat",
+    "size": 67,
+    "sha256": "899c16e7fe7bb9432aaec05d43fa9138f1a41a9bb7eb59adcd5bd185dfaa7846",
+    "descriptor": "33645f6669672020626174410000430000ff0400000000000000e4e80300d44e",
+    "extents": [
+      [
+        1279,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/3d_fig.bat"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/ball.bat",
+    "size": 65,
+    "sha256": "5b6921245cb895667d10db289f4b84a4a4476bf8759d74181a7ea7654c0ddf7f",
+    "descriptor": "62616c6c2020202062617441000041000000050000000000000075e90400d44e",
+    "extents": [
+      [
+        1280,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/ball.bat"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/clocks.bat",
+    "size": 67,
+    "sha256": "684a052cefe32d1976dd7517a0b84d7e03721fcfd222ef3836ec26444b8834ef",
+    "descriptor": "636c6f636b73202062617441000043000001050000000000000091e80400d44e",
+    "extents": [
+      [
+        1281,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/clocks.bat"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/matrix.bat",
+    "size": 67,
+    "sha256": "800e0b35e808dff553d9bcd6edeedc6e53c28462262dd785973bf2c6dd81063f",
+    "descriptor": "6d617472697820206261744100004300000205000000000000007be80400d44e",
+    "extents": [
+      [
+        1282,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/matrix.bat"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/scrsvoff.bat",
+    "size": 69,
+    "sha256": "0e34fdbe72e080524779aa35d3f27771a4260c57896bbfd99bc18acbb2d6404f",
+    "descriptor": "73637273766f6666626174410000450000030500000000000000a4e70500fc4e",
+    "extents": [
+      [
+        1283,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/scrsvoff.bat"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/songln.bat",
+    "size": 67,
+    "sha256": "c504e9b15c8e4498d17df9e5e899d0f0620298601956ff176a8772defdb35344",
+    "descriptor": "736f6e676c6e20206261744100004300000405000000000000007fe80500d44e",
+    "extents": [
+      [
+        1284,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/songln.bat"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/3d_fig.com",
+    "size": 1616,
+    "sha256": "b8f482bb88c2cb3dd69b3da22b32dc49ed767c5429d47c540eb27d8354bf94ad",
+    "descriptor": "33645f6669672020636f6d41c05d50060005050800000000000015a53300314e",
+    "extents": [
+      [
+        1285,
+        7
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/3d_fig.com"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/ball.com",
+    "size": 873,
+    "sha256": "5767a39374b397df439f84f7afb232777c648c865b97de68150b87cf4e9bf8d7",
+    "descriptor": "62616c6c20202020636f6d01a65d6903000c0508000000000000234902007547",
+    "extents": [
+      [
+        1293,
+        4
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/ball.com"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/clocks.com",
+    "size": 3695,
+    "sha256": "bfc5a05eb839c318b2126d59e5c48f6406df07285b09fde0d3b8809a8189ff3c",
+    "descriptor": "636c6f636b732020636f6d41c05d6f0e001105080000000000008e7acb00b84e",
+    "extents": [
+      [
+        1297,
+        15
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/clocks.com"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/matrix.com",
+    "size": 730,
+    "sha256": "35c755d30b281f9ca3a182a4c05b21520119625d710d2c6e20af83103fcf749b",
+    "descriptor": "6d61747269782020636f6d41c05dda020020050800000000000068db24007547",
+    "extents": [
+      [
+        1312,
+        3
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/matrix.com"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/scrsvoff.com",
+    "size": 32,
+    "sha256": "e3199465be990793c1ea99ffe11f870ec7ad974f152862cc8a3f01906f9ab037",
+    "descriptor": "73637273766f6666636f6d41c05d20000090000800000000000025ed0200fc4e",
+    "extents": [
+      [
+        144,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/scrsvoff.com"
+  },
+  {
+    "path": "SERVICE/ЗАСТАВКИ/songln.com",
+    "size": 2291,
+    "sha256": "383689a60ad8d5b36476a5be1662eecdd247c3e769e3ff9dca76177ff8e28646",
+    "descriptor": "736f6e676c6e2020636f6d41c05df308002305080000000000003fb428009f49",
+    "extents": [
+      [
+        1315,
+        9
+      ]
+    ],
+    "stored": "files/SERVICE/ЗАСТАВКИ/songln.com"
+  },
+  {
+    "path": "SERVICE/atomiz+4.com",
+    "size": 515,
+    "sha256": "6aeb55960af2af41412cc2b5cde6f5bc0ba8e10bb77fff3b663f445bba2c54b7",
+    "descriptor": "61746f6d697a2b34636f6d03c05d030200490400000000000000f2332a009e24",
+    "extents": [
+      [
+        1098,
+        3
+      ]
+    ],
+    "stored": "files/SERVICE/atomiz+4.com"
+  },
+  {
+    "path": "SERVICE/bad.com",
+    "size": 982,
+    "sha256": "7007f6a44c3121f26ecc187286cf2b8880b9817c9be6687535360174c3ec9833",
+    "descriptor": "6261642020202020636f6d43c05dd603004d0400000000000000978f0e007f24",
+    "extents": [
+      [
+        1101,
+        4
+      ]
+    ],
+    "stored": "files/SERVICE/bad.com"
+  },
+  {
+    "path": "SERVICE/create.com",
+    "size": 3991,
+    "sha256": "f2383e8e86d97573f0f384473ed16c0d0b7e353100e98bcb22749234e3eb015e",
+    "descriptor": "6372656174652020636f6d43c05d970f00510400000000000000ed1e4600de26",
+    "extents": [
+      [
+        1105,
+        16
+      ]
+    ],
+    "stored": "files/SERVICE/create.com"
+  },
+  {
+    "path": "SERVICE/demon.com",
+    "size": 6158,
+    "sha256": "cca3bf101738390533c636950b35a49d2032c347799f44249d4a9821077717b1",
+    "descriptor": "64656d6f6e202020636f6d43c05d0e18006104000000000000005e50c9009445",
+    "extents": [
+      [
+        1121,
+        25
+      ]
+    ],
+    "stored": "files/SERVICE/demon.com"
+  },
+  {
+    "path": "SERVICE/fdm.com",
+    "size": 3045,
+    "sha256": "a4411f67a9bf9b0280bebb3d9f940879ab7dcd71cbda81b1ef0102bb9e238445",
+    "descriptor": "66646d2020202020636f6d43a861e50b007a0400000000000000b3d200007830",
+    "extents": [
+      [
+        1146,
+        12
+      ]
+    ],
+    "stored": "files/SERVICE/fdm.com"
+  },
+  {
+    "path": "SERVICE/findtext.com",
+    "size": 789,
+    "sha256": "04b44f56331169c647160f2e7a3a79bfbd3c764be99e3826b927a60234b7cc71",
+    "descriptor": "66696e6474657874636f6d43c05d15030086040000000000000014ab0000c51c",
+    "extents": [
+      [
+        1158,
+        4
+      ]
+    ],
+    "stored": "files/SERVICE/findtext.com"
+  },
+  {
+    "path": "SERVICE/image.com",
+    "size": 1134,
+    "sha256": "a48a98cb1de35a8c52e57db3f26b6216b5900850b22d1d1bdbee7b173c0a3a9a",
+    "descriptor": "696d616765202020636f6d41c85d6e04008a04000000000000006e4e24008345",
+    "extents": [
+      [
+        1162,
+        5
+      ]
+    ],
+    "stored": "files/SERVICE/image.com"
+  },
+  {
+    "path": "SERVICE/ispack.com",
+    "size": 3996,
+    "sha256": "67c712210a0902e97878a0367b1595e34194b4cc602922b06f6f5e343019e150",
+    "descriptor": "69737061636b2020636f6d43c05d9c0f008f04000000000000005249b401a936",
+    "extents": [
+      [
+        1167,
+        16
+      ]
+    ],
+    "stored": "files/SERVICE/ispack.com"
+  },
+  {
+    "path": "SERVICE/ktest_2.com",
+    "size": 317,
+    "sha256": "651c7114bcc0ead6619af01c63016fe98f463c56266cd86b7e6c67ea9170ca22",
+    "descriptor": "6b746573745f3220636f6d43c05d3d01009f0400000000000000199d07009624",
+    "extents": [
+      [
+        1183,
+        2
+      ]
+    ],
+    "stored": "files/SERVICE/ktest_2.com"
+  },
+  {
+    "path": "SERVICE/lowcase.com",
+    "size": 141,
+    "sha256": "d8a755be895897e7e77e4ce3dff302bd7bb74aee569d403865fb2324217e937b",
+    "descriptor": "6c6f776361736520636f6d41b45f8d0000a10400000000000000b1bd04008345",
+    "extents": [
+      [
+        1185,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/lowcase.com"
+  },
+  {
+    "path": "SERVICE/new_cats.com",
+    "size": 797,
+    "sha256": "acf9ec54fd9555133f36ddde995663d3f83ab29143abeed408f9ec68e5f1ba01",
+    "descriptor": "6e65775f63617473636f6d43c05d1d0300a204000000000000007ec325007d23",
+    "extents": [
+      [
+        1186,
+        4
+      ]
+    ],
+    "stored": "files/SERVICE/new_cats.com"
+  },
+  {
+    "path": "SERVICE/rezimo+4.com",
+    "size": 392,
+    "sha256": "7401446cc7a82fda740a733ffe1d798882148a3c702e966d6299d3de0eb9162b",
+    "descriptor": "72657a696d6f2b34636f6d43c05d8801003301000000000000000b7f20009e24",
+    "extents": [
+      [
+        307,
+        2
+      ]
+    ],
+    "stored": "files/SERVICE/rezimo+4.com"
+  },
+  {
+    "path": "SERVICE/sv_image.com",
+    "size": 1166,
+    "sha256": "989d4415924ef68edf2ef81d84bea1cfa31cdcf9448cf50c37d4f86147be4dd7",
+    "descriptor": "73765f696d616765636f6d41c05d8e0400a80400000000000000914b10004c40",
+    "extents": [
+      [
+        1192,
+        5
+      ]
+    ],
+    "stored": "files/SERVICE/sv_image.com"
+  },
+  {
+    "path": "SERVICE/tIniDbg.com",
+    "size": 255,
+    "sha256": "863246d69c54b8524478c2dd375e9f5828105cdeadb3d047e5d87f841758f880",
+    "descriptor": "74496e6944626720636f6d43c05dff0000ad040000000000000033b052023046",
+    "extents": [
+      [
+        1197,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/tIniDbg.com"
+  },
+  {
+    "path": "SERVICE/unispack.com",
+    "size": 3393,
+    "sha256": "1f5c6865326095c683b05b5d9583d6c804a2ec50db6b56776543a2ba6ba468fd",
+    "descriptor": "756e69737061636b636f6d43c05d410d00ae0400000000000000a4d6ec017940",
+    "extents": [
+      [
+        1198,
+        14
+      ]
+    ],
+    "stored": "files/SERVICE/unispack.com"
+  },
+  {
+    "path": "SERVICE/tВиОС.sys",
+    "size": 5589,
+    "sha256": "f5018aeb6ed128111caba993af99ca27006f1cc8624b6832a72488d64a858eef",
+    "descriptor": "7482a88e912020207379730387ddd51500bc0405000000000000ae4524003146",
+    "extents": [
+      [
+        1213,
+        22
+      ]
+    ],
+    "stored": "files/SERVICE/tВиОС.sys"
+  },
+  {
+    "path": "EDIT/cut.com",
+    "size": 765,
+    "sha256": "10447da54d5a374e9370d4a50d5597b980eed5ebda3fb203fc4f3806bd69b032",
+    "descriptor": "6375742020202020636f6d43d462fd02002c0500000000000000101207009b39",
+    "extents": [
+      [
+        1324,
+        3
+      ]
+    ],
+    "stored": "files/EDIT/cut.com"
+  },
+  {
+    "path": "EDIT/dry.com",
+    "size": 443,
+    "sha256": "cc155f99df039fd8cd0d1221f719bd9be79166e1daaa5af4bb94b6b60babafa9",
+    "descriptor": "6472792020202020636f6d43245ebb01002f01000000000000005f52bf009b39",
+    "extents": [
+      [
+        303,
+        2
+      ]
+    ],
+    "stored": "files/EDIT/dry.com"
+  },
+  {
+    "path": "EDIT/ed_copy.com",
+    "size": 818,
+    "sha256": "1d4798efcb3341cbf5c2de0856e790d3d903315845dc6eac606ed0e012634840",
+    "descriptor": "65645f636f707920636f6d439c633203003105000000000000001f7400007f1c",
+    "extents": [
+      [
+        1329,
+        4
+      ]
+    ],
+    "stored": "files/EDIT/ed_copy.com"
+  },
+  {
+    "path": "EDIT/edit.com",
+    "size": 6547,
+    "sha256": "acad9bef556b827d7825213ae2608bc0aee704394b29a77bea553ca34c66e345",
+    "descriptor": "6564697420202020636f6d43286e9319003505000000000000008fdebf00783c",
+    "extents": [
+      [
+        1333,
+        26
+      ]
+    ],
+    "stored": "files/EDIT/edit.com"
+  },
+  {
+    "path": "EDIT/editor.com",
+    "size": 1799,
+    "sha256": "7a7de6af92d613bc8cbc3cde7f50189d6e59f56417287c773ab94623ea19e0b7",
+    "descriptor": "656469746f722020636f6d43645d0707004f05000000000000009e61e700783c",
+    "extents": [
+      [
+        1359,
+        8
+      ]
+    ],
+    "stored": "files/EDIT/editor.com"
+  },
+  {
+    "path": "EDIT/tab.com",
+    "size": 1978,
+    "sha256": "661cfa134b9ec030928c578b5b60257fe3ac251fbb9f1f1a767dba4e6bb0c2de",
+    "descriptor": "7461622020202020636f6d432067ba070057050000000000000026e500009d1b",
+    "extents": [
+      [
+        1367,
+        8
+      ]
+    ],
+    "stored": "files/EDIT/tab.com"
+  },
+  {
+    "path": "EDIT/wet.com",
+    "size": 449,
+    "sha256": "803af0b7999dcdf19cf3363a8aeb83decfb447908148834870a49a61d0b9f7d7",
+    "descriptor": "7765742020202020636f6d43245ec101007301000000000000004a6a0d004724",
+    "extents": [
+      [
+        371,
+        2
+      ]
+    ],
+    "stored": "files/EDIT/wet.com"
+  },
+  {
+    "path": "EDIT/ed0.ink",
+    "size": 25,
+    "sha256": "41be42ca8ca826fd6e7a49f4f76bd8df81d5825c52bd68dfa366df89e92b0b60",
+    "descriptor": "6564302020202020696e6b4300001900006105000000000000009bfb00003f24",
+    "extents": [
+      [
+        1377,
+        1
+      ]
+    ],
+    "stored": "files/EDIT/ed0.ink"
+  },
+  {
+    "path": "EDIT/ed0.ovr",
+    "size": 2361,
+    "sha256": "c06a0145d5c5d707b381d95f48fe3c679cf48bf2c500c6b17ccd0a19bb09db1d",
+    "descriptor": "65643020202020206f767243a264390900620500000000000000a4f4c2009539",
+    "extents": [
+      [
+        1378,
+        10
+      ]
+    ],
+    "stored": "files/EDIT/ed0.ovr"
+  },
+  {
+    "path": "EDIT/ed1.ovr",
+    "size": 2053,
+    "sha256": "358f13b848fbaa9a1e46753a7d902de17a38252352aa1c84abea2c14472c5add",
+    "descriptor": "65643120202020206f76724382640508006c0500000000000000299620012b3a",
+    "extents": [
+      [
+        1388,
+        9
+      ]
+    ],
+    "stored": "files/EDIT/ed1.ovr"
+  },
+  {
+    "path": "EDIT/ed2.ovr",
+    "size": 1975,
+    "sha256": "eea481c10410f6846fdbdcaa07e046a51e3c8b35eb9697c9532cfb48e5bf6520",
+    "descriptor": "65643220202020206f7672438264b70700750500000000000000cc34f5003e3a",
+    "extents": [
+      [
+        1397,
+        8
+      ]
+    ],
+    "stored": "files/EDIT/ed2.ovr"
+  },
+  {
+    "path": "EDIT/ed3.ovr",
+    "size": 1807,
+    "sha256": "ee0c66e70091105acb01d9832b25632da26a28b13c9c852c60427b88cf1fb5f9",
+    "descriptor": "65643320202020206f76724301640f07007d05000000000000008c06d1002b3a",
+    "extents": [
+      [
+        1405,
+        8
+      ]
+    ],
+    "stored": "files/EDIT/ed3.ovr"
+  },
+  {
+    "path": "EDIT/ed4.ovr",
+    "size": 509,
+    "sha256": "549f5ddab18f72b6daec480e34cf8188341898149f72427da255ddcb76845f5f",
+    "descriptor": "65643420202020206f7672438264fd01006f0100000000000000a3262c00e120",
+    "extents": [
+      [
+        367,
+        2
+      ]
+    ],
+    "stored": "files/EDIT/ed4.ovr"
+  },
+  {
+    "path": "EDIT/ed5.ovr",
+    "size": 1532,
+    "sha256": "f6c5fd58e5732ae0ccb73ec833e6e19d623fc9b90393aa9b4cf18302c9542e07",
+    "descriptor": "65643520202020206f7672438264fc05008705000000000000004bccc7003a3a",
+    "extents": [
+      [
+        1415,
+        6
+      ]
+    ],
+    "stored": "files/EDIT/ed5.ovr"
+  },
+  {
+    "path": "EDIT/ed6.ovr",
+    "size": 1175,
+    "sha256": "8119f4e56f82e674fa01d0565a04a6328b277bf35ec7c05228c2fdc8e147dd66",
+    "descriptor": "65643620202020206f76724382649704008d0500000000000000562fc2009a39",
+    "extents": [
+      [
+        1421,
+        5
+      ]
+    ],
+    "stored": "files/EDIT/ed6.ovr"
+  },
+  {
+    "path": "EDIT/ed7.ovr",
+    "size": 1383,
+    "sha256": "65059f3b3e5debb41ef79be283816c50e55d82feb2a5638d86d4c85164e9219f",
+    "descriptor": "65643720202020206f7672438264670500920500000000000000f96dc6009a39",
+    "extents": [
+      [
+        1426,
+        6
+      ]
+    ],
+    "stored": "files/EDIT/ed7.ovr"
+  },
+  {
+    "path": "EDIT/ed7_.ovr",
+    "size": 643,
+    "sha256": "8799036d5061cf2631d63f0ed7cc35eedb979488482619987489336f37f03da9",
+    "descriptor": "6564375f202020206f76724382648302009805000000000000003ee83600271d",
+    "extents": [
+      [
+        1432,
+        3
+      ]
+    ],
+    "stored": "files/EDIT/ed7_.ovr"
+  },
+  {
+    "path": "EDIT/ed_ext.txt",
+    "size": 85,
+    "sha256": "ab5b2e3c04b0ac52edd91b87865a1c6cdba9d663ca5e6f15680db597539f6e6b",
+    "descriptor": "65645f65787420207478744100005500009b050000000000000059e50b00d74e",
+    "extents": [
+      [
+        1435,
+        1
+      ]
+    ],
+    "stored": "files/EDIT/ed_ext.txt"
+  },
+  {
+    "path": "EDIT/ed_mac.txt",
+    "size": 1631,
+    "sha256": "e078134ca6579cd4f39a6815da612048aa62eba9cb232e6e3aa1f882d2acb4d3",
+    "descriptor": "65645f6d616320207478744300005f06009c0500000000000000d58d6b00fc26",
+    "extents": [
+      [
+        1436,
+        7
+      ]
+    ],
+    "stored": "files/EDIT/ed_mac.txt"
+  },
+  {
+    "path": "EDIT/ed_macS.txt",
+    "size": 1074,
+    "sha256": "dda063b32766a07fc89a215df725fd5c1c2ac6a2d90073f5a20d15159214c285",
+    "descriptor": "65645f6d61635320747874430000320400a3050000000000000094ce00006a1b",
+    "extents": [
+      [
+        1443,
+        5
+      ]
+    ],
+    "stored": "files/EDIT/ed_macS.txt"
+  },
+  {
+    "path": "EDIT/edit_aux.wet",
+    "size": 512,
+    "sha256": "5fa1aaefdaeb427cb8c67ffbce9c2ec3903cccd3d4cc190b14322ccbbe48bd1b",
+    "descriptor": "656469745f6175787765740100000002006b010000000000000000000000f74e",
+    "extents": [
+      [
+        139,
+        2
+      ]
+    ],
+    "stored": "files/EDIT/edit_aux.wet"
+  },
+  {
+    "path": "PRINT/print.hlp",
+    "size": 60,
+    "sha256": "339883a0f80ecd95e052a70054204942d46af3135fd4e67f4fcf7ff4e55c44fb",
+    "descriptor": "7072696e74202020686c704100003c0000fb06000000000000008fdc0100d84e",
+    "extents": [
+      [
+        1787,
+        1
+      ]
+    ],
+    "stored": "files/PRINT/print.hlp"
+  },
+  {
+    "path": "BOOT/HDD/HELP/bootlba.hlp",
+    "size": 2349,
+    "sha256": "2938f76b17d390978ebbd6671e355e0b9dc93212e459524905d53706662c8070",
+    "descriptor": "626f6f746c626120686c700100002d0900840100000000000000e0f20200d64e",
+    "extents": [
+      [
+        389,
+        10
+      ]
+    ],
+    "stored": "files/BOOT/HDD/HELP/bootlba.hlp"
+  },
+  {
+    "path": "BOOT/HDD/HELP/set_boot.hlp",
+    "size": 1656,
+    "sha256": "a6af1591ab32d8ef2aa3df5ec9f374df971a286f26ff63895a7cae418967789c",
+    "descriptor": "7365745f626f6f74686c700100007806008f010000000000000088594d9dd64e",
+    "extents": [
+      [
+        400,
+        7
+      ]
+    ],
+    "stored": "files/BOOT/HDD/HELP/set_boot.hlp"
+  },
+  {
+    "path": "BOOT/HDD/set_boot.com",
+    "size": 980,
+    "sha256": "eb7635b84cada2ff75bdafb4813aef877511661a66d0150798e5c389fd56b740",
+    "descriptor": "7365745f626f6f74636f6d41c05dd4030075010000000000000020820f00a34e",
+    "extents": [
+      [
+        373,
+        4
+      ]
+    ],
+    "stored": "files/BOOT/HDD/set_boot.com"
+  },
+  {
+    "path": "BOOT/HDD/sv.com",
+    "size": 578,
+    "sha256": "f3d13c7bb01d997fdb7f7305ee9d7ec7f4ab80eaa8fb9013df11f9aabf915b68",
+    "descriptor": "7376202020202020636f6d43a861420200790100000000000000e31d04005122",
+    "extents": [
+      [
+        377,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/HDD/sv.com"
+  },
+  {
+    "path": "BOOT/HDD/turbocon.com",
+    "size": 396,
+    "sha256": "3a359a946c7d367f82bc568d8ed6e324aa6185c73477491b84c5b114ee513d1c",
+    "descriptor": "747572626f636f6e636f6d43c05d8c01007c01000000000000005a845c594a30",
+    "extents": [
+      [
+        380,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/HDD/turbocon.com"
+  },
+  {
+    "path": "BOOT/HDD/hard.hlp",
+    "size": 512,
+    "sha256": "4be6b21688868a22615a2105804e1afafa7ab7306a98f95beec83d929789cd63",
+    "descriptor": "6861726420202020686c704300000002007e01000000000000007af402003430",
+    "extents": [
+      [
+        382,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/HDD/hard.hlp"
+  },
+  {
+    "path": "BOOT/HDD/bootlba.sys",
+    "size": 856,
+    "sha256": "393b17b6499462ae03588fa8be6e712c89b304845b93d5768d4d4b6c2268384b",
+    "descriptor": "626f6f746c626120737973410061580300800100000000000000ba7e0700a94e",
+    "extents": [
+      [
+        384,
+        4
+      ]
+    ],
+    "stored": "files/BOOT/HDD/bootlba.sys"
+  },
+  {
+    "path": "BOOT/FLOPPY/con.com",
+    "size": 435,
+    "sha256": "fc7fcf693d762d08098c3bbd9573419d38570a02398f2352df48a1f6d52fd5a4",
+    "descriptor": "636f6e2020202020636f6d430060b30100b10000000000000000225d0500961f",
+    "extents": [
+      [
+        177,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/FLOPPY/con.com"
+  },
+  {
+    "path": "BOOT/FLOPPY/sv.com",
+    "size": 578,
+    "sha256": "f3d13c7bb01d997fdb7f7305ee9d7ec7f4ab80eaa8fb9013df11f9aabf915b68",
+    "descriptor": "7376202020202020636f6d43a861420200b30000000000000000e31d04005122",
+    "extents": [
+      [
+        179,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/FLOPPY/sv.com"
+  },
+  {
+    "path": "BOOT/FLOPPY/t_boot.com",
+    "size": 113,
+    "sha256": "78b87d2862c7010eb50af74c0a7211fdfc973b9e31e6187c14ed735b8b8f45df",
+    "descriptor": "745f626f6f742020636f6d43c05d710000b600000000000000006fd80000f530",
+    "extents": [
+      [
+        182,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/FLOPPY/t_boot.com"
+  },
+  {
+    "path": "BOOT/FLOPPY/floppy.hlp",
+    "size": 483,
+    "sha256": "ee6a0f43ca96d9531cd4bb77345334fdfc98a6f21fbbb17d70d5fc5a0129ccdf",
+    "descriptor": "666c6f7070792020686c70430000e30100b7000000000000000068f101002132",
+    "extents": [
+      [
+        183,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/FLOPPY/floppy.hlp"
+  },
+  {
+    "path": "BOOT/FLOPPY/is_dos.rom",
+    "size": 16384,
+    "sha256": "9012c24d89c338c797d3561a293bd1fd8c5c119afa483b5e6f93b93bd4842998",
+    "descriptor": "69735f646f732020726f6d43ffff0040001800000000000000008edf28588633",
+    "extents": [
+      [
+        24,
+        64
+      ]
+    ],
+    "stored": "files/BOOT/FLOPPY/is_dos.rom"
+  },
+  {
+    "path": "BOOT/FLOPPY/boot_t.sys",
+    "size": 1024,
+    "sha256": "1a1ef7a31d92c3842a988e49acd00c1d28d7350b7693398d58bbc0992d65833f",
+    "descriptor": "626f6f745f742020737973430000000400b90000000000000000ad3a8a79de32",
+    "extents": [
+      [
+        185,
+        4
+      ]
+    ],
+    "stored": "files/BOOT/FLOPPY/boot_t.sys"
+  },
+  {
+    "path": "BOOT/FLOPPY/is_dos.sys",
+    "size": 10496,
+    "sha256": "8a129c5571c106566bb6c0df692f7dc03e05e5d8b0952fbbd62d1c2e4898e72a",
+    "descriptor": "69735f646f7320207379734100d70029005800a3fe800000000060fc0000dd4e",
+    "extents": [
+      [
+        88,
+        41
+      ]
+    ],
+    "stored": "files/BOOT/FLOPPY/is_dos.sys"
+  },
+  {
+    "path": "BOOT/HELP/con.hlp",
+    "size": 268,
+    "sha256": "4a2cd6a2104e2564020dc9de6f5049c726158a485e6f59f5e15e85ff64c16b1a",
+    "descriptor": "636f6e2020202020686c704300000c0100970100000000000000e7750100b824",
+    "extents": [
+      [
+        407,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/HELP/con.hlp"
+  },
+  {
+    "path": "BOOT/HELP/cr_boot.hlp",
+    "size": 966,
+    "sha256": "5437de554c8f4196a4d4c1950df32f96b542b78da154cd2690866141d151ba1c",
+    "descriptor": "63725f626f6f7420686c70010000c603009901000000000000000a060200d64e",
+    "extents": [
+      [
+        410,
+        4
+      ]
+    ],
+    "stored": "files/BOOT/HELP/cr_boot.hlp"
+  },
+  {
+    "path": "BOOT/HELP/hddboot.hlp",
+    "size": 2398,
+    "sha256": "01864605688661621b295f2cdb26f67f2bd9225dcae5f1d59e482a50dcadc0b4",
+    "descriptor": "686464626f6f7420686c704300005e09009e010000000000000071b800009b32",
+    "extents": [
+      [
+        414,
+        10
+      ]
+    ],
+    "stored": "files/BOOT/HELP/hddboot.hlp"
+  },
+  {
+    "path": "BOOT/HELP/testuniv.hlp",
+    "size": 708,
+    "sha256": "0fa539ffecf4e1d32471abaa2c3995c2f0726d475568a5a44b94baa4dc33778b",
+    "descriptor": "74657374756e6976686c70010000c40200a801000000000000001eba0200d74e",
+    "extents": [
+      [
+        425,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/HELP/testuniv.hlp"
+  },
+  {
+    "path": "BOOT/sav_fdd.bat",
+    "size": 65,
+    "sha256": "17c7feafa9548ff9f26b62497f40a8bb9b8d7df78574e4217b21cbda711b99d1",
+    "descriptor": "7361765f66646420626174410000410000b3080000000000000098eb0200f44e",
+    "extents": [
+      [
+        2227,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/sav_fdd.bat"
+  },
+  {
+    "path": "BOOT/sav_hdd.bat",
+    "size": 56,
+    "sha256": "c9f7e5fc6d51e0badf6a11bc839da440ad962616aaf5f86bfd12672b5f0f42d9",
+    "descriptor": "7361765f68646420626174410000380000570700000000000000a4ee0200f44e",
+    "extents": [
+      [
+        1879,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/sav_hdd.bat"
+  },
+  {
+    "path": "BOOT/cr_boot.com",
+    "size": 726,
+    "sha256": "2ea963b3bc0e767bcb2c04e16a30ebf7f26cca05afa5bb591da584837c93211f",
+    "descriptor": "63725f626f6f7420636f6d41c05dd60200ac010000000000000046f91600ac4e",
+    "extents": [
+      [
+        428,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/cr_boot.com"
+  },
+  {
+    "path": "BOOT/testuniv.com",
+    "size": 194,
+    "sha256": "d7fa4c2ea4db0a98b93aaf0a14df9a06e0dfb99d780befe057d63888c8a1ee52",
+    "descriptor": "74657374756e6976636f6d410070c20000af01000000000000003aa90400d74e",
+    "extents": [
+      [
+        431,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/testuniv.com"
+  },
+  {
+    "path": "BOOT/bootrec.mnu",
+    "size": 247,
+    "sha256": "9b2dd21c4d2e34b9a82899344ecfaf8fd22c9e1319b05b10f61d748015f8fa99",
+    "descriptor": "626f6f74726563206d6e75430000f70000b001000000000000004f9f29005c33",
+    "extents": [
+      [
+        432,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/bootrec.mnu"
+  },
+  {
+    "path": "BOOT/connect.mnu",
+    "size": 235,
+    "sha256": "906086057dd2ef68c4365d8a9e69fb8b1eac7eba31ef2cd880f4f894ef8bc2d5",
+    "descriptor": "636f6e6e656374206d6e75430000eb0000b10100000000000000cca627005c33",
+    "extents": [
+      [
+        433,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/connect.mnu"
+  },
+  {
+    "path": "BOOT/savsys.mnu",
+    "size": 238,
+    "sha256": "ab5d7ff594cba3840926109b5cf777f95d6df510c742fe4dae03a0a4e067f887",
+    "descriptor": "73617673797320206d6e75430000ee0000b20100000000000000a29c2a005c33",
+    "extents": [
+      [
+        434,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/savsys.mnu"
+  },
+  {
+    "path": "HELP/autoexec.hlp",
+    "size": 765,
+    "sha256": "d554dddbb56d2847055f54a44cee681cba80e4caffb50a9d089cb80ca0a0eeb2",
+    "descriptor": "6175746f65786563686c70430000fd0200fc060000000000000075680000cc1a",
+    "extents": [
+      [
+        1788,
+        3
+      ]
+    ],
+    "stored": "files/HELP/autoexec.hlp"
+  },
+  {
+    "path": "HELP/extent.hlp",
+    "size": 717,
+    "sha256": "3bf1481637f6906674f85671d418c9ccd664cfdd4ce27ea4014b1fac4ea4547e",
+    "descriptor": "657874656e742020686c70430000cd0200ff06000000000000008e890000cc1a",
+    "extents": [
+      [
+        1791,
+        3
+      ]
+    ],
+    "stored": "files/HELP/extent.hlp"
+  },
+  {
+    "path": "HELP/shelhelp.hlp",
+    "size": 2083,
+    "sha256": "492f9970ca1818209514bc15fbb94c7bedf4ddeb7e430d0755a17e9d5c51573c",
+    "descriptor": "7368656c68656c70686c7003a86123080002070000000000000078c908005f33",
+    "extents": [
+      [
+        1795,
+        9
+      ]
+    ],
+    "stored": "files/HELP/shelhelp.hlp"
+  },
+  {
+    "path": "HELP/start.hlp",
+    "size": 479,
+    "sha256": "8eca3bec225d7fa52b65022dfc83fe568537704e309102149ad18d699f0d8f38",
+    "descriptor": "7374617274202020686c70430000df010067010000000000000048fb0100d71e",
+    "extents": [
+      [
+        359,
+        2
+      ]
+    ],
+    "stored": "files/HELP/start.hlp"
+  },
+  {
+    "path": "HELP/syshelp.mnu",
+    "size": 1684,
+    "sha256": "763a3afd619db5f97c813b57cde2393655e4f94bbd20a168c62fb38d1a2ae636",
+    "descriptor": "73797368656c70206d6e75414aa49406000e07000000000000001aa03c00d14e",
+    "extents": [
+      [
+        1806,
+        7
+      ]
+    ],
+    "stored": "files/HELP/syshelp.mnu"
+  },
+  {
+    "path": "HELP/adapt.txt",
+    "size": 5082,
+    "sha256": "bd03ed669fac7d267f73eadb0ac893b221c8303b2d718549b28a7432868df040",
+    "descriptor": "6164617074202020747874030000da1300150700000000000000e09f03007a33",
+    "extents": [
+      [
+        1814,
+        20
+      ]
+    ],
+    "stored": "files/HELP/adapt.txt"
+  },
+  {
+    "path": "HELP/error.txt",
+    "size": 8549,
+    "sha256": "7084da62fb20056487f04b00d702b9e67ce2a4509a424e1ca221de9cd218f1a4",
+    "descriptor": "6572726f722020207478744300006521002a070000000000000039b105005f33",
+    "extents": [
+      [
+        1834,
+        34
+      ]
+    ],
+    "stored": "files/HELP/error.txt"
+  },
+  {
+    "path": "HELP/hot_key.txt",
+    "size": 2638,
+    "sha256": "c33ad8616898c2cd7c3e8876b296e057c61dad0d996671584571c040059d2038",
+    "descriptor": "686f745f6b6579207478740100004e0a005702000000000000005a724700034f",
+    "extents": [
+      [
+        1868,
+        2
+      ],
+      [
+        2831,
+        1
+      ],
+      [
+        1870,
+        7
+      ],
+      [
+        1878,
+        1
+      ]
+    ],
+    "stored": "files/HELP/hot_key.txt"
+  },
+  {
+    "path": "HELP/install.txt",
+    "size": 13537,
+    "sha256": "96ac86013496f2d44d27423c6bee3d63230007abbb7f6ad796c38f8cff42b862",
+    "descriptor": "696e7374616c6c20747874030000e13400580700000000000000fd877cb5ae36",
+    "extents": [
+      [
+        1881,
+        53
+      ]
+    ],
+    "stored": "files/HELP/install.txt"
+  },
+  {
+    "path": "HELP/os_tasis.txt",
+    "size": 38154,
+    "sha256": "515892da795d202b2bcb66e6aedb9990a558bae5526856b5861d7d915a765e56",
+    "descriptor": "6f735f74617369737478740100000a95008e07000000000000002be01000bb4e",
+    "extents": [
+      [
+        1637,
+        150
+      ]
+    ],
+    "stored": "files/HELP/os_tasis.txt"
+  },
+  {
+    "path": "RES/PRINT/HELP/lpr.hlp",
+    "size": 1958,
+    "sha256": "e243727fce8555cdf3c5dd1d2bb4cb00e5419a0c7df3333c09612ffa45129dd8",
+    "descriptor": "6c70722020202020686c70430000a60700310800000000000000e93603002f20",
+    "extents": [
+      [
+        2097,
+        8
+      ]
+    ],
+    "stored": "files/RES/PRINT/HELP/lpr.hlp"
+  },
+  {
+    "path": "RES/PRINT/K7_ir23.lpr",
+    "size": 323,
+    "sha256": "53adc1957c787a3d2bccdfd8d57516402f630d834757478fdf7c9b1e74fa009f",
+    "descriptor": "4b375f69723233206c7072430100430100630100000000000000858c08002e20",
+    "extents": [
+      [
+        355,
+        2
+      ]
+    ],
+    "stored": "files/RES/PRINT/K7_ir23.lpr"
+  },
+  {
+    "path": "RES/PRINT/K8_ir23.lpr",
+    "size": 179,
+    "sha256": "ce69f7a0a9b1125a783fb4f366bf69836d1d52ecf9bbb51e1be2fbdbbf6ff6b3",
+    "descriptor": "4b385f69723233206c7072430100b30000270800000000000000e7ac08002e20",
+    "extents": [
+      [
+        2087,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/K8_ir23.lpr"
+  },
+  {
+    "path": "RES/PRINT/M_ir23.lpr",
+    "size": 181,
+    "sha256": "1f3caedd9615e3c8223a873d3c435ae37c510f224139ad7cad5eae48b5177a71",
+    "descriptor": "4d5f6972323320206c7072430100b5000028080000000000000048b507002e20",
+    "extents": [
+      [
+        2088,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/M_ir23.lpr"
+  },
+  {
+    "path": "RES/PRINT/d_ir23.lpr",
+    "size": 197,
+    "sha256": "ba9275c34476e9398aaf0fef9c023295f1b902ac6e95ec4af881748db22b6484",
+    "descriptor": "645f6972323320206c7072430100c50000290800000000000000a5ac07002e20",
+    "extents": [
+      [
+        2089,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/d_ir23.lpr"
+  },
+  {
+    "path": "RES/PRINT/e_ir23.lpr",
+    "size": 93,
+    "sha256": "909b92e36c509fa6f3da9ee7fc700a49e25ae674323e04540953805aca888083",
+    "descriptor": "655f6972323320206c70724310005d00002a08000000000000004be10c002e20",
+    "extents": [
+      [
+        2090,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/e_ir23.lpr"
+  },
+  {
+    "path": "RES/PRINT/k7_ir23.lpr",
+    "size": 301,
+    "sha256": "45613ff3ecdf5e894e974f495a1bb06d020513be52c046d382f6432302b7ddc2",
+    "descriptor": "6b375f69723233206c70724301002d01005f0100000000000000b59607002e20",
+    "extents": [
+      [
+        351,
+        2
+      ]
+    ],
+    "stored": "files/RES/PRINT/k7_ir23~variant-2.lpr"
+  },
+  {
+    "path": "RES/PRINT/k8_ir23.lpr",
+    "size": 227,
+    "sha256": "b7ae52447d6bf6aeabca7b3afc1030844e9489eb207585b255b6f9c7238d90de",
+    "descriptor": "6b385f69723233206c7072430100e300002d0800000000000000c0a008002e20",
+    "extents": [
+      [
+        2093,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/k8_ir23~variant-2.lpr"
+  },
+  {
+    "path": "RES/PRINT/m+_ir23.lpr",
+    "size": 181,
+    "sha256": "40a6013790a8b0823ca05cd2de04419b76c5cfa0da32b7d989f4c02c7f5eab81",
+    "descriptor": "6d2b5f69723233206c7072430100b500002e080000000000000072c608002e20",
+    "extents": [
+      [
+        2094,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/m+_ir23.lpr"
+  },
+  {
+    "path": "RES/PRINT/m_ir23.lpr",
+    "size": 185,
+    "sha256": "0a51f331b5f673de8255129ba65df90f534deb039ce6ed27ad63f6e6e9212c40",
+    "descriptor": "6d5f6972323320206c7072430100b900002f080000000000000016c408002e20",
+    "extents": [
+      [
+        2095,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/m_ir23~variant-2.lpr"
+  },
+  {
+    "path": "RES/PRINT/s_ir23.lpr",
+    "size": 177,
+    "sha256": "45a3c79a61495ac426914e71d31a2a6c9c7ed94ec0ddb3f8f6278462ac20192e",
+    "descriptor": "735f6972323320206c7072430100b100003008000000000000004ac709002e20",
+    "extents": [
+      [
+        2096,
+        1
+      ]
+    ],
+    "stored": "files/RES/PRINT/s_ir23.lpr"
+  },
+  {
+    "path": "RES/BLK/HDDPAGES/part_f.bat",
+    "size": 28,
+    "sha256": "2c5a9512686523a6ea3556b2c9d6e2673d34ee7cf09b6be2c9f83378fac539a3",
+    "descriptor": "706172745f6620206261744300001c0000a00800000000000000f0f702005c35",
+    "extents": [
+      [
+        2208,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/HDDPAGES/part_f.bat"
+  },
+  {
+    "path": "RES/BLK/HDDPAGES/part_g.bat",
+    "size": 28,
+    "sha256": "60b72f8d8a93ce3dbf7300b6899ef42321d6f8c8e3b276d36caaa086f835987a",
+    "descriptor": "706172745f6720206261744300001c0000a10800000000000000eef701005a35",
+    "extents": [
+      [
+        2209,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/HDDPAGES/part_g.bat"
+  },
+  {
+    "path": "RES/BLK/HDDPAGES/part_h.bat",
+    "size": 28,
+    "sha256": "3f5dc1d085df4623c9af1e5fe0b4c6f0756c817fbcc6c30424f0202f30e1efdf",
+    "descriptor": "706172745f6820206261744300001c0000a20800000000000000ecf702005a35",
+    "extents": [
+      [
+        2210,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/HDDPAGES/part_h.bat"
+  },
+  {
+    "path": "RES/BLK/HDDPAGES/hddpages.mnu",
+    "size": 507,
+    "sha256": "d2c37788088cc098ab24bbab9a99e8bf47c7bb488d898238858baea774286a37",
+    "descriptor": "68646470616765736d6e75034aa4fb0100a30800000000000000a92a40005c35",
+    "extents": [
+      [
+        347,
+        2
+      ]
+    ],
+    "stored": "files/RES/BLK/HDDPAGES/hddpages.mnu"
+  },
+  {
+    "path": "RES/BLK/hddchsm1.bat",
+    "size": 173,
+    "sha256": "c38e1dce4a69dbef06c5d5e1cbf9f4edb1b9d861a77616a57834c5dd885adefe",
+    "descriptor": "6864646368736d31626174410000ad000039080000000000000096cc1500de4e",
+    "extents": [
+      [
+        2105,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddchsm1.bat"
+  },
+  {
+    "path": "RES/BLK/hddchsm2.bat",
+    "size": 170,
+    "sha256": "45ed7a48786ce597bf64f1b20e09653e8d2c0000e7fe9e48c4fbd6418236278b",
+    "descriptor": "6864646368736d32626174410000aa00003a080000000000000035cd1600de4e",
+    "extents": [
+      [
+        2106,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddchsm2.bat"
+  },
+  {
+    "path": "RES/BLK/hddchsm3.bat",
+    "size": 167,
+    "sha256": "c2261becb70eda12dee0cfa109b86195c3935a143282cbc8d3477598c529188c",
+    "descriptor": "6864646368736d33626174410000a700003b0800000000000000d5cd1700de4e",
+    "extents": [
+      [
+        2107,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddchsm3.bat"
+  },
+  {
+    "path": "RES/BLK/hddchss1.bat",
+    "size": 173,
+    "sha256": "94b6da609aff98c0e60836e29b01068c39839af0166347a25456cb45fbacb80d",
+    "descriptor": "6864646368737331626174410000ad00003c08000000000000008acc1600de4e",
+    "extents": [
+      [
+        2108,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddchss1.bat"
+  },
+  {
+    "path": "RES/BLK/hddchss2.bat",
+    "size": 170,
+    "sha256": "7f6ca1e214917f44174267e2f162d3e175991d63f6cc23ff67fff278b1575bbd",
+    "descriptor": "6864646368737332626174410000aa00003d080000000000000029cd1700de4e",
+    "extents": [
+      [
+        2109,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddchss2.bat"
+  },
+  {
+    "path": "RES/BLK/hddchss3.bat",
+    "size": 167,
+    "sha256": "773aa107f5478c4b5035fb282f46ce55d9c56fc59f7017bf14500cad5a08bfc6",
+    "descriptor": "6864646368737333626174410000a700003e0800000000000000c9cd1800de4e",
+    "extents": [
+      [
+        2110,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddchss3.bat"
+  },
+  {
+    "path": "RES/BLK/hddlbam1.bat",
+    "size": 173,
+    "sha256": "39050885439db213ac1981a944c1ceea8a51a2d5196a51331ccbfd92d4a7c6fa",
+    "descriptor": "6864646c62616d31626174410000ad00003f0800000000000000b4cc1700de4e",
+    "extents": [
+      [
+        2111,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddlbam1.bat"
+  },
+  {
+    "path": "RES/BLK/hddlbam2.bat",
+    "size": 170,
+    "sha256": "f19420585090ffb15edac34986125eef505301b8ceb93cac99adadf969f32f7d",
+    "descriptor": "6864646c62616d32626174410000aa0000a9050000000000000053cd1800de4e",
+    "extents": [
+      [
+        1449,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddlbam2.bat"
+  },
+  {
+    "path": "RES/BLK/hddlbam3.bat",
+    "size": 167,
+    "sha256": "fd590976d2c67686683b655d73fc3fe517ed0f9c2601d8157ca60a612e1ef1ac",
+    "descriptor": "6864646c62616d33626174410000a70000860500000000000000f3cd1900de4e",
+    "extents": [
+      [
+        1414,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddlbam3.bat"
+  },
+  {
+    "path": "RES/BLK/hddlbas1.bat",
+    "size": 173,
+    "sha256": "1d8c7bcbbbfaf5c2489e4e1e24e68b77f09def32910bdefed748d72867c41182",
+    "descriptor": "6864646c62617331626174410000ad0000850500000000000000a8cc1800de4e",
+    "extents": [
+      [
+        1413,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddlbas1.bat"
+  },
+  {
+    "path": "RES/BLK/hddlbas2.bat",
+    "size": 170,
+    "sha256": "944ad8442c5520d6c1f87cff2afdef4b1b83cbbd712da540d2dddf16fdd6289b",
+    "descriptor": "6864646c62617332626174410000aa00005f050000000000000047cd1900de4e",
+    "extents": [
+      [
+        1375,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddlbas2.bat"
+  },
+  {
+    "path": "RES/BLK/hddlbas3.bat",
+    "size": 167,
+    "sha256": "05fcc177eb53d249fa6f1d758c3c8600dade86769939ac9b59e1ba1a539b0e8e",
+    "descriptor": "6864646c62617333626174410000a70000280100000000000000e7cd1a00de4e",
+    "extents": [
+      [
+        296,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/hddlbas3.bat"
+  },
+  {
+    "path": "RES/BLK/ramblk_a.bat",
+    "size": 264,
+    "sha256": "174d9698b585b2d7fd5a2308ada59b4f3337a19438c8d1a236699452675bf137",
+    "descriptor": "72616d626c6b5f61626174410000080100cb0000000000000000cfb01300de4e",
+    "extents": [
+      [
+        203,
+        2
+      ]
+    ],
+    "stored": "files/RES/BLK/ramblk_a.bat"
+  },
+  {
+    "path": "RES/BLK/ramblk_b.bat",
+    "size": 264,
+    "sha256": "0eedf39c810723e4a189b1fe5a0a738b4867f41a0f8343509cd926b56fb78739",
+    "descriptor": "72616d626c6b5f62626174410000080100bf0000000000000000c7b01400de4e",
+    "extents": [
+      [
+        191,
+        2
+      ]
+    ],
+    "stored": "files/RES/BLK/ramblk_b.bat"
+  },
+  {
+    "path": "RES/BLK/ramblk_c.bat",
+    "size": 265,
+    "sha256": "7f50a1cc30f145364d63b12a708550d9ecdb7d96283f698aea5eca8d55d2d36d",
+    "descriptor": "72616d626c6b5f63626174410000090100af000000000000000084b01500de4e",
+    "extents": [
+      [
+        175,
+        2
+      ]
+    ],
+    "stored": "files/RES/BLK/ramblk_c.bat"
+  },
+  {
+    "path": "RES/BLK/ramblk_h.bat",
+    "size": 265,
+    "sha256": "6979405918874256e0b467dbbd69c2cf8172fb48e11e2f31d1c0f512ea436993",
+    "descriptor": "72616d626c6b5f6862617401000009010024010000000000000000001100de4e",
+    "extents": [
+      [
+        171,
+        2
+      ]
+    ],
+    "stored": "files/RES/BLK/ramblk_h.bat"
+  },
+  {
+    "path": "RES/BLK/setchsms.bat",
+    "size": 161,
+    "sha256": "ea38efa5218a60490ebfb9b214bafa932dae4952886367b9ec79d15c3d9fbf88",
+    "descriptor": "7365746368736d73626174410000a10000f80008000000000000dac30300de4e",
+    "extents": [
+      [
+        248,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/setchsms.bat"
+  },
+  {
+    "path": "RES/BLK/setchssl.bat",
+    "size": 160,
+    "sha256": "02fa501342c119602c076b6f864960a68bef490dbde2d6386d030a0ad187d943",
+    "descriptor": "736574636873736c626174410000a00000e800080000000000003fc40500de4e",
+    "extents": [
+      [
+        232,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/setchssl.bat"
+  },
+  {
+    "path": "RES/BLK/setlbams.bat",
+    "size": 161,
+    "sha256": "558ac23bca8fb1d07d393f06a5107f77f6e3ff93223c793766bff35af43369dd",
+    "descriptor": "7365746c62616d73626174410000a10000d4000800000000000034c40400de4e",
+    "extents": [
+      [
+        212,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/setlbams.bat"
+  },
+  {
+    "path": "RES/BLK/setlbasl.bat",
+    "size": 160,
+    "sha256": "c3deb5f3e75a867510dea55629aec37ca11b2e7bd392ef7a64ddbb0718bf5105",
+    "descriptor": "7365746c6261736c626174410000a00000c8000800000000000099c40500de4e",
+    "extents": [
+      [
+        200,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/setlbasl.bat"
+  },
+  {
+    "path": "RES/BLK/tr-dos.bat",
+    "size": 96,
+    "sha256": "a9605f9cf7f0d713be0beb57c707c970f417ce1ee5c35ec86f08e2dd42632c38",
+    "descriptor": "74722d646f7320206261744300006000004008000000000000004ae314007a33",
+    "extents": [
+      [
+        2112,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/tr-dos.bat"
+  },
+  {
+    "path": "RES/BLK/vtrdos.bat",
+    "size": 94,
+    "sha256": "c2f7f9ddd1580652f5aae1d18b70cbd66b1240bf3887c8ec064b638a2798ac4a",
+    "descriptor": "767472646f7320206261744300005e00004108000000000000000ee315007a33",
+    "extents": [
+      [
+        2113,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/vtrdos.bat"
+  },
+  {
+    "path": "RES/BLK/FLP_HD.blk",
+    "size": 2017,
+    "sha256": "fa97497435b69905c8901de05dee25ad1a14a8a3fe223043d9d665da9edb8181",
+    "descriptor": "464c505f48442020626c6b030080e10700420800000000000000e432845b6933",
+    "extents": [
+      [
+        2115,
+        8
+      ]
+    ],
+    "stored": "files/RES/BLK/FLP_HD.blk"
+  },
+  {
+    "path": "RES/BLK/TASi_FLP.blk",
+    "size": 1046,
+    "sha256": "6022e94446e99c61d61d53d4cebd0545645379bbf1b520834efd149d17a9ba5d",
+    "descriptor": "544153695f464c50626c6b4100801604004b08000000000000001e120900984e",
+    "extents": [
+      [
+        2123,
+        5
+      ]
+    ],
+    "stored": "files/RES/BLK/TASi_FLP.blk"
+  },
+  {
+    "path": "RES/BLK/TASi_RAM.blk",
+    "size": 252,
+    "sha256": "83e203fd16557a4c8a7f2933d083992e769a8126bedaef830f1eb5e976824097",
+    "descriptor": "544153695f52414d626c6b410080fc000050080000000000000007a20d00b44e",
+    "extents": [
+      [
+        2128,
+        1
+      ]
+    ],
+    "stored": "files/RES/BLK/TASi_RAM.blk"
+  },
+  {
+    "path": "RES/BLK/cdimg.blk",
+    "size": 1055,
+    "sha256": "f0df2f6baf22ce3a93023d06a8e13ed6b2bf0c395764bfff060ba3f935f2ef9d",
+    "descriptor": "6364696d67202020626c6b4100801f0400510800000000000000c636cf82c94e",
+    "extents": [
+      [
+        2129,
+        5
+      ]
+    ],
+    "stored": "files/RES/BLK/cdimg.blk"
+  },
+  {
+    "path": "RES/BLK/mchs_tas.blk",
+    "size": 787,
+    "sha256": "3028bca2410da3220a13a9a1c2bc98b32cb11b59d2e07c0b4d35d21de71bf205",
+    "descriptor": "6d6368735f746173626c6b41008013030056080000000000000035b30f00964e",
+    "extents": [
+      [
+        2134,
+        4
+      ]
+    ],
+    "stored": "files/RES/BLK/mchs_tas.blk"
+  },
+  {
+    "path": "RES/BLK/mlba_tas.blk",
+    "size": 801,
+    "sha256": "b2a0f0ea93db32fda0600a1ef1fdec4affd0d010c810187f4c0695906ecaec6a",
+    "descriptor": "6d6c62615f746173626c6b4100802103005a0800000000000000c2ba0800964e",
+    "extents": [
+      [
+        2138,
+        4
+      ]
+    ],
+    "stored": "files/RES/BLK/mlba_tas.blk"
+  },
+  {
+    "path": "RES/BLK/schs_tas.blk",
+    "size": 787,
+    "sha256": "e40b0ed00fabd236798c2257d92d30d58857bd596e45e66d7e46dad21eb34c67",
+    "descriptor": "736368735f746173626c6b4100801303005e08000000000000009cb70f00964e",
+    "extents": [
+      [
+        2142,
+        4
+      ]
+    ],
+    "stored": "files/RES/BLK/schs_tas.blk"
+  },
+  {
+    "path": "RES/BLK/slba_tas.blk",
+    "size": 801,
+    "sha256": "e69559a21d3d3f7eeaba10063e8f09859b513e4fe986dc239a329a12e761be73",
+    "descriptor": "736c62615f746173626c6b410080210300620800000000000000a2ba0800964e",
+    "extents": [
+      [
+        2146,
+        4
+      ]
+    ],
+    "stored": "files/RES/BLK/slba_tas.blk"
+  },
+  {
+    "path": "RES/BLK/tr-dos.blk",
+    "size": 602,
+    "sha256": "bd0313abea30820e91a500482a0b98940f01a8a8e1464c76a029361519ae7d05",
+    "descriptor": "74722d646f732020626c6b4350c35a0200660800000000000000f9142f007b23",
+    "extents": [
+      [
+        2150,
+        3
+      ]
+    ],
+    "stored": "files/RES/BLK/tr-dos.blk"
+  },
+  {
+    "path": "RES/BLK/tr-dos+.blk",
+    "size": 753,
+    "sha256": "662a8900997ea70119acfe59a610fb3c5e95995e1e2d74ea36f6d7f4ecd406a3",
+    "descriptor": "74722d646f732b20626c6b4350c3f10200690800000000000000a8c745007b23",
+    "extents": [
+      [
+        2153,
+        3
+      ]
+    ],
+    "stored": "files/RES/BLK/tr-dos+.blk"
+  },
+  {
+    "path": "RES/BLK/tr-dos0.blk",
+    "size": 544,
+    "sha256": "35d480b0d8612ed22892c9396fb3b199e8b1ec83f59d01cf3be64cfcc26943db",
+    "descriptor": "74722d646f733020626c6b4350c32002006c0800000000000000ed2539007b23",
+    "extents": [
+      [
+        2156,
+        3
+      ]
+    ],
+    "stored": "files/RES/BLK/tr-dos0.blk"
+  },
+  {
+    "path": "RES/BLK/tr-dos0+.blk",
+    "size": 695,
+    "sha256": "d3db802a595b3d20d6d5dc3ec5c8dc5581d671f2c37b0747b5a169f386eedf41",
+    "descriptor": "74722d646f73302b626c6b4350c3b702006f08000000000000005bd944007b23",
+    "extents": [
+      [
+        2159,
+        3
+      ]
+    ],
+    "stored": "files/RES/BLK/tr-dos0+.blk"
+  },
+  {
+    "path": "RES/BLK/vtrdos.blk",
+    "size": 1262,
+    "sha256": "2db1734028667ce764616e3df3ce34eed3a9a738aba374cc78bae23dbebc91e3",
+    "descriptor": "767472646f732020626c6b430080ee04007308000000000000008b81c86e4435",
+    "extents": [
+      [
+        2163,
+        5
+      ]
+    ],
+    "stored": "files/RES/BLK/vtrdos.blk"
+  },
+  {
+    "path": "RES/BLK/cdtune.com",
+    "size": 4722,
+    "sha256": "31317920aefdaf96dca73c858c67014be34a1df657456ecc0b0be60a07ef3f18",
+    "descriptor": "636474756e652020636f6d43c05d7212007808080000000000003a0e28002d46",
+    "extents": [
+      [
+        2168,
+        19
+      ]
+    ],
+    "stored": "files/RES/BLK/cdtune.com"
+  },
+  {
+    "path": "RES/BLK/chs_tune.com",
+    "size": 1205,
+    "sha256": "82560ff2802a456f1ca819ffdae1f9c3aec631c329bdfa86e1cc1d952e9f7201",
+    "descriptor": "6368735f74756e65636f6d41c05db504008b0808000000000000275b2000a24e",
+    "extents": [
+      [
+        2187,
+        5
+      ]
+    ],
+    "stored": "files/RES/BLK/chs_tune.com"
+  },
+  {
+    "path": "RES/BLK/lba_tune.com",
+    "size": 1267,
+    "sha256": "2aa6941735dedc4b2f7018e3fece296bf6b7d2f58e0172ccc8359b17410e9180",
+    "descriptor": "6c62615f74756e65636f6d41c05df30400900808000000000000b9421200a24e",
+    "extents": [
+      [
+        2192,
+        5
+      ]
+    ],
+    "stored": "files/RES/BLK/lba_tune.com"
+  },
+  {
+    "path": "RES/BLK/test_ide.com",
+    "size": 2829,
+    "sha256": "8a9bece0849505f417e9455e8a73c126ce65cd7321a91061876f60cf2c041f94",
+    "descriptor": "746573745f696465636f6d41c05d0d0b00ab050800000000000026761900b44e",
+    "extents": [
+      [
+        1451,
+        12
+      ]
+    ],
+    "stored": "files/RES/BLK/test_ide.com"
+  },
+  {
+    "path": "RES/TRANS/TABL/bulg_alt.cod",
+    "size": 256,
+    "sha256": "d6fa42858cbe9c9d0e8c6c23a338ee9caf4e5faaeb9dde6cc03434503aad0078",
+    "descriptor": "62756c675f616c74636f6443009e000100dc0800000000000000688a0000241b",
+    "extents": [
+      [
+        2268,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/bulg_alt.cod"
+  },
+  {
+    "path": "RES/TRANS/TABL/koi8_alt.cod",
+    "size": 256,
+    "sha256": "727b4a8d7198f598104f59c24b3eec6bdb4775c424f0719fe13f62253cff2a1d",
+    "descriptor": "6b6f69385f616c74636f6443009e000100dd0800000000000000437f0000241b",
+    "extents": [
+      [
+        2269,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/koi8_alt.cod"
+  },
+  {
+    "path": "RES/TRANS/TABL/main_alt.cod",
+    "size": 256,
+    "sha256": "acb60bd84fa1b40be27bc8493e630ae6f9083e5c7806e33a39a8c443b5052348",
+    "descriptor": "6d61696e5f616c74636f644300c0000100de0800000000000000837e0000241b",
+    "extents": [
+      [
+        2270,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/main_alt.cod"
+  },
+  {
+    "path": "RES/TRANS/TABL/tasw_alt.cod",
+    "size": 256,
+    "sha256": "80f6d7a41847726fd87b97662b3482224129d7ab70be5d3466336e86422e5ec9",
+    "descriptor": "746173775f616c74636f6443009e000100df0800000000000000437f0000241b",
+    "extents": [
+      [
+        2271,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/tasw_alt.cod"
+  },
+  {
+    "path": "RES/TRANS/TABL/tlw2ms.cod",
+    "size": 256,
+    "sha256": "bcf752978249e5a82eeefa0b818f54da9870b4b9bcc861fe3cfc23583410823d",
+    "descriptor": "746c77326d732020636f64430000000100e00800000000000000f0ab0000621b",
+    "extents": [
+      [
+        2272,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/tlw2ms.cod"
+  },
+  {
+    "path": "RES/TRANS/TABL/voca_alt.cod",
+    "size": 256,
+    "sha256": "15ebd1a2841ac2c6c5488a67e030ed71689681c08630559ec9180a5f66f246c6",
+    "descriptor": "766f63615f616c74636f6443009e000100e10800000000000000ec760000241b",
+    "extents": [
+      [
+        2273,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/voca_alt.cod"
+  },
+  {
+    "path": "RES/TRANS/TABL/MIC_alt.tab",
+    "size": 256,
+    "sha256": "c7420cd197b26834661df47d2a34aec84f910e297b580a273fc983244af16eea",
+    "descriptor": "4d49435f616c7420746162430000000100e20800000000000000f27d0000b326",
+    "extents": [
+      [
+        2274,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/MIC_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/alt_MIC.tab",
+    "size": 256,
+    "sha256": "cec8e0b29a08f421e5dd092c5e5ba071141502a5ddf883a244b1b1797c0da4d3",
+    "descriptor": "616c745f4d494320746162430000000100e30800000000000000a08b0000b326",
+    "extents": [
+      [
+        2275,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/alt_MIC.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/alt_ansi.tab",
+    "size": 256,
+    "sha256": "013608e368902a38b779e0604e66898572bf526e1eff7af4711ef76feee35a60",
+    "descriptor": "616c745f616e7369746162430000000100e40800000000000000a19e0400bd26",
+    "extents": [
+      [
+        2276,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/alt_ansi.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/alt_koi.tab",
+    "size": 256,
+    "sha256": "430d4793c004e3e902968c4577c904b18c7f506bad8e652fbb2d2890fe37c466",
+    "descriptor": "616c745f6b6f6920746162430000000100e5080000000000000065810000bc24",
+    "extents": [
+      [
+        2277,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/alt_koi.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/alt_mai.tab",
+    "size": 256,
+    "sha256": "97f798c8f1c0de3d3c421529de50677aa994798f1af62aed693f00d1227b222c",
+    "descriptor": "616c745f6d616920746162430000000100e60800000000000000bd800100b326",
+    "extents": [
+      [
+        2278,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/alt_mai.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/alt_tasw.tab",
+    "size": 256,
+    "sha256": "ab6eaad62e740d8cada8fc3cb9ec511768022a24241f7214a4275691d3647abc",
+    "descriptor": "616c745f74617377746162430000000100e70800000000000000769a0000b326",
+    "extents": [
+      [
+        2279,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/alt_tasw.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/ansi2alt.tab",
+    "size": 256,
+    "sha256": "ef087fec34a605bfdc6f7cf524acba66e60dd665c3e00b2193f0bf3d7835b8f2",
+    "descriptor": "616e736932616c74746162430000000100e808000000000000004c9704008247",
+    "extents": [
+      [
+        2280,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/ansi2alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/ansi_alt.tab",
+    "size": 256,
+    "sha256": "84ba8b7ddd92a76ec5b697e94b87cd5347cec15987d85b1cca0d6fabbaf175aa",
+    "descriptor": "616e73695f616c74746162430000000100e90800000000000000bd750400bd26",
+    "extents": [
+      [
+        2281,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/ansi_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/koi_alt.tab",
+    "size": 256,
+    "sha256": "32e4929050e860205001755b3f80c50b9812d80d6aa9e729e5f0dbd59e8c1351",
+    "descriptor": "6b6f695f616c7420746162430000000100ea080000000000000082800000bc24",
+    "extents": [
+      [
+        2282,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/koi_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/mai_alt.tab",
+    "size": 256,
+    "sha256": "cd8c85c740c76a2eb501aa9b15ff693e664326ed456424eb10d0f8802cc0203c",
+    "descriptor": "6d61695f616c7420746162430000000100eb080000000000000043800100b326",
+    "extents": [
+      [
+        2283,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/mai_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/tasw_alt.tab",
+    "size": 256,
+    "sha256": "146639f900d465c8d85e890cc5b1b8d5102cdcbfa422d070ef61eb00efb02ee1",
+    "descriptor": "746173775f616c74746162430000000100ec0800000000000000927b0000b326",
+    "extents": [
+      [
+        2284,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/tasw_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/tlw2ms.tab",
+    "size": 256,
+    "sha256": "67ae22efe12349f0d0c2b9d5638247b8af35fd8c4be4e6eaafa47eb104b97d65",
+    "descriptor": "746c77326d732020746162430000000100ed0800000000000000d0b70000761d",
+    "extents": [
+      [
+        2285,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/tlw2ms.tab"
+  },
+  {
+    "path": "RES/TRANS/TABL/tst.tab",
+    "size": 256,
+    "sha256": "663587104e828148eb29c2a9c7a61dab296f8255121c8d06337f94d24c249199",
+    "descriptor": "7473742020202020746162430000000100ee080000000000000077860000761d",
+    "extents": [
+      [
+        2286,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TABL/tst.tab"
+  },
+  {
+    "path": "RES/TRANS/ansi2alt.com",
+    "size": 602,
+    "sha256": "05464b0c5aa1df9f2d2e1d1c74bf115570f590b6edf2141d4292c4c11b6c4a3d",
+    "descriptor": "616e736932616c74636f6d43c05d5a0200a60800000000000000d71a1700761d",
+    "extents": [
+      [
+        2214,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/ansi2alt.com"
+  },
+  {
+    "path": "RES/TRANS/bas_is.com",
+    "size": 383,
+    "sha256": "4d9734bfd5378a02b71697b128017c262eafa4c37129f0e462b403e9e48e8691",
+    "descriptor": "6261735f69732020636f6d43c05d7f010057010000000000000056770000341b",
+    "extents": [
+      [
+        343,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/bas_is.com"
+  },
+  {
+    "path": "RES/TRANS/cc_is.com",
+    "size": 244,
+    "sha256": "2eabd1f47ddcf85c016366c8581fe732de964f59d243546888720ae53e0c4bdf",
+    "descriptor": "63635f6973202020636f6d43c05df40000ab080000000000000052ac0000561b",
+    "extents": [
+      [
+        2219,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/cc_is.com"
+  },
+  {
+    "path": "RES/TRANS/convert.com",
+    "size": 602,
+    "sha256": "05464b0c5aa1df9f2d2e1d1c74bf115570f590b6edf2141d4292c4c11b6c4a3d",
+    "descriptor": "636f6e7665727420636f6d43c05d5a0200ac0800000000000000d71a1700761d",
+    "extents": [
+      [
+        2220,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/convert.com"
+  },
+  {
+    "path": "RES/TRANS/from_tlw.com",
+    "size": 239,
+    "sha256": "c4d42a38bc6e996171ac040d4bb0a6a032f4655f62fbd9ad70f72578db30c89e",
+    "descriptor": "66726f6d5f746c77636f6d43a861ef0000af0800000000000000e39200008b19",
+    "extents": [
+      [
+        2223,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/from_tlw.com"
+  },
+  {
+    "path": "RES/TRANS/gens_is+.com",
+    "size": 537,
+    "sha256": "c80e8777a3f2dc0095f0fb145d37e31638fc0d7d900a5f1ac65465a5be4c8266",
+    "descriptor": "67656e735f69732b636f6d43c05d190200b008000000000000001e2d1b00591f",
+    "extents": [
+      [
+        2224,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/gens_is+.com"
+  },
+  {
+    "path": "RES/TRANS/ibm_is+.com",
+    "size": 441,
+    "sha256": "733854d066a03668f133897e430f6d3c15d4c09d363fa3c4334444190a46765a",
+    "descriptor": "69626d5f69732b20636f6d43c05db9010053010000000000000004581b00581f",
+    "extents": [
+      [
+        339,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/ibm_is+.com"
+  },
+  {
+    "path": "RES/TRANS/inv.com",
+    "size": 151,
+    "sha256": "c4baa71cd4a4536cc87b1e66faf6158d796c0479a4c91e6844bc91d7f31c37fa",
+    "descriptor": "696e762020202020636f6d43c05d970000b508000000000000005fc60000231b",
+    "extents": [
+      [
+        2229,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/inv.com"
+  },
+  {
+    "path": "RES/TRANS/is_cc.com",
+    "size": 243,
+    "sha256": "b7eeff4c987b2e41b58e91bceff6f022b9f3835fc5925d7833d8e04325af89f1",
+    "descriptor": "69735f6363202020636f6d43c05df30000b6080000000000000045ae0000561b",
+    "extents": [
+      [
+        2230,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/is_cc.com"
+  },
+  {
+    "path": "RES/TRANS/is_gens+.com",
+    "size": 553,
+    "sha256": "ac7465a1d23df82986e1a8d1e73def2512c533ade3d69a3dee12da8c3886c3df",
+    "descriptor": "69735f67656e732b636f6d43c05d290200b70800000000000000e92a0f00591f",
+    "extents": [
+      [
+        2231,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/is_gens+.com"
+  },
+  {
+    "path": "RES/TRANS/is_ibm+.com",
+    "size": 371,
+    "sha256": "5792d55f0fa745e2986ee27f152233c12fa923b8bb8ed5e94c9faa278169ec4c",
+    "descriptor": "69735f69626d2b20636f6d43c05d7301004f010000000000000068740d00591f",
+    "extents": [
+      [
+        335,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/is_ibm+.com"
+  },
+  {
+    "path": "RES/TRANS/is_pas.com",
+    "size": 328,
+    "sha256": "6db0a0e2c0f3c90387d1af3092e3a4580ffebf2bac2c1cdefe441fd76b8f29b4",
+    "descriptor": "69735f7061732020636f6d43c05d4801004b0100000000000000528700005e1b",
+    "extents": [
+      [
+        331,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/is_pas.com"
+  },
+  {
+    "path": "RES/TRANS/pas_is.com",
+    "size": 526,
+    "sha256": "fa7370b2124b9bc77005bc6d2800b374b76adb4e8d0b9389215e75830648e4e1",
+    "descriptor": "7061735f69732020636f6d43c05d0e0200be080000000000000072540000571b",
+    "extents": [
+      [
+        2238,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/pas_is.com"
+  },
+  {
+    "path": "RES/TRANS/tasw.com",
+    "size": 392,
+    "sha256": "2e6494ddb7bb2710ee832c1d4552968c49d3bca6281bfae38427305041ee85d6",
+    "descriptor": "7461737720202020636f6d43c05d8801004701000000000000005c7200002c1b",
+    "extents": [
+      [
+        327,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/tasw.com"
+  },
+  {
+    "path": "RES/TRANS/tasword.com",
+    "size": 392,
+    "sha256": "2e6494ddb7bb2710ee832c1d4552968c49d3bca6281bfae38427305041ee85d6",
+    "descriptor": "746173776f726420636f6d43c05d8801004301000000000000005c7200002c1b",
+    "extents": [
+      [
+        323,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/tasword.com"
+  },
+  {
+    "path": "RES/TRANS/bas_is.res",
+    "size": 708,
+    "sha256": "8773d112a832cc3db278d789ef8e744df8643cdde13835e921e59da42e1d45dc",
+    "descriptor": "6261735f697320207265734350c3c40200c5080000000000000006420000341b",
+    "extents": [
+      [
+        2245,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/bas_is.res"
+  },
+  {
+    "path": "RES/TRANS/convert.res",
+    "size": 667,
+    "sha256": "954560b3e863d45ada70e719c8c8d0605b5b24bbd3114560ff6ad99bf88faeb2",
+    "descriptor": "636f6e766572742072657343c05d9b0200c80800000000000000b11a1700761d",
+    "extents": [
+      [
+        2248,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/convert.res"
+  },
+  {
+    "path": "RES/TRANS/gens_is+.res",
+    "size": 621,
+    "sha256": "e4024ba803aa4410791eda2840f1ae84566142e38aeddb5bfc0f8d03e6eae5b0",
+    "descriptor": "67656e735f69732b72657343c05d6d0200cb0800000000000000800a1b00591f",
+    "extents": [
+      [
+        2251,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/gens_is+.res"
+  },
+  {
+    "path": "RES/TRANS/ibm_is+.res",
+    "size": 523,
+    "sha256": "bdc1dc1f5592e12b5b50bd69127e1fe908204a9109919f0176759024fb47ba3a",
+    "descriptor": "69626d5f69732b2072657343c05d0b0200ce0800000000000000f5321b00581f",
+    "extents": [
+      [
+        2254,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/ibm_is+.res"
+  },
+  {
+    "path": "RES/TRANS/is_gens+.res",
+    "size": 659,
+    "sha256": "bedfaf4cc5cf98eea9010c7d0a096ca40efe44c5100ebce5c93e9808e528368b",
+    "descriptor": "69735f67656e732b72657343c05d930200d10800000000000000fbfc0f00591f",
+    "extents": [
+      [
+        2257,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/is_gens+.res"
+  },
+  {
+    "path": "RES/TRANS/is_ibm+.res",
+    "size": 433,
+    "sha256": "10392c1ff4648291da90412fa59f66c4cf3b6d52f75f5137d5392a61959fab63",
+    "descriptor": "69735f69626d2b2072657343c05db101003f0100000000000000a4540d00591f",
+    "extents": [
+      [
+        319,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/is_ibm+.res"
+  },
+  {
+    "path": "RES/TRANS/tasw.res",
+    "size": 697,
+    "sha256": "44a5f0d257a0f9bc0c66ae2da70587c01fda29f930ceeddbab2d35ed5272b1fa",
+    "descriptor": "74617377202020207265734350c3b90200d708000000000000007d6300002c1b",
+    "extents": [
+      [
+        2263,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/tasw.res"
+  },
+  {
+    "path": "RES/TRANS/tran.res",
+    "size": 335,
+    "sha256": "02d585e2a4738e096df5f1394f322c25bcf8edbd3f05c2cd808005ac5a6ab3d4",
+    "descriptor": "7472616e202020207265734350c34f01003b0100000000000000986400001f1b",
+    "extents": [
+      [
+        315,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/tran.res"
+  },
+  {
+    "path": "RES/kbd_drv1.bat",
+    "size": 143,
+    "sha256": "b701fd18208fe6bb78daa2e078581e2119c24c3b2168f536ea04f5644a8dabaf",
+    "descriptor": "6b62645f647276316261744300008f00006c010000000000000038cd02006333",
+    "extents": [
+      [
+        364,
+        1
+      ]
+    ],
+    "stored": "files/RES/kbd_drv1.bat"
+  },
+  {
+    "path": "RES/kbd_drv2.bat",
+    "size": 142,
+    "sha256": "d9d525556c82ed00a6f5460de1c0cd89543833b36db0752db8ea2dda6faca9b7",
+    "descriptor": "6b62645f647276326261744300008e0000e002000000000000005acc03006333",
+    "extents": [
+      [
+        736,
+        1
+      ]
+    ],
+    "stored": "files/RES/kbd_drv2.bat"
+  },
+  {
+    "path": "RES/kbd_drv3.bat",
+    "size": 148,
+    "sha256": "6f718d185135aaa3460913850e2f667058aea9af0e0ce13b0462e3d01fecb01d",
+    "descriptor": "6b62645f64727633626174430000940000a6040000000000000007c903006333",
+    "extents": [
+      [
+        1190,
+        1
+      ]
+    ],
+    "stored": "files/RES/kbd_drv3.bat"
+  },
+  {
+    "path": "RES/set_key.bat",
+    "size": 41,
+    "sha256": "861b6b285427d9397dcf2030b0bcb357b7beaa4fce6f20f079e5f95a6da4b5e0",
+    "descriptor": "7365745f6b6579206261744300002900002f050000000000000060f302000c33",
+    "extents": [
+      [
+        1327,
+        1
+      ]
+    ],
+    "stored": "files/RES/set_key.bat"
+  },
+  {
+    "path": "RES/standart.bat",
+    "size": 207,
+    "sha256": "836821307cdb3e8badd1f9bb9b46e12936070ad16866e5b21b5eeb37878f79b4",
+    "descriptor": "7374616e64617274626174430000cf0000300500000000000000b2bde5b16433",
+    "extents": [
+      [
+        1328,
+        1
+      ]
+    ],
+    "stored": "files/RES/standart.bat"
+  },
+  {
+    "path": "RES/tty_drv1.bat",
+    "size": 116,
+    "sha256": "33426babb482f551df3233c36a296af518636361068168ac76b06f8b5b77406a",
+    "descriptor": "7474795f647276316261744300007400009a090000000000000076d504006333",
+    "extents": [
+      [
+        2458,
+        1
+      ]
+    ],
+    "stored": "files/RES/tty_drv1.bat"
+  },
+  {
+    "path": "RES/tty_drv2.bat",
+    "size": 118,
+    "sha256": "d44e08552e72633d53d05b37637ddc5fcc445777a5fe424acf696e5d9427bc88",
+    "descriptor": "7474795f64727632626174430000760000db08000000000000000fd403006333",
+    "extents": [
+      [
+        2267,
+        1
+      ]
+    ],
+    "stored": "files/RES/tty_drv2.bat"
+  },
+  {
+    "path": "RES/tty_drv3.bat",
+    "size": 157,
+    "sha256": "b068eb4bf9aaedbc419554ee18a81cb7e71de73c2497f4502cf5aeb4cca84e33",
+    "descriptor": "7474795f647276336261744300009d0000da0800000000000000d8c205006333",
+    "extents": [
+      [
+        2266,
+        1
+      ]
+    ],
+    "stored": "files/RES/tty_drv3.bat"
+  },
+  {
+    "path": "RES/calc.com",
+    "size": 349,
+    "sha256": "981a29157c7040b4a03edc03d7080d0aa5a7120741c70672b2bcfe5f9aae115a",
+    "descriptor": "63616c6320202020636f6d41c05d5d01002b0100000000000000e2750c007b3f",
+    "extents": [
+      [
+        299,
+        2
+      ]
+    ],
+    "stored": "files/RES/calc.com"
+  },
+  {
+    "path": "RES/channel.com",
+    "size": 254,
+    "sha256": "c200ba122650ec08f0843f28b5c7e266b733f919a57e5752954cd24fe3096b79",
+    "descriptor": "6368616e6e656c20636f6d43c05dfe0000d5080000000000000025900600611f",
+    "extents": [
+      [
+        2261,
+        1
+      ]
+    ],
+    "stored": "files/RES/channel.com"
+  },
+  {
+    "path": "RES/dump.com",
+    "size": 544,
+    "sha256": "4b6dea8d9a79d625c17a4ddfe52b0e17d96753b84e79729711f0f4f62b75b39a",
+    "descriptor": "64756d7020202020636f6d43c05d200200770a00000000000000ea3b1f00531d",
+    "extents": [
+      [
+        2679,
+        3
+      ]
+    ],
+    "stored": "files/RES/dump.com"
+  },
+  {
+    "path": "RES/junc.com",
+    "size": 168,
+    "sha256": "8b43d258a0167b0a7a329454584ee77e5a7b0d21b78cff6dabda4a72f07d116f",
+    "descriptor": "6a756e6320202020636f6d43c05da80000d4080000000000000094ba01009821",
+    "extents": [
+      [
+        2260,
+        1
+      ]
+    ],
+    "stored": "files/RES/junc.com"
+  },
+  {
+    "path": "RES/set.com",
+    "size": 1685,
+    "sha256": "7a177cbd99f6a6f7d2c27b5b4195ef1d60df5fe398791d4ccb6087587132d5eb",
+    "descriptor": "7365742020202020636f6d43a861950600c40a00000000000000e61d1a007e23",
+    "extents": [
+      [
+        2756,
+        7
+      ]
+    ],
+    "stored": "files/RES/set.com"
+  },
+  {
+    "path": "RES/svres.com",
+    "size": 113,
+    "sha256": "f5c3a6180d0e397e0604c85032f158fff6fe506a025d646f81a5507c030cae52",
+    "descriptor": "7376726573202020636f6d43c05d710000b408000000000000009de000003d1b",
+    "extents": [
+      [
+        2228,
+        1
+      ]
+    ],
+    "stored": "files/RES/svres.com"
+  },
+  {
+    "path": "RES/EXT_mART.key",
+    "size": 1165,
+    "sha256": "e21a8fe56cf598abb202aef2b32f96eb6628d14378b1588189b356daad8ece49",
+    "descriptor": "4558545f6d4152546b65794300808d0400ae0a00000000000000f01b92585932",
+    "extents": [
+      [
+        2734,
+        5
+      ]
+    ],
+    "stored": "files/RES/EXT_mART.key"
+  },
+  {
+    "path": "RES/TASi.key",
+    "size": 961,
+    "sha256": "0168e70e300b45f204bd8e356d3661f399337a69be4881430843533d895a1001",
+    "descriptor": "54415369202020206b6579430080c10300ba0800000000000000a8724844b232",
+    "extents": [
+      [
+        2234,
+        4
+      ]
+    ],
+    "stored": "files/RES/TASi.key"
+  },
+  {
+    "path": "RES/TASiS.key",
+    "size": 957,
+    "sha256": "904ac21fac4581250fbdfa5a17dedd1a1e88aed007846f2dad6ff6c76977690e",
+    "descriptor": "54415369532020206b6579430080bd03005802000000000000002c75a3988e31",
+    "extents": [
+      [
+        600,
+        4
+      ]
+    ],
+    "stored": "files/RES/TASiS.key"
+  },
+  {
+    "path": "RES/key.mnu",
+    "size": 435,
+    "sha256": "d8ac4114dfecc38c568faa5e9c8eed2a72258d5b2ceaec46e18ad446f115eb15",
+    "descriptor": "6b657920202020206d6e75434aa4b30100170100000000000000024a5a006333",
+    "extents": [
+      [
+        279,
+        2
+      ]
+    ],
+    "stored": "files/RES/key.mnu"
+  },
+  {
+    "path": "RES/typ.mnu",
+    "size": 416,
+    "sha256": "8a1a5418a64f7f65859362416d5a7046623bb49ccae3834811b4f3e5233958cf",
+    "descriptor": "74797020202020206d6e75434aa4a001000f0100000000000000814d50006333",
+    "extents": [
+      [
+        271,
+        2
+      ]
+    ],
+    "stored": "files/RES/typ.mnu"
+  },
+  {
+    "path": "RES/bat.res",
+    "size": 352,
+    "sha256": "5c6382e376dcd3bfd9c71e7ec93e73f38703736d57be5872bf64341c4a1e85bc",
+    "descriptor": "62617420202020207265734350c36001000b010000000000000057550000c618",
+    "extents": [
+      [
+        267,
+        2
+      ]
+    ],
+    "stored": "files/RES/bat.res"
+  },
+  {
+    "path": "RES/calc.res",
+    "size": 72,
+    "sha256": "692a81ae9deb88706ac23a12caff061a829ee8e55e6d7980772632fcfb449eb9",
+    "descriptor": "63616c6320202020726573430000480000a50800000000000000bae300002220",
+    "extents": [
+      [
+        2213,
+        1
+      ]
+    ],
+    "stored": "files/RES/calc.res"
+  },
+  {
+    "path": "RES/coder.res",
+    "size": 249,
+    "sha256": "d9cf0349eafbf65315cc7ec12f4fb07ad28d6320253c1ec53322d18f0fa8de44",
+    "descriptor": "636f64657220202072657343a861f90000a40800000000000000b8a40000251a",
+    "extents": [
+      [
+        2212,
+        1
+      ]
+    ],
+    "stored": "files/RES/coder.res"
+  },
+  {
+    "path": "RES/contig.res",
+    "size": 178,
+    "sha256": "f514d2042fe451137b5ce7c5e2c31075769c55f8a1457fe8aeaf932cac7fea29",
+    "descriptor": "636f6e7469672020726573430000b200002c080000000000000045c60900591d",
+    "extents": [
+      [
+        2092,
+        1
+      ]
+    ],
+    "stored": "files/RES/contig.res"
+  },
+  {
+    "path": "RES/date+3.res",
+    "size": 299,
+    "sha256": "492308279627354363d4157c7b7996d849724b92ec37c5d5f0c9bff8cebb4627",
+    "descriptor": "646174652b3320207265734300102b0100070100000000000000189b05006520",
+    "extents": [
+      [
+        263,
+        2
+      ]
+    ],
+    "stored": "files/RES/date+3.res"
+  },
+  {
+    "path": "RES/dump.res",
+    "size": 652,
+    "sha256": "8e52827f3f88b6916b3c3fc56a62454a46580ba1349396da1cedbabd20f5d8f3",
+    "descriptor": "64756d702020202072657343c05d8c0200b80a00000000000000b80a1f00531d",
+    "extents": [
+      [
+        2744,
+        3
+      ]
+    ],
+    "stored": "files/RES/dump.res"
+  },
+  {
+    "path": "RES/gmen.res",
+    "size": 270,
+    "sha256": "ec799613dc83dd5c95ae4d9968691c8a9c24398f7a6bd92e809b7dfbc49cbbce",
+    "descriptor": "676d656e20202020726573435af20e0100030100000000000000f67a00009532",
+    "extents": [
+      [
+        259,
+        2
+      ]
+    ],
+    "stored": "files/RES/gmen.res"
+  },
+  {
+    "path": "RES/indi.res",
+    "size": 134,
+    "sha256": "6009b0ccaf29706f8bf82ef00e2a17c840be750fd2a0227494430290063b2eb8",
+    "descriptor": "696e6469202020207265734394a68600002b080000000000000041c700009b19",
+    "extents": [
+      [
+        2091,
+        1
+      ]
+    ],
+    "stored": "files/RES/indi.res"
+  },
+  {
+    "path": "RES/mkdir.res",
+    "size": 362,
+    "sha256": "16551940d60518fca1db2f0845d2bc7b1c39e5db189035c6496cfa6b6d511a5b",
+    "descriptor": "6d6b64697220202072657343c0f06a0100f30000000000000000fa6f00009532",
+    "extents": [
+      [
+        243,
+        2
+      ]
+    ],
+    "stored": "files/RES/mkdir.res"
+  },
+  {
+    "path": "RES/mon.res",
+    "size": 581,
+    "sha256": "1d227c52941608a634690d9e49e8dba635dc05f3172f6d4c767c26e329f35f66",
+    "descriptor": "6d6f6e20202020207265734315f0450200c10a00000000000000fe2d00006132",
+    "extents": [
+      [
+        2753,
+        3
+      ]
+    ],
+    "stored": "files/RES/mon.res"
+  },
+  {
+    "path": "RES/real_cl.res",
+    "size": 428,
+    "sha256": "b80ad6f0576c40adbc01df9fec357f8b3fea2420956d3483dd0a3827f6b6235e",
+    "descriptor": "7265616c5f636c20726573410080ac0100eb00000000000000006a430c00b84e",
+    "extents": [
+      [
+        235,
+        2
+      ]
+    ],
+    "stored": "files/RES/real_cl.res"
+  },
+  {
+    "path": "RES/ren.res",
+    "size": 262,
+    "sha256": "0d07cc5be522c9d31bcae31eda8c67dd8654c486fc0ec88dd33238884204d877",
+    "descriptor": "72656e20202020207265734350c3060100db0000000000000000de8b0300d220",
+    "extents": [
+      [
+        219,
+        2
+      ]
+    ],
+    "stored": "files/RES/ren.res"
+  },
+  {
+    "path": "RES/scan.res",
+    "size": 383,
+    "sha256": "86ce2aa03eb362638db0726305d17e1679a14d4bb34a6a47701e086366739efb",
+    "descriptor": "7363616e202020207265734300007f0100d70000000000000000e87e1b005922",
+    "extents": [
+      [
+        215,
+        2
+      ]
+    ],
+    "stored": "files/RES/scan.res"
+  },
+  {
+    "path": "RES/tag.res",
+    "size": 272,
+    "sha256": "eaf5154f83f15e6fc6b4b592944da985dfa1a0bd483c4e5cd20ac4218f82080c",
+    "descriptor": "7461672020202020726573430080100100cf0000000000000000587ae0650333",
+    "extents": [
+      [
+        207,
+        2
+      ]
+    ],
+    "stored": "files/RES/tag.res"
+  },
+  {
+    "path": "RES/univ.res",
+    "size": 321,
+    "sha256": "3d9a99f9e08200306f5ccc71f6b34d89694f171be4f4396ced1e6fec221b97ce",
+    "descriptor": "756e6976202020207265734350c3410100f30200000000000000017506005922",
+    "extents": [
+      [
+        755,
+        2
+      ]
+    ],
+    "stored": "files/RES/univ.res"
+  },
+  {
+    "path": "RES/TASiS.typ",
+    "size": 24,
+    "sha256": "422458e79a42ca6207ac7ff3985744a0958e1bbaaaea6cf7f8be9fc01552fb8a",
+    "descriptor": "54415369532020207479704342f2180000260800000000000000daf800009532",
+    "extents": [
+      [
+        2086,
+        1
+      ]
+    ],
+    "stored": "files/RES/TASiS.typ"
+  },
+  {
+    "path": "RES/eir23.typ",
+    "size": 119,
+    "sha256": "cffd615180140bfc453d2c4bf9edbe4f16e1fd080dd2107cc6235f4f511c1129",
+    "descriptor": "656972323320202074797043f6b1770000aa0500000000000000fdc30000591b",
+    "extents": [
+      [
+        1450,
+        1
+      ]
+    ],
+    "stored": "files/RES/eir23.typ"
+  },
+  {
+    "path": "RES/esc.typ",
+    "size": 24,
+    "sha256": "77e74c57a9725c84009fd3b0f6a22ec2b492e44860b4383cb8370d83477aaf3e",
+    "descriptor": "6573632020202020747970432af21800000d0700000000000000e3f800009532",
+    "extents": [
+      [
+        1805,
+        1
+      ]
+    ],
+    "stored": "files/RES/esc.typ"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/VTRDSOFT/vtrdsoft.hlp",
+    "size": 114,
+    "sha256": "6de8b221aa3f72c0b4a1627b72d86f98c62be9d2b361349bf5e310174054e2ee",
+    "descriptor": "76747264736f6674686c704100007200009e090000000000000043c10100d84e",
+    "extents": [
+      [
+        2462,
+        1
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/VTRDSOFT/vtrdsoft.hlp"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/fdi2img.com",
+    "size": 1212,
+    "sha256": "301dc8aa37770354b16764ae0125f6f17633b4f194450e5b5feda6fb53cb0d74",
+    "descriptor": "66646932696d6720636f6d431a8cbc04007b090000000000000069288b017b3f",
+    "extents": [
+      [
+        2427,
+        5
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/fdi2img.com"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/ima2flp.com",
+    "size": 2113,
+    "sha256": "7bb5a3a5382fa4bcef18b79a894f4e099fe212d39614bef4bd6b39b5d0218ce9",
+    "descriptor": "696d6132666c7020636f6d43df6f410800800900000000000000c3b609013a3d",
+    "extents": [
+      [
+        2432,
+        9
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/ima2flp.com"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/img2fdi.com",
+    "size": 1251,
+    "sha256": "b9be65e99e468ae2f53c8131fe0801cd610509ea37054176528c1aa10aebd3b7",
+    "descriptor": "696d673266646920636f6d431b8ce30400890900000000000000742586017b3f",
+    "extents": [
+      [
+        2441,
+        5
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/img2fdi.com"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/ldtrd.com",
+    "size": 1310,
+    "sha256": "f19e4a6cf4fcb9b7b3ce94bfe47ca973062836997a3ba7a5805b1fbed82ecdd0",
+    "descriptor": "6c64747264202020636f6d43c05d1e05008e090800000000000049c800003033",
+    "extents": [
+      [
+        2446,
+        6
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/ldtrd.com"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/savtrd.com",
+    "size": 591,
+    "sha256": "ee1799fedaceb21843a45ff6134c243dc1ba5c2a1180782a650a3d5fa92e324f",
+    "descriptor": "7361767472642020636f6d43c05d4f02009409080000000000004d2500004e33",
+    "extents": [
+      [
+        2452,
+        3
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/savtrd.com"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/scl2img.com",
+    "size": 772,
+    "sha256": "2f1aaeed261040b17876383d08ad528f1e235678b43f3be8e4e6bf70028ac0fa",
+    "descriptor": "73636c32696d6720636f6d43c05d040300c10808000000000000a2dc6d003c36",
+    "extents": [
+      [
+        2241,
+        4
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/scl2img.com"
+  },
+  {
+    "path": "MY_PROGS/VTRDOS/vtrdset.com",
+    "size": 681,
+    "sha256": "b8a5ddc02bfcf6eab4d19f3b915e7f121c03d15d99b96c8f0491c3c9b00e2ce7",
+    "descriptor": "7674726473657420636f6d43c05da902009b0908000000000000c9301600b246",
+    "extents": [
+      [
+        2459,
+        3
+      ]
+    ],
+    "stored": "files/MY_PROGS/VTRDOS/vtrdset.com"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/ay_play.com",
+    "size": 3167,
+    "sha256": "1f1b8c790475c81b072c08552c9d4482acb92990110cddf295b5bd5434911400",
+    "descriptor": "61795f706c617920636f6d43c05d5f0c009f0900000000000000393ed601833f",
+    "extents": [
+      [
+        2463,
+        13
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/ay_play.com"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/tfmplay.com",
+    "size": 2467,
+    "sha256": "d707e98d0561fbc7077a3a6959b7ceb881e678625558425c1b9e444560051e96",
+    "descriptor": "74666d706c617920636f6d43c05da30900ac0900000000000000fc7aaa009d3c",
+    "extents": [
+      [
+        2476,
+        10
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/tfmplay.com"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/21.plr",
+    "size": 2881,
+    "sha256": "8b1c14c17f463138e0935906aa691eef3cce7a71975b684d0c99443f3e48ade8",
+    "descriptor": "3231202020202020706c72430070410b00b60900000000000000a8d600005833",
+    "extents": [
+      [
+        2486,
+        12
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/21.plr"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/33.plr",
+    "size": 3328,
+    "sha256": "9a93c2324b9e8edca53c258b68d7f88020406706134a024a18132ad5e55df587",
+    "descriptor": "3333202020202020706c72430070000d00c20900000000000000481700005833",
+    "extents": [
+      [
+        2498,
+        13
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/33.plr"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/p2.plr",
+    "size": 3243,
+    "sha256": "daccf1de8b895f7f6571373e9703cc1940472347ab388bf27fc7938c7b279f02",
+    "descriptor": "7032202020202020706c72430070ab0c00cf090000000000000064f600005833",
+    "extents": [
+      [
+        2511,
+        13
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/p2.plr"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/p4.plr",
+    "size": 3234,
+    "sha256": "95b93524ffb2293618d3031103722fcd2b799d89c5a95e63bb3b78274fb4427c",
+    "descriptor": "7034202020202020706c72430070a20c00dc090000000000000058f700005833",
+    "extents": [
+      [
+        2524,
+        13
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/p4.plr"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/st.plr",
+    "size": 1340,
+    "sha256": "fb4bd3944e9a7ad9b7014cd0c123cd8692bb6542fda04bad5ae5f298b37cba01",
+    "descriptor": "7374202020202020706c724300703c0500e90900000000000000e11c00005833",
+    "extents": [
+      [
+        2537,
+        6
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/st.plr"
+  },
+  {
+    "path": "MY_PROGS/AY_PLAY/tp.plr",
+    "size": 2152,
+    "sha256": "bc9223eafcc3d2aede461ef2df1d9ee3f6bd8e6a94541ea6c1c14be3409a8884",
+    "descriptor": "7470202020202020706c72430070680800ef0900000000000000c60f00005833",
+    "extents": [
+      [
+        2543,
+        9
+      ]
+    ],
+    "stored": "files/MY_PROGS/AY_PLAY/tp.plr"
+  },
+  {
+    "path": "MY_PROGS/FIDOSOFT/ansiview.com",
+    "size": 4958,
+    "sha256": "793fc3542645cc57fb5f8f2e291675f30755f9b35a3bfba5c1aae6e5fc6f0a78",
+    "descriptor": "616e736976696577636f6d41c05d5e1300f809080000000000000c6a0c00da4e",
+    "extents": [
+      [
+        2552,
+        20
+      ]
+    ],
+    "stored": "files/MY_PROGS/FIDOSOFT/ansiview.com"
+  },
+  {
+    "path": "MY_PROGS/FIDOSOFT/dehobeta.com",
+    "size": 673,
+    "sha256": "0a622688f70b447e61a4b51db4dd4f8c2b92c24ccf04333890859deb21c58b54",
+    "descriptor": "6465686f62657461636f6d41c05da102000c0a0000000000000062fe00005823",
+    "extents": [
+      [
+        2572,
+        3
+      ]
+    ],
+    "stored": "files/MY_PROGS/FIDOSOFT/dehobeta.com"
+  },
+  {
+    "path": "MY_PROGS/FIDOSOFT/hobeta.com",
+    "size": 556,
+    "sha256": "90ae5cd406577f3437088171c437623bb14a43c30c83d9832ccdc19a47f31236",
+    "descriptor": "686f626574612020636f6d4100602c02000f0a00000000000000aa3c00003924",
+    "extents": [
+      [
+        2575,
+        3
+      ]
+    ],
+    "stored": "files/MY_PROGS/FIDOSOFT/hobeta.com"
+  },
+  {
+    "path": "MY_PROGS/FIDOSOFT/join.com",
+    "size": 591,
+    "sha256": "d809785b37d88d3cd6c7dc19d8147b25feb7eac20a9e63421cdb118f80679e95",
+    "descriptor": "6a6f696e20202020636f6d41c05d4f0200120a00000000000000a70d00003924",
+    "extents": [
+      [
+        2578,
+        3
+      ]
+    ],
+    "stored": "files/MY_PROGS/FIDOSOFT/join.com"
+  },
+  {
+    "path": "MY_PROGS/FIDOSOFT/tap2hob.com",
+    "size": 1263,
+    "sha256": "c4cae5f832212af6f2cfeb5e865785cac7185bedb4d5fad24b46eca91da1ea14",
+    "descriptor": "74617032686f6220636f6d41c05def0400150a000000000000009a2200002e26",
+    "extents": [
+      [
+        2581,
+        5
+      ]
+    ],
+    "stored": "files/MY_PROGS/FIDOSOFT/tap2hob.com"
+  },
+  {
+    "path": "MY_PROGS/FIDOSOFT/uudc.com",
+    "size": 668,
+    "sha256": "fcd5ee1eda80f1f704b025c6f42836a334c5315337804584481f101ef7b137cd",
+    "descriptor": "7575646320202020636f6d41c05d9c02001a0a00000000000000f80700005b27",
+    "extents": [
+      [
+        2586,
+        3
+      ]
+    ],
+    "stored": "files/MY_PROGS/FIDOSOFT/uudc.com"
+  },
+  {
+    "path": "MY_PROGS/FIDOSOFT/uuencode.com",
+    "size": 1474,
+    "sha256": "a7443ba09e4886a6749a6293bfa139d2dc459d7caf4a76964cc4c4c6dd5c19fb",
+    "descriptor": "7575656e636f6465636f6d41c05dc205001d0a0000000000000096c600005823",
+    "extents": [
+      [
+        2589,
+        6
+      ]
+    ],
+    "stored": "files/MY_PROGS/FIDOSOFT/uuencode.com"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/cdplayer.bat",
+    "size": 13,
+    "sha256": "4f5e045914ccd13eef0753ed1520fe4d46570352696b21f1622f11ff01b8b73a",
+    "descriptor": "6364706c617965726261744300000d0000230a00000000000000d9fb01005c35",
+    "extents": [
+      [
+        2595,
+        1
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/cdplayer.bat"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/cdimg.blk",
+    "size": 1055,
+    "sha256": "f0df2f6baf22ce3a93023d06a8e13ed6b2bf0c395764bfff060ba3f935f2ef9d",
+    "descriptor": "6364696d67202020626c6b4100801f0400240a00000000000000c636cf82c94e",
+    "extents": [
+      [
+        2596,
+        5
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/cdimg.blk"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/cdboot.com",
+    "size": 1155,
+    "sha256": "bd2ae1128cca371972dbc96e7b035ca25e821f6cb0f155f79cac347e1d1e5024",
+    "descriptor": "6364626f6f742020636f6d430048830400290a000000000000005f2600000135",
+    "extents": [
+      [
+        2601,
+        5
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/cdboot.com"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/cdcopy.com",
+    "size": 4106,
+    "sha256": "8e77c7739357c18d7bb085e62b11fa9a90362ef00cfb0baaeabacb968d439994",
+    "descriptor": "6364636f70792020636f6d41c05d0a10002e0a080000000000004428ae60c74e",
+    "extents": [
+      [
+        2606,
+        17
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/cdcopy.com"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/cdplayer.com",
+    "size": 4561,
+    "sha256": "b2446c5f889e64cc9fba2544a7270fa9612a927f351ea7a1c51643c8b1ebcdc7",
+    "descriptor": "6364706c61796572636f6d41c05dd111003f0a080000000000003c941300c94e",
+    "extents": [
+      [
+        2623,
+        18
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/cdplayer.com"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/cdtune.com",
+    "size": 4722,
+    "sha256": "31317920aefdaf96dca73c858c67014be34a1df657456ecc0b0be60a07ef3f18",
+    "descriptor": "636474756e652020636f6d43c05d721200510a080000000000003a0e28002d46",
+    "extents": [
+      [
+        2641,
+        19
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/cdtune.com"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/cdcopy.ink",
+    "size": 96,
+    "sha256": "cd9d7c8139b82a64f3b46c077939ba61c18249db028952d75bed41269984463b",
+    "descriptor": "6364636f70792020696e6b410000600000640a0000000000000064d60000bd4e",
+    "extents": [
+      [
+        2660,
+        1
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/cdcopy.ink"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/autorun.zx1",
+    "size": 1922,
+    "sha256": "7884756b814d0aea35cabda9b3de837707dcb1fabcd75168d5674b81673bc387",
+    "descriptor": "6175746f72756e207a7831030000820700650a00000000000000ddc800002435",
+    "extents": [
+      [
+        2662,
+        8
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/autorun.zx1"
+  },
+  {
+    "path": "MY_PROGS/CD_SOFT/autorun.zx2",
+    "size": 1670,
+    "sha256": "b4dbfac93954449f666976f5e0824fb4f5fcfeb01dbf9db676e1ba39ba2d5c7d",
+    "descriptor": "6175746f72756e207a78324300608606006e0a00000000000000772763005a46",
+    "extents": [
+      [
+        2670,
+        7
+      ]
+    ],
+    "stored": "files/MY_PROGS/CD_SOFT/autorun.zx2"
+  },
+  {
+    "path": "MY_PROGS/ansi_tas.ans",
+    "size": 33937,
+    "sha256": "bdd6ff91da0ef721e12d44386cb42f0437fc1f108f439783625263f7052a8016",
+    "descriptor": "616e73695f746173616e73010000918400ef080000000000000000000000ca4e",
+    "extents": [
+      [
+        1952,
+        133
+      ]
+    ],
+    "stored": "files/MY_PROGS/ansi_tas.ans"
+  },
+  {
+    "path": "MY_PROGS/testsys.com",
+    "size": 241,
+    "sha256": "58e3c3ae142dafd358cefc26cb16934d24214373f3c0623f0e5c0a77e2432367",
+    "descriptor": "7465737473797320636f6d43c05df1000075090000000000000076bf11002b33",
+    "extents": [
+      [
+        2421,
+        1
+      ]
+    ],
+    "stored": "files/MY_PROGS/testsys.com"
+  },
+  {
+    "path": "MY_PROGS/tfmblock.com",
+    "size": 13,
+    "sha256": "32174de367e6ebc6181e5cbba6f2e61125fa8850c25f3ab71c150a999a3a3263",
+    "descriptor": "74666d626c6f636b636f6d43c05d0d000076090000000000000010f702009d3c",
+    "extents": [
+      [
+        2422,
+        1
+      ]
+    ],
+    "stored": "files/MY_PROGS/tfmblock.com"
+  },
+  {
+    "path": "MY_PROGS/zastavka.com",
+    "size": 1000,
+    "sha256": "5bea39472220156257882cd0d948650d2e5364ffa609dba21b0bdefdaed5052e",
+    "descriptor": "7a61737461766b61636f6d43c05de80300770900000000000000db263d002933",
+    "extents": [
+      [
+        2423,
+        4
+      ]
+    ],
+    "stored": "files/MY_PROGS/zastavka.com"
+  },
+  {
+    "path": "MY_DOCS/ЯРЛЫКИ/demo.tag",
+    "size": 54,
+    "sha256": "a71ef991beeed4112ff2fafdc1baa8fd42c0d598a1a3321ac4c641decf6fb72e",
+    "descriptor": "64656d6f20202020746167430000360000750a08000000000000cce40e007b32",
+    "extents": [
+      [
+        2677,
+        1
+      ]
+    ],
+    "stored": "files/MY_DOCS/ЯРЛЫКИ/demo.tag"
+  },
+  {
+    "path": "MY_DOCS/ЯРЛЫКИ/demo2.tag",
+    "size": 54,
+    "sha256": "4bb29fa0637be486671471599165c4fbd326e4a20af09b80bd0036ffd51d7070",
+    "descriptor": "64656d6f32202020746167430000360000760a0800000000000094e811006333",
+    "extents": [
+      [
+        2678,
+        1
+      ]
+    ],
+    "stored": "files/MY_DOCS/ЯРЛЫКИ/demo2.tag"
+  },
+  {
+    "path": "MY_SOFT/MY_SYST/UCDB/ucdb.ask",
+    "size": 50,
+    "sha256": "14acc95207aeb83047b7f8e7f848e4e5540d00178dc757d21cd48da6e0a7bb17",
+    "descriptor": "756364622020202061736b430000320000a8050000000000000002f50700de3e",
+    "extents": [
+      [
+        1448,
+        1
+      ]
+    ],
+    "stored": "files/MY_SOFT/MY_SYST/UCDB/ucdb.ask"
+  },
+  {
+    "path": "MY_SOFT/MY_SYST/UCDB/ucdb.bat",
+    "size": 313,
+    "sha256": "26d16a8dc7f42035862dd7d451802f3451b546a88370b6637ead43feba2ee7e7",
+    "descriptor": "7563646220202020626174410000390100370100000000000000a6da1300d74e",
+    "extents": [
+      [
+        311,
+        2
+      ]
+    ],
+    "stored": "files/MY_SOFT/MY_SYST/UCDB/ucdb.bat"
+  },
+  {
+    "path": "MY_SOFT/MY_SYST/UCDB/ucdb.com",
+    "size": 551,
+    "sha256": "0aaf0f9fc7ca7e52bec65588356c6b17be989c87d26fdf79ee31ff4a3b525829",
+    "descriptor": "7563646220202020636f6d41c05d2702007a0a000000000000005f621e005c35",
+    "extents": [
+      [
+        2682,
+        3
+      ]
+    ],
+    "stored": "files/MY_SOFT/MY_SYST/UCDB/ucdb.com"
+  },
+  {
+    "path": "MY_SOFT/MY_SYST/STS.exe",
+    "size": 12310,
+    "sha256": "50e239ea5a2f8e15ea01d1c9a267b89611a134dea04414a693410a70837a0458",
+    "descriptor": "53545320202020206578654300061630007d0a0000000000000047350000ec30",
+    "extents": [
+      [
+        2685,
+        49
+      ]
+    ],
+    "stored": "files/MY_SOFT/MY_SYST/STS.exe"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_a.bat",
+    "size": 226,
+    "sha256": "cc26b29f3b9c20722f2c24b9824f408b27c094ac1902bd117d5dd02c3e6ef8f7",
+    "descriptor": "6469736b5f612020626174410000e20000910700000000000000afb70400fe4e",
+    "extents": [
+      [
+        1937,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_a.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_b.bat",
+    "size": 226,
+    "sha256": "2ff0c29c1af2363f0cc8c5c587f03bc99f0215d52bfd1cb6d95947eb76f19ff6",
+    "descriptor": "6469736b5f622020626174410000e20000900700000000000000abb70500fe4e",
+    "extents": [
+      [
+        1936,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_b.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_c.bat",
+    "size": 226,
+    "sha256": "2a37154a6506b57af3e526b98c9b64e7c18e8379745e0cddd7f686c857dac50c",
+    "descriptor": "6469736b5f632020626174410000e200008f0700000000000000a7b70600fe4e",
+    "extents": [
+      [
+        1935,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_c.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_d.bat",
+    "size": 226,
+    "sha256": "6915bac3a1dacdca8f5fa5d2890ad4839726f7316f8e486610afc19cb0c52a25",
+    "descriptor": "6469736b5f642020626174410000e20000640600000000000000a3b70600fe4e",
+    "extents": [
+      [
+        1636,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_d.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_e.bat",
+    "size": 226,
+    "sha256": "ae5c97197c7d6a13f46b0a494bb582048a0e13a0813afea43031d5ebc3e4d833",
+    "descriptor": "6469736b5f652020626174410000e200006306000000000000009fb70700fe4e",
+    "extents": [
+      [
+        1635,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_e.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_f.bat",
+    "size": 226,
+    "sha256": "19bbe1b486af68594f0fcd0bd964522f2ff6df444ccd429b3d853e9af259e734",
+    "descriptor": "6469736b5f662020626174410000e200006206000000000000009bb70800fe4e",
+    "extents": [
+      [
+        1634,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_f.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_g.bat",
+    "size": 226,
+    "sha256": "f560333c97da37b3af31f79eba0f4a4cc0b2e27a000e64b768f60e0731781733",
+    "descriptor": "6469736b5f672020626174410000e2000061060000000000000097b70900fe4e",
+    "extents": [
+      [
+        1633,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_g.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_h.bat",
+    "size": 226,
+    "sha256": "82bc7705bce2a8e021f5a7da7742561e93a207ab84519f4cb40602b8521143a1",
+    "descriptor": "6469736b5f682020626174410000e200005f060000000000000093b70a00fe4e",
+    "extents": [
+      [
+        1631,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_h.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_cm.bat",
+    "size": 360,
+    "sha256": "7cc29b913460b97a7cb8247f42bcf8da0157f002958d2855d7c3a234bdaa9085",
+    "descriptor": "64726976655f636d6261740100006801005e060000000000000000880b00fe4e",
+    "extents": [
+      [
+        1628,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_cm.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_cs.bat",
+    "size": 360,
+    "sha256": "7fd8a1fdec652c999c804eddee39db6c087581e1a0e165939dbe330b017e6578",
+    "descriptor": "64726976655f63736261740100006801005b0600000000000000ee870900fe4e",
+    "extents": [
+      [
+        1625,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_cs.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_lm.bat",
+    "size": 360,
+    "sha256": "07a2915ed9ecf93a3f2c810b99954c0aac00cb36b2ffc85297f34f9979c56f32",
+    "descriptor": "64726976655f6c6d6261740100006801005806000000000000001b880800fe4e",
+    "extents": [
+      [
+        1622,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_lm.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_ls.bat",
+    "size": 360,
+    "sha256": "71f4a40ad3a7b3bec4e3ca6aa092e87d9fd53b61adff6390475f040774ac454e",
+    "descriptor": "64726976655f6c7362617401000068010055060000000000000009880a00fe4e",
+    "extents": [
+      [
+        1619,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_ls.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_a.bat",
+    "size": 8,
+    "sha256": "dcd8708d39193e44ffc5aea3b58b5544491f3ee5da33401a2dd3b61cd26db755",
+    "descriptor": "64736b5f6120202062617441000008000052060000000000000061fe0300e74e",
+    "extents": [
+      [
+        1618,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_a.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_b.bat",
+    "size": 8,
+    "sha256": "34690aeb2f2fcdd21aee8f68a570c0fd02c1cfbe5a44caaad6924929d189221a",
+    "descriptor": "64736b5f6220202062617441000008000051060000000000000060fe0500e74e",
+    "extents": [
+      [
+        1617,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_b.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_c.bat",
+    "size": 8,
+    "sha256": "7a4de1bc89e720d897b44f01a3f14ffbbb480afa5c0e1a6517295f3ecf81dd25",
+    "descriptor": "64736b5f632020206261744100000800005006000000000000005ffe0600e74e",
+    "extents": [
+      [
+        1616,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_c.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_d.bat",
+    "size": 8,
+    "sha256": "92047b8f8c39ba5f5168379e27acac2b864abe8d4af3280dbea7c17718ca6212",
+    "descriptor": "64736b5f642020206261744100000800004e06000000000000005efe0600e74e",
+    "extents": [
+      [
+        1614,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_d.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_e.bat",
+    "size": 8,
+    "sha256": "f9518ef841e5084f4166b8276e3a8fa17f5ad7bb38682e1e341892a41e94a30a",
+    "descriptor": "64736b5f652020206261744100000800004d06000000000000005dfe0700e74e",
+    "extents": [
+      [
+        1613,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_e.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_f.bat",
+    "size": 8,
+    "sha256": "adf44e0408b3c756b22b296eec9b35c5eb7c315d2e768e9a781a4823caf10555",
+    "descriptor": "64736b5f662020206261744100000800004c06000000000000005cfe0800e74e",
+    "extents": [
+      [
+        1612,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_f.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_g.bat",
+    "size": 8,
+    "sha256": "4a691e6214483fb3edb34aab6dcbada2ee0fa703868c720e844c00119ccc3101",
+    "descriptor": "64736b5f672020206261744100000800004b06000000000000005bfe0900e74e",
+    "extents": [
+      [
+        1611,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_g.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/dsk_h.bat",
+    "size": 8,
+    "sha256": "233f4bc22372ca539af0b59525ab31a871dcf29a9465a5241bca3fc463868780",
+    "descriptor": "64736b5f682020206261744100000800004a06000000000000005afe0a00e74e",
+    "extents": [
+      [
+        1610,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/dsk_h.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/setdrvcm.bat",
+    "size": 171,
+    "sha256": "02a5b19a77d96c623127c38c1a67aae4270588af6747613f6b60c3b7cb628223",
+    "descriptor": "736574647276636d626174410000ab000049060000000000000004c90b00fe4e",
+    "extents": [
+      [
+        1609,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/setdrvcm.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/setdrvcs.bat",
+    "size": 171,
+    "sha256": "e958292cfd62f0ab78428b7ebd7d3141a3ff3cbee274a1e87d618e4faae583ec",
+    "descriptor": "7365746472766373626174410000ab0000480600000000000000f8c80c00fe4e",
+    "extents": [
+      [
+        1608,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/setdrvcs.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/setdrvlm.bat",
+    "size": 171,
+    "sha256": "a888e6c94e715a1baa2a3bae93612f33236b113e6f9246a9be7b5c32f0b7a286",
+    "descriptor": "7365746472766c6d626174410000ab000047060000000000000031c90d00fe4e",
+    "extents": [
+      [
+        1607,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/setdrvlm.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/setdrvls.bat",
+    "size": 171,
+    "sha256": "e1672664d0cd6c3c42b445babb7acef45ec1e76a19140ee57a3a88a6a62c340e",
+    "descriptor": "7365746472766c73626174410000ab000045060000000000000025c90e00fe4e",
+    "extents": [
+      [
+        1605,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/setdrvls.bat"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_a.mnu",
+    "size": 1262,
+    "sha256": "a6121fbca5f19014b73a621b62f074d5a38f8d450be39338959671b0d6cc458c",
+    "descriptor": "6469736b5f6120206d6e75410000ee040040060000000000000034198c00f74e",
+    "extents": [
+      [
+        1600,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_a.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_b.mnu",
+    "size": 1263,
+    "sha256": "7ac2ba636e3455936033f669dbbdaade9e937779c468d856fc4098be6917f46b",
+    "descriptor": "6469736b5f6220206d6e75410000ef04003b060000000000000052188d00f74e",
+    "extents": [
+      [
+        1595,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_b.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_c.mnu",
+    "size": 1262,
+    "sha256": "50e5697206a0596f48594186e50b8fc8f77584b078cbe2cbe4695a7ad5898088",
+    "descriptor": "6469736b5f6320206d6e75410000ee040036060000000000000032198d00f74e",
+    "extents": [
+      [
+        1590,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_c.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_d.mnu",
+    "size": 1262,
+    "sha256": "5534e1ef26471a6b8d26582aaf57847d9749bb40d4768e5b8e802ee080a7ab3e",
+    "descriptor": "6469736b5f6420206d6e75410000ee040031060000000000000031198e00f74e",
+    "extents": [
+      [
+        1585,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_d.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_e.mnu",
+    "size": 1262,
+    "sha256": "f993aadfd6dca97359ee5936b1fee6a5fef84db1470b1ad0ad4bd72a80bd6ab8",
+    "descriptor": "6469736b5f6520206d6e75410000ee04002c060000000000000030198f00f74e",
+    "extents": [
+      [
+        1580,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_e.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_f.mnu",
+    "size": 1262,
+    "sha256": "1449aa459a6c888f1866c8a26b2a3c656e92fbccea2ab9a4f19fd00b196b14cf",
+    "descriptor": "6469736b5f6620206d6e75410000ee04002706000000000000002f199000f74e",
+    "extents": [
+      [
+        1575,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_f.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_g.mnu",
+    "size": 1262,
+    "sha256": "c15be6ed82a2262197b3af1a5ae7b4a057468ad2f34fc73ac9cd91742835e989",
+    "descriptor": "6469736b5f6720206d6e75410000ee04002206000000000000002e199200f74e",
+    "extents": [
+      [
+        1570,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_g.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/disk_h.mnu",
+    "size": 1263,
+    "sha256": "153c456bd57d80b59db4efa62a11fec954ef3af4ca7cc84319fbe0d17e4c3d6c",
+    "descriptor": "6469736b5f6820206d6e75410000ef04001c060000000000000006199200f74e",
+    "extents": [
+      [
+        1564,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/disk_h.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_cm.mnu",
+    "size": 760,
+    "sha256": "e76fb1c46e85bc0fc2b1876cca41cb9f470742b38a82ed1fd915477cdb249f8f",
+    "descriptor": "64726976655f636d6d6e75010000f802001b060000000000000072f89600f74e",
+    "extents": [
+      [
+        1560,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_cm.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_cs.mnu",
+    "size": 760,
+    "sha256": "d54cc12a069e10a2e2a2dd15b5c5db3a0e199fbcd9a0ded1f5f8f08fac3c9a13",
+    "descriptor": "64726976655f63736d6e75010000f802001706000000000000006ef89800f74e",
+    "extents": [
+      [
+        1556,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_cs.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_lm.mnu",
+    "size": 760,
+    "sha256": "04df547f0e23112680eae521aeff3282d72e46edd1b9b30ac66cbfd5b75fa31e",
+    "descriptor": "64726976655f6c6d6d6e75010000f8020013060000000000000070f89700f74e",
+    "extents": [
+      [
+        1552,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_lm.mnu"
+  },
+  {
+    "path": "INSTALL/CHANGES/drive_ls.mnu",
+    "size": 760,
+    "sha256": "b8091a03c0b3a38de5be972ee3c3f2eda954baf53be509d301ecca2539b92b85",
+    "descriptor": "64726976655f6c736d6e75010000f802000f06000000000000006cf89900f74e",
+    "extents": [
+      [
+        1548,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/CHANGES/drive_ls.mnu"
+  },
+  {
+    "path": "INSTALL/ROOT/autoexec.bat",
+    "size": 184,
+    "sha256": "5ca448bebbba147193318023b9208a44a7da0e82508fc11685ab47fb982ee17e",
+    "descriptor": "6175746f65786563626174410000b800000b06000000000000004ab93c00fc4e",
+    "extents": [
+      [
+        1547,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/ROOT/autoexec.bat"
+  },
+  {
+    "path": "INSTALL/ROOT/start.mnu",
+    "size": 556,
+    "sha256": "8e6face1aa5a690d7adbc9e1ca9e50a96bc03b72ad6e3e4aa68e9b3036128811",
+    "descriptor": "73746172742020206d6e75014aa42c02000a060000000000000080284200d74e",
+    "extents": [
+      [
+        1543,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/ROOT/start.mnu"
+  },
+  {
+    "path": "INSTALL/ROOT/extent.txt",
+    "size": 1270,
+    "sha256": "47e06cc9858e51c36ab678e6d4d5837582f5756fa1304135e84a674575a14bd9",
+    "descriptor": "657874656e742020747874410000f604000206000000000000008f63aabb9b4e",
+    "extents": [
+      [
+        1538,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/ROOT/extent.txt"
+  },
+  {
+    "path": "INSTALL/ROOT/cd_start.tag",
+    "size": 257,
+    "sha256": "bf060a9cc10e027512be8e8cf3623122e19bdbc4689f3723bb56a6b9f9ec92d2",
+    "descriptor": "63645f7374617274746167010000010100010608000000000000e9e90c00d74e",
+    "extents": [
+      [
+        1535,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/ROOT/cd_start.tag"
+  },
+  {
+    "path": "INSTALL/ROOT/go2music.tag",
+    "size": 63,
+    "sha256": "23a635744a7ee0219f1b83cd2042ebf30dbf0e59f6c70e25fc96eb3f92fa6a88",
+    "descriptor": "676f326d757369637461674100003f0000fe050800000000000066e10200ff4e",
+    "extents": [
+      [
+        1534,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/ROOT/go2music.tag"
+  },
+  {
+    "path": "INSTALL/INFORM/cls.ans",
+    "size": 283,
+    "sha256": "87cd11cbe4724c7ef69c942c48d010fa85d10174f3eeb809696ff8d15445daaf",
+    "descriptor": "636c732020202020616e730100001b0100fd050000000000000091b20a00f64e",
+    "extents": [
+      [
+        1531,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/cls.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/cls2.ans",
+    "size": 191,
+    "sha256": "c466ff0d5f16706ecc603672f5fd06114df232615e6530310dd871cf95198fa4",
+    "descriptor": "636c733220202020616e73410000bf0000fa0500000000000000b8d60600f54e",
+    "extents": [
+      [
+        1530,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/cls2.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/inflb01.ans",
+    "size": 432,
+    "sha256": "eaf3bb33041ccfaa190b895704ff93c05f2bf7780a15ab5f9cbed549bd71d5d3",
+    "descriptor": "696e666c62303120616e73410000b00100f805000000000000008d520100f74e",
+    "extents": [
+      [
+        1528,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/inflb01.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/inflb02.ans",
+    "size": 673,
+    "sha256": "b4c0cc7b27abed057d498c88f4af866a643ca47de1aa6596ca4698f021636cd1",
+    "descriptor": "696e666c62303220616e73010000a10200f70500000000000000ecce0100f74e",
+    "extents": [
+      [
+        1524,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/inflb02.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/inflb03.ans",
+    "size": 630,
+    "sha256": "6beb75449cc84a120f58602146e3a5c37f55fb004da75b193b941926cdfd2f2d",
+    "descriptor": "696e666c62303320616e73410000760200f1050000000000000016ec0100f74e",
+    "extents": [
+      [
+        1521,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/inflb03.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/inflb04.ans",
+    "size": 889,
+    "sha256": "fd8c08292aa254df30262322804e7f0071ff64d96d68fbe7d1986b6d3306243d",
+    "descriptor": "696e666c62303420616e73410000790300ed0500000000000000f0550200fb4e",
+    "extents": [
+      [
+        1517,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/inflb04.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/inflb05.ans",
+    "size": 469,
+    "sha256": "6659f67ade997f4ad5d133e87437e5e3a46b3f59fc3eba3948abbdde608861d6",
+    "descriptor": "696e666c62303520616e73010000d50100ec050000000000000063420100f74e",
+    "extents": [
+      [
+        1514,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/inflb05.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos01.ans",
+    "size": 637,
+    "sha256": "446b0e14b0a8f0b76af323b0b20ab37b0eeea3e11ba22955c2610e4a5f39acd7",
+    "descriptor": "696e666f73303120616e730100007d0200e805000000000000008eef0100f74e",
+    "extents": [
+      [
+        1509,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos01.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos02.ans",
+    "size": 527,
+    "sha256": "96c0bf7fe2c86d9c126837c06698bef71b443cdd89839ea7d09dff933f756159",
+    "descriptor": "696e666f73303220616e730100000f0200e4050000000000000094280100f74e",
+    "extents": [
+      [
+        1505,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos02.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos03a.ans",
+    "size": 487,
+    "sha256": "f9a35687922f82db28ad467698d913714fe1121e8f1946a6f5ef3eb2e9458e88",
+    "descriptor": "696e666f73303361616e73410000e70100df0500000000000000464d0100f74e",
+    "extents": [
+      [
+        1503,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos03a.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos03b.ans",
+    "size": 487,
+    "sha256": "0d64470900896c103acdb72b750a6a372854692b8e3797277d53be780a8be345",
+    "descriptor": "696e666f73303362616e73410000e70100dd0500000000000000534c0100f74e",
+    "extents": [
+      [
+        1501,
+        2
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos03b.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos04.ans",
+    "size": 684,
+    "sha256": "8b82de57c2bcf8eb248ed5f0adb3628484cadc299bc1c62ee3d0c462fc044ae6",
+    "descriptor": "696e666f73303420616e73410000ac0200da050000000000000081ee0100f74e",
+    "extents": [
+      [
+        1498,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos04.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos05.ans",
+    "size": 559,
+    "sha256": "bad755e31372d13c82108e1eb432ed6feb2746e63ba574c03bc781b7589b00e6",
+    "descriptor": "696e666f73303520616e734100002f0200d7050000000000000091470100f74e",
+    "extents": [
+      [
+        1495,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos05.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos06.ans",
+    "size": 886,
+    "sha256": "fe1e26dbb839cea417a5a480dae9d0d74fc64a4e03986d1c2250eef06afc7935",
+    "descriptor": "696e666f73303620616e73410000760300d30500000000000000b08d0100f74e",
+    "extents": [
+      [
+        1491,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos06.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos07.ans",
+    "size": 640,
+    "sha256": "2300b98fe32de21f4b1aa4e653d01ae56e87178e284370c477d4b1cf572982e8",
+    "descriptor": "696e666f73303720616e73410000800200d0050000000000000062e40100f74e",
+    "extents": [
+      [
+        1488,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos07.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos08.ans",
+    "size": 573,
+    "sha256": "501a466fd963ecd3d6654d6923c27259891d70ec438a36a592ed40a81445f056",
+    "descriptor": "696e666f73303820616e730100003d0200ce0500000000000000e1180100f74e",
+    "extents": [
+      [
+        1483,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos08.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos09.ans",
+    "size": 821,
+    "sha256": "bda70294b232378fa1af6f92d670ff9a0d1b964b1db5b2653560852471001215",
+    "descriptor": "696e666f73303920616e73010000350300ca050000000000000063920100f74e",
+    "extents": [
+      [
+        1478,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos09.ans"
+  },
+  {
+    "path": "INSTALL/INFORM/infos10.ans",
+    "size": 943,
+    "sha256": "cb61b33253a17a03141902af2c9cf0e807104a4e74e8195f4c892e95407911d8",
+    "descriptor": "696e666f73313020616e73010000af0300c50500000000000000ca3c0200f74e",
+    "extents": [
+      [
+        1473,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/INFORM/infos10.ans"
+  },
+  {
+    "path": "INSTALL/TEMP/zchs_sys.blk",
+    "size": 787,
+    "sha256": "3028bca2410da3220a13a9a1c2bc98b32cb11b59d2e07c0b4d35d21de71bf205",
+    "descriptor": "7a6368735f737973626c6b430080130300bb050000000000000035b30f00964e",
+    "extents": [
+      [
+        1467,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/TEMP/zchs_sys.blk"
+  },
+  {
+    "path": "INSTALL/TEMP/drive_x.mnu",
+    "size": 760,
+    "sha256": "e76fb1c46e85bc0fc2b1876cca41cb9f470742b38a82ed1fd915477cdb249f8f",
+    "descriptor": "64726976655f78206d6e75030000f8020056020000000000000072f89600f74e",
+    "extents": [
+      [
+        1463,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/TEMP/drive_x.mnu"
+  },
+  {
+    "path": "INSTALL/TEMP/disk_x.mnu",
+    "size": 1262,
+    "sha256": "50e5697206a0596f48594186e50b8fc8f77584b078cbe2cbe4695a7ad5898088",
+    "descriptor": "6469736b5f7820206d6e75430000ee040095080000000000000032198d00f74e",
+    "extents": [
+      [
+        2197,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/TEMP/disk_x.mnu"
+  },
+  {
+    "path": "INSTALL/TEMP/dsk_x.bat",
+    "size": 8,
+    "sha256": "7a4de1bc89e720d897b44f01a3f14ffbbb480afa5c0e1a6517295f3ecf81dd25",
+    "descriptor": "64736b5f78202020626174430000080000bf05000000000000005ffe0600e74e",
+    "extents": [
+      [
+        1471,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/TEMP/dsk_x.bat"
+  },
+  {
+    "path": "INSTALL/TEMP/setdrv_x.bat",
+    "size": 171,
+    "sha256": "02a5b19a77d96c623127c38c1a67aae4270588af6747613f6b60c3b7cb628223",
+    "descriptor": "7365746472765f78626174430000ab0000ba050000000000000004c90b00fe4e",
+    "extents": [
+      [
+        1466,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/TEMP/setdrv_x.bat"
+  },
+  {
+    "path": "INSTALL/TEMP/disk_x.bat",
+    "size": 226,
+    "sha256": "2a37154a6506b57af3e526b98c9b64e7c18e8379745e0cddd7f686c857dac50c",
+    "descriptor": "6469736b5f782020626174430000e20000c00500000000000000a7b70600fe4e",
+    "extents": [
+      [
+        1472,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/TEMP/disk_x.bat"
+  },
+  {
+    "path": "INSTALL/TEMP/ide_tune.com",
+    "size": 1205,
+    "sha256": "82560ff2802a456f1ca819ffdae1f9c3aec631c329bdfa86e1cc1d952e9f7201",
+    "descriptor": "6964655f74756e65636f6d43c05db50400f90a08000000000000275b2000a24e",
+    "extents": [
+      [
+        2809,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/TEMP/ide_tune.com"
+  },
+  {
+    "path": "INSTALL/header.ans",
+    "size": 1440,
+    "sha256": "b3d3f9029d3025143f75db34122f8b9758116687606049b4d40730db46551ea3",
+    "descriptor": "6865616465722020616e73010000a00500050b00000000000000c8de1d00e14e",
+    "extents": [
+      [
+        2815,
+        6
+      ]
+    ],
+    "stored": "files/INSTALL/header.ans"
+  },
+  {
+    "path": "INSTALL/instruct.ans",
+    "size": 1363,
+    "sha256": "031f50beb5b4b0fc93f67d893bc09c1d9163d4c1d23ea8e405dfa91a359e33ca",
+    "descriptor": "696e737472756374616e73010000530500fe0a000000000000003feb0600f44e",
+    "extents": [
+      [
+        2202,
+        6
+      ]
+    ],
+    "stored": "files/INSTALL/instruct.ans"
+  },
+  {
+    "path": "INSTALL/copyend.bat",
+    "size": 204,
+    "sha256": "326f498a524426982d604582451987b2f392b2308a4ba2d23582c6292ce3f0b8",
+    "descriptor": "636f7079656e6420626174410000cc0000f70a0000000000000027bf0500fc4e",
+    "extents": [
+      [
+        2807,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/copyend.bat"
+  },
+  {
+    "path": "INSTALL/copylib.bat",
+    "size": 2242,
+    "sha256": "a531a6c90739297fb955bdbe4d9693e497e72ca05e747ae717853136bb1ce72a",
+    "descriptor": "636f70796c696220626174410000c20800ec0a000000000000003f914000074f",
+    "extents": [
+      [
+        2796,
+        9
+      ]
+    ],
+    "stored": "files/INSTALL/copylib.bat"
+  },
+  {
+    "path": "INSTALL/copysys.bat",
+    "size": 8014,
+    "sha256": "0d72b7b05c9f93164c52d7a6b7aff3e93e56ea341339c19f4cee5a2b2ee228b5",
+    "descriptor": "636f7079737973206261740100004e1f00eb0a00000000000000175a4e00074f",
+    "extents": [
+      [
+        2763,
+        12
+      ],
+      [
+        2832,
+        1
+      ],
+      [
+        2775,
+        18
+      ],
+      [
+        2794,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/copysys.bat"
+  },
+  {
+    "path": "INSTALL/create.bat",
+    "size": 38,
+    "sha256": "5ce9f1f86b395ccc2d96dcd354ba5be21f2ca47d25e33a4649fff3063691c078",
+    "descriptor": "63726561746520206261744100002600001f0900000000000000c4f30800f54e",
+    "extents": [
+      [
+        2335,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/create.bat"
+  },
+  {
+    "path": "INSTALL/ldlib.bat",
+    "size": 64,
+    "sha256": "0a79e2d188aa998d474090edb25284b713b5ecc5fe5b9cc68a07c5bf6b036034",
+    "descriptor": "6c646c69622020206261744100004000001e0900000000000000e5ea0d00fc4e",
+    "extents": [
+      [
+        2334,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/ldlib.bat"
+  },
+  {
+    "path": "INSTALL/load_lib.bat",
+    "size": 82,
+    "sha256": "b2457a34a17560e1c1b13fc3852cb3518f7f0cd026f8ad59a05c4ebf70438b06",
+    "descriptor": "6c6f61645f6c69626261744100005200001d0900000000000000dbe61000fe4e",
+    "extents": [
+      [
+        2333,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/load_lib.bat"
+  },
+  {
+    "path": "INSTALL/start.bat",
+    "size": 134,
+    "sha256": "7b10f1c2969933ee93752fe01509d9012276896ce7b4b1fc292bceebb49a014f",
+    "descriptor": "73746172742020206261744100008600001c0908000000000000e7cd0e00fe4e",
+    "extents": [
+      [
+        2332,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/start.bat"
+  },
+  {
+    "path": "INSTALL/start2.bat",
+    "size": 67,
+    "sha256": "f682437eb3bf38874f944f2553d7a9dec5510056ba3781b95cc5e2dd4a59ba23",
+    "descriptor": "73746172743220206261744100004300001b090000000000000092e90f00f54e",
+    "extents": [
+      [
+        2331,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/start2.bat"
+  },
+  {
+    "path": "INSTALL/syst_x.bat",
+    "size": 193,
+    "sha256": "10af1ef3600cd0220be6fad8966d730b43a40072f505f2c1c87cc66bd9748fc2",
+    "descriptor": "737973745f782020626174410000c100001a0900000000000000fbc40800fc4e",
+    "extents": [
+      [
+        2330,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/syst_x.bat"
+  },
+  {
+    "path": "INSTALL/syst_y.bat",
+    "size": 230,
+    "sha256": "277862ae5153a244bd251778d5ffce1ba956f8ff22db13b6842db4694293fe35",
+    "descriptor": "737973745f792020626174410000e600001809000000000000005db80c00fd4e",
+    "extents": [
+      [
+        2328,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/syst_y.bat"
+  },
+  {
+    "path": "INSTALL/tstide.bat",
+    "size": 46,
+    "sha256": "c55afed27af7d2a4e0545ecc5298fd23ee0d772def2ab305157808a86b84b771",
+    "descriptor": "74737469646520206261744100002e00001709000000000000002ef10a00fe4e",
+    "extents": [
+      [
+        2327,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/tstide.bat"
+  },
+  {
+    "path": "INSTALL/tune.bat",
+    "size": 139,
+    "sha256": "e45cc14d728d3d1bd3b583acfe06ce2544d74f2029f25c9ed380c246ee806e67",
+    "descriptor": "74756e65202020206261744100008b000016090000000000000050d30800fe4e",
+    "extents": [
+      [
+        2326,
+        1
+      ]
+    ],
+    "stored": "files/INSTALL/tune.bat"
+  },
+  {
+    "path": "INSTALL/delete.com",
+    "size": 709,
+    "sha256": "9a327cc3fe065814625d9e003f597aab96bfed5f7fe79a30a1992e8b28918e71",
+    "descriptor": "64656c6574652020636f6d43c05dc5020013090000000000000061ec1c005d25",
+    "extents": [
+      [
+        2323,
+        3
+      ]
+    ],
+    "stored": "files/INSTALL/delete.com"
+  },
+  {
+    "path": "INSTALL/create.mnu",
+    "size": 1194,
+    "sha256": "ee506e36087fe4605c28fe872f81cfed080b3626d9f12ecbcf1a6f993028a425",
+    "descriptor": "63726561746520206d6e75010000aa0400120900000000000000c7907e00f74e",
+    "extents": [
+      [
+        2317,
+        5
+      ]
+    ],
+    "stored": "files/INSTALL/create.mnu"
+  },
+  {
+    "path": "INSTALL/install.mnu",
+    "size": 817,
+    "sha256": "7211a1f564eba13a8b8ca8e165d1d6fefd500cac1d1190597e0e91b3e3decc95",
+    "descriptor": "696e7374616c6c206d6e75410000310300090900000000000000a1ba7600fc4e",
+    "extents": [
+      [
+        2313,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/install.mnu"
+  },
+  {
+    "path": "INSTALL/load_lib.mnu",
+    "size": 809,
+    "sha256": "7abf21a6e08c37a413aa605badfb93bf0003ff5ea215f0b6e3ce2d71343638a6",
+    "descriptor": "6c6f61645f6c69626d6e7501000029030008090000000000000030027700fb4e",
+    "extents": [
+      [
+        2308,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/load_lib.mnu"
+  },
+  {
+    "path": "INSTALL/load_sys.mnu",
+    "size": 788,
+    "sha256": "0e27aff6ad6417b52eb1de6bd787e1f3ef001da5534f9b03a5e8833d3bde6089",
+    "descriptor": "6c6f61645f7379736d6e750100001403000309000000000000005f097900fb4e",
+    "extents": [
+      [
+        2303,
+        4
+      ]
+    ],
+    "stored": "files/INSTALL/load_sys.mnu"
+  },
+  {
+    "path": "INSTALL/mainmenu.mnu",
+    "size": 3144,
+    "sha256": "81875a96356ddbd6516d57233c12a614d3e47f3f9baf2c667bdf0ac53fb4e39c",
+    "descriptor": "6d61696e6d656e756d6e75410000480c00f00800000000000000bd8f9700074f",
+    "extents": [
+      [
+        2288,
+        13
+      ]
+    ],
+    "stored": "files/INSTALL/mainmenu.mnu"
+  },
+  {
+    "path": "INSTALL/mainmenv.mnu",
+    "size": 3144,
+    "sha256": "bed7c78bd0ffda8d6cbc989677ae72ad08ad388198a3cfc6c88032612fa120bb",
+    "descriptor": "6d61696e6d656e766d6e75410000480c00920700000000000000fd8e9900074f",
+    "extents": [
+      [
+        1938,
+        13
+      ]
+    ],
+    "stored": "files/INSTALL/mainmenv.mnu"
+  },
+  {
+    "path": "autoexec.bat",
+    "size": 150,
+    "sha256": "80d4ecfa96608b04ac60d53c126126908a05c6df58664f4d83ac70f40a911e0c",
+    "descriptor": "6175746f65786563626174410000960000a7040000000000000042cf3c00fe4e",
+    "extents": [
+      [
+        1191,
+        1
+      ]
+    ],
+    "stored": "files/autoexec.bat"
+  },
+  {
+    "path": "extent.txt",
+    "size": 1270,
+    "sha256": "47e06cc9858e51c36ab678e6d4d5837582f5756fa1304135e84a674575a14bd9",
+    "descriptor": "657874656e742020747874410000f60400b30a000000000000008f63aabb9b4e",
+    "extents": [
+      [
+        2739,
+        5
+      ]
+    ],
+    "stored": "files/extent.txt"
+  }
+]

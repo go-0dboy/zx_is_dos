@@ -1,0 +1,1 @@
+;Стандартный драйвер OS TASiSQ:RES\set Q:RES\esc.typ /eQ:RES\set Q:RES\TASiS.typ /eQ:RES\set Q:RES\TASiS.typ /r

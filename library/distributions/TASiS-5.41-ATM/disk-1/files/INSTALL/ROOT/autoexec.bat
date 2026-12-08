@@ -1,0 +1,1 @@
+clsQ:UTIL\path Q:UTIL\path.txtcache /6ansiview /c /p0 Q:MY_PROGS\ansi_tas.anscache /20menu.com Q:start.mnuclsecho0 Установите дату:dateclsecho0 Установите время:set_clcls

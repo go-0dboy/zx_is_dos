@@ -1,0 +1,20 @@
+{
+  "folder": "TASiS-5.41-Evo/disk-2",
+  "title": "TASiS 5.41 ZX-Evolution, 0.90.01, диск 2",
+  "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk2.fdi",
+  "media_sha256": "e20268d9195582e1cf69e9d9d81680cd5acaeff02d5a902b0a0f86f440abc24e",
+  "entries": 372,
+  "available": 372,
+  "directories": {
+    "SHELL": 32,
+    "UTIL": 22,
+    "SERVICE": 5,
+    "BOOT": 6,
+    "RES": 25,
+    "MY_PROGS": 1,
+    "LIBRARY": 192,
+    "INSTALL": 87,
+    "(корень)": 2
+  },
+  "renamed_paths": []
+}

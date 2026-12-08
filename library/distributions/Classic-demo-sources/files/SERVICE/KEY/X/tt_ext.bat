@@ -1,0 +1,1 @@
+set tt.key /eset tt+.key /eset ttyin.key /eset tt_x+.key /eset tt_ext.key /r

@@ -1,0 +1,1 @@
+set /e mchs_tas.blkset /e mlba_tas.blkset /e schs_tas.blkset /e slba_tas.blkset S:INSTALL\TEMP\zlba_sys.blk slba_tasdev slba_tas.blk /+a /+b /+c /+d /+e /+f /+g /+h

@@ -1,0 +1,37 @@
+{
+  "folder": "TASiS-5.41-ATM/disk-1",
+  "title": "TASiS 5.41 ATM, 2.00.01, диск 1",
+  "origin": "tas_541_200atm.zip::tasis541_v200_01_atm_disk1.fdi",
+  "media_sha256": "67b580a21ea64ee07c34ca1674358c3853078459fac9eebc0f32adddf0e0805b",
+  "entries": 542,
+  "available": 542,
+  "directories": {
+    "SHELL": 107,
+    "UTIL": 43,
+    "SERVICE": 71,
+    "EDIT": 21,
+    "PRINT": 1,
+    "BOOT": 25,
+    "HELP": 10,
+    "RES": 133,
+    "MY_PROGS": 36,
+    "MY_DOCS": 2,
+    "MY_SOFT": 4,
+    "INSTALL": 87,
+    "(корень)": 2
+  },
+  "renamed_paths": [
+    {
+      "original": "RES/PRINT/k7_ir23.lpr",
+      "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/k8_ir23.lpr",
+      "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/m_ir23.lpr",
+      "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+    }
+  ]
+}

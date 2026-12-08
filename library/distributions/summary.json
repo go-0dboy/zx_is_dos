@@ -1,0 +1,247 @@
+{
+  "additional_disks": 8,
+  "entries": 3356,
+  "available": 3356,
+  "disks": [
+    {
+      "folder": "Classic-demo-utils",
+      "title": "iS-DOS Classic: демонстрационный диск утилит",
+      "origin": "isdos-classic-demo-util.fdi",
+      "media_sha256": "c010a224b7d717acd66ab74ef25ffb6f1cf0d1e3ba4b5efb2a9a52047a99670d",
+      "entries": 373,
+      "available": 373,
+      "directories": {
+        "SHELL": 52,
+        "UTIL": 64,
+        "BOOT": 26,
+        "EDIT": 34,
+        "SERVICE": 69,
+        "PRINT": 29,
+        "HELP": 3,
+        "RES": 93,
+        "(корень)": 3
+      },
+      "renamed_paths": [
+        {
+          "original": "SHELL/cpOD.bat",
+          "stored": "SHELL/cpOD~variant-2.bat"
+        },
+        {
+          "original": "PRINT/LPR/K7_pentS.lpr",
+          "stored": "PRINT/LPR/K7_pentS~variant-2.lpr"
+        },
+        {
+          "original": "PRINT/LPR/K7_ir23.lpr",
+          "stored": "PRINT/LPR/K7_ir23~variant-2.lpr"
+        }
+      ]
+    },
+    {
+      "folder": "Classic-demo-sources",
+      "title": "iS-DOS Classic: демонстрационный диск исходников",
+      "origin": "isdos-classisc-demo-src.fdi",
+      "media_sha256": "b5073d41e3864523d9374f04882fd42e6ec6e6fe72439c341fc7ae9d4a7abcff",
+      "entries": 218,
+      "available": 218,
+      "directories": {
+        "UTIL": 13,
+        "SHELL": 22,
+        "SERVICE": 67,
+        "RES": 67,
+        "BOOT": 4,
+        "AS": 15,
+        "SOURCES": 29,
+        "(корень)": 1
+      },
+      "renamed_paths": [
+        {
+          "original": "SHELL/cpOD.bat",
+          "stored": "SHELL/cpOD~variant-2.bat"
+        }
+      ]
+    },
+    {
+      "folder": "Chic-5.01",
+      "title": "iS-DOS Chic 5.01, дистрибутив 1.01",
+      "origin": "distributions/ch51_101.zip::ch51_101.fdi",
+      "media_sha256": "77e95bb268cc705f7c6079de711f979a2c4ec1ac04f48366eb40e4083c6309a9",
+      "entries": 456,
+      "available": 456,
+      "directories": {
+        "SHELL": 123,
+        "UTIL": 63,
+        "SERVICE": 32,
+        "EDIT": 36,
+        "HELP": 11,
+        "BOOT": 23,
+        "RES": 132,
+        "MY_PROGS": 25,
+        "MY_DOCS": 4,
+        "MY_GAMES": 4,
+        "(корень)": 3
+      },
+      "renamed_paths": [
+        {
+          "original": "RES/PRINT/k7_ir23.lpr",
+          "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/k8_ir23.lpr",
+          "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/m_ir23.lpr",
+          "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+        }
+      ]
+    },
+    {
+      "folder": "TASiS-5.40-ATM",
+      "title": "TASiS 5.40 ATM, архив D1.04",
+      "origin": "TASiS.ver.5.40 D1.04.Russian.rar::tasis540.fdi",
+      "media_sha256": "d7770e806e06804a19430f24fe867ff457ed6223bac09daaf7a945655a671be3",
+      "entries": 483,
+      "available": 483,
+      "directories": {
+        "SHELL": 139,
+        "UTIL": 69,
+        "SERVICE": 28,
+        "EDIT": 21,
+        "HELP": 10,
+        "BOOT": 24,
+        "RES": 151,
+        "MY_PROGS": 34,
+        "MY_DOCS": 4,
+        "(корень)": 3
+      },
+      "renamed_paths": [
+        {
+          "original": "RES/PRINT/k7_ir23.lpr",
+          "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/k8_ir23.lpr",
+          "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/m_ir23.lpr",
+          "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+        }
+      ]
+    },
+    {
+      "folder": "TASiS-5.41-ATM/disk-1",
+      "title": "TASiS 5.41 ATM, 2.00.01, диск 1",
+      "origin": "tas_541_200atm.zip::tasis541_v200_01_atm_disk1.fdi",
+      "media_sha256": "67b580a21ea64ee07c34ca1674358c3853078459fac9eebc0f32adddf0e0805b",
+      "entries": 542,
+      "available": 542,
+      "directories": {
+        "SHELL": 107,
+        "UTIL": 43,
+        "SERVICE": 71,
+        "EDIT": 21,
+        "PRINT": 1,
+        "BOOT": 25,
+        "HELP": 10,
+        "RES": 133,
+        "MY_PROGS": 36,
+        "MY_DOCS": 2,
+        "MY_SOFT": 4,
+        "INSTALL": 87,
+        "(корень)": 2
+      },
+      "renamed_paths": [
+        {
+          "original": "RES/PRINT/k7_ir23.lpr",
+          "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/k8_ir23.lpr",
+          "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/m_ir23.lpr",
+          "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+        }
+      ]
+    },
+    {
+      "folder": "TASiS-5.41-ATM/disk-2",
+      "title": "TASiS 5.41 ATM, 2.00.01, диск 2",
+      "origin": "tas_541_200atm.zip::tasis541_v200_01_atm_disk2.fdi",
+      "media_sha256": "16bbb2143f083dd2fe2c8bfaa4478b5cc0e7c1c92699eb1e71a9fbb43a5a62bd",
+      "entries": 373,
+      "available": 373,
+      "directories": {
+        "SHELL": 32,
+        "UTIL": 20,
+        "SERVICE": 5,
+        "BOOT": 6,
+        "RES": 25,
+        "MY_PROGS": 1,
+        "LIBRARY": 195,
+        "INSTALL": 87,
+        "(корень)": 2
+      },
+      "renamed_paths": []
+    },
+    {
+      "folder": "TASiS-5.41-Evo/disk-1",
+      "title": "TASiS 5.41 ZX-Evolution, 0.90.01, диск 1",
+      "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk1.fdi",
+      "media_sha256": "3284c2a9a78e844a580b39fac590e7690b31c62e5220b80ad51e5aed60acbe4f",
+      "entries": 539,
+      "available": 539,
+      "directories": {
+        "SHELL": 107,
+        "UTIL": 46,
+        "SERVICE": 71,
+        "EDIT": 21,
+        "PRINT": 1,
+        "BOOT": 25,
+        "HELP": 10,
+        "RES": 133,
+        "MY_PROGS": 30,
+        "MY_DOCS": 2,
+        "MY_SOFT": 4,
+        "INSTALL": 87,
+        "(корень)": 2
+      },
+      "renamed_paths": [
+        {
+          "original": "RES/PRINT/k7_ir23.lpr",
+          "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/k8_ir23.lpr",
+          "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+        },
+        {
+          "original": "RES/PRINT/m_ir23.lpr",
+          "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+        }
+      ]
+    },
+    {
+      "folder": "TASiS-5.41-Evo/disk-2",
+      "title": "TASiS 5.41 ZX-Evolution, 0.90.01, диск 2",
+      "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk2.fdi",
+      "media_sha256": "e20268d9195582e1cf69e9d9d81680cd5acaeff02d5a902b0a0f86f440abc24e",
+      "entries": 372,
+      "available": 372,
+      "directories": {
+        "SHELL": 32,
+        "UTIL": 22,
+        "SERVICE": 5,
+        "BOOT": 6,
+        "RES": 25,
+        "MY_PROGS": 1,
+        "LIBRARY": 192,
+        "INSTALL": 87,
+        "(корень)": 2
+      },
+      "renamed_paths": []
+    }
+  ]
+}

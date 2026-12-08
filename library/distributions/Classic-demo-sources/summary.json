@@ -1,0 +1,24 @@
+{
+  "folder": "Classic-demo-sources",
+  "title": "iS-DOS Classic: демонстрационный диск исходников",
+  "origin": "isdos-classisc-demo-src.fdi",
+  "media_sha256": "b5073d41e3864523d9374f04882fd42e6ec6e6fe72439c341fc7ae9d4a7abcff",
+  "entries": 218,
+  "available": 218,
+  "directories": {
+    "UTIL": 13,
+    "SHELL": 22,
+    "SERVICE": 67,
+    "RES": 67,
+    "BOOT": 4,
+    "AS": 15,
+    "SOURCES": 29,
+    "(корень)": 1
+  },
+  "renamed_paths": [
+    {
+      "original": "SHELL/cpOD.bat",
+      "stored": "SHELL/cpOD~variant-2.bat"
+    }
+  ]
+}

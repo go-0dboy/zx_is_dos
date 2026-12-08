@@ -1,0 +1,1 @@
+copy /U S:INSTALL\CHANGES\drive_cs.mnu S:INSTALL\TEMP\drive_x.mnudelete /i S:INSTALL\TEMP\zchs_sys.blkdelete /i S:INSTALL\TEMP\zlba_sys.blkcopy /U Q:RES\BLK\schs_tas.blk S:INSTALL\TEMP\zchs_sys.blkcopy /U Q:RES\BLK\chs_tune.com S:INSTALL\TEMP\ide_tune.comcopy /U S:INSTALL\CHANGES\setdrvcs.bat S:INSTALL\TEMP\setdrv_x.batmenu S:INSTALL\TEMP\drive_x.mnu

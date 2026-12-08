@@ -1,0 +1,34 @@
+{
+  "folder": "TASiS-5.40-ATM",
+  "title": "TASiS 5.40 ATM, архив D1.04",
+  "origin": "TASiS.ver.5.40 D1.04.Russian.rar::tasis540.fdi",
+  "media_sha256": "d7770e806e06804a19430f24fe867ff457ed6223bac09daaf7a945655a671be3",
+  "entries": 483,
+  "available": 483,
+  "directories": {
+    "SHELL": 139,
+    "UTIL": 69,
+    "SERVICE": 28,
+    "EDIT": 21,
+    "HELP": 10,
+    "BOOT": 24,
+    "RES": 151,
+    "MY_PROGS": 34,
+    "MY_DOCS": 4,
+    "(корень)": 3
+  },
+  "renamed_paths": [
+    {
+      "original": "RES/PRINT/k7_ir23.lpr",
+      "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/k8_ir23.lpr",
+      "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/m_ir23.lpr",
+      "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+    }
+  ]
+}

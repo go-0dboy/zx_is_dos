@@ -1,0 +1,1 @@
+S:RES\set S:RES\scan.resS:RES\set S:RES\calc.resS:RES\set S:RES\mon.resS:RES\set S:RES\ch+.res

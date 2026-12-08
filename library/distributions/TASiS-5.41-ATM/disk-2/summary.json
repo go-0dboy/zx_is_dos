@@ -1,0 +1,20 @@
+{
+  "folder": "TASiS-5.41-ATM/disk-2",
+  "title": "TASiS 5.41 ATM, 2.00.01, диск 2",
+  "origin": "tas_541_200atm.zip::tasis541_v200_01_atm_disk2.fdi",
+  "media_sha256": "16bbb2143f083dd2fe2c8bfaa4478b5cc0e7c1c92699eb1e71a9fbb43a5a62bd",
+  "entries": 373,
+  "available": 373,
+  "directories": {
+    "SHELL": 32,
+    "UTIL": 20,
+    "SERVICE": 5,
+    "BOOT": 6,
+    "RES": 25,
+    "MY_PROGS": 1,
+    "LIBRARY": 195,
+    "INSTALL": 87,
+    "(корень)": 2
+  },
+  "renamed_paths": []
+}

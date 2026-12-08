@@ -1,0 +1,1 @@
+Q:SHELL\cacheQ:UTIL\cd+ /o/dQ:SHELL\pan /1Q:SHELL\pan /7Q:UTIL\cd+ /n/dQ:SHELL\pan /1Q:SHELL\pan /4Q:UTIL\delete /Q:SHELL\pan /3Q:SHELL\pan /4Q:SHELL\moveQ:SHELL\pan /4

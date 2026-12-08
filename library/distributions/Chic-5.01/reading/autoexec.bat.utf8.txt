@@ -1,0 +1,5 @@
+cls
+Q:SHELL\GRAFICA\exescr Q:MY_DOCS\PICTURES\chic.scr
+date
+;cache /45
+Q:SHELL\menu.com Q:start.mnu

@@ -1,0 +1,33 @@
+{
+  "folder": "Classic-demo-utils",
+  "title": "iS-DOS Classic: демонстрационный диск утилит",
+  "origin": "isdos-classic-demo-util.fdi",
+  "media_sha256": "c010a224b7d717acd66ab74ef25ffb6f1cf0d1e3ba4b5efb2a9a52047a99670d",
+  "entries": 373,
+  "available": 373,
+  "directories": {
+    "SHELL": 52,
+    "UTIL": 64,
+    "BOOT": 26,
+    "EDIT": 34,
+    "SERVICE": 69,
+    "PRINT": 29,
+    "HELP": 3,
+    "RES": 93,
+    "(корень)": 3
+  },
+  "renamed_paths": [
+    {
+      "original": "SHELL/cpOD.bat",
+      "stored": "SHELL/cpOD~variant-2.bat"
+    },
+    {
+      "original": "PRINT/LPR/K7_pentS.lpr",
+      "stored": "PRINT/LPR/K7_pentS~variant-2.lpr"
+    },
+    {
+      "original": "PRINT/LPR/K7_ir23.lpr",
+      "stored": "PRINT/LPR/K7_ir23~variant-2.lpr"
+    }
+  ]
+}

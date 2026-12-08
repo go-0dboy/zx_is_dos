@@ -1,0 +1,1 @@
+;Драйвер для старых прошивокQ:RES\set Q:RES\EXT_mART.key /eQ:RES\set Q:RES\TASiS.key /eQ:RES\set Q:RES\TASi.key /eQ:RES\set Q:RES\TASiS.key /r

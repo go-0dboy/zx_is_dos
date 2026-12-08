@@ -1,0 +1,37 @@
+{
+  "folder": "TASiS-5.41-Evo/disk-1",
+  "title": "TASiS 5.41 ZX-Evolution, 0.90.01, диск 1",
+  "origin": "distributions/tas_541_090evo.zip::tasis541_v090_01_evo_disk1.fdi",
+  "media_sha256": "3284c2a9a78e844a580b39fac590e7690b31c62e5220b80ad51e5aed60acbe4f",
+  "entries": 539,
+  "available": 539,
+  "directories": {
+    "SHELL": 107,
+    "UTIL": 46,
+    "SERVICE": 71,
+    "EDIT": 21,
+    "PRINT": 1,
+    "BOOT": 25,
+    "HELP": 10,
+    "RES": 133,
+    "MY_PROGS": 30,
+    "MY_DOCS": 2,
+    "MY_SOFT": 4,
+    "INSTALL": 87,
+    "(корень)": 2
+  },
+  "renamed_paths": [
+    {
+      "original": "RES/PRINT/k7_ir23.lpr",
+      "stored": "RES/PRINT/k7_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/k8_ir23.lpr",
+      "stored": "RES/PRINT/k8_ir23~variant-2.lpr"
+    },
+    {
+      "original": "RES/PRINT/m_ir23.lpr",
+      "stored": "RES/PRINT/m_ir23~variant-2.lpr"
+    }
+  ]
+}
