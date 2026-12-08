@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [calc.com](variant-01-Chic-501/calc.com) | 354 | не исследовано |
+| 1 | [calc.com](variant-01-Disk03-Classic/calc.com) | 354 | не исследовано |
 | 2 | [calc.com](variant-02-TASiS-540/calc.com) | 91 | не исследовано |
 | 3 | [calc.com](variant-03-TASiS-541-Evo/calc.com) | 349 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: f2b5f56a638f38ed16dbec43c2fadd18cab29a5e3e3ffac4bf48bdd7fda9cd89
 

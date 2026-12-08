@@ -14,7 +14,7 @@
 | 3 | нет сохранённых байтов | — | не исследовано |
 | 4 | [demon.com](variant-04-Chic-501/demon.com) | 6158 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 431ff7b9e7adf4aaa27a9050b72fb91195a359ed87454dd95744ca81a069f69a
 

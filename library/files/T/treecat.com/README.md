@@ -14,7 +14,7 @@
 | 3 | [treecat.com](variant-03-TASiS-540/treecat.com) | 503 | не исследовано |
 | 4 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 24b16eac9acc4e7db4cfd565507c765c9d761fcd041b2a3ff07886b59c5f557c
 

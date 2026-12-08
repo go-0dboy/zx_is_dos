@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [bat.res](variant-01-Stuff-01/bat.res) | 352 | не исследовано |
+| 1 | [bat.res](variant-01-Disk03-Classic/bat.res) | 352 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 5c6382e376dcd3bfd9c71e7ec93e73f38703736d57be5872bf64341c4a1e85bc
 

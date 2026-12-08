@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [koi_alt.tab](variant-01-TASiS-540/koi_alt.tab) | 256 | не исследовано |
+| 1 | [koi_alt.tab](variant-01-Disk03-Classic/koi_alt.tab) | 256 | не исследовано |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 32e4929050e860205001755b3f80c50b9812d80d6aa9e729e5f0dbd59e8c1351
 

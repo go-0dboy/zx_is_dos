@@ -5,15 +5,19 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Командное копирование и перенос. Транзитная программа принимает источник и назначение, поддерживает ключ переноса /M. Следует отличать от интерактивной FILECOPY.
+
+Карточка программы: [copy](../../../programs/copy/README.md)
+
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [copy.hlp](variant-01-Classic-demo-utils/copy.hlp) | 2622 | [машинный текст, не вычитан](../../../../documentation/processed/text/bf/bf79a9be26006c73dd0b5926b3cfc8cef8b5374a07d177821b03fdede2ea0248.txt) |
+| 1 | [copy.hlp](variant-01-Disk03-Classic/copy.hlp) | 2622 | [машинный текст, не вычитан](../../../../documentation/processed/text/bf/bf79a9be26006c73dd0b5926b3cfc8cef8b5374a07d177821b03fdede2ea0248.txt) |
 | 2 | [copy.hlp](variant-02-TASiS-540/copy.hlp) | 2410 | [машинный текст, не вычитан](../../../../documentation/processed/text/2b/2bfdac8d095223b28f9d17e434b97fd00cb4f5a3b03fa954d3499c7cbd554830.txt) |
 | 3 | [copy.hlp](variant-03-Info-2/copy.hlp) | 2602 | [машинный текст, не вычитан](../../../../documentation/processed/text/01/01f03f20631ccb5a150071d5253a2fde03ad73c27958326874e36305ed736fdc.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: bf79a9be26006c73dd0b5926b3cfc8cef8b5374a07d177821b03fdede2ea0248
 

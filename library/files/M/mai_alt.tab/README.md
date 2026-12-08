@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [mai_alt.tab](variant-01-TASiS-540/mai_alt.tab) | 256 | не исследовано |
+| 1 | [mai_alt.tab](variant-01-Disk03-Classic/mai_alt.tab) | 256 | не исследовано |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: cd8c85c740c76a2eb501aa9b15ff693e664326ed456424eb10d0f8802cc0203c
 

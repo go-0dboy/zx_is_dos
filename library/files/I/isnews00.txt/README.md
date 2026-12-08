@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [isnews00.txt](variant-01-Ilyasov-16/isnews00.txt) | 1369 | [машинный текст, не вычитан](../../../../documentation/processed/text/6a/6a073ec3b1147e6cb57db451ea190e9deb3eb15b3d1d7334aff04999debedcf5.txt) |
+| 1 | [isnews00.txt](variant-01-Disk03-Classic/isnews00.txt) | 1369 | [машинный текст, не вычитан](../../../../documentation/processed/text/6a/6a073ec3b1147e6cb57db451ea190e9deb3eb15b3d1d7334aff04999debedcf5.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6a073ec3b1147e6cb57db451ea190e9deb3eb15b3d1d7334aff04999debedcf5
 

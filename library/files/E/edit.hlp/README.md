@@ -9,12 +9,12 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [edit.hlp](variant-01-ISDBASE1/edit.hlp) | 11009 | [машинный текст, не вычитан](../../../../documentation/processed/text/2e/2e3fe0c42a8aef77b363b280e3cca672c2133a2b065a85a68c82a7fb91998083.txt) |
+| 1 | [edit.hlp](variant-01-Disk03-Classic/edit.hlp) | 11009 | [машинный текст, не вычитан](../../../../documentation/processed/text/2e/2e3fe0c42a8aef77b363b280e3cca672c2133a2b065a85a68c82a7fb91998083.txt) |
 | 2 | [edit.hlp](variant-02-Stuff-01/edit.hlp) | 9773 | [машинный текст, не вычитан](../../../../documentation/processed/text/95/95ea5497f103d2b8a4976da3b0426112bd04c543f1f2b332303fcaa71397b4a1.txt) |
 | 3 | [edit.hlp](variant-03-TASiS-541-Evo/edit.hlp) | 11526 | [машинный текст, не вычитан](../../../../documentation/processed/text/b9/b90cab17a038b1ca3cc3e0b6e5336edad2d750d7799b174bc3350c97a81cb50d.txt) |
 | 4 | [edit.hlp](variant-04-Ilyasov-17/edit.hlp) | 1164 | [машинный текст, не вычитан](../../../../documentation/processed/text/ee/eeb88703925a917ded369b5092f8e0d6f371f6b008c7fd94ae3e423a7e923a16.txt) |
 
-### Вариант 1 — ISDBASE1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2e3fe0c42a8aef77b363b280e3cca672c2133a2b065a85a68c82a7fb91998083
 

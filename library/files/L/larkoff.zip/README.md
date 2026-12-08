@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [larkoff.zip](variant-01-Ilyasov-2/larkoff.zip) | 22773 | не исследовано |
+| 1 | [larkoff.zip](variant-01-Disk03-Classic/larkoff.zip) | 22773 | не исследовано |
 
-### Вариант 1 — Ilyasov-2
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 34185023ee470622e05414f735667a8c58d886c62f23a3ae60051b63ad91db38
 

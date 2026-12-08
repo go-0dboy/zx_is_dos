@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [edsco-b.blk](variant-01-Classic-demo-utils/edsco-b.blk) | 219 | не исследовано |
+| 1 | [edsco-b.blk](variant-01-Disk03-Classic/edsco-b.blk) | 219 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ac205fc13df62f6f88468640325505f4764e6dd93c0493d798fe675fe7f75aa7
 

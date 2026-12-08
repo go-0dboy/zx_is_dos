@@ -13,7 +13,7 @@
 | 2 | [arzt+.com](variant-02-TASiS-540/arzt%2B.com) | 3724 | не исследовано |
 | 3 | [arzt+.com](variant-03-Chic-501/arzt%2B.com) | 3724 | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ed21251b8c2ed327341bb39357661174f6373bcc19a5b1c68f2bb0967e96dd59
 

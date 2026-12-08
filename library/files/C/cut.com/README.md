@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cut.com](variant-01-ISDBASE1/cut.com) | 765 | не исследовано |
+| 1 | [cut.com](variant-01-Disk03-Classic/cut.com) | 765 | не исследовано |
 | 2 | нет сохранённых байтов | — | не исследовано |
 | 3 | [cut.com](variant-03-TASiS-541-Evo/cut.com) | 765 | не исследовано |
 
-### Вариант 1 — ISDBASE1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2bbb6531d6dd6c9ce7ed7e2131396b4f35dedfb93aa3da88879bddfe442dde31
 

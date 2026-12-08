@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [alt_mic.tab](variant-01-TASiS-540/alt_mic.tab) | 256 | не исследовано |
+| 1 | [alt_mic.tab](variant-01-Disk03-Classic/alt_mic.tab) | 256 | не исследовано |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: cec8e0b29a08f421e5dd092c5e5ba071141502a5ddf883a244b1b1797c0da4d3
 

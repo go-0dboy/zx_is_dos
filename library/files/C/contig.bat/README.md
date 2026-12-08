@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [contig.bat](variant-01-Classic-demo-utils/contig.bat) | 54 | не исследовано |
+| 1 | [contig.bat](variant-01-Disk03-Classic/contig.bat) | 54 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 93a184b274fdba2e1263ad9497e1087a69578ca32e01042cd08f11530fb3cc37
 

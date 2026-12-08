@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cpod.hlp](variant-01-Ilyasov-15/cpod.hlp) | 1496 | [машинный текст, не вычитан](../../../../documentation/processed/text/6c/6cb6230693d0a24c55be9586b6bd4cae8129fb26dc89390a4601bf2adc365d26.txt) |
+| 1 | [cpod.hlp](variant-01-Disk03-Classic/cpod.hlp) | 1496 | [машинный текст, не вычитан](../../../../documentation/processed/text/6c/6cb6230693d0a24c55be9586b6bd4cae8129fb26dc89390a4601bf2adc365d26.txt) |
 | 2 | [cpod.hlp](variant-02-Ilyasov-15/cpod.hlp) | 2291 | [машинный текст, не вычитан](../../../../documentation/processed/text/5b/5b5afdc18561dbc8b6eea90cf477cbe0ece488c1174534d0a71d02404ad512b2.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6cb6230693d0a24c55be9586b6bd4cae8129fb26dc89390a4601bf2adc365d26
 

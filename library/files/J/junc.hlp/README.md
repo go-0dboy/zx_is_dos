@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [junc.hlp](variant-01-Classic-demo-utils/junc.hlp) | 1025 | [машинный текст, не вычитан](../../../../documentation/processed/text/6a/6a3c29d737c0b6d3e57e884e1723c7ca192eb8532904fbd1dc0823e084c950a5.txt) |
+| 1 | [junc.hlp](variant-01-Disk03-Classic/junc.hlp) | 1025 | [машинный текст, не вычитан](../../../../documentation/processed/text/6a/6a3c29d737c0b6d3e57e884e1723c7ca192eb8532904fbd1dc0823e084c950a5.txt) |
 | 2 | [junc.hlp](variant-02-TASiS-540/junc.hlp) | 846 | [машинный текст, не вычитан](../../../../documentation/processed/text/02/0280f2a0edaa95bcf539994b15a9a04ceb527e14d4f3a7537d1b74afa48cc4c8.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6a3c29d737c0b6d3e57e884e1723c7ca192eb8532904fbd1dc0823e084c950a5
 

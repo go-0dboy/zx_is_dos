@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [extview.txt](variant-01-Classic-demo-utils/extview.txt) | 293 | [машинный текст, не вычитан](../../../../documentation/processed/text/b5/b529d3fc63e0dc3df7eb4b191ac944a26c2eeebcac6a26742702a1b796a4812f.txt) |
+| 1 | [extview.txt](variant-01-Disk03-Classic/extview.txt) | 293 | [машинный текст, не вычитан](../../../../documentation/processed/text/b5/b529d3fc63e0dc3df7eb4b191ac944a26c2eeebcac6a26742702a1b796a4812f.txt) |
 | 2 | [extview.txt](variant-02-Stuff-01/extview.txt) | 399 | [машинный текст, не вычитан](../../../../documentation/processed/text/19/19fb421b48f822baf0b7ee2ecf113a010eaea88f6cd77c63dece14647311fc88.txt) |
 | 3 | [extview.txt](variant-03-Stuff-01/extview.txt) | 267 | [машинный текст, не вычитан](../../../../documentation/processed/text/37/3769186c87157651d9251a932ee773c7feec7d4b297067a93836ef9766754717.txt) |
 | 4 | [extview.txt](variant-04-Stuff-02/extview.txt) | 203 | [машинный текст, не вычитан](../../../../documentation/processed/text/09/096ab1a5ad0208820542c064a8f7223c39549caf746fbd47e3014afe3f4c808e.txt) |
@@ -23,7 +23,7 @@
 | 12 | [extview.txt](variant-12-Info-3/extview.txt) | 155 | [машинный текст, не вычитан](../../../../documentation/processed/text/dc/dc9be7c474284aeed9c9cd60469d0a5d54a2334595598766c14142afb1532578.txt) |
 | 13 | [extview.txt](variant-13-Ilyasov-7/extview.txt) | 143 | [машинный текст, не вычитан](../../../../documentation/processed/text/09/0949df3cd63e1ce76a898ca408924519ebd79786caf2dcb7bcd115e610a31f54.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: b529d3fc63e0dc3df7eb4b191ac944a26c2eeebcac6a26742702a1b796a4812f
 

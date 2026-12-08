@@ -5,15 +5,19 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Запуск текстового редактора. EDITOR.COM запускает редактор из оболочки, выбирая режим по типу файла. В исходной конфигурации Disk03 привязан к клавише 4.
+
+Карточка программы: [editor](../../../programs/editor/README.md)
+
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [editor.hlp](variant-01-Chic-501/editor.hlp) | 3250 | [машинный текст, не вычитан](../../../../documentation/processed/text/e2/e28d106d80c14768ae177d8c0debce2c0f50d1bff32bd11000ef5efcee69c001.txt) |
+| 1 | [editor.hlp](variant-01-Disk03-Classic/editor.hlp) | 3250 | [машинный текст, не вычитан](../../../../documentation/processed/text/e2/e28d106d80c14768ae177d8c0debce2c0f50d1bff32bd11000ef5efcee69c001.txt) |
 | 2 | [editor.hlp](variant-02-Stuff-01/editor.hlp) | 3250 | [машинный текст, не вычитан](../../../../documentation/processed/text/3d/3d9ce1194aea2bbf07c97b11035ed615addb5b532c938e3cdbfd89035edafa65.txt) |
 | 3 | [editor.hlp](variant-03-TASiS-541-Evo/editor.hlp) | 4242 | [машинный текст, не вычитан](../../../../documentation/processed/text/fd/fd143eeee88ff6e81a26b8ac078fb4ceeb17ed6502a89456f5b9b49666d7f7ca.txt) |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: e28d106d80c14768ae177d8c0debce2c0f50d1bff32bd11000ef5efcee69c001
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [tr_boot.hlp](variant-01-Classic-demo-utils/tr_boot.hlp) | 1250 | [машинный текст, не вычитан](../../../../documentation/processed/text/6c/6c61e4a492902477e2f866b9bc36dcc09466b2de92b7849b9e4c6d25d570ce72.txt) |
+| 1 | [tr_boot.hlp](variant-01-Disk03-Classic/tr_boot.hlp) | 1250 | [машинный текст, не вычитан](../../../../documentation/processed/text/6c/6c61e4a492902477e2f866b9bc36dcc09466b2de92b7849b9e4c6d25d570ce72.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6c61e4a492902477e2f866b9bc36dcc09466b2de92b7849b9e4c6d25d570ce72
 

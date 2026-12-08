@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [volosat4.txt](variant-01-Ilyasov-2/volosat4.txt) | 4693 | [машинный текст, не вычитан](../../../../documentation/processed/text/e3/e31712a884b4227be18bb26f7815b8eebbba2703b85b3140c3db109e27498781.txt) |
+| 1 | [volosat4.txt](variant-01-Disk03-Classic/volosat4.txt) | 4693 | [машинный текст, не вычитан](../../../../documentation/processed/text/e3/e31712a884b4227be18bb26f7815b8eebbba2703b85b3140c3db109e27498781.txt) |
 
-### Вариант 1 — Ilyasov-2
+### Вариант 1 — Disk03-Classic
 
 SHA-256: e31712a884b4227be18bb26f7815b8eebbba2703b85b3140c3db109e27498781
 

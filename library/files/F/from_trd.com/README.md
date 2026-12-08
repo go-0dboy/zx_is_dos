@@ -16,7 +16,7 @@
 | 5 | [from_trd.com](variant-05-Chic-501/from_trd.com) | 4301 | не исследовано |
 | 6 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ad3d391084af6f7bb90f4efc0187f089690738b8c4c8e7b8405ee74368a7a6b4
 

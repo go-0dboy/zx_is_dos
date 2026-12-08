@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [readme.txt](variant-01-Ilyasov-15/readme.txt) | 823 | [машинный текст, не вычитан](../../../../documentation/processed/text/2d/2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d.txt) |
+| 1 | [readme.txt](variant-01-Disk03-Classic/readme.txt) | 823 | [машинный текст, не вычитан](../../../../documentation/processed/text/2d/2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d.txt) |
 | 2 | [readme.txt](variant-02-TASiS-541-Evo/readme.txt) | 7421 | [машинный текст, не вычитан](../../../../documentation/processed/text/65/6504ed4a68a16ea6d609390c574f2f3dff90008621c288b13dfff46b42ecfb07.txt) |
 | 3 | [readme.txt](variant-03-Info-3/readme.txt) | 472 | [машинный текст, не вычитан](../../../../documentation/processed/text/f6/f658ddf27fbe651036a63895bfac6594de151da6143c7b1ceadbe4b583e7ea48.txt) |
 | 4 | [readme.txt](variant-04-Info-3/readme.txt) | 184 | [машинный текст, не вычитан](../../../../documentation/processed/text/13/13a46db510fed23bbe558ba672cd0c689842d4a55aebdfe6c4327404e41d51f6.txt) |
@@ -26,7 +26,7 @@
 | 15 | [readme.txt](variant-15-Ilyasov-4/readme.txt) | 976 | [машинный текст, не вычитан](../../../../documentation/processed/text/6d/6d6129d85057315d9d8aafe8c11926b45897aacdf45abf4c4ccdc776dacc9ba0.txt) |
 | 16 | [readme.txt](variant-16-archive/readme.txt) | 249 | [машинный текст, не вычитан](../../../../documentation/processed/text/98/9897511f0771cc86976a12a9756d70ae22345af841d1fcce3beabdd0bbf9bd1c.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d
 

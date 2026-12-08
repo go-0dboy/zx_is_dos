@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [doctor.hlp](variant-01-Classic-demo-utils/doctor.hlp) | 9610 | [машинный текст, не вычитан](../../../../documentation/processed/text/c3/c3b1b893d01582a100281b7e1301d7164a45faaecb160420fc726d72f0147420.txt) |
+| 1 | [doctor.hlp](variant-01-Disk03-Classic/doctor.hlp) | 9610 | [машинный текст, не вычитан](../../../../documentation/processed/text/c3/c3b1b893d01582a100281b7e1301d7164a45faaecb160420fc726d72f0147420.txt) |
 | 2 | [doctor.hlp](variant-02-TASiS-540/doctor.hlp) | 9725 | [машинный текст, не вычитан](../../../../documentation/processed/text/68/68c9d69730fa7279948961ebca49c83fe92a2ec7d56764b79f7e43c215b6066a.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c3b1b893d01582a100281b7e1301d7164a45faaecb160420fc726d72f0147420
 

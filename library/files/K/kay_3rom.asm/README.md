@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [kay_3rom.asm](variant-01-Classic-demo-utils/kay_3rom.asm) | 155 | [машинный текст, не вычитан](../../../../documentation/processed/text/64/64ee488931247ccd5798c6feea6648001127a1159881705c1690f738cdc12717.txt) |
+| 1 | [kay_3rom.asm](variant-01-Disk03-Classic/kay_3rom.asm) | 155 | [машинный текст, не вычитан](../../../../documentation/processed/text/64/64ee488931247ccd5798c6feea6648001127a1159881705c1690f738cdc12717.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 64ee488931247ccd5798c6feea6648001127a1159881705c1690f738cdc12717
 

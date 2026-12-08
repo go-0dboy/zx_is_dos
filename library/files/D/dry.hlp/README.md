@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [dry.hlp](variant-01-Stuff-01/dry.hlp) | 1440 | [машинный текст, не вычитан](../../../../documentation/processed/text/06/0621e024733e6f9acb02836d74d592aa2b11399f8d9d604d81d3b81a49875cd9.txt) |
+| 1 | [dry.hlp](variant-01-Disk03-Classic/dry.hlp) | 1440 | [машинный текст, не вычитан](../../../../documentation/processed/text/06/0621e024733e6f9acb02836d74d592aa2b11399f8d9d604d81d3b81a49875cd9.txt) |
 | 2 | [dry.hlp](variant-02-TASiS-541-Evo/dry.hlp) | 1792 | [машинный текст, не вычитан](../../../../documentation/processed/text/79/7943f1fce3b82510caaaee95b4962c567ed29a2fb5f58556588244fac1c229df.txt) |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 0621e024733e6f9acb02836d74d592aa2b11399f8d9d604d81d3b81a49875cd9
 

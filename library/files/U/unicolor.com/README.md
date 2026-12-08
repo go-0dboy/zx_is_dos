@@ -16,7 +16,7 @@
 | 5 | [unicolor.com](variant-05-TASiS-541-Evo/unicolor.com) | 2016 | не исследовано |
 | 6 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 367f410602c56e438226a54d360791060bceb19a08d615b79a1a0962e4062308
 

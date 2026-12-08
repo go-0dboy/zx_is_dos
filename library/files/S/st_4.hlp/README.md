@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [st_4.hlp](variant-01-Classic-demo-utils/st_4.hlp) | 1219 | [машинный текст, не вычитан](../../../../documentation/processed/text/69/6900396ab1709a82f6a48b42df9136d4e33eda26836f415ac08b82fbaa1c6e06.txt) |
+| 1 | [st_4.hlp](variant-01-Disk03-Classic/st_4.hlp) | 1219 | [машинный текст, не вычитан](../../../../documentation/processed/text/69/6900396ab1709a82f6a48b42df9136d4e33eda26836f415ac08b82fbaa1c6e06.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6900396ab1709a82f6a48b42df9136d4e33eda26836f415ac08b82fbaa1c6e06
 

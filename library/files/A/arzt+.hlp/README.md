@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [arzt+.hlp](variant-01-TASiS-540/arzt%2B.hlp) | 6185 | [машинный текст, не вычитан](../../../../documentation/processed/text/5f/5feca83dd3b05a84fe3e16dba70c4f2450b1a75fc76cdba7c200c647d36bba7e.txt) |
+| 1 | [arzt+.hlp](variant-01-Disk03-Classic/arzt%2B.hlp) | 6185 | [машинный текст, не вычитан](../../../../documentation/processed/text/5f/5feca83dd3b05a84fe3e16dba70c4f2450b1a75fc76cdba7c200c647d36bba7e.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 5feca83dd3b05a84fe3e16dba70c4f2450b1a75fc76cdba7c200c647d36bba7e
 

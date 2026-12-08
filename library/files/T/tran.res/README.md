@@ -13,7 +13,7 @@
 | 2 | [tran.res](variant-02-Stuff-01/tran.res) | 335 | не исследовано |
 | 3 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2843ab609b794f1b80c4ac091ca9503c11ef3e8bf42bd3dd3ab8448abb049e1f
 

@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [mask.hlp](variant-01-Classic-demo-utils/mask.hlp) | 1900 | [машинный текст, не вычитан](../../../../documentation/processed/text/1f/1f81a16a29191eeecdd25aa5bc6ef71254eedac45f998d327093b17e28b3dc2c.txt) |
+| 1 | [mask.hlp](variant-01-Disk03-Classic/mask.hlp) | 1900 | [машинный текст, не вычитан](../../../../documentation/processed/text/1f/1f81a16a29191eeecdd25aa5bc6ef71254eedac45f998d327093b17e28b3dc2c.txt) |
 | 2 | [mask.hlp](variant-02-TASiS-540/mask.hlp) | 1683 | [машинный текст, не вычитан](../../../../documentation/processed/text/09/0937aa661a25971f55fb01410d0cb09cc3937f7f9b2cd288987a541b2744c47c.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 1f81a16a29191eeecdd25aa5bc6ef71254eedac45f998d327093b17e28b3dc2c
 

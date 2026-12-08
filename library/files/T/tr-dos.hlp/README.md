@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [tr-dos.hlp](variant-01-TASiS-540/tr-dos.hlp) | 2141 | [машинный текст, не вычитан](../../../../documentation/processed/text/3f/3fdee4636ceea95c82ad49070eb05d25a454ddbdfd8be81d0a10a884dc8ac623.txt) |
+| 1 | [tr-dos.hlp](variant-01-Disk03-Classic/tr-dos.hlp) | 2141 | [машинный текст, не вычитан](../../../../documentation/processed/text/3f/3fdee4636ceea95c82ad49070eb05d25a454ddbdfd8be81d0a10a884dc8ac623.txt) |
 | 2 | [tr-dos.hlp](variant-02-turbofdd/tr-dos.hlp) | 1346 | [машинный текст, не вычитан](../../../../documentation/processed/text/ef/efe034d1a188ca6aa488390d0bdfcc2974b4e70d23cc800044fb615ccebe6723.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 3fdee4636ceea95c82ad49070eb05d25a454ddbdfd8be81d0a10a884dc8ac623
 

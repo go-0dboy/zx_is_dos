@@ -9,12 +9,12 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [demon.hlp](variant-01-TASiS-540/demon.hlp) | 4464 | [машинный текст, не вычитан](../../../../documentation/processed/text/77/77c0894b7e622a2059b024fbe5eada7e454c1048fd71be53ecfa1c1c1763b2b3.txt) |
+| 1 | [demon.hlp](variant-01-Disk03-Classic/demon.hlp) | 4464 | [машинный текст, не вычитан](../../../../documentation/processed/text/77/77c0894b7e622a2059b024fbe5eada7e454c1048fd71be53ecfa1c1c1763b2b3.txt) |
 | 2 | [demon.hlp](variant-02-Stuff-01/demon.hlp) | 3411 | [машинный текст, не вычитан](../../../../documentation/processed/text/50/50dfe7eee0186e2be1cda017cf9e17e61692ce9466bca1482ff4fa2efcf51fe8.txt) |
 | 3 | [demon.hlp](variant-03-Chic-501/demon.hlp) | 6590 | [машинный текст, не вычитан](../../../../documentation/processed/text/73/73720588643e6b2ba730ab65cde81eb94e599b71e05aa3572250a72e714528a8.txt) |
 | 4 | [demon.hlp](variant-04-Info-2/demon.hlp) | 5902 | [машинный текст, не вычитан](../../../../documentation/processed/text/1b/1bf1409e0c0409ad12f74be422541d09339dbd2d7a6c8412a38eeb2529783805.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 77c0894b7e622a2059b024fbe5eada7e454c1048fd71be53ecfa1c1c1763b2b3
 

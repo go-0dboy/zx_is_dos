@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [αñ¬½á¼á2.txt](variant-01-Ilyasov-2/%CE%B1%C3%B1%C2%AC%C2%BD%C3%A1%C2%BC%C3%A12.txt) | 1200 | [машинный текст, не вычитан](../../../../documentation/processed/text/ad/ad2ae27fdabb28bfeb46887bb10246c65ba250b080d8ac39bbff2b9a5b5225a1.txt) |
+| 1 | [αñ¬½á¼á2.txt](variant-01-Disk03-Classic/%CE%B1%C3%B1%C2%AC%C2%BD%C3%A1%C2%BC%C3%A12.txt) | 1200 | [машинный текст, не вычитан](../../../../documentation/processed/text/ad/ad2ae27fdabb28bfeb46887bb10246c65ba250b080d8ac39bbff2b9a5b5225a1.txt) |
 
-### Вариант 1 — Ilyasov-2
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ad2ae27fdabb28bfeb46887bb10246c65ba250b080d8ac39bbff2b9a5b5225a1
 

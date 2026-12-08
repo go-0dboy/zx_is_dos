@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [copytune.com](variant-01-Chic-501/copytune.com) | 1011 | не исследовано |
+| 1 | [copytune.com](variant-01-Disk03-Classic/copytune.com) | 1011 | не исследовано |
 | 2 | нет сохранённых байтов | — | не исследовано |
 | 3 | [copytune.com](variant-03-TASiS-540/copytune.com) | 1011 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 791ca6c432081de1d7b1fce55802fb4a42bcf458bf4b42b7298e328dac8484ad
 

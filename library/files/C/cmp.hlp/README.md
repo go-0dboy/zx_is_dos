@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cmp.hlp](variant-01-Classic-demo-utils/cmp.hlp) | 758 | [машинный текст, не вычитан](../../../../documentation/processed/text/54/540a440384c283eef6b2776be8dda7965bfbca8585453ec8fc6bf862fa813e6b.txt) |
+| 1 | [cmp.hlp](variant-01-Disk03-Classic/cmp.hlp) | 758 | [машинный текст, не вычитан](../../../../documentation/processed/text/54/540a440384c283eef6b2776be8dda7965bfbca8585453ec8fc6bf862fa813e6b.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 540a440384c283eef6b2776be8dda7965bfbca8585453ec8fc6bf862fa813e6b
 

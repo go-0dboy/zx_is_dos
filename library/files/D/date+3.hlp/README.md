@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [date+3.hlp](variant-01-TASiS-541-Evo/date%2B3.hlp) | 772 | [машинный текст, не вычитан](../../../../documentation/processed/text/97/97db163a4d2b0c9d9fa0702d046927980f0ebe213fb1d6b969c01c5612e8a00a.txt) |
+| 1 | [date+3.hlp](variant-01-Disk03-Classic/date%2B3.hlp) | 772 | [машинный текст, не вычитан](../../../../documentation/processed/text/97/97db163a4d2b0c9d9fa0702d046927980f0ebe213fb1d6b969c01c5612e8a00a.txt) |
 
-### Вариант 1 — TASiS-541-Evo
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 97db163a4d2b0c9d9fa0702d046927980f0ebe213fb1d6b969c01c5612e8a00a
 

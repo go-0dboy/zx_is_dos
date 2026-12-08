@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [uni_chic.sys](variant-01-Ilyasov-15/uni_chic.sys) | 645 | не исследовано |
+| 1 | [uni_chic.sys](variant-01-Disk03-Classic/uni_chic.sys) | 645 | не исследовано |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 3f6491e78b7a83fe03ccfe4d80d31d4a232bca3606a64958ef3a41922460983a
 

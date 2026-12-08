@@ -5,15 +5,19 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Форматирование и проверка дискет. FORMAT.COM создаёт файловую структуру iS-DOS на дискете и проверяет читаемость. Разрушительная операция; только на копии образа или пустом носителе.
+
+Карточка программы: [format](../../../programs/format/README.md)
+
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [format.hlp](variant-01-Ilyasov-15/format.hlp) | 11944 | [машинный текст, не вычитан](../../../../documentation/processed/text/5e/5ed8dc2c608d85a79bab2a68bb87f75df714b029ba9182575e730ab5615cd934.txt) |
+| 1 | [format.hlp](variant-01-Disk03-Classic/format.hlp) | 11944 | [машинный текст, не вычитан](../../../../documentation/processed/text/5e/5ed8dc2c608d85a79bab2a68bb87f75df714b029ba9182575e730ab5615cd934.txt) |
 | 2 | [format.hlp](variant-02-TASiS-540/format.hlp) | 11805 | [машинный текст, не вычитан](../../../../documentation/processed/text/fa/fac0abf134beb35a6e450425358092281ff66174527fd0871fcfe93837ced043.txt) |
 | 3 | [format.hlp](variant-03-Classic-demo-utils/format.hlp) | 11690 | [машинный текст, не вычитан](../../../../documentation/processed/text/d5/d599bde249b34d985044cab6af36e763ae62b2816f227c2e66d08a4c0b44d8f5.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 5ed8dc2c608d85a79bab2a68bb87f75df714b029ba9182575e730ab5615cd934
 

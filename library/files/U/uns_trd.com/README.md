@@ -13,7 +13,7 @@
 | 2 | [uns_trd.com](variant-02-TASiS-541-Evo/uns_trd.com) | 690 | не исследовано |
 | 3 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 87ab1a45a3f0e0d7c38470dc6d42d156f7bebdb253dac078ff7f1ed38b25382c
 

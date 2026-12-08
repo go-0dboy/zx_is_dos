@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [kit-kat.com](variant-01-Chic-501/kit-kat.com) | 426 | не исследовано |
+| 1 | [kit-kat.com](variant-01-Disk03-Classic/kit-kat.com) | 426 | не исследовано |
 | 2 | [kit-kat.com](variant-02-TASiS-540/kit-kat.com) | 426 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c5ccc8314c6cc99c557b5625a6357f56eb0a69aa1608a9e8da3c4c03f588d011
 

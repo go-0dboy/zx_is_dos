@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [black+07.ink](variant-01-Chic-501/black%2B07.ink) | 25 | не исследовано |
+| 1 | [black+07.ink](variant-01-Disk03-Classic/black%2B07.ink) | 25 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: afe77055aa0c26ae76f36699fcefc7f0ff8e3f0732324333acc9b15ae5f98897
 

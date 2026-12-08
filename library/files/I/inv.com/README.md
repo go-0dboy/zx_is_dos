@@ -12,7 +12,7 @@
 | 1 | нет сохранённых байтов | — | не исследовано |
 | 2 | [inv.com](variant-02-Stuff-01/inv.com) | 151 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: aa99e3c535640f9227f4f3864e0ef7f40a9f1947e8e8b2bacba58dba1aaba54c
 

@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [copy25.hlp](variant-01-Classic-demo-utils/copy25.hlp) | 783 | [машинный текст, не вычитан](../../../../documentation/processed/text/14/14b752e7eb854631da39626bd46ca666b6bb483bbb296565e99206bb4980f99c.txt) |
+| 1 | [copy25.hlp](variant-01-Disk03-Classic/copy25.hlp) | 783 | [машинный текст, не вычитан](../../../../documentation/processed/text/14/14b752e7eb854631da39626bd46ca666b6bb483bbb296565e99206bb4980f99c.txt) |
 | 2 | [copy25.hlp](variant-02-TASiS-540/copy25.hlp) | 625 | [машинный текст, не вычитан](../../../../documentation/processed/text/4d/4d7e26d645346df9d435954ca8d269b7e0b2ec1bff1e0d1492adee2d1484f969.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 14b752e7eb854631da39626bd46ca666b6bb483bbb296565e99206bb4980f99c
 

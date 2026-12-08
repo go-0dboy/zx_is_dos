@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [uni_clas.sys](variant-01-Ilyasov-15/uni_clas.sys) | 628 | не исследовано |
+| 1 | [uni_clas.sys](variant-01-Disk03-Classic/uni_clas.sys) | 628 | не исследовано |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 288966f960650ab2d7ad5cfed112464a7535897c3c8c5db076754fdc5cb2b057
 

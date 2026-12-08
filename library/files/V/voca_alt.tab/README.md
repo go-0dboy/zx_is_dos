@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [voca_alt.tab](variant-01-Classic-demo-utils/voca_alt.tab) | 256 | не исследовано |
+| 1 | [voca_alt.tab](variant-01-Disk03-Classic/voca_alt.tab) | 256 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 15ebd1a2841ac2c6c5488a67e030ed71689681c08630559ec9180a5f66f246c6
 

@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [from_trd.hlp](variant-01-TASiS-540/from_trd.hlp) | 7761 | [машинный текст, не вычитан](../../../../documentation/processed/text/bb/bbfb9bb49462fce806d67ad5171ecab55fb27c20f40d91c31d0c530b335f0cdf.txt) |
+| 1 | [from_trd.hlp](variant-01-Disk03-Classic/from_trd.hlp) | 7761 | [машинный текст, не вычитан](../../../../documentation/processed/text/bb/bbfb9bb49462fce806d67ad5171ecab55fb27c20f40d91c31d0c530b335f0cdf.txt) |
 | 2 | [from_trd.hlp](variant-02-Info-2/from_trd.hlp) | 7861 | [машинный текст, не вычитан](../../../../documentation/processed/text/33/33e4fbbbcba22e0230cbea6422d4a5cebcf4d697198ae179d2fc46fc575e35e4.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: bbfb9bb49462fce806d67ad5171ecab55fb27c20f40d91c31d0c530b335f0cdf
 

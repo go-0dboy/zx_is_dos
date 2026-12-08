@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cut.hlp](variant-01-ISDBASE1/cut.hlp) | 1002 | [машинный текст, не вычитан](../../../../documentation/processed/text/2e/2e4d429798940968cfffa3feb8674b003d032673c174d92c9710ba48e8152f08.txt) |
+| 1 | [cut.hlp](variant-01-Disk03-Classic/cut.hlp) | 1002 | [машинный текст, не вычитан](../../../../documentation/processed/text/2e/2e4d429798940968cfffa3feb8674b003d032673c174d92c9710ba48e8152f08.txt) |
 | 2 | [cut.hlp](variant-02-Stuff-01/cut.hlp) | 802 | [машинный текст, не вычитан](../../../../documentation/processed/text/fe/fea6f074ba313b48d87fa6576250538c1d5bfd31a84f2755d9945db53c3d2376.txt) |
 | 3 | [cut.hlp](variant-03-TASiS-541-Evo/cut.hlp) | 1541 | [машинный текст, не вычитан](../../../../documentation/processed/text/7e/7ecaaac5d5524441e05c2169d4bb8f02a583461bc6108599bfb7fffb4ea18fa4.txt) |
 
-### Вариант 1 — ISDBASE1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2e4d429798940968cfffa3feb8674b003d032673c174d92c9710ba48e8152f08
 

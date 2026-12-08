@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [is_faq.txt](variant-01-Ilyasov-15/is_faq.txt) | 24067 | [машинный текст, не вычитан](../../../../documentation/processed/text/3a/3af0134195140cd2cfff509c75f4df0f77cfeff5f2a651dc634c2db40cf2fe0e.txt) |
+| 1 | [is_faq.txt](variant-01-Disk03-Classic/is_faq.txt) | 24067 | [машинный текст, не вычитан](../../../../documentation/processed/text/3a/3af0134195140cd2cfff509c75f4df0f77cfeff5f2a651dc634c2db40cf2fe0e.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 3af0134195140cd2cfff509c75f4df0f77cfeff5f2a651dc634c2db40cf2fe0e
 

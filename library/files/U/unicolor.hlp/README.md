@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [unicolor.hlp](variant-01-Classic-demo-utils/unicolor.hlp) | 7284 | [машинный текст, не вычитан](../../../../documentation/processed/text/80/80dcaefe8ad078b0eca95359957ac68d3a44f5a551fb20d07b1d1a1b76fb736d.txt) |
+| 1 | [unicolor.hlp](variant-01-Disk03-Classic/unicolor.hlp) | 7284 | [машинный текст, не вычитан](../../../../documentation/processed/text/80/80dcaefe8ad078b0eca95359957ac68d3a44f5a551fb20d07b1d1a1b76fb736d.txt) |
 | 2 | [unicolor.hlp](variant-02-TASiS-540/unicolor.hlp) | 7066 | [машинный текст, не вычитан](../../../../documentation/processed/text/e8/e8dc4f91934587b51727e12cdf06c0c19957d00eaa2ebb7677bf612448125230.txt) |
 | 3 | [unicolor.hlp](variant-03-Info-3/unicolor.hlp) | 7391 | [машинный текст, не вычитан](../../../../documentation/processed/text/d2/d2075a3d27c89be57d33bcb2f0b3e37f88a856dab781effd649f89e62c211335.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 80dcaefe8ad078b0eca95359957ac68d3a44f5a551fb20d07b1d1a1b76fb736d
 

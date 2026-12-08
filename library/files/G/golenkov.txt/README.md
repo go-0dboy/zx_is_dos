@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [golenkov.txt](variant-01-Ilyasov-16/golenkov.txt) | 11845 | [машинный текст, не вычитан](../../../../documentation/processed/text/4b/4bfe1bd6b1d37214b4af05d4d2d2bfc75cb6b761545531b1c8ee0751b3761efb.txt) |
+| 1 | [golenkov.txt](variant-01-Disk03-Classic/golenkov.txt) | 11845 | [машинный текст, не вычитан](../../../../documentation/processed/text/4b/4bfe1bd6b1d37214b4af05d4d2d2bfc75cb6b761545531b1c8ee0751b3761efb.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 4bfe1bd6b1d37214b4af05d4d2d2bfc75cb6b761545531b1c8ee0751b3761efb
 

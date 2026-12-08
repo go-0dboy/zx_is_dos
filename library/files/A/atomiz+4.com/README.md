@@ -14,7 +14,7 @@
 | 3 | [atomiz+4.com](variant-03-TASiS-541-Evo/atomiz%2B4.com) | 515 | не исследовано |
 | 4 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 4be3fb9dd8e21a02adff6d4d35789b5ab67ee0cf0a762470e19b83cc17f6ec7a
 

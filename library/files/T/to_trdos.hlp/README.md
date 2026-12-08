@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [to_trdos.hlp](variant-01-TASiS-540/to_trdos.hlp) | 7016 | [машинный текст, не вычитан](../../../../documentation/processed/text/32/320a98a8d04c3c45dd85675dbfb845d40d6e8dbbe57fdb7001595c1689a065c1.txt) |
+| 1 | [to_trdos.hlp](variant-01-Disk03-Classic/to_trdos.hlp) | 7016 | [машинный текст, не вычитан](../../../../documentation/processed/text/32/320a98a8d04c3c45dd85675dbfb845d40d6e8dbbe57fdb7001595c1689a065c1.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 320a98a8d04c3c45dd85675dbfb845d40d6e8dbbe57fdb7001595c1689a065c1
 

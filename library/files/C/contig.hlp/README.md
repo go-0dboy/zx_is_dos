@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [contig.hlp](variant-01-TASiS-541-Evo/contig.hlp) | 453 | [машинный текст, не вычитан](../../../../documentation/processed/text/6b/6b2b1bd4384aaf75e6d148eb0b8e99e905e71f45a9fb68f308a87c0545a146a7.txt) |
+| 1 | [contig.hlp](variant-01-Disk03-Classic/contig.hlp) | 453 | [машинный текст, не вычитан](../../../../documentation/processed/text/6b/6b2b1bd4384aaf75e6d148eb0b8e99e905e71f45a9fb68f308a87c0545a146a7.txt) |
 
-### Вариант 1 — TASiS-541-Evo
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6b2b1bd4384aaf75e6d148eb0b8e99e905e71f45a9fb68f308a87c0545a146a7
 

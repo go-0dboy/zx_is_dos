@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [is_gens.bat](variant-01-Classic-demo-utils/is_gens.bat) | 60 | не исследовано |
+| 1 | [is_gens.bat](variant-01-Disk03-Classic/is_gens.bat) | 60 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 52aeb3af373ac8f9ca8cd4fb6f8efe5620102bc9468506be81f03c6938dae546
 

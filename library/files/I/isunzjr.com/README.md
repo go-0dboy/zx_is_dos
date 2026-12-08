@@ -13,7 +13,7 @@
 | 2 | нет сохранённых байтов | — | не исследовано |
 | 3 | [isunzjr.com](variant-03-Chic-501/isunzjr.com) | 4207 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: fd76dbcd81b2aabc899f653397117cd3d00671cc38e410945e42903eb825b8ff
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [trans.mnu](variant-01-Classic-demo-sources/trans.mnu) | 409 | не исследовано |
+| 1 | [trans.mnu](variant-01-Disk03-Classic/trans.mnu) | 409 | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 8bd245a9273c401e04b65824b2d1b87f7f72db52f9edc426de99c03e6c26e294
 

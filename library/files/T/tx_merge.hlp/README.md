@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [tx_merge.hlp](variant-01-Ilyasov-1/tx_merge.hlp) | 451 | [машинный текст, не вычитан](../../../../documentation/processed/text/89/89c12d75fbef7afb9bb8c5f12008993c16bada4b87f66f5da3fde09429691651.txt) |
+| 1 | [tx_merge.hlp](variant-01-Disk03-Classic/tx_merge.hlp) | 451 | [машинный текст, не вычитан](../../../../documentation/processed/text/89/89c12d75fbef7afb9bb8c5f12008993c16bada4b87f66f5da3fde09429691651.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 89c12d75fbef7afb9bb8c5f12008993c16bada4b87f66f5da3fde09429691651
 

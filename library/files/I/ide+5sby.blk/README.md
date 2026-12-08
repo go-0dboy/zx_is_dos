@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ide+5sby.blk](variant-01-Ilyasov-15/ide%2B5sby.blk) | 1199 | не исследовано |
+| 1 | [ide+5sby.blk](variant-01-Disk03-Classic/ide%2B5sby.blk) | 1199 | не исследовано |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: d0cc03487394793b973415d482843eb667965fd8a6e89bbf528698f5c7aae585
 

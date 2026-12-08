@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [remove.com](variant-01-Chic-501/remove.com) | 160 | не исследовано |
+| 1 | [remove.com](variant-01-Disk03-Classic/remove.com) | 160 | не исследовано |
 | 2 | [remove.com](variant-02-TASiS-540/remove.com) | 160 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 8f1a3cec45d061d2b1f0c0b6088de9a5a8e04af0b3d159421694201118d000c0
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [is_gens.hlp](variant-01-TASiS-540/is_gens.hlp) | 1288 | [машинный текст, не вычитан](../../../../documentation/processed/text/a4/a4f1ea8aa18b296d7b7f4b44a4aec0fbbebe29c37131089ef21463d7203715b9.txt) |
+| 1 | [is_gens.hlp](variant-01-Disk03-Classic/is_gens.hlp) | 1288 | [машинный текст, не вычитан](../../../../documentation/processed/text/a4/a4f1ea8aa18b296d7b7f4b44a4aec0fbbebe29c37131089ef21463d7203715b9.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: a4f1ea8aa18b296d7b7f4b44a4aec0fbbebe29c37131089ef21463d7203715b9
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [bas_is.com](variant-01-Stuff-01/bas_is.com) | 383 | не исследовано |
+| 1 | [bas_is.com](variant-01-Disk03-Classic/bas_is.com) | 383 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 4d9734bfd5378a02b71697b128017c262eafa4c37129f0e462b403e9e48e8691
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [hdd.mnu](variant-01-Classic-demo-sources/hdd.mnu) | 489 | не исследовано |
+| 1 | [hdd.mnu](variant-01-Disk03-Classic/hdd.mnu) | 489 | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 1e60935187b1d0e92830e8c3d4597692bff697df9a251f3e1e0e265c6c5b8fea
 

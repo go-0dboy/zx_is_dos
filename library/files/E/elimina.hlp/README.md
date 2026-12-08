@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [elimina.hlp](variant-01-Classic-demo-utils/elimina.hlp) | 5313 | [машинный текст, не вычитан](../../../../documentation/processed/text/97/97dca5068a265173c3d5480648f37db707c46488ed375593878da92e7c7d9025.txt) |
+| 1 | [elimina.hlp](variant-01-Disk03-Classic/elimina.hlp) | 5313 | [машинный текст, не вычитан](../../../../documentation/processed/text/97/97dca5068a265173c3d5480648f37db707c46488ed375593878da92e7c7d9025.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 97dca5068a265173c3d5480648f37db707c46488ed375593878da92e7c7d9025
 

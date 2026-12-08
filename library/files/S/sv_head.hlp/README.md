@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [sv_head.hlp](variant-01-Classic-demo-utils/sv_head.hlp) | 1121 | [машинный текст, не вычитан](../../../../documentation/processed/text/cf/cf318d2af0c395894fd8848be43ff81419c5cc696858bed425836f9568218d32.txt) |
+| 1 | [sv_head.hlp](variant-01-Disk03-Classic/sv_head.hlp) | 1121 | [машинный текст, не вычитан](../../../../documentation/processed/text/cf/cf318d2af0c395894fd8848be43ff81419c5cc696858bed425836f9568218d32.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: cf318d2af0c395894fd8848be43ff81419c5cc696858bed425836f9568218d32
 

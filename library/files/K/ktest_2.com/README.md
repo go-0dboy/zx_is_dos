@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ktest_2.com](variant-01-Chic-501/ktest_2.com) | 317 | не исследовано |
+| 1 | [ktest_2.com](variant-01-Disk03-Classic/ktest_2.com) | 317 | не исследовано |
 | 2 | [ktest_2.com](variant-02-TASiS-540/ktest_2.com) | 317 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 92f289e2845830ae8f11cfdb5bac5bac6923e9cda2daaaf9e5cd19363a0cc691
 

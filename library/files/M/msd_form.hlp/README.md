@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [msd_form.hlp](variant-01-Classic-demo-utils/msd_form.hlp) | 4851 | [машинный текст, не вычитан](../../../../documentation/processed/text/f4/f4425c8e6f5ce17249f3aeb4ea27361821abe19635eab4d43c769788deaefbfd.txt) |
+| 1 | [msd_form.hlp](variant-01-Disk03-Classic/msd_form.hlp) | 4851 | [машинный текст, не вычитан](../../../../documentation/processed/text/f4/f4425c8e6f5ce17249f3aeb4ea27361821abe19635eab4d43c769788deaefbfd.txt) |
 | 2 | [msd_form.hlp](variant-02-TASiS-540/msd_form.hlp) | 4965 | [машинный текст, не вычитан](../../../../documentation/processed/text/2c/2c4cd6194887b2f0761b74e20670a2eb5d4c4c20f838e30b8ffb9cb64db82ad0.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: f4425c8e6f5ce17249f3aeb4ea27361821abe19635eab4d43c769788deaefbfd
 

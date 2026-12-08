@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [calc.bat](variant-01-Classic-demo-utils/calc.bat) | 100 | не исследовано |
+| 1 | [calc.bat](variant-01-Disk03-Classic/calc.bat) | 100 | не исследовано |
 | 2 | [calc.bat](variant-02-Stuff-01/calc.bat) | 58 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 4a5f829531b9de2c6ab37022b721518ba99dcb4c413a873f143ec96c71100e6f
 

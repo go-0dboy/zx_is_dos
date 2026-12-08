@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [vir.hlp](variant-01-Ilyasov-1/vir.hlp) | 181 | [машинный текст, не вычитан](../../../../documentation/processed/text/b5/b527e0623b70a790214e25c4653ed2d180fe4b19fd4c127d0a5cc320d36b3cb3.txt) |
+| 1 | [vir.hlp](variant-01-Disk03-Classic/vir.hlp) | 181 | [машинный текст, не вычитан](../../../../documentation/processed/text/b5/b527e0623b70a790214e25c4653ed2d180fe4b19fd4c127d0a5cc320d36b3cb3.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: b527e0623b70a790214e25c4653ed2d180fe4b19fd4c127d0a5cc320d36b3cb3
 

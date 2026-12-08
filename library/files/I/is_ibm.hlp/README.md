@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [is_ibm.hlp](variant-01-TASiS-540/is_ibm.hlp) | 1414 | [машинный текст, не вычитан](../../../../documentation/processed/text/77/7731b2503521e780a98a95bd03fd1d3a350b58eee348c69a74fc80df99a7ee03.txt) |
+| 1 | [is_ibm.hlp](variant-01-Disk03-Classic/is_ibm.hlp) | 1414 | [машинный текст, не вычитан](../../../../documentation/processed/text/77/7731b2503521e780a98a95bd03fd1d3a350b58eee348c69a74fc80df99a7ee03.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 7731b2503521e780a98a95bd03fd1d3a350b58eee348c69a74fc80df99a7ee03
 

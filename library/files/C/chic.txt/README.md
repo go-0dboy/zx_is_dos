@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [chic.txt](variant-01-Ilyasov-16/chic.txt) | 2410 | [машинный текст, не вычитан](../../../../documentation/processed/text/fa/fa6ba7eee9ffc552b56074350b6352b77b633e947d384e158639f90278dc49bf.txt) |
+| 1 | [chic.txt](variant-01-Disk03-Classic/chic.txt) | 2410 | [машинный текст, не вычитан](../../../../documentation/processed/text/fa/fa6ba7eee9ffc552b56074350b6352b77b633e947d384e158639f90278dc49bf.txt) |
 | 2 | [chic.txt](variant-02-Chic-501/chic.txt) | 1647 | [машинный текст, не вычитан](../../../../documentation/processed/text/2b/2baed3855235f672fd318dc6d1062387a032a4ecaa339f5a071a740519fe20b3.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: fa6ba7eee9ffc552b56074350b6352b77b633e947d384e158639f90278dc49bf
 

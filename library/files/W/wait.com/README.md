@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [wait.com](variant-01-Stuff-01/wait.com) | 111 | не исследовано |
+| 1 | [wait.com](variant-01-Disk03-Classic/wait.com) | 111 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 66d24fe55419459eb8a3ef81087a6607d99a1728cf847cb17ac2779be6f4911d
 

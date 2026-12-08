@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cpodm.bat](variant-01-Classic-demo-utils/cpodm.bat) | 181 | не исследовано |
+| 1 | [cpodm.bat](variant-01-Disk03-Classic/cpodm.bat) | 181 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 16bc4a6c3e79a7abc45c76a7c59b36734b9bb4742c372f40edc9079e4a2a6880
 

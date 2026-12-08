@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [channel.com](variant-01-TASiS-540/channel.com) | 254 | не исследовано |
+| 1 | [channel.com](variant-01-Disk03-Classic/channel.com) | 254 | не исследовано |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c200ba122650ec08f0843f28b5c7e266b733f919a57e5752954cd24fe3096b79
 

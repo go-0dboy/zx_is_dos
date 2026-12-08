@@ -15,7 +15,7 @@
 | 4 | [to_msdos.com](variant-04-TASiS-540/to_msdos.com) | 3843 | не исследовано |
 | 5 | [to_msdos.com](variant-05-Chic-501/to_msdos.com) | 4216 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c91009552d2779616692bac203130c75df07963c31a40bc8d0fb5e3fa8686344
 

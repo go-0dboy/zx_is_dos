@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [msdos.hlp](variant-01-Classic-demo-utils/msdos.hlp) | 5250 | [машинный текст, не вычитан](../../../../documentation/processed/text/c9/c9569e8402548ef9147c485d599cf56dfcaadcfb142452921623b173e50cee9d.txt) |
+| 1 | [msdos.hlp](variant-01-Disk03-Classic/msdos.hlp) | 5250 | [машинный текст, не вычитан](../../../../documentation/processed/text/c9/c9569e8402548ef9147c485d599cf56dfcaadcfb142452921623b173e50cee9d.txt) |
 | 2 | [msdos.hlp](variant-02-TASiS-540/msdos.hlp) | 6860 | [машинный текст, не вычитан](../../../../documentation/processed/text/e8/e8d00b35ae0b16b5dd78a15c1e8b1720294c7f8e781f6c00ea5902f2a01af5f9.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c9569e8402548ef9147c485d599cf56dfcaadcfb142452921623b173e50cee9d
 

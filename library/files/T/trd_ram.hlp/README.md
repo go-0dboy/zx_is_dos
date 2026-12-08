@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [trd_ram.hlp](variant-01-Ilyasov-1/trd_ram.hlp) | 5713 | [машинный текст, не вычитан](../../../../documentation/processed/text/19/195be0abee62ca4b89819b603faeee06fc0d302e1f71269e9d2376149ffef850.txt) |
+| 1 | [trd_ram.hlp](variant-01-Disk03-Classic/trd_ram.hlp) | 5713 | [машинный текст, не вычитан](../../../../documentation/processed/text/19/195be0abee62ca4b89819b603faeee06fc0d302e1f71269e9d2376149ffef850.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 195be0abee62ca4b89819b603faeee06fc0d302e1f71269e9d2376149ffef850
 

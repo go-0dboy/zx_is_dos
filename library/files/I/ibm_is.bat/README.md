@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ibm_is.bat](variant-01-Classic-demo-utils/ibm_is.bat) | 77 | не исследовано |
+| 1 | [ibm_is.bat](variant-01-Disk03-Classic/ibm_is.bat) | 77 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 3968884f37f43ad0de8a79ff3b5d9a313a0228ed47a8a5f303706ba8302fd402
 

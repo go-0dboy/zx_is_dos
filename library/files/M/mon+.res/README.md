@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [mon+.res](variant-01-Chic-501/mon%2B.res) | 632 | не исследовано |
+| 1 | [mon+.res](variant-01-Disk03-Classic/mon%2B.res) | 632 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: bbeb485f84c35787bd0f1af073dc7ae24fe2dce3a2d16b91cf8fbbc2308c1a5a
 

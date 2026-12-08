@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [extkey.txt](variant-01-Classic-demo-sources/extkey.txt) | 1075 | [машинный текст, не вычитан](../../../../documentation/processed/text/b0/b0646010b52589dbf85383532b85004a6f337a84db05638c43453725f2126a10.txt) |
+| 1 | [extkey.txt](variant-01-Disk03-Classic/extkey.txt) | 1075 | [машинный текст, не вычитан](../../../../documentation/processed/text/b0/b0646010b52589dbf85383532b85004a6f337a84db05638c43453725f2126a10.txt) |
 | 2 | [extkey.txt](variant-02-Stuff-01/extkey.txt) | 651 | [машинный текст, не вычитан](../../../../documentation/processed/text/ae/ae908d6f9e6437626e6477b33e23135d2b683fb095658091baa03dc68d3d5a20.txt) |
 | 3 | [extkey.txt](variant-03-Stuff-01/extkey.txt) | 659 | [машинный текст, не вычитан](../../../../documentation/processed/text/d4/d4fe6791be0d535757807e0a519d2509db3204be814b87c1fa3cd5f77b15327e.txt) |
 | 4 | [extkey.txt](variant-04-Stuff-01/extkey.txt) | 624 | [машинный текст, не вычитан](../../../../documentation/processed/text/53/53f502b16ee08492a8a966c061e6bd4d54a6a0321c874ac8453c6b654a0f5e18.txt) |
@@ -27,7 +27,7 @@
 | 16 | [extkey.txt](variant-16-Ilyasov-7/extkey.txt) | 469 | [машинный текст, не вычитан](../../../../documentation/processed/text/3d/3d220c9303c77be6e8d8b4e4466e36fbdb22fe443902a3bd2b12c224a68513c8.txt) |
 | 17 | [extkey.txt](variant-17-TASiS-541-ATM/extkey.txt) | 1475 | [машинный текст, не вычитан](../../../../documentation/processed/text/55/5537664850ad70b88074f0096d99dd4264eea63cdbc9b3d0f10e938be63a115b.txt) |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: b0646010b52589dbf85383532b85004a6f337a84db05638c43453725f2126a10
 

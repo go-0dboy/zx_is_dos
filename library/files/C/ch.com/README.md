@@ -11,7 +11,7 @@
 |---|---|---:|---|
 | 1 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ffe2edeac6656abc598adf6c63c9dc110e088e15df24cea1550c62a91ea97af9
 

@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [viewtune.com](variant-01-Chic-501/viewtune.com) | 933 | не исследовано |
+| 1 | [viewtune.com](variant-01-Disk03-Classic/viewtune.com) | 933 | не исследовано |
 | 2 | нет сохранённых байтов | — | не исследовано |
 | 3 | [viewtune.com](variant-03-TASiS-540/viewtune.com) | 996 | не исследовано |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 50685c4fa81edf9cbb46bd86a3ea5cea4bce5d73a2f910fde65f234dfd2476b5
 

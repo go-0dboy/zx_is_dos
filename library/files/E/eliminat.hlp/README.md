@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [eliminat.hlp](variant-01-TASiS-540/eliminat.hlp) | 2137 | [машинный текст, не вычитан](../../../../documentation/processed/text/17/17d3a261d7cc74c9c9b230818283fec7b8b8531473ede0cd22c62369ca92c3d4.txt) |
+| 1 | [eliminat.hlp](variant-01-Disk03-Classic/eliminat.hlp) | 2137 | [машинный текст, не вычитан](../../../../documentation/processed/text/17/17d3a261d7cc74c9c9b230818283fec7b8b8531473ede0cd22c62369ca92c3d4.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 17d3a261d7cc74c9c9b230818283fec7b8b8531473ede0cd22c62369ca92c3d4
 

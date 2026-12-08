@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [exescr.com](variant-01-Stuff-01/exescr.com) | 286 | не исследовано |
+| 1 | [exescr.com](variant-01-Disk03-Classic/exescr.com) | 286 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 631b302ff41048faafedffd3f13bd89eec12e6078eb379e31694a36405178e03
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [menu_.hlp](variant-01-Ilyasov-1/menu_.hlp) | 4365 | [машинный текст, не вычитан](../../../../documentation/processed/text/14/142819713cab5abd36246a7827c22e2ff2ef0c1350cf0405c49fd0a502842322.txt) |
+| 1 | [menu_.hlp](variant-01-Disk03-Classic/menu_.hlp) | 4365 | [машинный текст, не вычитан](../../../../documentation/processed/text/14/142819713cab5abd36246a7827c22e2ff2ef0c1350cf0405c49fd0a502842322.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 142819713cab5abd36246a7827c22e2ff2ef0c1350cf0405c49fd0a502842322
 

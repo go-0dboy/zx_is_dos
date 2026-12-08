@@ -14,7 +14,7 @@
 | 3 | [to_trdos.com](variant-03-TASiS-540/to_trdos.com) | 3158 | не исследовано |
 | 4 | [to_trdos.com](variant-04-Chic-501/to_trdos.com) | 3158 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 7a7d31d4298b68da5bd35252b7f98f21a767f8c040f0c24e7f348919ddb017df
 

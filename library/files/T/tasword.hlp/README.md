@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [tasword.hlp](variant-01-TASiS-540/tasword.hlp) | 1109 | [машинный текст, не вычитан](../../../../documentation/processed/text/75/75d1f70657fb2cd19e55b0d49bd2d82a25d16958266bfd08cc9dab168fc4b74c.txt) |
+| 1 | [tasword.hlp](variant-01-Disk03-Classic/tasword.hlp) | 1109 | [машинный текст, не вычитан](../../../../documentation/processed/text/75/75d1f70657fb2cd19e55b0d49bd2d82a25d16958266bfd08cc9dab168fc4b74c.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 75d1f70657fb2cd19e55b0d49bd2d82a25d16958266bfd08cc9dab168fc4b74c
 

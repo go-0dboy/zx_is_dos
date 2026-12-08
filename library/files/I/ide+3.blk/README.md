@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ide+3.blk](variant-01-Ilyasov-15/ide%2B3.blk) | 1003 | не исследовано |
+| 1 | [ide+3.blk](variant-01-Disk03-Classic/ide%2B3.blk) | 1003 | не исследовано |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ca18d9af8300d806d53d8d91875b9f92e5e0c4c733d35fee08bdff3e40d61d70
 

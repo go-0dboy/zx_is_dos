@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [qu.hlp](variant-01-Classic-demo-utils/qu.hlp) | 2307 | [машинный текст, не вычитан](../../../../documentation/processed/text/92/92779981822706b884390b05393c78e248bdb7f0355521127f6610391f1bc293.txt) |
+| 1 | [qu.hlp](variant-01-Disk03-Classic/qu.hlp) | 2307 | [машинный текст, не вычитан](../../../../documentation/processed/text/92/92779981822706b884390b05393c78e248bdb7f0355521127f6610391f1bc293.txt) |
 | 2 | [qu.hlp](variant-02-TASiS-540/qu.hlp) | 2007 | [машинный текст, не вычитан](../../../../documentation/processed/text/b1/b131a06d97e238246a6427e217d89d8089800acb6f254842fbcb482ed6543413.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 92779981822706b884390b05393c78e248bdb7f0355521127f6610391f1bc293
 

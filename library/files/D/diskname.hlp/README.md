@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [diskname.hlp](variant-01-Ilyasov-1/diskname.hlp) | 1649 | [машинный текст, не вычитан](../../../../documentation/processed/text/de/de1f2e8178ab2f0be72ca5b96d1479a6a03eec4f95c1d6a3d5904121f4f78442.txt) |
+| 1 | [diskname.hlp](variant-01-Disk03-Classic/diskname.hlp) | 1649 | [машинный текст, не вычитан](../../../../documentation/processed/text/de/de1f2e8178ab2f0be72ca5b96d1479a6a03eec4f95c1d6a3d5904121f4f78442.txt) |
 | 2 | [diskname.hlp](variant-02-TASiS-540/diskname.hlp) | 1561 | [машинный текст, не вычитан](../../../../documentation/processed/text/6c/6c42e54765292bd57f8d4e6d438d1ce3617895692b88f5ea67d83c79ff38ad2a.txt) |
 | 3 | [diskname.hlp](variant-03-Info-2/diskname.hlp) | 1142 | [машинный текст, не вычитан](../../../../documentation/processed/text/e9/e9a36f439804ad4ca8bb4e9c147aea575bdbac5010da39a99f4b2417cf85e204.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: de1f2e8178ab2f0be72ca5b96d1479a6a03eec4f95c1d6a3d5904121f4f78442
 

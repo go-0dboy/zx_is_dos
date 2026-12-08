@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [kay-1024.bat](variant-01-Classic-demo-utils/kay-1024.bat) | 220 | не исследовано |
+| 1 | [kay-1024.bat](variant-01-Disk03-Classic/kay-1024.bat) | 220 | не исследовано |
 | 2 | [kay-1024.bat](variant-02-Ilyasov-15/kay-1024.bat) | 162 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 31cb27a64b3c1aab89e0a7cf5578fee709d127083f02ab038a1685450cb6a699
 

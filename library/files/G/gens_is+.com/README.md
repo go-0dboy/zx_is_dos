@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [gens_is+.com](variant-01-TASiS-540/gens_is%2B.com) | 537 | не исследовано |
+| 1 | [gens_is+.com](variant-01-Disk03-Classic/gens_is%2B.com) | 537 | не исследовано |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c80e8777a3f2dc0095f0fb145d37e31638fc0d7d900a5f1ac65465a5be4c8266
 

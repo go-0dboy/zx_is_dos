@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [rezimo+4.hlp](variant-01-TASiS-540/rezimo%2B4.hlp) | 312 | [машинный текст, не вычитан](../../../../documentation/processed/text/eb/eb2b3a21b4195a4a4ed4cea81ab0c1037d9563a517e43c8ec097b0e02876e5b7.txt) |
+| 1 | [rezimo+4.hlp](variant-01-Disk03-Classic/rezimo%2B4.hlp) | 312 | [машинный текст, не вычитан](../../../../documentation/processed/text/eb/eb2b3a21b4195a4a4ed4cea81ab0c1037d9563a517e43c8ec097b0e02876e5b7.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: eb2b3a21b4195a4a4ed4cea81ab0c1037d9563a517e43c8ec097b0e02876e5b7
 

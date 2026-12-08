@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [edprof-b.blk](variant-01-Classic-demo-utils/edprof-b.blk) | 202 | не исследовано |
+| 1 | [edprof-b.blk](variant-01-Disk03-Classic/edprof-b.blk) | 202 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 5b61ed3966aa1c645695f54a4866fa5184458daa2de92f34333a9ee36913c63c
 

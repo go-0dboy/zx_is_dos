@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [mon+.hlp](variant-01-Classic-demo-utils/mon%2B.hlp) | 395 | [машинный текст, не вычитан](../../../../documentation/processed/text/7f/7f1d8e1f77ba9c2246e0d604290b039c94f7dbeee81aebec8dc17618caf159b3.txt) |
+| 1 | [mon+.hlp](variant-01-Disk03-Classic/mon%2B.hlp) | 395 | [машинный текст, не вычитан](../../../../documentation/processed/text/7f/7f1d8e1f77ba9c2246e0d604290b039c94f7dbeee81aebec8dc17618caf159b3.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 7f1d8e1f77ba9c2246e0d604290b039c94f7dbeee81aebec8dc17618caf159b3
 

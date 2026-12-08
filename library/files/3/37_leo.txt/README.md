@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [37_leo.txt](variant-01-Ilyasov-16/37_leo.txt) | 14746 | [машинный текст, не вычитан](../../../../documentation/processed/text/9d/9d6ce4e44c389f8617f0b9eb9fdd58c6a8fa584f7074ffb9cfed963996d40eac.txt) |
+| 1 | [37_leo.txt](variant-01-Disk03-Classic/37_leo.txt) | 14746 | [машинный текст, не вычитан](../../../../documentation/processed/text/9d/9d6ce4e44c389f8617f0b9eb9fdd58c6a8fa584f7074ffb9cfed963996d40eac.txt) |
 | 2 | [37_leo.txt](variant-02-Ilyasov-15/37_leo.txt) | 15092 | [машинный текст, не вычитан](../../../../documentation/processed/text/83/8309699ce5934d5ebcc53b1708474581916d6636f33513f51041faf4a4f88046.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 9d6ce4e44c389f8617f0b9eb9fdd58c6a8fa584f7074ffb9cfed963996d40eac
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [both.bat](variant-01-Stuff-01/both.bat) | 67 | не исследовано |
+| 1 | [both.bat](variant-01-Disk03-Classic/both.bat) | 67 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6eacf0a401692e7bfb03c361d7326b7c5d7c4d50c3c15f2e81051650d9467427
 

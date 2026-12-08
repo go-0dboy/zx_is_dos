@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [profi.txt](variant-01-Ilyasov-16/profi.txt) | 18619 | [машинный текст, не вычитан](../../../../documentation/processed/text/53/53fd87b7bbb138e3015d481438038c3248b35b37c67c7ab4fbfa070e4c594a0a.txt) |
+| 1 | [profi.txt](variant-01-Disk03-Classic/profi.txt) | 18619 | [машинный текст, не вычитан](../../../../documentation/processed/text/53/53fd87b7bbb138e3015d481438038c3248b35b37c67c7ab4fbfa070e4c594a0a.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 53fd87b7bbb138e3015d481438038c3248b35b37c67c7ab4fbfa070e4c594a0a
 

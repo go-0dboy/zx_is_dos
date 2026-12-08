@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cpod.bat](variant-01-Classic-demo-utils/cpod.bat) | 207 | не исследовано |
-| 2 | [cpod.bat](variant-02-Classic-demo-utils/cpod.bat) | 191 | не исследовано |
+| 1 | [cpod.bat](variant-01-Disk03-Classic/cpod.bat) | 207 | не исследовано |
+| 2 | [cpod.bat](variant-02-Disk03-Classic/cpod.bat) | 191 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 5cc64ba284e5fb4d7ef2efb92aad05d348aacdb8fb4ec10d74627435d946b2ae
 
@@ -29,7 +29,7 @@ SHA-256: 5cc64ba284e5fb4d7ef2efb92aad05d348aacdb8fb4ec10d74627435d946b2ae
 - isdos_Ilyasov_old.zip::8.TD0::SHELL/CPod.bat
 - isdos_Ilyasov_old.zip::9.TD0::SHELL/CPod.bat
 
-### Вариант 2 — Classic-demo-utils
+### Вариант 2 — Disk03-Classic
 
 SHA-256: fdecf14dc7b9d50ae7b3da0a5c98af467dbb5439cf0d523c2a66426e2b69813e
 

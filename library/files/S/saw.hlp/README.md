@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [saw.hlp](variant-01-Classic-demo-utils/saw.hlp) | 1554 | [машинный текст, не вычитан](../../../../documentation/processed/text/44/448d89e458c92af4b7e8962f7b126bcff1680eb2cfa1d28b0fbdc487b3e3ec5d.txt) |
+| 1 | [saw.hlp](variant-01-Disk03-Classic/saw.hlp) | 1554 | [машинный текст, не вычитан](../../../../documentation/processed/text/44/448d89e458c92af4b7e8962f7b126bcff1680eb2cfa1d28b0fbdc487b3e3ec5d.txt) |
 | 2 | [saw.hlp](variant-02-TASiS-540/saw.hlp) | 1356 | [машинный текст, не вычитан](../../../../documentation/processed/text/6f/6f892a0e27f09f0c1b73c2c10dfa3b94f1adc3e635c53ef710296d4c3bc5a26b.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 448d89e458c92af4b7e8962f7b126bcff1680eb2cfa1d28b0fbdc487b3e3ec5d
 

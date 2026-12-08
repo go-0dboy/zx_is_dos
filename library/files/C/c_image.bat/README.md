@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [c_image.bat](variant-01-Classic-demo-utils/c_image.bat) | 56 | не исследовано |
+| 1 | [c_image.bat](variant-01-Disk03-Classic/c_image.bat) | 56 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 9573beb4eabbb74db51b42ae64a6ff54c230200a28b97c965d3eb36d9df18a61
 

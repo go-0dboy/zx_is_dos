@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [pentagon.txt](variant-01-Ilyasov-16/pentagon.txt) | 5763 | [машинный текст, не вычитан](../../../../documentation/processed/text/83/832ed9b93e9a9f08cf063a02d58d67f2818dbd3ef51ed2d4541a923807cf1ae9.txt) |
+| 1 | [pentagon.txt](variant-01-Disk03-Classic/pentagon.txt) | 5763 | [машинный текст, не вычитан](../../../../documentation/processed/text/83/832ed9b93e9a9f08cf063a02d58d67f2818dbd3ef51ed2d4541a923807cf1ae9.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 832ed9b93e9a9f08cf063a02d58d67f2818dbd3ef51ed2d4541a923807cf1ae9
 

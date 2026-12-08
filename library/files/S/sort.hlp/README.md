@@ -5,14 +5,18 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Сортировка каталога. Упорядочивает дескрипторы по именам, расширениям, датам, перемещает описатели подкаталогов к началу; /c включает сортировку подкаталогов.
+
+Карточка программы: [sort](../../../programs/sort/README.md)
+
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [sort.hlp](variant-01-Classic-demo-utils/sort.hlp) | 931 | [машинный текст, не вычитан](../../../../documentation/processed/text/d9/d9ca29e0a4c80df1819a4aae5472c2e56e00506d215e0b945044b82ea57e3fee.txt) |
+| 1 | [sort.hlp](variant-01-Disk03-Classic/sort.hlp) | 931 | [машинный текст, не вычитан](../../../../documentation/processed/text/d9/d9ca29e0a4c80df1819a4aae5472c2e56e00506d215e0b945044b82ea57e3fee.txt) |
 | 2 | [sort.hlp](variant-02-TASiS-540/sort.hlp) | 442 | [машинный текст, не вычитан](../../../../documentation/processed/text/55/550cb657cc3c5c162321115c25837c8f84c3e155f520c939ebb6d845337bebf1.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: d9ca29e0a4c80df1819a4aae5472c2e56e00506d215e0b945044b82ea57e3fee
 

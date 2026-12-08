@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [35_leo.txt](variant-01-Ilyasov-16/35_leo.txt) | 5433 | [машинный текст, не вычитан](../../../../documentation/processed/text/bc/bcd19a8db98eb900949e1e1e8e38c2c79b110ed8af02b1b8dac57893a05d58d6.txt) |
+| 1 | [35_leo.txt](variant-01-Disk03-Classic/35_leo.txt) | 5433 | [машинный текст, не вычитан](../../../../documentation/processed/text/bc/bcd19a8db98eb900949e1e1e8e38c2c79b110ed8af02b1b8dac57893a05d58d6.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: bcd19a8db98eb900949e1e1e8e38c2c79b110ed8af02b1b8dac57893a05d58d6
 

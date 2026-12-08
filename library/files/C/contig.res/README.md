@@ -12,7 +12,7 @@
 | 1 | нет сохранённых байтов | — | не исследовано |
 | 2 | [contig.res](variant-02-TASiS-541-Evo/contig.res) | 178 | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 5ba89004743222a793f019e5e748756e9df9bf8654133e19a4ada048c78a1678
 

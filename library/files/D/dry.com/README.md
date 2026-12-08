@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [dry.com](variant-01-ISDBASE1/dry.com) | 443 | не исследовано |
+| 1 | [dry.com](variant-01-Disk03-Classic/dry.com) | 443 | не исследовано |
 | 2 | нет сохранённых байтов | — | не исследовано |
 | 3 | [dry.com](variant-03-TASiS-541-Evo/dry.com) | 443 | не исследовано |
 
-### Вариант 1 — ISDBASE1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ca154e221bfa8e8ef38dcbacffba7f2f197140066dac4577d742f3bc625b8a5a
 

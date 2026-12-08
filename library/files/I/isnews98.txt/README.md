@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [isnews98.txt](variant-01-Ilyasov-15/isnews98.txt) | 6607 | [машинный текст, не вычитан](../../../../documentation/processed/text/ee/ee1ff58c3970f79d2ac00c4985446308795d4ed5603991924baffa10e9b289e9.txt) |
+| 1 | [isnews98.txt](variant-01-Disk03-Classic/isnews98.txt) | 6607 | [машинный текст, не вычитан](../../../../documentation/processed/text/ee/ee1ff58c3970f79d2ac00c4985446308795d4ed5603991924baffa10e9b289e9.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ee1ff58c3970f79d2ac00c4985446308795d4ed5603991924baffa10e9b289e9
 

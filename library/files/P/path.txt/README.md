@@ -9,13 +9,13 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [path.txt](variant-01-Classic-demo-utils/path.txt) | 30 | [машинный текст, не вычитан](../../../../documentation/processed/text/e3/e3454b195aad09c6b2e66de3c83488a2c220fcd3c2f214e4eab7b72b679aa365.txt) |
+| 1 | [path.txt](variant-01-Disk03-Classic/path.txt) | 30 | [машинный текст, не вычитан](../../../../documentation/processed/text/e3/e3454b195aad09c6b2e66de3c83488a2c220fcd3c2f214e4eab7b72b679aa365.txt) |
 | 2 | [path.txt](variant-02-Stuff-01/path.txt) | 75 | [машинный текст, не вычитан](../../../../documentation/processed/text/91/91d87a4c7e81788fe799379405c070a596558ecfd21d378ba97f2b18e899d3fd.txt) |
 | 3 | [path.txt](variant-03-TASiS-541-Evo/path.txt) | 178 | [машинный текст, не вычитан](../../../../documentation/processed/text/95/9511e38f4ac95d664b91db48ad2e83309d0de6528041a59a4d8cec8c01269770.txt) |
 | 4 | [path.txt](variant-04-Info-1/path.txt) | 9 | [машинный текст, не вычитан](../../../../documentation/processed/text/e4/e41ecb6502ce6d27239ab6137223b898dfbd2327362384f1d20b8472bb5cafba.txt) |
 | 5 | [path.txt](variant-05-Info-3/path.txt) | 17 | [машинный текст, не вычитан](../../../../documentation/processed/text/c8/c836821cfdf07fb0f49997ba1369dc2e39a68e5b26299511c9778aefc3f11931.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: e3454b195aad09c6b2e66de3c83488a2c220fcd3c2f214e4eab7b72b679aa365
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [sysmenu.hlp](variant-01-Ilyasov-2/sysmenu.hlp) | 1749 | [машинный текст, не вычитан](../../../../documentation/processed/text/d2/d20d276dbfb16e73a8719a7ca7c22548a4d2f00564fd7cd9e4434582e3672409.txt) |
+| 1 | [sysmenu.hlp](variant-01-Disk03-Classic/sysmenu.hlp) | 1749 | [машинный текст, не вычитан](../../../../documentation/processed/text/d2/d20d276dbfb16e73a8719a7ca7c22548a4d2f00564fd7cd9e4434582e3672409.txt) |
 
-### Вариант 1 — Ilyasov-2
+### Вариант 1 — Disk03-Classic
 
 SHA-256: d20d276dbfb16e73a8719a7ca7c22548a4d2f00564fd7cd9e4434582e3672409
 

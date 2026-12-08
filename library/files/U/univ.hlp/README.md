@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [univ.hlp](variant-01-Classic-demo-utils/univ.hlp) | 1420 | [машинный текст, не вычитан](../../../../documentation/processed/text/22/22f1e50f0cfba2c1077bbb8211be423f5f719c79ca7dc605dab31295a36ed74b.txt) |
+| 1 | [univ.hlp](variant-01-Disk03-Classic/univ.hlp) | 1420 | [машинный текст, не вычитан](../../../../documentation/processed/text/22/22f1e50f0cfba2c1077bbb8211be423f5f719c79ca7dc605dab31295a36ed74b.txt) |
 | 2 | [univ.hlp](variant-02-TASiS-540/univ.hlp) | 1229 | [машинный текст, не вычитан](../../../../documentation/processed/text/66/6674f2db7c3c5888a8faefca94104f62fed6539abf1244f434aa1dee763ec8c2.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 22f1e50f0cfba2c1077bbb8211be423f5f719c79ca7dc605dab31295a36ed74b
 

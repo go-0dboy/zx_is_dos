@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed_ram+b.blk](variant-01-Ilyasov-1/ed_ram%2Bb.blk) | 258 | не исследовано |
+| 1 | [ed_ram+b.blk](variant-01-Disk03-Classic/ed_ram%2Bb.blk) | 258 | не исследовано |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 4386a0800efa078bff8610e700cdd5e9daaaa7834e663f83fe68a63c63ba45bc
 

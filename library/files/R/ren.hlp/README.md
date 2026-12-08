@@ -5,14 +5,18 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Изменение атрибутов. REN.RES выполняет изменение имени и атрибутов защиты/видимости файлов и каталогов, вызывается универсальной обслуживающей программой. Отличать от RENAME.COM.
+
+Карточка программы: [ren](../../../programs/ren/README.md)
+
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ren.hlp](variant-01-Classic-demo-utils/ren.hlp) | 2116 | [машинный текст, не вычитан](../../../../documentation/processed/text/71/71c93375e423a2f8edcfa342f6380e0c6363e319abef3cd58a3dda9dc7e3999a.txt) |
+| 1 | [ren.hlp](variant-01-Disk03-Classic/ren.hlp) | 2116 | [машинный текст, не вычитан](../../../../documentation/processed/text/71/71c93375e423a2f8edcfa342f6380e0c6363e319abef3cd58a3dda9dc7e3999a.txt) |
 | 2 | [ren.hlp](variant-02-TASiS-540/ren.hlp) | 1923 | [машинный текст, не вычитан](../../../../documentation/processed/text/8a/8a6342c27c79dd776925b3fa808b55611f59bb1868dc2590c509d3e5d55a23df.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 71c93375e423a2f8edcfa342f6380e0c6363e319abef3cd58a3dda9dc7e3999a
 

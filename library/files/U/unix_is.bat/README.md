@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [unix_is.bat](variant-01-Classic-demo-utils/unix_is.bat) | 120 | не исследовано |
+| 1 | [unix_is.bat](variant-01-Disk03-Classic/unix_is.bat) | 120 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 7824d76b7c73ba113d0c6067f9c2ec74f1ddc0a511fc047c727b252724f163ff
 

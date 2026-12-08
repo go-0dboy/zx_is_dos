@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [msdspeed.txt](variant-01-Ilyasov-15/msdspeed.txt) | 1101 | [машинный текст, не вычитан](../../../../documentation/processed/text/c3/c3e9f948436592b5351234ae0d8f8f3d206e1947d33540faeb8f584f739d59b7.txt) |
+| 1 | [msdspeed.txt](variant-01-Disk03-Classic/msdspeed.txt) | 1101 | [машинный текст, не вычитан](../../../../documentation/processed/text/c3/c3e9f948436592b5351234ae0d8f8f3d206e1947d33540faeb8f584f739d59b7.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c3e9f948436592b5351234ae0d8f8f3d206e1947d33540faeb8f584f739d59b7
 

@@ -9,13 +9,13 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [extprint.txt](variant-01-Classic-demo-utils/extprint.txt) | 163 | [машинный текст, не вычитан](../../../../documentation/processed/text/ca/ca832fa812d2840c414427ecf56f6ab22296c6ad02be5c682e19cb4cac140a15.txt) |
+| 1 | [extprint.txt](variant-01-Disk03-Classic/extprint.txt) | 163 | [машинный текст, не вычитан](../../../../documentation/processed/text/ca/ca832fa812d2840c414427ecf56f6ab22296c6ad02be5c682e19cb4cac140a15.txt) |
 | 2 | [extprint.txt](variant-02-Stuff-01/extprint.txt) | 127 | [машинный текст, не вычитан](../../../../documentation/processed/text/1c/1c72a0685e908ac712f9d91d02a9c0c0aa9e84e4805d13996c2ca12ee90b502c.txt) |
 | 3 | [extprint.txt](variant-03-TASiS-540/extprint.txt) | 197 | [машинный текст, не вычитан](../../../../documentation/processed/text/56/56b076944218cdb7691ffeae3163b00cffc74502849c4c54c109c5a53397ce33.txt) |
 | 4 | [extprint.txt](variant-04-Ilyasov-11/extprint.txt) | 199 | [машинный текст, не вычитан](../../../../documentation/processed/text/c3/c316c54d8a8417b72be207a33349906aed5cb0d72d7f71858020026983bbd248.txt) |
 | 5 | [extprint.txt](variant-05-Ilyasov-8/extprint.txt) | 170 | [машинный текст, не вычитан](../../../../documentation/processed/text/44/44faccf446ae321b461c50e43124b0fb1186257ef2fe190c8566b9eaccf35ef8.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ca832fa812d2840c414427ecf56f6ab22296c6ad02be5c682e19cb4cac140a15
 

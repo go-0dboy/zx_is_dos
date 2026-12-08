@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [path.com](variant-01-Stuff-01/path.com) | 108 | не исследовано |
+| 1 | [path.com](variant-01-Disk03-Classic/path.com) | 108 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 34201df5b7cd3c3de61b31a371c0b0e17c30a344beae17f97ab30864c6f15beb
 

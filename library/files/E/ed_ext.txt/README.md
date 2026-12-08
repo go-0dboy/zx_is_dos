@@ -9,14 +9,14 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed_ext.txt](variant-01-Chic-501/ed_ext.txt) | 73 | [машинный текст, не вычитан](../../../../documentation/processed/text/da/da724978f914cd8a414bd7e666823888aa730f7847434be08e82e1a37e9d5797.txt) |
+| 1 | [ed_ext.txt](variant-01-Disk03-Classic/ed_ext.txt) | 73 | [машинный текст, не вычитан](../../../../documentation/processed/text/da/da724978f914cd8a414bd7e666823888aa730f7847434be08e82e1a37e9d5797.txt) |
 | 2 | [ed_ext.txt](variant-02-Stuff-01/ed_ext.txt) | 68 | [машинный текст, не вычитан](../../../../documentation/processed/text/da/da3291dbf1152662c45fdee8ad803317fec27abdc60b5c212ef6da28b89f7245.txt) |
 | 3 | [ed_ext.txt](variant-03-Stuff-02/ed_ext.txt) | 54 | [машинный текст, не вычитан](../../../../documentation/processed/text/cc/ccb645fb61647935da3855b2c91c8e0a55ddf0c27717faa67863de3b9ef13645.txt) |
 | 4 | [ed_ext.txt](variant-04-ISDBASE1/ed_ext.txt) | 50 | [машинный текст, не вычитан](../../../../documentation/processed/text/d9/d9354f36e415e753dc2581d23eb26774574d5db669b429c96d843cb98e5ccdbd.txt) |
 | 5 | [ed_ext.txt](variant-05-TASiS-540/ed_ext.txt) | 78 | [машинный текст, не вычитан](../../../../documentation/processed/text/aa/aaa44e9ea70d40aa19e17920e01c55e2db12dec303edaaaee12abca57a3cc733.txt) |
 | 6 | [ed_ext.txt](variant-06-TASiS-541-Evo/ed_ext.txt) | 85 | [машинный текст, не вычитан](../../../../documentation/processed/text/ab/ab5b2e3c04b0ac52edd91b87865a1c6cdba9d663ca5e6f15680db597539f6e6b.txt) |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: da724978f914cd8a414bd7e666823888aa730f7847434be08e82e1a37e9d5797
 

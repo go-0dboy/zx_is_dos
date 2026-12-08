@@ -15,3 +15,22 @@
 | [unispack](unispack/README.md) | Распаковщик IPC |
 | [hdd_boot](hdd_boot/README.md) | Загрузчик HDD |
 | [is_dos](is_dos/README.md) | Ядро операционной системы |
+| [con](con/README.md) | Подключение системного образа |
+| [uni_con](uni_con/README.md) | Подготовка HDD к загрузке |
+| [format](format/README.md) | Форматирование и проверка дискет |
+| [set](set/README.md) | Установка системных модулей |
+| [menu](menu/README.md) | Вертикальное пользовательское меню |
+| [mon](mon/README.md) | Монитор командной строки |
+| [tree](tree/README.md) | Переход по дереву каталогов |
+| [date](date/README.md) | Установка текущей даты |
+| [fileshow](fileshow/README.md) | Карта размещения файлов |
+| [cache](cache/README.md) | Изменение размера кэша |
+| [copy](copy/README.md) | Командное копирование и перенос |
+| [move](move/README.md) | Перемещение внутри устройства |
+| [editor](editor/README.md) | Запуск текстового редактора |
+| [image](image/README.md) | Запись образа на устройство |
+| [ispack](ispack/README.md) | Упаковка файлов IPC |
+| [dev](dev/README.md) | Связывание устройств с драйвером |
+| [sort](sort/README.md) | Сортировка каталога |
+| [mark](mark/README.md) | Отметка файлов по маске |
+| [ren](ren/README.md) | Изменение атрибутов |

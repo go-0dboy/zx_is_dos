@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed0+.hlp](variant-01-Chic-501/ed0%2B.hlp) | 5355 | [машинный текст, не вычитан](../../../../documentation/processed/text/22/22e2528b62fb736d1d05f79d935766f9a4b1341da4f1f6cf871657605150529f.txt) |
+| 1 | [ed0+.hlp](variant-01-Disk03-Classic/ed0%2B.hlp) | 5355 | [машинный текст, не вычитан](../../../../documentation/processed/text/22/22e2528b62fb736d1d05f79d935766f9a4b1341da4f1f6cf871657605150529f.txt) |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 22e2528b62fb736d1d05f79d935766f9a4b1341da4f1f6cf871657605150529f
 

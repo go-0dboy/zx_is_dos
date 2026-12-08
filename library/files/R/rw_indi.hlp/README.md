@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [rw_indi.hlp](variant-01-Ilyasov-1/rw_indi.hlp) | 628 | [машинный текст, не вычитан](../../../../documentation/processed/text/33/33681f0038e2c1d17cb63d14dc579574e2e16949d1b3f4b860659c34f41fc5f2.txt) |
+| 1 | [rw_indi.hlp](variant-01-Disk03-Classic/rw_indi.hlp) | 628 | [машинный текст, не вычитан](../../../../documentation/processed/text/33/33681f0038e2c1d17cb63d14dc579574e2e16949d1b3f4b860659c34f41fc5f2.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 33681f0038e2c1d17cb63d14dc579574e2e16949d1b3f4b860659c34f41fc5f2
 

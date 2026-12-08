@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [uns_trd.hlp](variant-01-Ilyasov-1/uns_trd.hlp) | 1295 | [машинный текст, не вычитан](../../../../documentation/processed/text/2f/2f75971e13894ca617e502ebf00e4d6fe4a15f4d17d14efd0bc0f516cdb0b954.txt) |
+| 1 | [uns_trd.hlp](variant-01-Disk03-Classic/uns_trd.hlp) | 1295 | [машинный текст, не вычитан](../../../../documentation/processed/text/2f/2f75971e13894ca617e502ebf00e4d6fe4a15f4d17d14efd0bc0f516cdb0b954.txt) |
 | 2 | [uns_trd.hlp](variant-02-TASiS-541-Evo/uns_trd.hlp) | 1633 | [машинный текст, не вычитан](../../../../documentation/processed/text/cd/cd4fd55a2d2957924f0f80a4b7ddef3b9497034ace9af17cbf2e5ec19050ae0d.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2f75971e13894ca617e502ebf00e4d6fe4a15f4d17d14efd0bc0f516cdb0b954
 

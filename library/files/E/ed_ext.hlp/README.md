@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed_ext.hlp](variant-01-Stuff-01/ed_ext.hlp) | 484 | [машинный текст, не вычитан](../../../../documentation/processed/text/7c/7cb9c4c4bbf5b1261b88633bd73da910530744d372fc7f4947af12a8998bd9d9.txt) |
+| 1 | [ed_ext.hlp](variant-01-Disk03-Classic/ed_ext.hlp) | 484 | [машинный текст, не вычитан](../../../../documentation/processed/text/7c/7cb9c4c4bbf5b1261b88633bd73da910530744d372fc7f4947af12a8998bd9d9.txt) |
 | 2 | [ed_ext.hlp](variant-02-TASiS-541-Evo/ed_ext.hlp) | 685 | [машинный текст, не вычитан](../../../../documentation/processed/text/45/45b0aea65f025a387f2411bd629919cbc3aea778793de3272a277710ecdf77c0.txt) |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 7cb9c4c4bbf5b1261b88633bd73da910530744d372fc7f4947af12a8998bd9d9
 

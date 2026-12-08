@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [create.hlp](variant-01-TASiS-540/create.hlp) | 10890 | [машинный текст, не вычитан](../../../../documentation/processed/text/51/519d7cd1cf552d4a035cd6c9a2ddd8a3dab3550eb3920a41bc879a760144a601.txt) |
+| 1 | [create.hlp](variant-01-Disk03-Classic/create.hlp) | 10890 | [машинный текст, не вычитан](../../../../documentation/processed/text/51/519d7cd1cf552d4a035cd6c9a2ddd8a3dab3550eb3920a41bc879a760144a601.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 519d7cd1cf552d4a035cd6c9a2ddd8a3dab3550eb3920a41bc879a760144a601
 

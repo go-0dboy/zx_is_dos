@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [arzt+opt.txt](variant-01-Ilyasov-2/arzt%2Bopt.txt) | 266 | [машинный текст, не вычитан](../../../../documentation/processed/text/86/86d570ada7c38bddeb0914cf534221b57f8d1470c6fbdad7ae8ecc5bff396250.txt) |
+| 1 | [arzt+opt.txt](variant-01-Disk03-Classic/arzt%2Bopt.txt) | 266 | [машинный текст, не вычитан](../../../../documentation/processed/text/86/86d570ada7c38bddeb0914cf534221b57f8d1470c6fbdad7ae8ecc5bff396250.txt) |
 
-### Вариант 1 — Ilyasov-2
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 86d570ada7c38bddeb0914cf534221b57f8d1470c6fbdad7ae8ecc5bff396250
 

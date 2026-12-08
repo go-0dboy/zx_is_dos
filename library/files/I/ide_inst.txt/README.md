@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ide_inst.txt](variant-01-Ilyasov-16/ide_inst.txt) | 6848 | [машинный текст, не вычитан](../../../../documentation/processed/text/62/62f76091bf96a9a08e0f896aeb3a5d126db426971bcba6373702976315edb014.txt) |
+| 1 | [ide_inst.txt](variant-01-Disk03-Classic/ide_inst.txt) | 6848 | [машинный текст, не вычитан](../../../../documentation/processed/text/62/62f76091bf96a9a08e0f896aeb3a5d126db426971bcba6373702976315edb014.txt) |
 | 2 | [ide_inst.txt](variant-02-Ilyasov-15/ide_inst.txt) | 5891 | [машинный текст, не вычитан](../../../../documentation/processed/text/3c/3c9cae7462f4f91a7733b224370d7aaf87c03f3aa0794e33a5aff57ea2b877f3.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 62f76091bf96a9a08e0f896aeb3a5d126db426971bcba6373702976315edb014
 

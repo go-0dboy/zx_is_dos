@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [sv_image.hlp](variant-01-TASiS-540/sv_image.hlp) | 1805 | [машинный текст, не вычитан](../../../../documentation/processed/text/1c/1c5ec709d5cda60870856dfceb0d6e75f4c5b06083599f8cd02028e043567bc0.txt) |
+| 1 | [sv_image.hlp](variant-01-Disk03-Classic/sv_image.hlp) | 1805 | [машинный текст, не вычитан](../../../../documentation/processed/text/1c/1c5ec709d5cda60870856dfceb0d6e75f4c5b06083599f8cd02028e043567bc0.txt) |
 | 2 | [sv_image.hlp](variant-02-TASiS-541-Evo/sv_image.hlp) | 2544 | [машинный текст, не вычитан](../../../../documentation/processed/text/ad/ad66678635e77102548cf8470fc957642598a79dc3017c9b3bd4a6cc08eee866.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 1c5ec709d5cda60870856dfceb0d6e75f4c5b06083599f8cd02028e043567bc0
 

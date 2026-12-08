@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [to_msdos.hlp](variant-01-Chic-501/to_msdos.hlp) | 4848 | [машинный текст, не вычитан](../../../../documentation/processed/text/42/42365acb0c3d9a64fefff33783064a4bac9ee5858bee7dcc159149eb319b5d55.txt) |
+| 1 | [to_msdos.hlp](variant-01-Disk03-Classic/to_msdos.hlp) | 4848 | [машинный текст, не вычитан](../../../../documentation/processed/text/42/42365acb0c3d9a64fefff33783064a4bac9ee5858bee7dcc159149eb319b5d55.txt) |
 | 2 | [to_msdos.hlp](variant-02-TASiS-540/to_msdos.hlp) | 726 | [машинный текст, не вычитан](../../../../documentation/processed/text/11/1147164b62b9b756da27460c24431dc56a82881dd2b878f80f9fc220bae26a69.txt) |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 42365acb0c3d9a64fefff33783064a4bac9ee5858bee7dcc159149eb319b5d55
 

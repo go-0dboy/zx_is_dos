@@ -13,7 +13,7 @@
 | 2 | [is_ibm+.res](variant-02-TASiS-540/is_ibm%2B.res) | 433 | не исследовано |
 | 3 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2518aa605ab41818c8995d57a4219e63d07335de310f1e893a783e7e732f1a6a
 

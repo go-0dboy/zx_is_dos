@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [leo2.txt](variant-01-Ilyasov-2/leo2.txt) | 3226 | [машинный текст, не вычитан](../../../../documentation/processed/text/6f/6fd2d2805e046ea811a8fca8d9946e8f8323bb4962be18263e138e0f5cd123fc.txt) |
+| 1 | [leo2.txt](variant-01-Disk03-Classic/leo2.txt) | 3226 | [машинный текст, не вычитан](../../../../documentation/processed/text/6f/6fd2d2805e046ea811a8fca8d9946e8f8323bb4962be18263e138e0f5cd123fc.txt) |
 
-### Вариант 1 — Ilyasov-2
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6fd2d2805e046ea811a8fca8d9946e8f8323bb4962be18263e138e0f5cd123fc
 

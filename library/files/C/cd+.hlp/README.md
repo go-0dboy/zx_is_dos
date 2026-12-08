@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cd+.hlp](variant-01-TASiS-540/cd%2B.hlp) | 4003 | [машинный текст, не вычитан](../../../../documentation/processed/text/13/130ec5aa7c1dc74497e28d638e26f319d78a2b107325254b634bc57ddd4e112d.txt) |
+| 1 | [cd+.hlp](variant-01-Disk03-Classic/cd%2B.hlp) | 4003 | [машинный текст, не вычитан](../../../../documentation/processed/text/13/130ec5aa7c1dc74497e28d638e26f319d78a2b107325254b634bc57ddd4e112d.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 130ec5aa7c1dc74497e28d638e26f319d78a2b107325254b634bc57ddd4e112d
 

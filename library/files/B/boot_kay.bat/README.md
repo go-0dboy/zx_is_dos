@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [boot_kay.bat](variant-01-Classic-demo-utils/boot_kay.bat) | 61 | не исследовано |
+| 1 | [boot_kay.bat](variant-01-Disk03-Classic/boot_kay.bat) | 61 | не исследовано |
 | 2 | [boot_kay.bat](variant-02-Ilyasov-15/boot_kay.bat) | 59 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 88c3a19706743d63097446210d16896214aa01595f4a95200c44d89f46ea98f2
 

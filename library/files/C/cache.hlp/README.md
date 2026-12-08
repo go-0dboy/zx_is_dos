@@ -5,15 +5,19 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Изменение размера кэша. Справка из каталога исходников описывает изменение размера кэш-диска и использование cache.as как примера командной строки. Оригинальные версии справки могут описывать разные сценарии.
+
+Карточка программы: [cache](../../../programs/cache/README.md)
+
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cache.hlp](variant-01-Classic-demo-utils/cache.hlp) | 1502 | [машинный текст, не вычитан](../../../../documentation/processed/text/48/487220326c66e70988d5bc907fc000a7febd98f2c61ddd117e0966b91554f0fd.txt) |
+| 1 | [cache.hlp](variant-01-Disk03-Classic/cache.hlp) | 1502 | [машинный текст, не вычитан](../../../../documentation/processed/text/48/487220326c66e70988d5bc907fc000a7febd98f2c61ddd117e0966b91554f0fd.txt) |
 | 2 | [cache.hlp](variant-02-TASiS-540/cache.hlp) | 2225 | [машинный текст, не вычитан](../../../../documentation/processed/text/eb/ebaa02e83a6a8cac45c3837166680b6aedef4980c715ada17bc9c3f2753c8f3a.txt) |
 | 3 | [cache.hlp](variant-03-Classic-demo-sources/cache.hlp) | 1313 | [машинный текст, не вычитан](../../../../documentation/processed/text/62/6230f68c2044305d6e2c8d790a8461a86c0a6989b27df2465cd587a951fa314c.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 487220326c66e70988d5bc907fc000a7febd98f2c61ddd117e0966b91554f0fd
 

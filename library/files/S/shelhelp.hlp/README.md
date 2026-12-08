@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [shelhelp.hlp](variant-01-Classic-demo-utils/shelhelp.hlp) | 2094 | [машинный текст, не вычитан](../../../../documentation/processed/text/b9/b9c55dd215f7d06fb0e8f405bb66c611e15837dc146106fb12f45001b99ba0ce.txt) |
+| 1 | [shelhelp.hlp](variant-01-Disk03-Classic/shelhelp.hlp) | 2094 | [машинный текст, не вычитан](../../../../documentation/processed/text/b9/b9c55dd215f7d06fb0e8f405bb66c611e15837dc146106fb12f45001b99ba0ce.txt) |
 | 2 | [shelhelp.hlp](variant-02-TASiS-540/shelhelp.hlp) | 2083 | [машинный текст, не вычитан](../../../../documentation/processed/text/49/492f9970ca1818209514bc15fbb94c7bedf4ddeb7e430d0755a17e9d5c51573c.txt) |
 | 3 | [shelhelp.hlp](variant-03-Chic-501/shelhelp.hlp) | 2089 | [машинный текст, не вычитан](../../../../documentation/processed/text/9b/9b7d1821e3ec973f388a7fca74e0c66b95e7b9dcc9dfe2c8bcef96ac6e70221b.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: b9c55dd215f7d06fb0e8f405bb66c611e15837dc146106fb12f45001b99ba0ce
 

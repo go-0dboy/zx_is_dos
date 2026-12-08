@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [prof3rom.asm](variant-01-Classic-demo-utils/prof3rom.asm) | 155 | [машинный текст, не вычитан](../../../../documentation/processed/text/c6/c62089e91cddd0934cc28385823f3d342d93c74fa5a3ce74257d1b34cf420e39.txt) |
+| 1 | [prof3rom.asm](variant-01-Disk03-Classic/prof3rom.asm) | 155 | [машинный текст, не вычитан](../../../../documentation/processed/text/c6/c62089e91cddd0934cc28385823f3d342d93c74fa5a3ce74257d1b34cf420e39.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c62089e91cddd0934cc28385823f3d342d93c74fa5a3ce74257d1b34cf420e39
 

@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [db_1996.txt](variant-01-Ilyasov-11/db_1996.txt) | 1170 | [машинный текст, не вычитан](../../../../documentation/processed/text/60/60ac8f7540ccc485ed99e87ba8c8cc8cd8d2e917e3b1b50f10e44137e817ccc7.txt) |
+| 1 | [db_1996.txt](variant-01-Disk03-Classic/db_1996.txt) | 1170 | [машинный текст, не вычитан](../../../../documentation/processed/text/60/60ac8f7540ccc485ed99e87ba8c8cc8cd8d2e917e3b1b50f10e44137e817ccc7.txt) |
 | 2 | [db_1996.txt](variant-02-Ilyasov-13/db_1996.txt) | 1082 | [машинный текст, не вычитан](../../../../documentation/processed/text/27/27ef20decb3998907a93ddf1e12559b7b582b2dfc297108618a3211d6538ad0b.txt) |
 
-### Вариант 1 — Ilyasov-11
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 60ac8f7540ccc485ed99e87ba8c8cc8cd8d2e917e3b1b50f10e44137e817ccc7
 

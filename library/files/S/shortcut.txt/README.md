@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [shortcut.txt](variant-01-Chic-501/shortcut.txt) | 6587 | [машинный текст, не вычитан](../../../../documentation/processed/text/33/33d3922d01b766bd0bad399a858ef3e0c84792ebfa4fc2cfcea0217b98e56983.txt) |
+| 1 | [shortcut.txt](variant-01-Disk03-Classic/shortcut.txt) | 6587 | [машинный текст, не вычитан](../../../../documentation/processed/text/33/33d3922d01b766bd0bad399a858ef3e0c84792ebfa4fc2cfcea0217b98e56983.txt) |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 33d3922d01b766bd0bad399a858ef3e0c84792ebfa4fc2cfcea0217b98e56983
 

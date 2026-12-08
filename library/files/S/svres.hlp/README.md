@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [svres.hlp](variant-01-TASiS-540/svres.hlp) | 469 | [машинный текст, не вычитан](../../../../documentation/processed/text/c8/c8afc825d25867bdbf6b088f86106e5ae066d66c5703d5bc7f6f52a79cfdfdbf.txt) |
+| 1 | [svres.hlp](variant-01-Disk03-Classic/svres.hlp) | 469 | [машинный текст, не вычитан](../../../../documentation/processed/text/c8/c8afc825d25867bdbf6b088f86106e5ae066d66c5703d5bc7f6f52a79cfdfdbf.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c8afc825d25867bdbf6b088f86106e5ae066d66c5703d5bc7f6f52a79cfdfdbf
 

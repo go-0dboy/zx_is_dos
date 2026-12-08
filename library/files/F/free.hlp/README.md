@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [free.hlp](variant-01-Ilyasov-1/free.hlp) | 471 | [машинный текст, не вычитан](../../../../documentation/processed/text/54/54fc448304ca7a9edff6034d9d78fa61735096b6f5709f8696f356ebabb17a17.txt) |
+| 1 | [free.hlp](variant-01-Disk03-Classic/free.hlp) | 471 | [машинный текст, не вычитан](../../../../documentation/processed/text/54/54fc448304ca7a9edff6034d9d78fa61735096b6f5709f8696f356ebabb17a17.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 54fc448304ca7a9edff6034d9d78fa61735096b6f5709f8696f356ebabb17a17
 

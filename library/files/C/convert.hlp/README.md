@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [convert.hlp](variant-01-TASiS-540/convert.hlp) | 1610 | [машинный текст, не вычитан](../../../../documentation/processed/text/a6/a6d183881254e6f905be444069da72bd6774b16103c50affa254ac6ce3f687e6.txt) |
+| 1 | [convert.hlp](variant-01-Disk03-Classic/convert.hlp) | 1610 | [машинный текст, не вычитан](../../../../documentation/processed/text/a6/a6d183881254e6f905be444069da72bd6774b16103c50affa254ac6ce3f687e6.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: a6d183881254e6f905be444069da72bd6774b16103c50affa254ac6ce3f687e6
 

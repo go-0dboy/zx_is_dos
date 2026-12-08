@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [bas_is.res](variant-01-Stuff-01/bas_is.res) | 708 | не исследовано |
+| 1 | [bas_is.res](variant-01-Disk03-Classic/bas_is.res) | 708 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 8773d112a832cc3db278d789ef8e744df8643cdde13835e921e59da42e1d45dc
 

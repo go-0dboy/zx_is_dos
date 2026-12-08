@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [copytune.hlp](variant-01-TASiS-540/copytune.hlp) | 4857 | [машинный текст, не вычитан](../../../../documentation/processed/text/58/589ae7e334ab3dab989433eb257a3beca5297988254845a418adcffdf35e577c.txt) |
+| 1 | [copytune.hlp](variant-01-Disk03-Classic/copytune.hlp) | 4857 | [машинный текст, не вычитан](../../../../documentation/processed/text/58/589ae7e334ab3dab989433eb257a3beca5297988254845a418adcffdf35e577c.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 589ae7e334ab3dab989433eb257a3beca5297988254845a418adcffdf35e577c
 

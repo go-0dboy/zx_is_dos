@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [help.com](variant-01-Stuff-01/help.com) | 129 | не исследовано |
+| 1 | [help.com](variant-01-Disk03-Classic/help.com) | 129 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ce7ddc5442fe9bb18ce8db56e96c3444bfbbc842f8a244692e3743d7f06f2e16
 

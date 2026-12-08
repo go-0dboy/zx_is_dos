@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed128rom.hlp](variant-01-Classic-demo-utils/ed128rom.hlp) | 1897 | [машинный текст, не вычитан](../../../../documentation/processed/text/1b/1b4f835ac68dbc6d91279de47e55b4bab2c2af22f15a7344352768631bb7b545.txt) |
+| 1 | [ed128rom.hlp](variant-01-Disk03-Classic/ed128rom.hlp) | 1897 | [машинный текст, не вычитан](../../../../documentation/processed/text/1b/1b4f835ac68dbc6d91279de47e55b4bab2c2af22f15a7344352768631bb7b545.txt) |
 | 2 | [ed128rom.hlp](variant-02-Ilyasov-1/ed128rom.hlp) | 1333 | [машинный текст, не вычитан](../../../../documentation/processed/text/50/503e6c2bb606f8b18e8d8a571c61a5567540394628375a33a6b6c48fab1fe7c1.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 1b4f835ac68dbc6d91279de47e55b4bab2c2af22f15a7344352768631bb7b545
 

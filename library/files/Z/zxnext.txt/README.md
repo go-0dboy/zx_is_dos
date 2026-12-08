@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [zxnext.txt](variant-01-Ilyasov-16/zxnext.txt) | 33217 | [машинный текст, не вычитан](../../../../documentation/processed/text/d1/d1b78812bb093c34f572ec5d6ba0701ddccc6a05bf7bba15b10323597b346749.txt) |
+| 1 | [zxnext.txt](variant-01-Disk03-Classic/zxnext.txt) | 33217 | [машинный текст, не вычитан](../../../../documentation/processed/text/d1/d1b78812bb093c34f572ec5d6ba0701ddccc6a05bf7bba15b10323597b346749.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: d1b78812bb093c34f572ec5d6ba0701ddccc6a05bf7bba15b10323597b346749
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [chic!.txt](variant-01-Ilyasov-16/chic%21.txt) | 3383 | [машинный текст, не вычитан](../../../../documentation/processed/text/49/49ffe932577d410fd6288c72abef7698ec854859adcee3347ab8c1239a4487fa.txt) |
+| 1 | [chic!.txt](variant-01-Disk03-Classic/chic%21.txt) | 3383 | [машинный текст, не вычитан](../../../../documentation/processed/text/49/49ffe932577d410fd6288c72abef7698ec854859adcee3347ab8c1239a4487fa.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 49ffe932577d410fd6288c72abef7698ec854859adcee3347ab8c1239a4487fa
 

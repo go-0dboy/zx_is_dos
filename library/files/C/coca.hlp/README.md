@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [coca.hlp](variant-01-Classic-demo-utils/coca.hlp) | 1691 | [машинный текст, не вычитан](../../../../documentation/processed/text/91/91d094ff668649f34b15a64662460e84ab57f5e087fea6b66746ec16cea84b31.txt) |
+| 1 | [coca.hlp](variant-01-Disk03-Classic/coca.hlp) | 1691 | [машинный текст, не вычитан](../../../../documentation/processed/text/91/91d094ff668649f34b15a64662460e84ab57f5e087fea6b66746ec16cea84b31.txt) |
 | 2 | [coca.hlp](variant-02-TASiS-540/coca.hlp) | 1183 | [машинный текст, не вычитан](../../../../documentation/processed/text/78/78d8e4d02f29a316a3b822c48e9b3d0770e1a4dde4217511d40a825af6f7a4a1.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 91d094ff668649f34b15a64662460e84ab57f5e087fea6b66746ec16cea84b31
 

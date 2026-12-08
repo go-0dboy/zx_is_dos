@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed128-b.blk](variant-01-Classic-demo-utils/ed128-b.blk) | 193 | не исследовано |
+| 1 | [ed128-b.blk](variant-01-Disk03-Classic/ed128-b.blk) | 193 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: aa6ca690d385b5757294b464a885accc86ede06c9dda7df6ee736cf8a89eddd3
 

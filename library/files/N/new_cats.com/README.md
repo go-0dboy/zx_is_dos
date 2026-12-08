@@ -13,7 +13,7 @@
 | 2 | [new_cats.com](variant-02-TASiS-540/new_cats.com) | 797 | не исследовано |
 | 3 | [new_cats.com](variant-03-Chic-501/new_cats.com) | 797 | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 3104fd159f6f1aec0a0a8b9c0cd77cd5650e18ce14200e8438aa0aef6a1c8045
 

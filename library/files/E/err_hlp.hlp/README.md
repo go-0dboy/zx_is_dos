@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [err_hlp.hlp](variant-01-Classic-demo-utils/err_hlp.hlp) | 2942 | [машинный текст, не вычитан](../../../../documentation/processed/text/c7/c7d12d07f637aec9b6767fc4f5cd148e861e7f56457ffab37e2cabbd9ca9906c.txt) |
+| 1 | [err_hlp.hlp](variant-01-Disk03-Classic/err_hlp.hlp) | 2942 | [машинный текст, не вычитан](../../../../documentation/processed/text/c7/c7d12d07f637aec9b6767fc4f5cd148e861e7f56457ffab37e2cabbd9ca9906c.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c7d12d07f637aec9b6767fc4f5cd148e861e7f56457ffab37e2cabbd9ca9906c
 

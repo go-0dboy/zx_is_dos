@@ -15,7 +15,7 @@
 | 4 | [from_msd.com](variant-04-Chic-501/from_msd.com) | 5181 | не исследовано |
 | 5 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2c9dd220546d0e42c42fe46cc7f6d92c6a0d30b8b5fed6085b804350c838561b
 

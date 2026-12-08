@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [indi.res](variant-01-Stuff-01/indi.res) | 134 | не исследовано |
+| 1 | [indi.res](variant-01-Disk03-Classic/indi.res) | 134 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6009b0ccaf29706f8bf82ef00e2a17c840be750fd2a0227494430290063b2eb8
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [2jason2.txt](variant-01-Ilyasov-16/2jason2.txt) | 3699 | [машинный текст, не вычитан](../../../../documentation/processed/text/cb/cbf6c322cca32048fd51772f205f737f7ddde78d1e0ca348b30ca2124f844100.txt) |
+| 1 | [2jason2.txt](variant-01-Disk03-Classic/2jason2.txt) | 3699 | [машинный текст, не вычитан](../../../../documentation/processed/text/cb/cbf6c322cca32048fd51772f205f737f7ddde78d1e0ca348b30ca2124f844100.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: cbf6c322cca32048fd51772f205f737f7ddde78d1e0ca348b30ca2124f844100
 

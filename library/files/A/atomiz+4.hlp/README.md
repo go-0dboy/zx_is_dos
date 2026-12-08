@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [atomiz+4.hlp](variant-01-TASiS-540/atomiz%2B4.hlp) | 3789 | [машинный текст, не вычитан](../../../../documentation/processed/text/a4/a40d218a216dc7b13fb7aa09fec17888c3b27e4ad8be431a2aabb29d4b1b9c59.txt) |
+| 1 | [atomiz+4.hlp](variant-01-Disk03-Classic/atomiz%2B4.hlp) | 3789 | [машинный текст, не вычитан](../../../../documentation/processed/text/a4/a40d218a216dc7b13fb7aa09fec17888c3b27e4ad8be431a2aabb29d4b1b9c59.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: a40d218a216dc7b13fb7aa09fec17888c3b27e4ad8be431a2aabb29d4b1b9c59
 

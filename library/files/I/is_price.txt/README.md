@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [is_price.txt](variant-01-Ilyasov-16/is_price.txt) | 15614 | [машинный текст, не вычитан](../../../../documentation/processed/text/d6/d666579df0617b9481e3f32a95e769dd357ee278405a5870538e3bb3401ab72b.txt) |
+| 1 | [is_price.txt](variant-01-Disk03-Classic/is_price.txt) | 15614 | [машинный текст, не вычитан](../../../../documentation/processed/text/d6/d666579df0617b9481e3f32a95e769dd357ee278405a5870538e3bb3401ab72b.txt) |
 | 2 | [is_price.txt](variant-02-Disk03-Classic/is_price.txt) | 15367 | [машинный текст, не вычитан](../../../../documentation/processed/text/1d/1d0d619da9aaa4bf834b7909c76496838f4ccc29baf36f66d2e4142ace8ecd0c.txt) |
 | 3 | [is_price.txt](variant-03-Info-1/is_price.txt) | 16172 | [машинный текст, не вычитан](../../../../documentation/processed/text/7a/7a445adfbe35a94251dd161f0897ff108751d9ddead0f4609b11ecd6eeeb77f3.txt) |
 | 4 | [is_price.txt](variant-04-Info-2/is_price.txt) | 17868 | [машинный текст, не вычитан](../../../../documentation/processed/text/b8/b88dff321b38ada3009c903c8bf05fe0de7c2a411b87a1e9a4ff8d6332d868fe.txt) |
@@ -20,7 +20,7 @@
 | 9 | [is_price.txt](variant-09-Ilyasov-8/is_price.txt) | 15759 | [машинный текст, не вычитан](../../../../documentation/processed/text/ad/adafb907d287598e5e6cedc5a0c26e558c9205664d62fc7cde99681042dfb44a.txt) |
 | 10 | [is_price.txt](variant-10-Ilyasov-9/is_price.txt) | 15797 | [машинный текст, не вычитан](../../../../documentation/processed/text/1a/1a3b5db45d2fb4f77db597c983bf872b623ef1dcbae892502a76580e187c779a.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: d666579df0617b9481e3f32a95e769dd357ee278405a5870538e3bb3401ab72b
 

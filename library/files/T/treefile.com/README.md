@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [treefile.com](variant-01-Stuff-01/treefile.com) | 1020 | не исследовано |
+| 1 | [treefile.com](variant-01-Disk03-Classic/treefile.com) | 1020 | не исследовано |
 
-### Вариант 1 — Stuff-01
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 1c80554b2e6fd3f15e39b95d75a864236e48c78af7f44e6bed5dd8b75c70865c
 

@@ -14,7 +14,7 @@
 | 3 | [edit+.com](variant-03-Chic-501/edit%2B.com) | 6465 | не исследовано |
 | 4 | нет сохранённых байтов | — | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 218ad06731f98148dc92daa7608b9be7ba3a8ca57df8052f026ed5b34c00e9c2
 

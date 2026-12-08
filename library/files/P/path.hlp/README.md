@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [path.hlp](variant-01-TASiS-541-Evo/path.hlp) | 869 | [машинный текст, не вычитан](../../../../documentation/processed/text/24/2490752eff6e876119052b56343835a915b4a3bc8982bf92dd01774cd0464819.txt) |
+| 1 | [path.hlp](variant-01-Disk03-Classic/path.hlp) | 869 | [машинный текст, не вычитан](../../../../documentation/processed/text/24/2490752eff6e876119052b56343835a915b4a3bc8982bf92dd01774cd0464819.txt) |
 
-### Вариант 1 — TASiS-541-Evo
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 2490752eff6e876119052b56343835a915b4a3bc8982bf92dd01774cd0464819
 

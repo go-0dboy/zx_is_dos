@@ -5,17 +5,19 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Удаление файлов и каталогов. Работает интерактивно и из командной строки/BAT. В оригинальной справке указан типичный вызов по клавише 8 через extkey.txt. Операция разрушительная: для исследования использовать копии образов.
+
 Карточка программы: [delete](../../../programs/delete/README.md)
 
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [delete.hlp](variant-01-Ilyasov-15/delete.hlp) | 4138 | [машинный текст, не вычитан](../../../../documentation/processed/text/6d/6dc23424c84412511dd6d5df98dac8762ab81d53e85fd0ecc56351ffae417300.txt) |
+| 1 | [delete.hlp](variant-01-Disk03-Classic/delete.hlp) | 4138 | [машинный текст, не вычитан](../../../../documentation/processed/text/6d/6dc23424c84412511dd6d5df98dac8762ab81d53e85fd0ecc56351ffae417300.txt) |
 | 2 | [delete.hlp](variant-02-TASiS-540/delete.hlp) | 3952 | [машинный текст, не вычитан](../../../../documentation/processed/text/29/291b3a5864e0e6b34845ea342b8797efc2960d645a502f6008ac1f5b4035ed14.txt) |
 | 3 | [delete.hlp](variant-03-Classic-demo-utils/delete.hlp) | 4756 | [машинный текст, не вычитан](../../../../documentation/processed/text/6a/6a282a5543a2a1d855fe19192e1e55fba4bb348a30800c44611d96205734e2bb.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6dc23424c84412511dd6d5df98dac8762ab81d53e85fd0ecc56351ffae417300
 

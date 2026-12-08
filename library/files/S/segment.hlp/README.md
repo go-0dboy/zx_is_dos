@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [segment.hlp](variant-01-Ilyasov-1/segment.hlp) | 520 | [машинный текст, не вычитан](../../../../documentation/processed/text/62/62f3dcdc4a6c4fb5451b4ced5a1d6bc37074a14528051742385631a370860d68.txt) |
+| 1 | [segment.hlp](variant-01-Disk03-Classic/segment.hlp) | 520 | [машинный текст, не вычитан](../../../../documentation/processed/text/62/62f3dcdc4a6c4fb5451b4ced5a1d6bc37074a14528051742385631a370860d68.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 62f3dcdc4a6c4fb5451b4ced5a1d6bc37074a14528051742385631a370860d68
 

@@ -5,13 +5,17 @@
 
 Одинаковое имя не доказывает одинаковое назначение или совместимость. Варианты сгруппированы по SHA-256, не по предполагаемым версиям.
 
+Отметка файлов по маске. MARK.COM отмечает файлы по маске, может вызываться из extkey.txt; в Disk03 назначена точка.
+
+Карточка программы: [mark](../../../programs/mark/README.md)
+
 ## Варианты
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [mark.hlp](variant-01-TASiS-540/mark.hlp) | 3333 | [машинный текст, не вычитан](../../../../documentation/processed/text/ba/ba7bc6a25fe0f0be26dfd2ed4aa4b876c945e0a7876022832406bd1142f65d14.txt) |
+| 1 | [mark.hlp](variant-01-Disk03-Classic/mark.hlp) | 3333 | [машинный текст, не вычитан](../../../../documentation/processed/text/ba/ba7bc6a25fe0f0be26dfd2ed4aa4b876c945e0a7876022832406bd1142f65d14.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: ba7bc6a25fe0f0be26dfd2ed4aa4b876c945e0a7876022832406bd1142f65d14
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [kit-kat.hlp](variant-01-TASiS-540/kit-kat.hlp) | 1602 | [машинный текст, не вычитан](../../../../documentation/processed/text/1e/1e478f0fd033677dfe740c7ee16f10a7fb42f08029f0e77523f7facb163f4518.txt) |
+| 1 | [kit-kat.hlp](variant-01-Disk03-Classic/kit-kat.hlp) | 1602 | [машинный текст, не вычитан](../../../../documentation/processed/text/1e/1e478f0fd033677dfe740c7ee16f10a7fb42f08029f0e77523f7facb163f4518.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 1e478f0fd033677dfe740c7ee16f10a7fb42f08029f0e77523f7facb163f4518
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [fdir.hlp](variant-01-TASiS-540/fdir.hlp) | 2470 | [машинный текст, не вычитан](../../../../documentation/processed/text/53/53374af5914763fe43aa8cf93ca9f7c0b97f1b40b0b068c0dd77651c281c26de.txt) |
+| 1 | [fdir.hlp](variant-01-Disk03-Classic/fdir.hlp) | 2470 | [машинный текст, не вычитан](../../../../documentation/processed/text/53/53374af5914763fe43aa8cf93ca9f7c0b97f1b40b0b068c0dd77651c281c26de.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 53374af5914763fe43aa8cf93ca9f7c0b97f1b40b0b068c0dd77651c281c26de
 

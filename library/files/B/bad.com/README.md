@@ -14,7 +14,7 @@
 | 3 | [bad.com](variant-03-TASiS-540/bad.com) | 982 | не исследовано |
 | 4 | [bad.com](variant-04-Chic-501/bad.com) | 982 | не исследовано |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 763a1c2b672b5d4fcc841aac988ae55d5a06341e8bd07d7c2e22a16378e8576c
 

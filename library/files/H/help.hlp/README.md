@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [help.hlp](variant-01-Classic-demo-utils/help.hlp) | 1955 | [машинный текст, не вычитан](../../../../documentation/processed/text/55/55eba176e5a417e21d7cd84c9a16661c1ea5577bbcc5307d1a54e20a608145e1.txt) |
+| 1 | [help.hlp](variant-01-Disk03-Classic/help.hlp) | 1955 | [машинный текст, не вычитан](../../../../documentation/processed/text/55/55eba176e5a417e21d7cd84c9a16661c1ea5577bbcc5307d1a54e20a608145e1.txt) |
 | 2 | [help.hlp](variant-02-Disk03-Classic/help.hlp) | 1955 | [машинный текст, не вычитан](../../../../documentation/processed/text/d5/d516713dcbb245d446a751dc1eeaab072de98c371908bfde68d9449013f8b218.txt) |
 | 3 | [help.hlp](variant-03-TASiS-540/help.hlp) | 1088 | [машинный текст, не вычитан](../../../../documentation/processed/text/d8/d834d5ea75137c57c4190b0f778ca7cb073655e20280de50722f0dd0a3651260.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 55eba176e5a417e21d7cd84c9a16661c1ea5577bbcc5307d1a54e20a608145e1
 

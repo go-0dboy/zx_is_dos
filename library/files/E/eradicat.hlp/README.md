@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [eradicat.hlp](variant-01-Classic-demo-utils/eradicat.hlp) | 3293 | [машинный текст, не вычитан](../../../../documentation/processed/text/c2/c21c760e721a2a3c31e6684923b3fb74f9ec33170cfc5b720c694b3ffd6acdb3.txt) |
+| 1 | [eradicat.hlp](variant-01-Disk03-Classic/eradicat.hlp) | 3293 | [машинный текст, не вычитан](../../../../documentation/processed/text/c2/c21c760e721a2a3c31e6684923b3fb74f9ec33170cfc5b720c694b3ffd6acdb3.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: c21c760e721a2a3c31e6684923b3fb74f9ec33170cfc5b720c694b3ffd6acdb3
 

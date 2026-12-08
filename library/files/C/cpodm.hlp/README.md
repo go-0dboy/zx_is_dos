@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [cpodm.hlp](variant-01-Ilyasov-15/cpodm.hlp) | 339 | [машинный текст, не вычитан](../../../../documentation/processed/text/6f/6f2aaf5bc3379923d5e2639f15102794c1e9a696c4cdc4d3c6981600bc4fe1c5.txt) |
+| 1 | [cpodm.hlp](variant-01-Disk03-Classic/cpodm.hlp) | 339 | [машинный текст, не вычитан](../../../../documentation/processed/text/6f/6f2aaf5bc3379923d5e2639f15102794c1e9a696c4cdc4d3c6981600bc4fe1c5.txt) |
 
-### Вариант 1 — Ilyasov-15
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 6f2aaf5bc3379923d5e2639f15102794c1e9a696c4cdc4d3c6981600bc4fe1c5
 

@@ -9,14 +9,14 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed_mac.txt](variant-01-Ilyasov-16/ed_mac.txt) | 1729 | [машинный текст, не вычитан](../../../../documentation/processed/text/42/42b7abc1e2d2cca55545d8795d5c9285602c9b296d9b71e8dbe6d2624e12b931.txt) |
+| 1 | [ed_mac.txt](variant-01-Disk03-Classic/ed_mac.txt) | 1729 | [машинный текст, не вычитан](../../../../documentation/processed/text/42/42b7abc1e2d2cca55545d8795d5c9285602c9b296d9b71e8dbe6d2624e12b931.txt) |
 | 2 | [ed_mac.txt](variant-02-Stuff-01/ed_mac.txt) | 775 | [машинный текст, не вычитан](../../../../documentation/processed/text/bc/bcbec42edcb6bcbe23dbb4c8ad714ddf0143668291150c1e83751ec3f6bfd9d5.txt) |
 | 3 | [ed_mac.txt](variant-03-Stuff-02/ed_mac.txt) | 745 | [машинный текст, не вычитан](../../../../documentation/processed/text/77/779c39f313d8ecc0eadbcc8652fc3b585a00502ee722b51832b3dfc60075f439.txt) |
 | 4 | [ed_mac.txt](variant-04-ISDBASE1/ed_mac.txt) | 878 | [машинный текст, не вычитан](../../../../documentation/processed/text/fc/fcb057cd0af01eadd52d215f53fc7ca222d5a759106ecda4ad9c03ee9e2218f7.txt) |
 | 5 | [ed_mac.txt](variant-05-Chic-501/ed_mac.txt) | 1631 | [машинный текст, не вычитан](../../../../documentation/processed/text/e0/e078134ca6579cd4f39a6815da612048aa62eba9cb232e6e3aa1f882d2acb4d3.txt) |
 | 6 | [ed_mac.txt](variant-06-Ilyasov-9/ed_mac.txt) | 1609 | [машинный текст, не вычитан](../../../../documentation/processed/text/76/7668991595c8aba9a096ffdcc880c8f3fd08791f638206fbb1f3fc16af19fbe6.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 42b7abc1e2d2cca55545d8795d5c9285602c9b296d9b71e8dbe6d2624e12b931
 

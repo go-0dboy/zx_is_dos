@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [del.hlp](variant-01-Ilyasov-1/del.hlp) | 726 | [машинный текст, не вычитан](../../../../documentation/processed/text/40/4089cc6e5d14d6eeeb44155f8cadf932f640998560d4d8c77d33a71fa404a2fb.txt) |
+| 1 | [del.hlp](variant-01-Disk03-Classic/del.hlp) | 726 | [машинный текст, не вычитан](../../../../documentation/processed/text/40/4089cc6e5d14d6eeeb44155f8cadf932f640998560d4d8c77d33a71fa404a2fb.txt) |
 
-### Вариант 1 — Ilyasov-1
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 4089cc6e5d14d6eeeb44155f8cadf932f640998560d4d8c77d33a71fa404a2fb
 

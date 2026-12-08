@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [ed4++.hlp](variant-01-Chic-501/ed4%2B%2B.hlp) | 441 | [машинный текст, не вычитан](../../../../documentation/processed/text/09/098d617a040c6e3d72e172edd91ed71f53cb7b37f111ad130617f7abbe8caafd.txt) |
+| 1 | [ed4++.hlp](variant-01-Disk03-Classic/ed4%2B%2B.hlp) | 441 | [машинный текст, не вычитан](../../../../documentation/processed/text/09/098d617a040c6e3d72e172edd91ed71f53cb7b37f111ad130617f7abbe8caafd.txt) |
 | 2 | [ed4++.hlp](variant-02-TASiS-541-Evo/ed4%2B%2B.hlp) | 613 | [машинный текст, не вычитан](../../../../documentation/processed/text/7f/7f0dcf5a594acc7773b05eb7cdd610f99fa99529071263150642c99a1901ccef.txt) |
 
-### Вариант 1 — Chic-501
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 098d617a040c6e3d72e172edd91ed71f53cb7b37f111ad130617f7abbe8caafd
 

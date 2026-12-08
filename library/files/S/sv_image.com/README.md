@@ -14,7 +14,7 @@
 | 3 | [sv_image.com](variant-03-Chic-501/sv_image.com) | 985 | не исследовано |
 | 4 | [sv_image.com](variant-04-TASiS-541-Evo/sv_image.com) | 1166 | не исследовано |
 
-### Вариант 1 — Classic-demo-sources
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 62febaecd147926f95b749b9070f4dc65efa9ee8768a308fb641609dc1fb9952
 

@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [bad.hlp](variant-01-TASiS-540/bad.hlp) | 2569 | [машинный текст, не вычитан](../../../../documentation/processed/text/91/918dd3c6d8c80929a7efab58ae1038147b62c3b5c70798b3454dd7a6595b8261.txt) |
+| 1 | [bad.hlp](variant-01-Disk03-Classic/bad.hlp) | 2569 | [машинный текст, не вычитан](../../../../documentation/processed/text/91/918dd3c6d8c80929a7efab58ae1038147b62c3b5c70798b3454dd7a6595b8261.txt) |
 
-### Вариант 1 — TASiS-540
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 918dd3c6d8c80929a7efab58ae1038147b62c3b5c70798b3454dd7a6595b8261
 

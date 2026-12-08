@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [edkay-b.blk](variant-01-Classic-demo-utils/edkay-b.blk) | 236 | не исследовано |
+| 1 | [edkay-b.blk](variant-01-Disk03-Classic/edkay-b.blk) | 236 | не исследовано |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: cc5a9fb34be3725cab5b378e2c9644e44872940199e84732928323e185eda8f8
 

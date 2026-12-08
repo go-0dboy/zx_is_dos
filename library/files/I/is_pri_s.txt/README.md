@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [is_pri_s.txt](variant-01-Ilyasov-16/is_pri_s.txt) | 3337 | [машинный текст, не вычитан](../../../../documentation/processed/text/7c/7c687b4b907cec5fa19d27734e03f29d9badd1c77833ef78552cb418cf9df6ab.txt) |
+| 1 | [is_pri_s.txt](variant-01-Disk03-Classic/is_pri_s.txt) | 3337 | [машинный текст, не вычитан](../../../../documentation/processed/text/7c/7c687b4b907cec5fa19d27734e03f29d9badd1c77833ef78552cb418cf9df6ab.txt) |
 | 2 | [is_pri_s.txt](variant-02-Disk03-Classic/is_pri_s.txt) | 3205 | [машинный текст, не вычитан](../../../../documentation/processed/text/ec/ec8cd039cb83b3a7f73c2642d0c2a2e8515bc07543bd4be72639e5f35dfd0505.txt) |
 | 3 | [is_pri_s.txt](variant-03-Info-2/is_pri_s.txt) | 3459 | [машинный текст, не вычитан](../../../../documentation/processed/text/5b/5b52b01e43543fa6b825d1fc956166bd1ea46c8aa5d035cbe105ea6f1cd89592.txt) |
 | 4 | [is_pri_s.txt](variant-04-Info-3/is_pri_s.txt) | 3621 | [машинный текст, не вычитан](../../../../documentation/processed/text/67/678545ed8ff931094db76a9acabc4554fe9cdb19287c26f6ab35dbf32a5c6a5f.txt) |
@@ -18,7 +18,7 @@
 | 7 | [is_pri_s.txt](variant-07-Ilyasov-8/is_pri_s.txt) | 3482 | [машинный текст, не вычитан](../../../../documentation/processed/text/4a/4a6745e0e1722fef3a18294b0ed3d6e243c868344405a9ed8076b98fcc442218.txt) |
 | 8 | [is_pri_s.txt](variant-08-Ilyasov-9/is_pri_s.txt) | 3518 | [машинный текст, не вычитан](../../../../documentation/processed/text/d7/d786c5908c88aeaa54135985e708c4dd970f69ee55f1358b9b91816e159a16d3.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 7c687b4b907cec5fa19d27734e03f29d9badd1c77833ef78552cb418cf9df6ab
 

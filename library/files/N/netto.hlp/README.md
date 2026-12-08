@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [netto.hlp](variant-01-Classic-demo-utils/netto.hlp) | 765 | [машинный текст, не вычитан](../../../../documentation/processed/text/3d/3d04b51db048f1ec909d55e58c5dc916ab44ff6ef74e3210ec9e9094070ef28e.txt) |
+| 1 | [netto.hlp](variant-01-Disk03-Classic/netto.hlp) | 765 | [машинный текст, не вычитан](../../../../documentation/processed/text/3d/3d04b51db048f1ec909d55e58c5dc916ab44ff6ef74e3210ec9e9094070ef28e.txt) |
 
-### Вариант 1 — Classic-demo-utils
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 3d04b51db048f1ec909d55e58c5dc916ab44ff6ef74e3210ec9e9094070ef28e
 

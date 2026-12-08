@@ -9,9 +9,9 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | [apollo.txt](variant-01-Ilyasov-16/apollo.txt) | 6415 | [машинный текст, не вычитан](../../../../documentation/processed/text/60/60ab87d898cd0a180056a8f2bdbf2826f924adbb0fa02bdd16c2da4233c3886f.txt) |
+| 1 | [apollo.txt](variant-01-Disk03-Classic/apollo.txt) | 6415 | [машинный текст, не вычитан](../../../../documentation/processed/text/60/60ab87d898cd0a180056a8f2bdbf2826f924adbb0fa02bdd16c2da4233c3886f.txt) |
 
-### Вариант 1 — Ilyasov-16
+### Вариант 1 — Disk03-Classic
 
 SHA-256: 60ab87d898cd0a180056a8f2bdbf2826f924adbb0fa02bdd16c2da4233c3886f
 
