@@ -1,0 +1,125 @@
+(;SZ[19]
+(;AB[rc][qc][pc][ob][nb][nc][nd][ne][lb][oe][pf][og][ph][qh]AW[pb][qb][rb][oc][od][pd][qd][re][pg][qg][oh][nh][nf][mf][kb][kd][ld]TR[pc][qc][rc]C[Problem 31 Black to play
+
+   The Black stones on the upper side are almost dead. However, because of the aji of his three stones at @, Black has a way of saving them. What is the correct tesuji for Black?]
+
+(;B[rd]C[Although it seems to be a suicidal move. Black 1 is the correct answer. This move is kikashi in that it forces White to play at 2. ]
+(;W[qe]C[It is useless for White to resist by connecting at 2. ];B[qf]
+(;W[rg];B[rf]C[Black plays 3 and 5. If White continues to try to block Black's escape, he will lose all his stones in the corner after Black plays 11.
+];W[sf];B[rh]
+(;W[se];B[sg];W[sc])
+(;W[sg];B[sh];W[se];B[pe]))
+(;W[rf];B[rg])
+(;W[of];B[rg]
+(;W[pe];B[se])
+(;W[sd];B[pe])))
+(;W[sd];B[rg]C[Next Black plays 3...]
+(;W[qf];B[qe]C[...followed by the throw-in of 5 and because of the damezumari caused by Black 1, White can not capture this stone at 'a' but instead must capture with 6. ];W[sc];B[rf]C[Now Black-takes three stones with 7 saving all his stones that were previously endangered.
+])
+(;W[of];B[pe];W[sc];B[qf])))
+(;B[qe]N[ate-komi]C[This diagram shows what happens if Black neglects to play 1 as in Answer 31a but instead tries to play ate-komi with 1 immediately as here. ];W[rd];B[rg]C[White responds with 2 and after Black 3,...]
+(;W[of];B[qf];W[pe]C[...White captures seven stones on the upper side with 4 and 6.
+])
+(;W[pe];B[qf];W[of])))
+(;AB[dp][dc][db][ce][df][eg][id][oc][od][oe][of][mh]AW[pc][qd][pe][qg][ph][kd][kf][ec][ed][ef][fg][pq]
+;B[hg]C[Problem 32 White to play
+
+   Black plays ogeima at 1, attacking both groups of White stones on the upper side. How should White answer?]N[PROBLEM 32];W[ee]N[ANSWER]C[The correct answer to Black Q is for White to connect at 1. ]
+(;B[dg]C[Black must now connect at 2...];W[fh]LB[kh:a][ic:b]C[...but White escapes into the center with the nobi of 3. Now, White's only problem is to extricate his two stones (c) but this is not difficult as he can either run away at 'a' or attach at 'b'.
+]N[nobi])
+(;B[eh]N[nobi]C[In response to White 1, Black cannot play nobi at 2 because there is bad aji in the corner. ];W[cd]N[tsuke-koshi]C[White will play the tsuke-koshi tesuji of 3...];B[dd];W[de]
+(;B[cf];W[cc];B[cb];W[bb];B[ba];W[ab];B[eb];W[fb];B[bd];W[bc];B[ae];W[ea];B[ac]N[horikomi]C[...and after the sequence to White 17, Black must fight a ko by playing horikomi at 'a'. This is a bad ko for Black because he has no adequate ko threats.
+]
+)
+(;B[be]
+(;W[cc];B[cb];W[cf];B[dg];W[bf];B[bc])
+(;W[cf];B[dg];W[bd];B[bf];W[bb];B[cb];W[bc];B[ba]
+(;W[ab];B[eb];W[fb];B[ad];W[ea];B[ae]
+(;W[da];B[ca];W[fa];B[ac])
+(;W[ca];B[da];W[fa];B[ac]))
+(;W[eb];B[ab];W[ac];B[cc];W[aa])))))
+(;AB[pd][qd][pf][of][nd][nc][nb][mb][dd][cd][be][cf][ec][fc][gc][ci][cq][dp][fq][pp][pq][oq][or][po][ql][pm][pn][lq][lp][lo]AW[bp][cn][ck][bd][bc][cc][dc][eb][ic][lb][lc][mc][qe][qf][pg][qj][oj][pr][qr][qq][qp][qo][qn][nq][kp][kn]
+;W[ko]C[Problem 33 Black to play
+
+   White has just connected at ~. How should Black play now?
+]N[PROBLEM 33]
+(;B[jr]N[keima]C[In cases such as this, the keima of Black 1 is usually the correct procedure.
+])
+(;B[jq]N[tobi]C[The tobi of Black 1 is not good...];W[ln]N[magari]LB[kq:a]C[...because after the magari of White 2, there is-the bad aji of White 'a' left behind.
+])
+(;B[kq]N[magari];W[ip]N[tobi]TR[fq]C[The magari of Black 1 only provokes the tobi of White 2 and Black cannot connect to his stone at @.
+])
+(;B[mm]C[It is not good for Black to play keima with 1. ]N[keima];W[kq]C[Against this move, White will play 2. ];B[kl]C[Black 3 seems to be the only logical way to continue...];W[hq]C[...but after White 4, Black has lost territory on the lower side. Furthermore, the Black area on the lower right side is an example of korigatachi in the sense that too many stones have been invested to take that territory.
+]))
+(;AB[cq][cd][ec][qe][pf][pg][qh]AW[pc][mc][pq][po][qg][ph];W[qi];B[rh];W[pi]LB[rg:a]TR[qh]C[Problem 34  Black to play
+
+   When Black cuts at @, White 1 and 3 are a standard procedure after which Black must play at 'a'. However, there is a way for Black to play so as to leave bad aji behind for White. What should Black do before playing at 'a'?]N[PROBLEM 34]
+
+(;B[ri]N[ANSWER]C[Black 1 followed by 3 is the correct answer. ];W[rj];B[rg]
+(;W[qk]C[If White plays kaketsugi at 4, Black will use this sente to play the big point at 5.
+]N[kaketsugi];B[jq])
+(;W[fp]C[If White neglects to play 4 as in Answer 34a, and instead plays 4 as here,...];B[dn];W[jq];B[qk]C[...after White 6, Black will play kikashi at 7. ]
+(;W[qj]C[Should White connect at 8,... ];B[pk]C[...Black will play nobi at 9. Now the left side has been invaded by Black and the five White stones there have become heavy.
+]N[nobi])
+(;W[pl]N[katatsuki]C[In response to Black 7, White could play katatsuki with 8. ];B[pk];W[ok];B[ql];W[pm];B[oj];W[nk]C[However, after 14, White's four stones are still heavy and isolated.
+])
+(;W[pk]N[tsuke]C[There is also the tsuke of White 8 in answer to Black 7. ];B[pl];W[ql];B[qm];W[rl];B[ok];W[pj];B[om]C[In this case, White manages to make at least one eye, but Black has still invaded the left side making sabaki with the sequence to 15.
+])))
+(;B[rg]C[Black 1 in Answer 34a is kikashi and it must be played at that time. If Black simply plays 1 as here first and,... ];W[fp];B[dn];W[jq];B[ri];W[qk]C[...after White 4, goes back to play at 5, White will respond by lightly jumping to 6, leaving behind none of the bad aji seen in Answers 34b, c or d.
+]))
+(;B[cp];W[pp];B[dc];W[eq];B[qd]
+(;W[do];B[co];W[dn];B[cm];W[dm];B[cl];W[dl];B[dk];W[cn];B[bn];W[ck]LB[ek:a]N[PROBLEM 35]C[In Chapter 4, the joseki commencing with White 6 was studied. However, instead of the cut at 16, the osae of 'a' was said to be joseki. Well, what about 16 in this problem? It is really not a good move but White wants to make things very complicated hoping that Black makes a mistake. What is Black's most profitable course of action?]
+;B[cj]C[In this problem, Black can play ate with 1. ]N[ate];W[bk];B[bl];W[bj];B[ci];W[al]C[After 2 and 4, White plays kikashi with 6 and then crawls along the 2nd line to 12. ];B[bm];W[bi];B[ch];W[bh];B[cg];W[bg]
+;B[cf];W[bq]C[When Black plays 13, White jumps into the corner with 14. ]
+(;B[cq];W[cr];B[dr];W[br];B[dq];W[bp];B[bo];W[er];B[ds]C[The moves from 15 to 23 are obvious,...]
+(;W[cs]C[...but 24 is a very good move in that it keeps the fight alive. ];B[ep]C[When Black plays hane at 25, there is a shicho to consider. After Black 27, White plays kikashi at 28 and the shicho begins with White 32. However, in this case. Black Q works as a shicho breaker so White cannot play in this way.
+];W[fp];B[gr]
+(;W[eo]
+(;B[es];W[dp];B[fs]C[However, the sequence continues to 31 and Black has managed to escape out to the side. ];W[as]LB[bf:a][be:b]C[It is now impossible for White to save his stones on the left side by playing at 'a' since Black at 'b' in response will kill them. Hence, White must play 32 in order to save his corner stones.];B[iq]LB[bf:a][be:b]C[ Finally, Black runs away with the keima of 33. The outcome is a disaster for White. ];W[bf];B[be])
+(;B[dp]C[It should be noted that it would be bad for Black to play 29 at the point 30 in answer to White 28 since this would result in damezumari and White would be able to save all his stones on the left side.
+];W[ao]
+(;B[es];W[an];B[fq];W[am];B[fr])
+(;B[an];W[es];B[ap];W[aq];B[fq];W[ao])))
+(;W[ek]C[When Black plays hane at 25, there is a shicho to consider. After Black 27, White plays kikashi at 28... ];B[dj];W[es];B[fq];W[dp]C[...and the shicho begins with White 32.]N[shicho];B[eo];W[fo];B[en];W[fn];B[em];W[el];B[fm]
+;W[gm];B[fl];W[fk];B[gl];W[hl];B[gk]TR[qd]C[ However, in this case. Black Q works as a shicho breaker so White cannot play in this way.
+]))
+(;W[dp]C[Instead of 24 in Answer 35a, White must not play 24 as here. ];B[ao]C[If he does, Black will play 25 and White's corner stones die.
+];W[es];B[ap];W[am];B[aq]))
+(;B[bf]C[In response to White 14, Black cannot play 15 because he will lose the semeai as can be seen from the sequence to White 24.
+];W[bp];B[bo];W[cq];B[ag];W[dp];B[ah];W[ek];B[dj];W[ao]))
+(;W[od];B[oc];W[nc];B[pc];W[do];B[co];W[dn];B[cm];W[dm];B[cl];W[dl];B[dk];W[cn]
+;B[bn];W[ck]C[Problem 36 Black to play
+
+   This is almost the same as Problem 35 except that White has played 6 and 8. Because of these moves, the shicho which was seen in Answer 35b becomes unfavorable for Black. Hence Black cannot play as before and he must find another way. How should Black continue?]N[PROBLEM 36];B[dq]N[ANSWER]C[In this case, Black should play kosumi-tsuke with 1. ];W[dr];B[cr];W[dp];B[cq];W[bk]C[The sequence continues to Black 5 and then White plays 6 and 8. ];B[bl];W[ci];B[ek]LB[fq:a]N[nobi]C[Next, Black plays nobi at 9 and a fight involving these two stones may take place in the center of the board. However, there is bad aji in the White formation with respect to the hasami-tsuke of Black 'a' and this may have an effect on the fighting that could take place in the center. Because of this, the result is not so good for White.]
+))
+(;B[qd];W[dc];B[pq];W[oc];B[cp];W[po];B[qo];W[pp];B[qp];W[oq];B[qn];W[pe];B[qe]
+;W[pf]
+(;B[qg]C[Problem 37 White to play
+
+   In this fuseki, after Black plays nobi with 11, White plays 12 and Black jumps to 15, how should White continue?
+]N[PROBLEM 37];W[qf]C[The correct way for White to play is with the de-giri of 1 and 3. ];B[rf];W[rg];B[rh]C[When Black plays 4,...];W[pg];B[qh];W[re];B[sg];W[qc]C[...White will play kikashi with 5, 7 and 9...];B[rd]
+;W[jd]LB[ph:a]TR[qn]C[...followed by an extension to 11 on the upper side. As a result, both Black 6 and @ are low on the third line and, consequently, there is some feeling of korigatachi. It seems that Black 6 would be better placed at 'a', but this has been prevented by the kikashi of White 5. Again it is seen how kikashi and korigatachi go hand-in-hand.])
+(;B[qf]C[This diagram is taken from the 5th game of the 23rd Honinbo Sen. Black was played by Sakata Eio and White by Rin Kai Ho. After White 14, Black doesn't jump to 15 as in the problem diagram, but, instead plays 15 as here.];W[pg];B[ic]N[wariuchi]C[ This move has the virtue of avoiding both the korigatachi of Answer 37a and allowing Black to leave the upper right corner with sente so that he can play wariuchi with 17 which prevents White from making an ideal extension along the upper side.
+]))
+(
+(;AB[ed][fd][fc][jd][jc][kc][md][nf][of][pc][pd][pe][qe][rf][rg][pg][ph][pi][mh][dp][fp][pq][qp][nq]AW[ec][dc][cd][cf][kd][je][kf][ki][qo][po][lq][iq][cn][qc][qd][re][rc][sd][pf][qf][qg][qh][ri]TR[po][qo]C[Problem 38 Black to play
+	White's two stones @ are heavy. How should Black attack them?
+]N[PROBLEM 38]
+
+(;B[qk]N[ANSWER]C[Black should begin by playing keima with 1. ]
+(;W[rh];B[mo]C[This forces White to play at 2 and now, when Black plays keima with 3, the two White stones are isolated.
+])
+(;W[mo];B[rh]C[If White jumps to 2 in answer to Black 1, the aji on the upper right side comes to life with Black 3 and 5 which capture the six White stones on the right side.
+];W[qi];B[qj]))
+(;B[mo]C[Black 1 in this diagram is a dull move. ];W[qj];B[pj];W[qk]TR[po][qo][rf][rg]C[White is now able to play 2 and 4 which eliminate the bad aji of @ and also rescue his two stones @ ]))
+(;AB[pd][jd];W[qf]C[Answer 38d
+The formation in the upper right corner is the result of this joseki. This joseki should be studied by all Go players as it contains many examples of Go technique. ]N[joseki];B[pi];W[qc];B[pc];W[qd];B[pe];W[pf];B[qe];W[re];B[rd]
+;W[rc];B[rf];W[sd];B[of];W[og];B[pg];W[qg];B[rg];W[qh];B[ph];W[ri];B[nf]LB[pk:a][qk:b][qj:c][rj:d]C[After White 21, Black's stones at 12 and 18 leave behind bad aji for White This aji can be utilized by a Black play at 'a', 'b', 'c' or 'd'. However, early in the game it is impossible to tell which point is important so these moves are usually deferred until the middle stage. Problem 38 gives one example of how this aji can be utilized.]
+))
+(;AB[dd][pd][pp][dp];W[qf];B[qh];W[nd];B[pf];W[pc];B[qc];W[pg]C[Problem 39 Black to play
+
+   In this four-stone handicap game, Black plays ikken basami with 2 against White's kakari at 1. The sequence continues up to White 7 and it has become very complicated indeed. However, Black can play to turn the situation to his favor. How should he play?]N[PROBLEM 39]
+(;B[of]N[nobi]C[The nobi of Black 1 is the correct move. ];W[qg]C[White must connect with 2 and the sequence up to White 6 results in furikawari.
+];B[oc];W[qe];B[od];W[qj])
+(;B[qg]C[If Black cuts at 1 instead of playing the nobi of 1 in Answer 39a,...];W[pe]N[ate]C[...White will play ate with 2...];B[of];W[qd];B[od];W[oe];B[oc];W[nf];B[og];W[pb]N[sagari]C[...and after the sagari of White 10, Black is completely demolished.
+])))

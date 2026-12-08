@@ -10,7 +10,7 @@
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
 | 1 | [ansi_tas.ans](variant-01-TASiS-541-Evo/ansi_tas.ans) | 33937 | [машинный текст, не вычитан](../../../../documentation/processed/text/e1/e1f41c48021b54a15374b31aef9a11ca848afe519e33e4f5508f99993f37cce1.txt) |
-| 2 | нет сохранённых байтов | — | не исследовано |
+| 2 | [ansi_tas.ans](variant-02-TASiS-541-ATM/ansi_tas.ans) | 33937 | не исследовано |
 
 ### Вариант 1 — TASiS-541-Evo
 

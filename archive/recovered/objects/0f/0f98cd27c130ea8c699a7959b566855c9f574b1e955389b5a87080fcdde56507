@@ -1,0 +1,13 @@
+Soft для внутреннего Hayes-модема под IS-DOS
+--------------------------------------------
+UUENCODE.COM [010] для ис-дос, ууенкодер/декодер
+UUENCODE.HLP [007] хелп для ууенкодера/декодера
+DEHOBETA.COM [013] ис-дос приблуда для удаления хобетного заголовка. В ис-досе старт - 24000
+TERMINAL.COM [014] терминалка под ис-дос для нутряного хайеса
+IRZA0505.COM [010] z-модем для термы. Старт 24320
+ISUNZJR.COM  [007] распаковщик PKZIP (ibm) под ис-дос! (v1.2)
+ISUNZJR.HLP  [007] Что делать с isunzjr.com
+ISRAMDSK.ZIP [005] ram disk drivers for isdos (128 & scorpion) w/src
+TERM1_2C.COM [003] терминалочка для хайса ( исдос)
+TERM1_2C.HLP [003] help для term1_2c.com
+ISUNZJR.$C   [003] unzip for isdos v1.2

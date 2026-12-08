@@ -10,8 +10,8 @@
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
 | 1 | [trdoctor.com](variant-01-TASiS-540/trdoctor.com) | 4239 | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 2 | [trdoctor.com](variant-02-Classic-demo-utils/trdoctor.com) | 3755 | не исследовано |
+| 3 | [trdoctor.com](variant-03-Ilyasov-1/trdoctor.com) | 3722 | не исследовано |
 
 ### Вариант 1 — TASiS-540
 

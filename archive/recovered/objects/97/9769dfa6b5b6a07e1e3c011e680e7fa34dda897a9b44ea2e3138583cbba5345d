@@ -1,0 +1,79 @@
+<HTML>
+<HEAD>
+    <TITLE>The WWW Joseki Dictionary</TITLE>
+    <LINK rel=STYLESHEET href="joseki.css">
+</HEAD>
+<BODY
+     link="#8a1818"
+    alink="#cf2424"
+    vlink="#cf2424">
+
+<a href="../readme.html">
+<img CLASS="back" src="../.images/I.gif" width=60 height=60>
+</a>
+
+<h1>The WWW Joseki Dictionary</h1>
+
+<h2>Introduction</h2>
+
+<p>
+Welcome to the WWW Joseki Dictionary. The dictionary will enable
+you to perform joseki (established sequences usually situated in
+the corner of the Go board) searches in thousands of online
+professional Go games. Each query will result in a list of all
+games featuring the selected opening pattern and besides a
+variation tree containing all encountered continuations merged
+and ordered by hit frequency. The queries are performed by the
+batch version of the Go database program
+<a href="../../gobase/doc/index.html">GoBase</a>.
+</p>
+
+<h2>Learn from Joseki</h2>
+
+<p>
+The index below is based on the excellent joseki dictionary
+Ishida Joseki Jiten, Seibundo Publishing Company
+<em>Joseki Jiten</em> (Joseki Dictionary, edited by
+<a href="http://www.cwi.nl/htbin/uncgi/jansteen/bin/mkbios?pp=Ishida%20Yoshio">Ishida Yoshio</a>
+and published by the Seibundo Publishing Company).<br>
+The main reason for choosing an existing index is that it will enable you
+to study the joseki using these books while using the online dictionary
+to fetch up-to-date examples of each of the joseki coming straight from
+the tough battle grounds of professional Go. The combination of these
+two might help you deepening your knowledge and understanding of
+the joseki sequences in the game of Go.
+Things which you might be interested to learn from the professional
+games are:
+</p>
+
+<ul CLASS="h2">
+<li>Which joseki are applied in certain fuseki pattern
+<li>What are the follow-up sequences in the joseki
+<li>Which joseki are most frequently played and by whom
+<li>Which joseki are currently fashionable
+<li>How do joseki evolve over the years
+</ul>
+
+<h2>Organization</h2>
+<p>
+The dictionary is divided in six parts:
+</p>
+
+<dl CLASS="h2">
+    <dt>Part 1 - <a href="../joseki/part1.html">(4,3) komoku</a></dt>
+    <dt>Part 2 - <a href="../joseki/part2.html">(5,3) mokuhazushi</a></dt>
+    <dt>Part 3 - <a href="../joseki/part3.html">(5,4) taka-mokuhazushi</a></dt>
+    <dt>Part 4 - <a href="../joseki/part4.html">(4,4) hoshi</a></dt>
+    <dt>Part 5 - <a href="../joseki/part5.html">(3,3) san-san</a></dt>
+    <dt>Part 6 - <a href="../joseki/part6.html">(4,4) hoshi miscellaneous</a></dt>
+</dl>
+
+<h5 CLASS="author">
+    <hr>
+    <img src="../.images/css.gif" width="88" height="31">
+    <br>
+    Page creation: <A HREF="../../index.html">Jan van der Steen</A>
+</h5>
+
+</BODY>
+</HTML>

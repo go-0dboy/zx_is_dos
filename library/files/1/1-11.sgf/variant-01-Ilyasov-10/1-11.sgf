@@ -1,0 +1,77 @@
+(;SZ[19]
+(;B[pd];W[qf];B[];W[nc];B[];W[oe]N[11th Stride.]C[11th Stride. Don't allow a triple kakari.
+
+   For some reason, there are people who, when White attacks the corner, ignore him twice as in Dia. 37 and cheerfully suffer the blockade at 5. ];B[qc]C[Dia. 38, in which Black lives with the diagonal play at the three-three point, seems to have gotten into their brains like a cancerous infiltration. If you are one of these people, rid yourself of this cancer without delay. At the beginning of the game there can hardly be any reason to allow both White 3 and White 5.];W[rd]MA[rg][mb][pf][nd]C[  After Dia. 38, White can play 1 in Dia. 39, or the reverse in Dia. 40. As the books show, Black can live with 2 to 14. What the books do not point out is the constant danger that if a white stone appears at one of the points marked 9 or 11 in these two diagrams, Black will die.
+];B[rc]
+;W[qd];B[ob];W[oc];B[pc];W[nb];B[pe];W[pf];B[sd];W[rg];B[pa];W[sc]
+(;B[rb]N[Dia.39]
+(;W[qa]
+(;B[qb];W[na];B[ra];W[oa]
+(;B[sb];W[pb];B[qe];W[re];B[ob])
+(;B[pb];W[sb];B[sa];W[sc]))
+(;B[ra];W[na];B[qb];W[oa];B[pb]
+(;W[se];B[sb])
+(;W[sb];B[se];W[re];B[sf];W[rf];B[sa];W[sc];B[sb];W[sg]))
+(;B[sb];W[ra];B[qb];W[na];B[sa];W[oa]))
+(;W[se];B[sb];W[qa];B[qb];W[na];B[ra];W[oa];B[pb]))
+(;B[sb];W[ra]
+(;B[qa];W[na];B[rb];W[pb];B[qb];W[oa])
+(;B[qb];W[qa];B[rb];W[na];B[sa];W[oa])
+(;B[rb];W[qa];B[qb];W[na])))
+(;AB[dp][pp][pd][dd]W[cn]C[12th Stride. After the attach-and-extend joseki, go halfway down the side.
+
+Dia. 41 shows the popular attach-and-extend joseki. ]N[12th Stride];B[dn];W[dm];B[en];W[co];B[cp];W[cj];B[fp]LB[jq:a]C[ The questionable move is Black 8; this kind of defense-only move can hardly be good. It is better to extend with 8 to a, halfway down the side under the handicap point. Consider how this move works with the handicap stone in the lower right corner.
+]
+;C[I feel that the way to win with a four-stone handicap is essentially to put the handicap stones to work in attack. I left the touch-and-extend joseki, and the joseki in which Black ignores White's kakaris, for last because they go along with a defensive mentality.
+
+];C[Take the methods taught in this chapter, try them in your own games, discover their true character, and master them for yourself.])
+(;C[Problems
+
+The two problems at right are both taken from four-stone games. In each Black is to play. Choose from the points marked A to E. The answers appear at the back of the book.
+]N[Problems]
+(;AB[pd][nd][jc][jj][dp][pp][qq][pn][om][pk][eq][cm][dd][de][fd][fe][hf][cf][dg]AW[cb][ec][fc][gd][df][di][ck][gp][pr][nq][lp][pj][qj][ql][qf]LB[hd:a][oj:b][ip:c][qr:d][rd:e]N[Problem 1]
+;N[Answer]C[A=2
+B=4
+C=10
+D=6
+E=8]LB[hd:a][oj:b][ip:c][qr:d][rd:e]
+(;B[hd]N[A=2]MA[gc]C[As the reference diagram shows, this strengthens White, in gote, yet. Black can no longer cut at q (x).];W[hc];B[ge];W[gc];B[id])
+(;B[oj]N[B=4]C[B: White r, Black s, White t. ];W[oi]
+(;B[ni];W[oh]TR[nq][lp]C[All this effort accomplishes very little because of the white stones marked @ on the lower side; in fact, it actually weakens Black's territorial framework on the upper side. ])
+(;B[nj]C[If Black is planning to play u instead of s, this answer is even worse - as bad as A.
+]))
+(;B[ip]MA[fr]N[C=10]C[Compare this with letting White play p (x). The position calls for Black to invade at 1, split White up, and destroy his terrritory on the lower side while attacking. Black also has his eye on the two white stones on the left side, and the initiative is his.])
+(;B[qr]N[D=6]C[D: A good point, but Black's group is not in imminent danger, so this move is not urgent.
+])
+(;B[rd]N[E=8]C[E: Big, but lacks the severity of the correct answer.
+]))
+(;AB[pd][nd][kc][qp][pp][on][lq][dp][dq][co][ep][fp][fo][cj][dj][ej][dd][df][ec]AW[fc][fd][ic][qf][pj][pl][qn][jq][eq][fq][gp][cn][dn][dk][ek][fk]LB[qh:a][ie:b][rd:c][gi:d][hq:e]N[Problem 2]
+;N[Answer]C[A=2
+B=4
+C=6
+D=8
+E=10
+]LB[qh:a][ie:b][rd:c][gi:d][hq:e]
+(;B[qh]TR[pl]C[A: Just an invasion. Having played @, White is strong here,...]N[A=2];W[pg]MA[rd]C[...and if he makes the diagonal move at p, Black's prospects in the fight are bad. This invasion is something to be aimed at after playing C (x).
+])
+(;B[ie]N[B=4];W[gg]MA[ff]C[B: Since White can run out to q, this attack is premature. Whithout a black stone around r (x), it has no punch.
+])
+(;B[rd]LB[qh:a]C[C: Takes a large profit and threatens the invasion at A, but at the present time, this is the wrong part of the board.
+]N[C=6])
+(;B[gi]C[D: Very good. The choice is partly a matter of style, but in a handicap game, Black should attack hard as in the correct answer.
+]N[D=8])
+(;B[hq]TR[ep]C[Black 1 finds White weak, (@ has taken one of his liberties), and attacks very hard. ]N[E=10]
+(;W[gq]C[If White connects at 2, Black continues with 3, 5, and 7.];B[iq];W[jp]
+(;B[jr];W[kr];B[ho];W[hp];B[ip];W[go];B[gn];W[io];B[hn]
+(;W[ir];B[hr];W[js];B[jo];W[in];B[gr];W[er];B[dr])
+(;W[hr];B[ir];W[gs];B[jo];W[in];B[kp]))
+(;B[ho];W[hp];B[ip];W[go];B[gn];W[io];B[hn];W[hr]))
+(;W[hr]C[White 2 in the refence diagram gives Black a good result too, considering the surrounding positions.];B[ir];W[iq];B[gr];W[gq];B[hp];W[hs];B[gs];W[ho];B[ip]
+(;W[jo];B[go];W[io];B[is];W[hr];B[hs];W[jp];B[hr];W[jr];B[er])
+(;W[io]
+(;B[is];W[hr];B[jp];W[jo];B[kp];W[go])
+(;B[jp];W[jo]
+(;B[kp];W[go]
+(;B[er];W[fr];B[is];W[dr])
+(;B[dr]))
+(;B[is];W[kp];B[hr];W[go];B[kq]))))))))

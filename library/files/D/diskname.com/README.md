@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [diskname.com](variant-01-Stuff-01/diskname.com) | 830 | не исследовано |
 | 2 | [diskname.com](variant-02-TASiS-540/diskname.com) | 275 | не исследовано |
 | 3 | [diskname.com](variant-03-Chic-501/diskname.com) | 275 | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
-| 5 | нет сохранённых байтов | — | не исследовано |
+| 4 | [diskname.com](variant-04-Info-1/diskname.com) | 278 | не исследовано |
+| 5 | [diskname.com](variant-05-Info-2/diskname.com) | 280 | не исследовано |
 
 ### Вариант 1 — Stuff-01
 

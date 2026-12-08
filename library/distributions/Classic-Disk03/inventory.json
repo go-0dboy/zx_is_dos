@@ -49,7 +49,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/GARBAGE/check.com"
   },
   {
     "path": "SHELL/GARBAGE/pause.com",
@@ -62,7 +62,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/GARBAGE/pause.com"
   },
   {
     "path": "SHELL/GARBAGE/flush.com",
@@ -75,7 +75,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/GARBAGE/flush.com"
   },
   {
     "path": "SHELL/GARBAGE/extprint.bak",
@@ -101,7 +101,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/GARBAGE/abc+.com"
   },
   {
     "path": "SHELL/GARBAGE/copyrigh.txt",
@@ -153,7 +153,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/put.com"
   },
   {
     "path": "SHELL/get.com",
@@ -166,7 +166,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/get.com"
   },
   {
     "path": "SHELL/pan.com",
@@ -270,7 +270,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/gmen.com"
   },
   {
     "path": "SHELL/isunzjr.com",
@@ -283,7 +283,7 @@
         17
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/isunzjr.com"
   },
   {
     "path": "SHELL/bad_98.com",
@@ -322,7 +322,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/subst.com"
   },
   {
     "path": "SHELL/cache.com",
@@ -348,7 +348,7 @@
         8
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/copy.com"
   },
   {
     "path": "SHELL/copy25.com",
@@ -361,7 +361,7 @@
         8
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/copy25.com"
   },
   {
     "path": "SHELL/extprint.txt",
@@ -387,7 +387,7 @@
         5
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/abc.com"
   },
   {
     "path": "SHELL/coca_99.com",
@@ -400,7 +400,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/coca_99.com"
   },
   {
     "path": "SHELL/tv.com",
@@ -413,7 +413,7 @@
         18
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/tv.com"
   },
   {
     "path": "SHELL/new_cats.com",
@@ -426,7 +426,7 @@
         4
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/new_cats.com"
   },
   {
     "path": "SHELL/extkey.txt",
@@ -504,7 +504,7 @@
         4
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/bad.com"
   },
   {
     "path": "SHELL/mkdir.com",
@@ -517,7 +517,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/mkdir.com"
   },
   {
     "path": "SHELL/nmi.com",
@@ -530,7 +530,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/nmi.com"
   },
   {
     "path": "SHELL/hdd.mnu",
@@ -556,7 +556,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/SHELL/coca.com"
   },
   {
     "path": "UTIL/УТИЛЬ/treefile.com",
@@ -608,7 +608,7 @@
         17
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/msdos.com"
   },
   {
     "path": "UTIL/УТИЛЬ/treecat.com",
@@ -621,7 +621,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/treecat.com"
   },
   {
     "path": "UTIL/УТИЛЬ/mask.com",
@@ -647,7 +647,7 @@
         17
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/to_msdos.com"
   },
   {
     "path": "UTIL/УТИЛЬ/to_trdos.com",
@@ -660,7 +660,7 @@
         13
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/to_trdos.com"
   },
   {
     "path": "UTIL/УТИЛЬ/from_msd.com",
@@ -673,7 +673,7 @@
         21
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/from_msd.com"
   },
   {
     "path": "UTIL/УТИЛЬ/unicolor.com",
@@ -686,7 +686,7 @@
         8
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/unicolor.com"
   },
   {
     "path": "UTIL/УТИЛЬ/find.com",
@@ -699,7 +699,7 @@
         7
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/find.com"
   },
   {
     "path": "UTIL/УТИЛЬ/date.com",
@@ -712,7 +712,7 @@
         6
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/УТИЛЬ/date.com"
   },
   {
     "path": "UTIL/УТИЛЬ/path.txt",
@@ -751,7 +751,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/mon.com"
   },
   {
     "path": "UTIL/eliminat.com",
@@ -855,7 +855,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/eradicat.com"
   },
   {
     "path": "UTIL/tree.com",
@@ -881,7 +881,7 @@
         4
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/cmp.com"
   },
   {
     "path": "UTIL/cd+.com",
@@ -907,7 +907,7 @@
         10
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/rename.com"
   },
   {
     "path": "UTIL/delete.com",
@@ -933,7 +933,7 @@
         12
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/filecopy.com"
   },
   {
     "path": "UTIL/show.com",
@@ -972,7 +972,7 @@
         17
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/from_trd.com"
   },
   {
     "path": "UTIL/netto.com",
@@ -985,7 +985,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/UTIL/netto.com"
   },
   {
     "path": "BOOT/IDE/fil_tune.bat",
@@ -1076,7 +1076,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/IDE/uni_con.com"
   },
   {
     "path": "BOOT/IDE/ide_tune.com",
@@ -1089,7 +1089,7 @@
         7
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/IDE/ide_tune.com"
   },
   {
     "path": "BOOT/IDE/uni_Chic.sys",
@@ -1219,7 +1219,7 @@
         10
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/CLASSIC/boot.com"
   },
   {
     "path": "BOOT/CLASSIC/is_dos.sys",
@@ -1323,7 +1323,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/kay_256m.rom"
   },
   {
     "path": "BOOT/ROM/kay_256n.rom",
@@ -1336,7 +1336,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/kay_256n.rom"
   },
   {
     "path": "BOOT/ROM/pr_rom_m.rom",
@@ -1349,7 +1349,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/pr_rom_m.rom"
   },
   {
     "path": "BOOT/ROM/pr_rom_n.rom",
@@ -1362,7 +1362,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/pr_rom_n.rom"
   },
   {
     "path": "BOOT/ROM/zs_rom_m.rom",
@@ -1375,7 +1375,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/zs_rom_m.rom"
   },
   {
     "path": "BOOT/ROM/zs_rom_n.rom",
@@ -1388,7 +1388,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/zs_rom_n.rom"
   },
   {
     "path": "BOOT/ROM/kay_1m.rom",
@@ -1401,7 +1401,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/kay_1m.rom"
   },
   {
     "path": "BOOT/ROM/kay_1n.rom",
@@ -1414,7 +1414,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/kay_1n.rom"
   },
   {
     "path": "BOOT/ROM/kay_3.rom",
@@ -1427,7 +1427,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/kay_3.rom"
   },
   {
     "path": "BOOT/ROM/profi3.rom",
@@ -1440,7 +1440,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/ROM/profi3.rom"
   },
   {
     "path": "BOOT/boot_kay.bat",
@@ -1518,7 +1518,7 @@
         11
       ]
     ],
-    "stored": null
+    "stored": "files/BOOT/boot_kay.com"
   },
   {
     "path": "BOOT/is_dos_.rom",
@@ -1609,7 +1609,7 @@
         26
       ]
     ],
-    "stored": null
+    "stored": "files/EDIT/edit+.com"
   },
   {
     "path": "EDIT/ed2+.ovr",
@@ -1713,7 +1713,7 @@
         8
       ]
     ],
-    "stored": null
+    "stored": "files/EDIT/ed1+.ovr"
   },
   {
     "path": "EDIT/ed5+.ovr",
@@ -1726,7 +1726,7 @@
         9
       ]
     ],
-    "stored": null
+    "stored": "files/EDIT/ed5+.ovr"
   },
   {
     "path": "EDIT/ed_ext.txt",
@@ -1769,7 +1769,7 @@
         117
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/AZZURO.img"
   },
   {
     "path": "SERVICE/BLK/ed128ram.blk",
@@ -1873,7 +1873,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/ATOMIZER/atomiz+4.com"
   },
   {
     "path": "SERVICE/ANALECTA/ATOMIZER/rezimo+4.com",
@@ -1886,7 +1886,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/ATOMIZER/rezimo+4.com"
   },
   {
     "path": "SERVICE/ANALECTA/ATOMIZER/black+05.ink",
@@ -1951,7 +1951,7 @@
         16
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/DOCTOR/msd_form.com"
   },
   {
     "path": "SERVICE/ANALECTA/DOCTOR/doctor.com",
@@ -1964,7 +1964,7 @@
         15
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/DOCTOR/doctor.com"
   },
   {
     "path": "SERVICE/ANALECTA/DOCTOR/format.com",
@@ -1977,7 +1977,7 @@
         18
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/DOCTOR/format.com"
   },
   {
     "path": "SERVICE/ANALECTA/blk_tune.com",
@@ -1990,7 +1990,7 @@
         4
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/blk_tune.com"
   },
   {
     "path": "SERVICE/ANALECTA/ktest_2.com",
@@ -2016,7 +2016,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/uns_trd.com"
   },
   {
     "path": "SERVICE/ANALECTA/standby.com",
@@ -2029,7 +2029,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/standby.com"
   },
   {
     "path": "SERVICE/ANALECTA/ram_trd.com",
@@ -2042,7 +2042,7 @@
         4
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/ram_trd.com"
   },
   {
     "path": "SERVICE/ANALECTA/uns_head.com",
@@ -2055,7 +2055,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/uns_head.com"
   },
   {
     "path": "SERVICE/ANALECTA/sv_head.com",
@@ -2068,7 +2068,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/sv_head.com"
   },
   {
     "path": "SERVICE/ANALECTA/sv_trd.com",
@@ -2081,7 +2081,7 @@
         4
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/sv_trd.com"
   },
   {
     "path": "SERVICE/ANALECTA/calculat.com",
@@ -2094,7 +2094,7 @@
         8
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/calculat.com"
   },
   {
     "path": "SERVICE/ANALECTA/trd_ram.com",
@@ -2107,7 +2107,7 @@
         10
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/trd_ram.com"
   },
   {
     "path": "SERVICE/ANALECTA/mtyp64.typ",
@@ -2120,7 +2120,7 @@
         5
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/ANALECTA/mtyp64.typ"
   },
   {
     "path": "SERVICE/C_image.bat",
@@ -2146,7 +2146,7 @@
         23
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/demon.com"
   },
   {
     "path": "SERVICE/image.com",
@@ -2159,7 +2159,7 @@
         5
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/image.com"
   },
   {
     "path": "SERVICE/sv_image.com",
@@ -2172,7 +2172,7 @@
         5
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/sv_image.com"
   },
   {
     "path": "SERVICE/arzt+.com",
@@ -2185,7 +2185,7 @@
         15
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/arzt+.com"
   },
   {
     "path": "SERVICE/create.com",
@@ -2198,7 +2198,7 @@
         16
       ]
     ],
-    "stored": null
+    "stored": "files/SERVICE/create.com"
   },
   {
     "path": "RES/TRANS/OLD/bas_is.com",
@@ -2224,7 +2224,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/OLD/delta.com"
   },
   {
     "path": "RES/TRANS/OLD/is_ibm.com",
@@ -2237,7 +2237,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/OLD/is_ibm.com"
   },
   {
     "path": "RES/TRANS/OLD/ibm_is.com",
@@ -2250,7 +2250,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/OLD/ibm_is.com"
   },
   {
     "path": "RES/TRANS/OLD/gens_is+.com",
@@ -2315,7 +2315,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/OLD/is_ibm.res"
   },
   {
     "path": "RES/TRANS/OLD/ibm_is.res",
@@ -2328,7 +2328,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/OLD/ibm_is.res"
   },
   {
     "path": "RES/TRANS/OLD/gens_is+.res",
@@ -2367,7 +2367,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/cv.com"
   },
   {
     "path": "RES/TRANS/TAB/inv.com",
@@ -2380,7 +2380,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/inv.com"
   },
   {
     "path": "RES/TRANS/TAB/junc.com",
@@ -2406,7 +2406,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/cv.res"
   },
   {
     "path": "RES/TRANS/TAB/tran.res",
@@ -2419,7 +2419,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/tran.res"
   },
   {
     "path": "RES/TRANS/TAB/Xa_d0.tab",
@@ -2432,7 +2432,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/Xa_d0.tab"
   },
   {
     "path": "RES/TRANS/TAB/a_d.tab",
@@ -2445,7 +2445,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/a_d.tab"
   },
   {
     "path": "RES/TRANS/TAB/voca_alt.tab",
@@ -2471,7 +2471,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/01234567.tab"
   },
   {
     "path": "RES/TRANS/TAB/alt_fido.tab",
@@ -2484,7 +2484,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/alt_fido.tab"
   },
   {
     "path": "RES/TRANS/TAB/alt_koi.tab",
@@ -2627,7 +2627,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/zxnt_alt.tab"
   },
   {
     "path": "RES/TRANS/TAB/xxxx_alt.tab",
@@ -2640,7 +2640,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/TAB/xxxx_alt.tab"
   },
   {
     "path": "RES/TRANS/gens_is.bat",
@@ -2705,7 +2705,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/gens_is.com"
   },
   {
     "path": "RES/TRANS/is_gens.com",
@@ -2718,7 +2718,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/is_gens.com"
   },
   {
     "path": "RES/TRANS/saw.com",
@@ -2744,7 +2744,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/ibm_is+.com"
   },
   {
     "path": "RES/TRANS/is_ibm+.com",
@@ -2757,7 +2757,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/is_ibm+.com"
   },
   {
     "path": "RES/TRANS/gens_is.res",
@@ -2770,7 +2770,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/gens_is.res"
   },
   {
     "path": "RES/TRANS/is_gens.res",
@@ -2783,7 +2783,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/is_gens.res"
   },
   {
     "path": "RES/TRANS/ibm_is+.res",
@@ -2796,7 +2796,7 @@
         4
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/ibm_is+.res"
   },
   {
     "path": "RES/TRANS/is_ibm+.res",
@@ -2809,7 +2809,7 @@
         3
       ]
     ],
-    "stored": null
+    "stored": "files/RES/TRANS/is_ibm+.res"
   },
   {
     "path": "RES/both.bat",
@@ -2926,7 +2926,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/ch.com"
   },
   {
     "path": "RES/ch+2.com",
@@ -2939,7 +2939,7 @@
         5
       ]
     ],
-    "stored": null
+    "stored": "files/RES/ch+2.com"
   },
   {
     "path": "RES/bat.res",
@@ -3043,7 +3043,7 @@
         2
       ]
     ],
-    "stored": null
+    "stored": "files/RES/scan.res"
   },
   {
     "path": "RES/univ.res",
@@ -3069,7 +3069,7 @@
         1
       ]
     ],
-    "stored": null
+    "stored": "files/RES/contig.res"
   },
   {
     "path": "=NEW=/Chic!.txt",
@@ -3394,6 +3394,6 @@
         8
       ]
     ],
-    "stored": null
+    "stored": "files/B.com"
   }
 ]

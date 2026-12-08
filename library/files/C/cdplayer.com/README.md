@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [cdplayer.com](variant-01-TASiS-540/cdplayer.com) | 4363 | не исследовано |
 | 2 | [cdplayer.com](variant-02-Chic-501/cdplayer.com) | 3983 | не исследовано |
 | 3 | [cdplayer.com](variant-03-TASiS-541-Evo/cdplayer.com) | 4392 | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
+| 4 | [cdplayer.com](variant-04-TASiS-541-ATM/cdplayer.com) | 4561 | не исследовано |
 
 ### Вариант 1 — TASiS-540
 

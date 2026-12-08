@@ -13,15 +13,15 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 1 | [rename.com](variant-01-Disk03-Classic/rename.com) | 2523 | не исследовано |
+| 2 | [rename.com](variant-02-Stuff-01/rename.com) | 2412 | не исследовано |
+| 3 | [rename.com](variant-03-ISDBASE1/rename.com) | 2343 | не исследовано |
 | 4 | [rename.com](variant-04-TASiS-540/rename.com) | 2528 | не исследовано |
 | 5 | [rename.com](variant-05-Chic-501/rename.com) | 2528 | не исследовано |
-| 6 | нет сохранённых байтов | — | не исследовано |
-| 7 | нет сохранённых байтов | — | не исследовано |
-| 8 | нет сохранённых байтов | — | не исследовано |
-| 9 | нет сохранённых байтов | — | не исследовано |
+| 6 | [rename.com](variant-06-Classic-demo-utils/rename.com) | 2886 | не исследовано |
+| 7 | [rename.com](variant-07-Ilyasov-15/rename.com) | 2528 | не исследовано |
+| 8 | [rename.com](variant-08-Ilyasov-16/rename.com) | 2523 | не исследовано |
+| 9 | [rename.com](variant-09-Ilyasov-9/rename.com) | 2515 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

@@ -9,8 +9,8 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
+| 1 | [sv_image.com](variant-01-Disk03-Classic/sv_image.com) | 1032 | не исследовано |
+| 2 | [sv_image.com](variant-02-TASiS-540/sv_image.com) | 985 | не исследовано |
 | 3 | [sv_image.com](variant-03-Chic-501/sv_image.com) | 985 | не исследовано |
 | 4 | [sv_image.com](variant-04-TASiS-541-Evo/sv_image.com) | 1166 | не исследовано |
 

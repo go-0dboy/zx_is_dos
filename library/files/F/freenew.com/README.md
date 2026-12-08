@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [freenew.com](variant-01-Stuff-01/freenew.com) | 690 | не исследовано |
 | 2 | [freenew.com](variant-02-Stuff-04/freenew.com) | 3137 | не исследовано |
 | 3 | [freenew.com](variant-03-TASiS-540/freenew.com) | 3137 | не исследовано |
 

@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [atomiz+4.com](variant-01-Disk03-Classic/atomiz%2B4.com) | 515 | не исследовано |
 | 2 | [atomiz+4.com](variant-02-TASiS-540/atomiz%2B4.com) | 515 | не исследовано |
 | 3 | [atomiz+4.com](variant-03-TASiS-541-Evo/atomiz%2B4.com) | 515 | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
+| 4 | [atomiz+4.com](variant-04-Ilyasov-1/atomiz%2B4.com) | 514 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

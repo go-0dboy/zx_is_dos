@@ -15,7 +15,7 @@
 |---|---|---:|---|
 | 1 | [move.com](variant-01-Disk03-Classic/move.com) | 467 | не исследовано |
 | 2 | [move.com](variant-02-Stuff-01/move.com) | 327 | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 3 | [move.com](variant-03-Ilyasov-7/move.com) | 304 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

@@ -9,11 +9,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
+| 1 | [from_msd.com](variant-01-Disk03-Classic/from_msd.com) | 5202 | не исследовано |
+| 2 | [from_msd.com](variant-02-Stuff-01/from_msd.com) | 5125 | не исследовано |
 | 3 | [from_msd.com](variant-03-TASiS-540/from_msd.com) | 4990 | не исследовано |
 | 4 | [from_msd.com](variant-04-Chic-501/from_msd.com) | 5181 | не исследовано |
-| 5 | нет сохранённых байтов | — | не исследовано |
+| 5 | [from_msd.com](variant-05-Classic-demo-utils/from_msd.com) | 5181 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

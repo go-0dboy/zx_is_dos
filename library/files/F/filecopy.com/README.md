@@ -13,16 +13,16 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
+| 1 | [filecopy.com](variant-01-Disk03-Classic/filecopy.com) | 2854 | не исследовано |
+| 2 | [filecopy.com](variant-02-Stuff-01/filecopy.com) | 2783 | не исследовано |
+| 3 | [filecopy.com](variant-03-ISDBASE1/filecopy.com) | 2757 | не исследовано |
+| 4 | [filecopy.com](variant-04-TASiS-540/filecopy.com) | 2757 | не исследовано |
 | 5 | [filecopy.com](variant-05-Chic-501/filecopy.com) | 2808 | не исследовано |
 | 6 | [filecopy.com](variant-06-TASiS-541-Evo/filecopy.com) | 2757 | не исследовано |
-| 7 | нет сохранённых байтов | — | не исследовано |
-| 8 | нет сохранённых байтов | — | не исследовано |
-| 9 | нет сохранённых байтов | — | не исследовано |
-| 10 | нет сохранённых байтов | — | не исследовано |
+| 7 | [filecopy.com](variant-07-Classic-demo-utils/filecopy.com) | 5293 | не исследовано |
+| 8 | [filecopy.com](variant-08-Ilyasov-11/filecopy.com) | 2802 | не исследовано |
+| 9 | [filecopy.com](variant-09-Ilyasov-15/filecopy.com) | 2808 | не исследовано |
+| 10 | [filecopy.com](variant-10-Ilyasov-9/filecopy.com) | 2802 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

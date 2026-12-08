@@ -2,22 +2,22 @@
 
 | Имя | Вариантов | Сохранено |
 |---|---:|---:|
-| [2-036.sgf](2-036.sgf/README.md) | 1 | 0 |
-| [2-069.sgf](2-069.sgf/README.md) | 1 | 0 |
-| [2-102.sgf](2-102.sgf/README.md) | 1 | 0 |
-| [2-150.sgf](2-150.sgf/README.md) | 1 | 0 |
-| [2-183.sgf](2-183.sgf/README.md) | 1 | 0 |
-| [2-game-3.sgf](2-game-3.sgf/README.md) | 1 | 0 |
-| [2-game-4.sgf](2-game-4.sgf/README.md) | 1 | 0 |
+| [2-036.sgf](2-036.sgf/README.md) | 1 | 1 |
+| [2-069.sgf](2-069.sgf/README.md) | 1 | 1 |
+| [2-102.sgf](2-102.sgf/README.md) | 1 | 1 |
+| [2-150.sgf](2-150.sgf/README.md) | 1 | 1 |
+| [2-183.sgf](2-183.sgf/README.md) | 1 | 1 |
+| [2-game-3.sgf](2-game-3.sgf/README.md) | 1 | 1 |
+| [2-game-4.sgf](2-game-4.sgf/README.md) | 1 | 1 |
 | [2.bas](2.bas/README.md) | 1 | 1 |
-| [2.ind](2.ind/README.md) | 1 | 0 |
-| [2.sgf](2.sgf/README.md) | 3 | 0 |
+| [2.ind](2.ind/README.md) | 1 | 1 |
+| [2.sgf](2.sgf/README.md) | 3 | 3 |
 | [200-318.inf](200-318.inf/README.md) | 1 | 1 |
-| [200-318.log](200-318.log/README.md) | 1 | 0 |
+| [200-318.log](200-318.log/README.md) | 1 | 1 |
 | [200-318.zip](200-318.zip/README.md) | 1 | 1 |
 | [2001.inf](2001.inf/README.md) | 1 | 1 |
 | [2001.zip](2001.zip/README.md) | 2 | 2 |
-| [21.plr](21.plr/README.md) | 2 | 1 |
+| [21.plr](21.plr/README.md) | 2 | 2 |
 | [225-235.zip](225-235.zip/README.md) | 1 | 1 |
 | [225.txt](225.txt/README.md) | 1 | 1 |
 | [226.txt](226.txt/README.md) | 1 | 1 |
@@ -51,9 +51,9 @@
 | [268.txt](268.txt/README.md) | 1 | 1 |
 | [270.txt](270.txt/README.md) | 1 | 1 |
 | [272.txt](272.txt/README.md) | 1 | 1 |
-| [2_1.plr](2_1.plr/README.md) | 1 | 0 |
-| [2_1.sgf](2_1.sgf/README.md) | 1 | 0 |
-| [2_2.sgf](2_2.sgf/README.md) | 1 | 0 |
+| [2_1.plr](2_1.plr/README.md) | 1 | 1 |
+| [2_1.sgf](2_1.sgf/README.md) | 1 | 1 |
+| [2_2.sgf](2_2.sgf/README.md) | 1 | 1 |
 | [2i020521.txt](2i020521.txt/README.md) | 1 | 1 |
 | [2iliaso2.txt](2iliaso2.txt/README.md) | 1 | 1 |
 | [2iliaso3.txt](2iliaso3.txt/README.md) | 1 | 1 |

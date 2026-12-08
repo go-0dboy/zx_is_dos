@@ -9,16 +9,16 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
+| 1 | [create.com](variant-01-Disk03-Classic/create.com) | 3991 | не исследовано |
+| 2 | [create.com](variant-02-Stuff-01/create.com) | 3134 | не исследовано |
+| 3 | [create.com](variant-03-ISDBASE1/create.com) | 3134 | не исследовано |
+| 4 | [create.com](variant-04-TASiS-540/create.com) | 3991 | не исследовано |
 | 5 | [create.com](variant-05-Chic-501/create.com) | 3991 | не исследовано |
 | 6 | [create.com](variant-06-TASiS-541-Evo/create.com) | 3991 | не исследовано |
-| 7 | нет сохранённых байтов | — | не исследовано |
-| 8 | нет сохранённых байтов | — | не исследовано |
-| 9 | нет сохранённых байтов | — | не исследовано |
-| 10 | нет сохранённых байтов | — | не исследовано |
+| 7 | [create.com](variant-07-Classic-demo-utils/create.com) | 3991 | не исследовано |
+| 8 | [create.com](variant-08-Classic-demo-sources/create.com) | 3991 | не исследовано |
+| 9 | [create.com](variant-09-Ilyasov-15/create.com) | 3991 | не исследовано |
+| 10 | [create.com](variant-10-Ilyasov-9/create.com) | 3154 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

@@ -14,9 +14,9 @@
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
 | 1 | [editor.com](variant-01-Disk03-Classic/editor.com) | 1748 | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
+| 2 | [editor.com](variant-02-Stuff-01/editor.com) | 1769 | не исследовано |
+| 3 | [editor.com](variant-03-ISDBASE1/editor.com) | 1748 | не исследовано |
+| 4 | [editor.com](variant-04-TASiS-540/editor.com) | 1748 | не исследовано |
 | 5 | [editor.com](variant-05-TASiS-541-Evo/editor.com) | 1799 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic

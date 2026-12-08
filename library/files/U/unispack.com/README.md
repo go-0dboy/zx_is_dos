@@ -13,7 +13,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [unispack.com](variant-01-TASiS-540/unispack.com) | 3320 | не исследовано |
 | 2 | [unispack.com](variant-02-Chic-501/unispack.com) | 3517 | не исследовано |
 | 3 | [unispack.com](variant-03-TASiS-541-Evo/unispack.com) | 3393 | не исследовано |
 

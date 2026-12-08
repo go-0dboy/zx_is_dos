@@ -3,8 +3,8 @@
 | Имя | Вариантов | Сохранено |
 |---|---:|---:|
 | [n.bas](n.bas/README.md) | 1 | 1 |
-| [n.ind](n.ind/README.md) | 1 | 0 |
-| [nadare.sgf](nadare.sgf/README.md) | 1 | 0 |
+| [n.ind](n.ind/README.md) | 1 | 1 |
+| [nadare.sgf](nadare.sgf/README.md) | 1 | 1 |
 | [nagahara.txt](nagahara.txt/README.md) | 1 | 1 |
 | [nagahara.zip](nagahara.zip/README.md) | 1 | 1 |
 | [name.bas](name.bas/README.md) | 5 | 5 |
@@ -15,11 +15,11 @@
 | [nemopric.bat](nemopric.bat/README.md) | 1 | 1 |
 | [nemopric.txt](nemopric.txt/README.md) | 3 | 3 |
 | [nemoäï~1.txt](nemo%C3%A4%C3%AF~1.txt/README.md) | 1 | 1 |
-| [netto.com](netto.com/README.md) | 4 | 0 |
+| [netto.com](netto.com/README.md) | 4 | 4 |
 | [netto.hlp](netto.hlp/README.md) | 1 | 1 |
 | [new.bat](new.bat/README.md) | 1 | 1 |
-| [new.typ](new.typ/README.md) | 1 | 0 |
-| [new_cats.com](new_cats.com/README.md) | 3 | 2 |
+| [new.typ](new.typ/README.md) | 1 | 1 |
+| [new_cats.com](new_cats.com/README.md) | 3 | 3 |
 | [new_cats.hlp](new_cats.hlp/README.md) | 2 | 2 |
 | [news.zip](news.zip/README.md) | 1 | 1 |
 | [news01.txt](news01.txt/README.md) | 1 | 1 |
@@ -30,9 +30,9 @@
 | [next512.blk](next512.blk/README.md) | 1 | 1 |
 | [next512.hlp](next512.hlp/README.md) | 1 | 1 |
 | [nhk_news.txt](nhk_news.txt/README.md) | 1 | 1 |
-| [nmi.com](nmi.com/README.md) | 2 | 1 |
+| [nmi.com](nmi.com/README.md) | 2 | 2 |
 | [nmi.hlp](nmi.hlp/README.md) | 2 | 2 |
-| [nmipack.com](nmipack.com/README.md) | 1 | 0 |
+| [nmipack.com](nmipack.com/README.md) | 1 | 1 |
 | [nmipack.hlp](nmipack.hlp/README.md) | 1 | 1 |
 | [norton.hlp](norton.hlp/README.md) | 1 | 1 |
 | [notabene.bat](notabene.bat/README.md) | 1 | 1 |
@@ -43,4 +43,4 @@
 | [nov95.asm](nov95.asm/README.md) | 1 | 1 |
 | [nov95.bat](nov95.bat/README.md) | 1 | 1 |
 | [nowork.mnu](nowork.mnu/README.md) | 3 | 3 |
-| [nuotrk17.mus](nuotrk17.mus/README.md) | 1 | 0 |
+| [nuotrk17.mus](nuotrk17.mus/README.md) | 1 | 1 |

@@ -1,0 +1,194 @@
+(;AB[dd][pd][dp]N[CHAPTER 7]SZ[19]
+(;W[qo]C[CHAPTER 7
+ 
+1st Stride. Just the basics of the taisha.
+
+We now move on to the three-five point. If Black makes the kakari at the three-four point, the first thing he can expert from White is the taisha.
+]N[1st Stride];B[pq]C[At go clubs there seem to be many players who, when the taisha is played against them, immediately back off and make a large or small knight's move from one of their handicap stones. I understand their feelings. It is true that the taisha has hundreds of variations, and a player who is only trying to become a shodan lacks the skill to navigate them correctly. You cannot make your breakthrough, however, if you always take a negative approach, or if you are afraid of in-fighting.]
+(;W[np]C[All you have to know are the basics of the taisha. You need not learn hundreds of variations; just a few representative ones are enough.
+     Figure 1 is a game between amateurs that I saw in a go club and borrowed for use in this chapter. I judged Black to be about 2 or 3 kyu in strength.]N[taisha]
+(;B[po]C[The contact jump at 4 is the most common reply to the taisha. ];W[pp];B[op];W[qp]
+(;B[oq]C[The sequence that runs through Black's connection at 8 on up to White 15 is a joseki. Later on I will show you a variation for White 13, and there are many possibilities for White 15, but I shall not discuss them, since they run counter to our consistent policy of choosing simple joseki];W[oo]
+(;B[pn];W[qq];B[nq]
+(;W[no];B[lq];W[ol];B[qn];W[ql]
+(;B[ro];W[rp];B[rn];W[rr];B[pr];W[sq]C[2nd Stride. Learn the wedge and clamp tesujis.
+
+Let’s follow the actual game a bit further. White 19 to 23 are forced in this joseki.]N[2nd Stride]
+(;B[nm]C[Now Black made an incredible blunder. He came shooting out with the knight's move at 24. ];W[om];B[on];W[nn]C[He must have foreseen White's cutting him with 25 and 27; ];B[mn]C[perhaps he fooled himself into thinking that his hane at 28 captured the four white stones below. ];W[mm];B[nl];W[lo]C[White cut at 29, jumped out to 31, and escaped, leaving six black stones to wither standing. The game was over.])
+(;B[pl]C[At Black 24, the wedge at 1 in Dia. 6 is a standard tesuji. ]
+(;W[pm];B[on]C[If White cuts Black off with 2, Black pushes out at 3,...];W[pk]
+(;B[mn]LB[nn:a][lo:b]C[...and if White captures at 4, Black jumps in front of him with 5. Black must not just push ahead with 5 at a, or White will jump to b and get away, making the fight suddenly difficult.];W[lp]LB[nn:a][lo:b]C[White tries to get away anyway with the attachment at 6. See if you think he can be stopped.]
+(;B[mp]C[The first move you might think of is the wedge at Black 1 in Dia. 7. ];W[mo];B[lo]C[Black cuts and squeezes with 3,...];W[mq]
+(;B[kp]C[...and gives atari at 5 when White captures at 4, creating a ko shape. Since White has no ko threats equal to this in the opening of the game, he gets a bad result.])
+(;B[nn]C[Black must be careful not to give atari at 1 in Dia. 8.];W[mp]C[ After White connects at 2, Black cannot capture him no matter how he plays.]))
+(;B[lo]C[Dia. 7 is good for Black, but not perfect yet. If Black somehow lost this ko, his loss would be rather heavy. For that reason, the clamping move at Black 1 in Dia. 9 is even better. This is the tesuji that will really teach White a lesson. ];W[mp]C[If he plays 2 and 4,...];B[kp];W[mq];B[mr]C[...Black 5 is the follow-up tesuji. ];W[lr]C[At first glance Black seems to be in danger with his many cutting points, but 6 is While's only move. ];B[kq];W[nr];B[ms]C[Black descends to 9 and starts the two-stone edge tesuji.
+];W[ns];B[nn]
+;W[ls];B[mr];W[ms];B[mo];W[mr];B[kr]C[After confirming the sequence up to Black 17, look at Dia. 10. That should make the position clear. ]
+(;W[ps];B[qs];W[or];B[os]C[White can get a ko with 1 and 3, but this ko is much worse for him than the ko in Dia. 7.])
+(;W[qr];B[os])))
+(;B[nn]N[????];W[lo];B[mn]
+(;W[mo])
+(;W[lp]
+(;B[kq];W[ln];B[ml];W[lm];B[nl];W[lk];B[nj])
+(;B[ln];W[kq];B[lr];W[kr];B[nr]
+(;W[kn];B[os]
+(;W[km];B[ml])
+(;W[lm];B[mp];W[mo];B[ko];W[kp];B[jo];W[mq];B[mr];W[ip];B[km];W[jn]
+(;B[jm];W[in];B[ml];W[ll];B[lk];W[kl];B[jl];W[kk]
+(;B[kj];W[mk];B[mm];W[lj];B[jk];W[lk])
+(;B[mm];W[mk];B[nk];W[mj];B[nl];W[nj]))
+(;B[mm];W[ll];B[ml];W[mk]
+(;B[lk];W[kl];B[kk];W[jl])
+(;B[jm];W[in];B[lk];W[kl];B[kk];W[jl];B[jk];W[il];B[nk];W[mj];B[nj];W[mi];B[nl]
+;W[ni];B[rl];W[rk];B[oj];W[pi];B[oi];W[oh];B[pj];W[qj];B[ph];W[qi];B[nh];W[og]
+;B[mh];W[kj];B[li];W[lj];B[jj];W[ki];B[lh];W[ji];B[hk]))))
+(;W[mq];B[mr];W[os];B[mp];W[mo];B[kp];W[ko];B[jp];W[iq];B[jo];W[kn];B[km])))))
+(;W[pk]C[What happens, then, if when Black makes his wedge at 1 in Dia. 6, White answers obediently with 1 in Dia. 11? ];B[pm]
+(;W[nm];B[qk];W[qj];B[rk];W[pj];B[rl]LB[lp:a]C[The sequence from Black's connection at 2 up to 8 is considered a joseki, but is it really? If White is good enough to play in this ordinary way there is no problem, but if he is one of those players who are good at tormenting weaker opponents, he will play 3 at a, perhaps, and start a complicated free-for-all fight.])
+(;W[lp]C[In short, with the taisha joseki it is hard for the weaker player to tell what is going to come next, and he must always be ready for a sudden crisis.
+    Anyway, learn the clamp and wedge tesujis. They have a wide range of application, not limited to the taisha joseki, and mastering them will certainly do you no harm. You may even grow to like in-fighting.]))))
+(;B[qr]C[The hane at Black 18 can also be played at 1 in Dia. 1 on the next page. ]
+(;W[rr];B[ro];W[rp];B[sp];W[rq];B[rm]C[If White blocks at 2, Black can force him with 3 and 5, then make the diagonal connection at 7. ];W[pr];B[pl]C[When White cuts at 8, Black's wedge at 9 is a tesuji. ];W[lp];B[kq]
+(;W[pk];B[pm]C[White forces Black with 10, then holds him in with 12, but he has no good place to play 14. If he connects at a, Black can escape with b, but if he holds Black in with c, it is enough for Black to cut at a.]LB[qk:a][nn:b][nm:c]
+(;W[qk];B[nn];W[on]N[???];B[om]
+(;W[mn]
+(;B[nl]
+(;W[nm];B[ok])
+(;W[ok];B[nm]))
+(;B[nm];W[mm];B[nl];W[ok];B[ml]))
+(;W[nl];B[mn];W[lo];B[ln]
+(;W[nm];B[mp];W[mo];B[ko])
+(;W[jo];B[mp];W[mo];B[ko])
+(;W[kn];B[mp];W[mo];B[ko])
+(;W[ko];B[kn];W[jo];B[nm]
+(;W[iq])
+(;W[jr];B[jq];W[iq];B[ir];W[hr];B[ip];W[hq];B[jp]
+(;W[kr])
+(;W[in])))))
+(;W[nm];B[qk];W[qj];B[rk];W[rj];B[pj];W[ok];B[rl]))
+(;W[pm]C[If White tries to depart from this sequence by forcing Black out at 2 in Dia.2,... ];B[pk];W[qm];B[on];W[om];B[nn]C[...Black will march past him with 4 and 6. This sequence is not really playable for White.])
+(;W[]C[Look at Dia. 3. Black can still turn White's corner group into a ko with 1 to 7. ];B[sr];W[qs];B[sq];W[or];B[nr];W[os];B[rs]C[He must think twice before he starts this ko, but the mere possibility of it should make White uncomfortable. Since this ko remains, Black's position is judged superior, but there are many more variations hidden in this sequence than I have shown.]))
+(;W[rn]C[If White answers Black's hane in Dia.1 by making the hane on the other side at 1 in Dia. 4, he can obtain a simple compromise.];B[rq];W[rp];B[sp]C[ After Black forces him with 2 and 4, the road forks. ];W[ro]
+(;B[mp]C[One possibility is for Black to treat his forcing stones lightly and make the thick play at 6. ];W[on];B[mo]C[Against White 7 he pushes again at 8, keeping sente.];W[nm]C[This way of playing attaches more importance to thickness than to actual profit, but can you convert yourself so as not to think of the cut at a as hurting you? If you can bring yourself not to languish after stones that you have used as forcing plays, you will have gotten over a major stumbling block.])
+(;B[rr]C[For all of that, Black's connection at 1 in Dia. 5, which takes solid profit in sente, is an excellent move too. ];W[on]C[White cannot omit 2. ];B[jd]C[Next it is good for Black to lay out a san-ren-sei on the upper side.];W[qf];B[pf];W[pg];B[of]C[ If White makes the kakari at 4, Black can attach at 5 and extend to 7, a theoretically sound tactic that causes White's strength to overlap on the right side. It is not at all bad to give White the whole right side like this. To begrudge it to him could lead to something unpleasant.]))))
+(;W[on]N[3rd Stride]C[3rd Stride. Know the taisha, but don't play it.
+
+Figure 3 show's another game between amateurs. After the usual taisha sequence White pushed at 1, another move that one often sees. ];B[pm]C[Black extended to 2...];W[om]C[...and White kept on pushing with 3 etc. ];B[pl];W[ol];B[pk];W[ok];B[rn]C[Black's jumping down to 8 and forcing his opponent before he extended to 10 showed good timing.];W[ro];B[pj];W[lq]C[White's drawing back to 11 was a resourceful move. It may not be really good, but depending on how Black answers it, it can be quite a trap.]
+
+(;B[mp]C[Black made the common mistake of pushing up at 12. ];W[lp];B[mo];W[mq]C[White pushed up too with 13, exchanged 15 for 16,...];B[no];W[ln]C[...then surrounded Black with 17. ];B[lo];W[ko];B[kn]C[Black pushed out at 18 and cut at 20,...];W[mn]C[...but when White 21 took his liberty, his expression showed surprise. He had already lost the game. Where did he go wrong?
+])
+(;B[lr]C[His mistake was the apparently natural atari at 12. Instead of it, he had a fine contact play at 1 in Dia. 12. ];W[kr];B[mp]C[If White blocked him at 2, then his atari at 3 would become good. ];W[lp];B[mo];W[mq];B[no];W[ln];B[lo];W[ko];B[mr]C[If White surrounded him in the same way as before with 4 to 8 he could push out at 9, then pull back with 11. ];W[kp]C[White would have to connect at 12, and the original contact play at 1 would be working splendidly. Compare this with Figure 3 and realize how important the order of moves is.
+]
+;B[jq]C[Dia. 13 shows the continuation from Dia. 12. 
+After a natural forcing peep at 1,...];W[kq];B[mn];W[mm];B[lm]C[...Black pushes through and cuts with 3 and 5,...];W[kn];B[ml];W[nm]C[...gives atari with 7,...];B[qr];W[rr];B[qs];W[rs]
+;B[or];C[Such variations as this, however, can only give one headaches. That is why I want to advise you to know the taisha, but not to play it.
+])))
+(;B[no]N[4th Stride]C[4th Stride. Connect on top in the taisha.
+
+The josekis we have been studying so far have been only part of the picture. Lying out of sight behind them are scores of times as many variations. If you want to try playing them, wait until you are much stronger. At this stage, I recommend easier moves.
+
+When White cuts in the taisha at 1 in Dia. 14, Black's counter-cut at 2 is also effective. ];W[pn]
+(;B[on]C[If Black pays attention to the atari at 4, the sequence up to 10 gives him an even result. ];W[om];B[po];W[qq];B[oo];W[pm];B[kq]C[Rather than this (Dia.14), however, I would like to stress Black's upper connection at 1 (P5) in Dia. 16. ])
+(;B[mp];W[nn];B[mo]C[At 4, simply to grip the white stone with 1 in Dia. 15 leads to being forced by White 2 and gives an unsatisfactory result.
+])))
+(;B[oo]C[Rather than this (Dia.14), however, I would like to stress Black's upper connection at 1 in Dia. 16. 
+The joseki that ends with White 8 is easy to understand and has few variations. ];W[oq];B[nq];W[or]
+(;B[mp]
+(;W[qm];B[no];W[pr]
+(;B[dj]N[5th Stride]C[5th Stride. Choose big points that make your thickness work.
+
+Any amateur should be able to recall experiences in which he was pushed around by some stronger player until he felt disgusted enough to want to throw the stones. If he looks back at the game calmly, I expect he will see how he was drawn into a difficult fight in the opening, which proceeded always at his opponent's pace.
+    If he wants to achieve revenge, the first thing he must learn is to fight at his own pace, which means choosing simple joseki, building up thickness, and making his opponent do all the hard work. That may be easier said than carried out, but if you aim at it as your fixed goal, I am confident that you will make progress. As a model, I have put together Figure 4.
+    The moves from 1 to 15 are the joseki shown on the previous page, so there is no question about them. Black 16 uses the black thickness in the lower right corner most effectively.]
+(;W[fq]C[Back to the figure. White 17, which tried to keep Black from putting his thickness to work, was good, but there are several other points that occur to me for this move. White makes his choice, not only in accordance with his own style, but in accordance with the character of his opponent. Let's see how much one move can change the structure of the game.];B[jd]C[Once White keeps Black from taking this good point with the kakari at 17, Black should turn away from this part of the board and put down roots in the largest remaining open space on the upper side.]
+(;W[cn];B[eo];W[cq];B[cp];W[dq];B[go]
+(;W[cf];B[ce];W[df];B[fd];W[dh];B[ci];W[gg];B[fj]LB[be:a][ge:b][hq:c]C[When Black plays 32, it would be no overstatement to say that he has the game already won. He is almost guaranteed good points at a, b, c, etc.])
+(;W[hp]C[If he plays the knight's move at 1 in Dia. 25 instead of 25 in the figure, Black should push him along with 2 etc. in the same way.];B[ho];W[ip];B[io];W[jp];B[jo]))
+(;W[cq]C[How should Black respond if, instead of making the double kakari at 19, White invades at the three-three point? ];B[cp]C[It looks better for Black to block from the side of 2 in Dia. 24. The reason is that the lower side is open at the point a along the edge.];W[dq];B[ep];W[eq];B[fp]C[Against White's connection at 5 Black should keep pushing straight ahead with 6 etc. 
+White is moving in a worthless direction, and therefore not accomplishing anything much. ];W[gp];B[go];W[ho];B[hp];W[gq];B[gn]
+;W[ip];B[hn];W[io];B[in]))
+(;W[jp]C[If White wants to try for some easy profit by threatening his opponent, he may play 1 in Dia. 20. By all means, do not let yourself be taken in by this kind of empty threat.];B[gp]
+(;W[jn]C[If Black makes a strong pincer attack at 2, waits for White 3,...];B[ol]C[...then jumps out to 4, he is all right. ]
+(;W[jl];B[jd]C[If White jumps again to 5, Black can take the handicap point on the upper side. The important thing in this sequence is that if White omits 3, Black should cap him at 3, or if White omits 5, Black should cap him there, taking the initiative and starting an aggressive attack.])
+(;W[jc];B[jl]))
+(;W[om];B[jn]))
+(;W[nc]C[How should Black answer if White makes the kakari at 1 in Dia. 21? The one-point jump, knight's move, and large knight's move all fail to pass muster. The reason is the same as with Black 1 in Dia. 19. ];B[jd]C[The correct move is the pincer attack at Black 2. ];W[qf];B[pf]C[If White makes the double kakari at 3, Black can just follow the sequence up to 16, pressing all White's stones to the right side and taking a clear lead.];W[pg];B[of]
+(;W[qc];B[pc];W[qd];B[qe];W[re];B[pe];W[qg];B[rf];W[rd];B[og]C[Choose big points that make your thickness work. Cultivate this sense; it is important. At the same time, try to beat your opponent to big points that will make his thickness fail to work.])
+(;W[qe]))
+(;W[fc]N[6th Stride]C[6th Stride. Push the enemy into the wastelands.
+
+White's kakari at 1 in Dia. 22 is another natural variation on White 17 in the figure. It is not bad for Black to answer with a one-point jump, but that seems a little unspirited. ];B[id]C[Since Black has all that thickness in the lower right corner, he should want to make the more aggressive pincer attack at 2. ];W[fe];B[df];W[db];B[cc];W[ib];B[gp]C[White 3 to 7 are just an ordinary joseki, but Black 8 is an almost unbelievably good point, in relation to the thickness in the lower right corner. ]
+(;W[fg]C[Next White's best move may be to jump to 9 and have Black answer at 10. ];B[dh]LB[nc:a]C[The drawback of this diagram for White is that it is too simple, and not likely to give him any opportunities.
+
+If White wants to play a slow-paced game, he can try the invasion in the center of the upper side at 1 in Dia. 23. ])
+(;W[nc];B[fg]C[If he played 9, at a or somewhere else, Black could enlarge his territorial framework by playing 9 himself.]))
+(;W[jc]C[The drawback of this diagram for White is that it is too simple, and not likely to give him any opportunities.
+
+If White wants to play a slow-paced game, he can try the invasion in the center of the upper side at 1 in Dia. 23. ];B[gp]C[Black will again extend to 2. ];W[fc];B[fd]C[If White makes the kakari at 3, it is good strategy for Black to attach at 4 and block at 6 to give him an overconcentrated shape. ];W[gd];B[ec];W[fe];B[ed];W[gc];B[df]LB[co:a][ol:b][ge:c]C[The sequence reaches a pause with White's connection at 9 and Black's jump to 10, but Black has many good points to play next: the diagonal move at a, which solidifies his territorial framework; the jump to b, which enlarges it; the cut at c, which settles the shapes; etc. White has no particularly good point, and should be rather unsatisfied.]
+;C[From these two diagrams, it can be understood that Black's two-point extension in the lower left corner is quite a good point. To keep him from getting it, White is in a hurry to make the kakari at 17 in the figure. If you let your opponent reach an ideal shape, your game becomes difficult.
+]))
+(;B[qg]C[The worst move is Black’s corner enclosure at 1. The right side was already played out, so Black 1 went in completely the wrong direction. ];W[fq];B[dn];W[jp];B[ol]MA[cj]C[Black's jump to 5 overlapped Black 1 so it, too, was lacking in effect, and should have been moved to 8 (x) on the left side. I made this diagram up to show how Black should play in order to let his thickness go to waste.
+];W[cf];B[fd];W[cj];B[jc];W[ke];B[ld]
+;W[qc];B[pc];W[qd];B[pe];W[rf]C[Before we go any further, look at Dia. 19.  How does it strike you? If you think it looks a little helter-skelter, your perception is quite good.
+
+Dia. 19 is the result of transposing Black 16 in the figure to the upper right corner, and with White 16, the game is already close. In fact, I would even go so far as to say that Black might be a little behind. Let me give a brief explanation.]))
+(;W[nr]C[For White to take profit at the edge of the board as in Dia. 18 instead of playing 6 in Dia. 16 is not very good. ];B[no];W[lq];B[qn];W[rn];B[qm];W[rm];B[qk]LB[pr:a][mr:b][rq:c]C[After 9, Black will look for a chance to press at a, threatening both b and c, and White will be in trouble.
+Know the taisha, but (as far as possible) don't use it. For those people who cannot bring themselves to desist from it, ‘connect on top’ should be a rule. Connecting underneath can quickly take you into water over your head.]))
+(;B[nr]C[Black should not use 5 to press White with 1 in Dia. 17, for he will have to take gote to stop White from escaping with a.];W[pr];B[mp];W[qm]LB[no:a];B[no])))
+(;B[oq]C[	As I have said again and again, the number of variations to the taisha joseki is unlimited. There is no point in your learning all of them; you do not need them. Of course if you do not know any of them you may have problems. You can get along with knowledge of them only if you are able to work out good moves on your own in actual play. Next I would like to show you a few more ways avoiding the difficult variations of the taisha, and then take up two or three other representative ways for White to play. You should treat the next three pages as light reading.
+
+In Dia.26 Black has answered White's taisha by playing 4. ];W[oo];B[mq]C[After White goes back to 5, Black jumps out to 6,...];W[qf];B[nd];W[pi]N[Dia.26];B[dj]C[...and if White builds up the right side with 7 and 9, Black takes the large point on the left side with 10.
+    This is an extremely easy way to play? but it is not the kind of thing I can recommend. This joseki doesn't give Black any chance to display his own creativity, and keeps on in the same spirit, he is not going to be able to win.])
+(;B[op]C[The diagonal contact play at 1 in Dia.27 starts another group of joseki. ];W[oo]C[If White holds Black in with 2,...]
+(;B[nq]C[...he can hane at 3, crawl twice more,...];W[mp];B[mq];W[lp];B[lq];W[kp];B[jq]N[Dia.27]C[...then jump out to 9. I do not like thhe way he is taking the lower position, however. White's wall is powerful, and Black's profit does not amount to much. After all the advice about playing for thickness that I have given so far, I cannot recommend this variation either.])
+(;B[po]C[Instead of playing 3 in Dia.27, Black can wedge in at 1 in Dia. 28. The most popular variation seems to be the one shown up to Black 13. ];W[pn];B[pp];W[on];B[qn];W[ro];B[rn];W[rq];B[qq];W[ql];B[rp];W[qm];B[so]N[Dia.28]C[This gives Black a large enough corner that his position is playable, but I still do not recommend going after territory like this right in the beginning.]
+))
+(;B[nq]C[In a three-stone game the contact play at 1 in Dia. 29 may be surprisingly effective. ]
+(;W[op]C[White will probably pull back to 2,...];B[oq];W[mp]C[...then extend forward to 4. ];B[lq]C[Black's shape after he jumps out to 5 is a little hard to take, for a reason I shall explain in a moment,...];W[qf];B[nd];W[pj]C[...but White will probably make the kakari at 6 and take the big point at 8. ];B[lp]C[Black can then push up with 9 and develop a rather interesting position.];W[lo];B[ko];W[ln]
+;B[kn];W[km]C[White's hane at 14 shows spirit. If he extends straight out to 15, Black will push a 14 and the game will become settled.];B[lm]C[ Black cuts at 15,...];W[nn];B[jm]C[...gives atari at 17,...];W[kl];B[in]LB[jk:a][dq:b]N[Dia.29];C[Now why is Black 5 in Dia. 29 hard to take? Let's suppose that after Black's kakari at 2 in Dia. 30, White had pressed him with 3(P4). Leaving aside Black's pushing through at a and cutting, if Black is going to defend, he will generally crawl once with 4, then jump out to 6.])
+(;W[mq]C[Instead of pulling back at 2 in Dia. 29, White can also block Black with 1 in Dia. 32. ];B[op]C[Black pushes out at 2,...];W[nr];B[oq]C[...and although he is forced to connect in bad shape at 4,...];W[mp];B[pn];W[qm];B[jp]N[Dia.32]C[...if he makes the pincer attack at 8 he can put up a good fight.])))
+(;W[op]LB[pp:a]C[Now why is Black 5 in Dia. 29 hard to take? Let's suppose that after Black's kakari at 2 in Dia. 30, White had pressed him with 3(P4). Leaving aside Black's pushing through at a and cutting, if Black is going to defend,...
+
+Finally, here are three non-taisha moves that White may try.];B[oq]C[...he will generally crawl once with 4,...]
+(;W[np]
+(;B[mq]N[Dia.30]C[...then jump out to 6.])
+(;B[nq];W[mp];B[lq]N[Dia.31]C[Compare this with Dia. 31, where Black crawls twice before jumping out. Then observe that his shape in Dia. 31 is the same as it was in Dia. 29. Dia. 31 gives Black a little more profit, but it gives White much more thickness.]))
+(;W[mp]C[His pressing move and jump to 5 in Dia, 33 are a favorite with players who like to build up large territorial frameworks. ];B[np]C[Black's wedge at 6 and diagonal contact play at 10 are the invariable sequence. ];W[no];B[nq];W[mo];B[qp]
+(;W[ro]LB[mq:a][rq:b]C[If White descends to 11, he is threatening to block at a and jump in to b,...]
+(;B[lq]LB[mq:a][rq:b][pn:c]N[Dia.33]C[...so Black 12 is necessary. ])
+(;B[dj]N[???];W[mq];B[mr];W[lr];B[rp]))
+(;W[pn]C[If White plays 11 at c. however, Black can omit 12.])))
+(;W[nq];B[op]C[If White makes the pincer attack at 3 in Dia. 34, Black can make the diagonal extension to 4. ];W[np];B[on];W[pm];B[jp]N[Dia.34]C[After he counterattacks at 8, a fight will develop.
+])
+(;W[mp];B[op]C[Against the high pincer attack at White 3 in Dia. 35, Black again makes the diagonal extension,...];W[pm];B[qp]C[...but then settles himself in the corner with 6 and 8.];W[po];B[rp];W[qi]N[Dia.35]C[More often than not, however, White will meet your kakari at the three-four point with the taisha. For the time being, I would advice you to limit yourself to the upper-connection variation in reply. After you have mastered it you can, if you hunger for variety, go on to try some of the more difficult variations, but you should keep in mind the dangers of playing joseki that you only half understand.];C[Even professional players do not, in general, like the taisha or use it much, so there is no reason why an amateur trying to become a shodan should be responsible for knowing it. At the same time, there is no reason to fear it in a three-stone game.
+
+In the next chapter we shall study Black's high kakari against the stone on the three-five point,]))
+(;N[Problems]C[Balck to play]
+(;N[Problem 13]AB[nd][pq][qp][oq][nq][np][lq]AW[kp][mp][mo][no][op][qo][ro][pg]LB[gq:a][id:b][ng:c][qe:d][qi:e]
+;N[Answer]LB[gq:a][id:b][ng:c][qe:d][qi:e]C[A=2
+B=6
+C=8
+D=4
+E=10]
+(;B[gq]N[A=2]C[A: Black has a low position on this side of the board, so this is not a direction in which he can develop. Black A is not worth considering in the opening.])
+(;B[id]N[B=6]C[B: A fine play as far as the upper side is concerned. ];W[mg]C[It gives White the ideal two-point jump to r, which builds up a large prospective territory on the right side and aims into Black's upper side.])
+(;B[ng]N[C=8];W[oi]C[C: It's a pity to let White defend the right side with s, but considering that this is a handicap game, giving him the right side may be the easiest way to play.
+])
+(;B[qe]N[D=4]C[D: Seems lukewarm.])
+(;B[qi]N[E=10]C[Black 1 is a very powerful invasion. Depending on what happens next, it may even lead to an attack on the white wall in the lower right. ];W[oh];B[pk]LB[nk:a][qm:b]C[If White plays 2, Black 3 is strong. As long as Black has both p and q open, he has no worries.];W[nk];B[qm]))
+(;AB[pp][lq][lo][lm][pf][qc][kd][dk][dq][do][co][bn][dm][en][fo]AW[kb][nc][ne][pb][no][nq][pn][cp][cq][bq][ap][bo][bm][cm][cn][dn]LB[cl:a][em:b][ic:c][qj:d][qn:e]N[Problem 14]
+;N[Answer]LB[cl:a][em:b][ic:c][qj:d][qn:e]C[A=6
+B=2
+C=8
+D=4
+E=10]
+(;B[cl]N[A=6]MA[bl]C[A: A good point - next comes Black s (x)...];W[rn]LB[bl:a][qh:b]C[... - but White will jump down to t, threatening p(b). If White plays 1 in in Reference Diagram 2, Black can resist with 2 and 4, or just play 2 at a.])
+(;B[em]N[B=2]C[B: Too tight.])
+(;B[ic]N[C=8]C[C(=7): A good point, aiming toward a territorial framework that will stretch up from the lower side clear through the center to the upper side,...];W[rn]C[...but White jumps down to t and has Black stymied.])
+(;B[qj]N[D=4];W[qq]C[D: Now White will play u. The corner is really quite large.])
+(;B[qn]N[E=10]C[Black 1 and 3 are the biggest moves. ];W[qm];B[qo];W[pm];B[pr]
+(;W[qi]C[White cannot omit 6,...];B[ic]C[...so Black lives in sente and gets to turn to 7, moving along at a leisurely, steady pace. Next he has the sequence in Reference Diagram 1.];W[]N[Ref.Dia.1];B[md];W[nd];B[lb];W[lc];B[kc];W[mb];B[jb];W[la])
+(;W[qh];B[qb]MA[pj]C[If White plays 6 at p, Black answers at q, aiming to invade at r(x) later.]))
+(;W[dl]N[Ref.Dia.2]C[ If White plays 1 in in Reference Diagram 2,...]
+(;B[el];W[em];B[fm]C[...Black can resist with 2 and 4, or just play 2 at a.])
+(;B[ek];W[em];B[fm])))))

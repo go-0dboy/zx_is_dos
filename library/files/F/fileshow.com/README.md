@@ -15,8 +15,8 @@
 |---|---|---:|---|
 | 1 | [fileshow.com](variant-01-Disk03-Classic/fileshow.com) | 1107 | не исследовано |
 | 2 | [fileshow.com](variant-02-TASiS-540/fileshow.com) | 1107 | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
+| 3 | [fileshow.com](variant-03-Ilyasov-12/fileshow.com) | 754 | не исследовано |
+| 4 | [fileshow.com](variant-04-Ilyasov-9/fileshow.com) | 1050 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

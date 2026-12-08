@@ -11,7 +11,7 @@
 |---|---|---:|---|
 | 1 | [exhumer.com](variant-01-Stuff-01/exhumer.com) | 577 | не исследовано |
 | 2 | [exhumer.com](variant-02-TASiS-540/exhumer.com) | 577 | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 3 | [exhumer.com](variant-03-Ilyasov-1/exhumer.com) | 577 | не исследовано |
 
 ### Вариант 1 — Stuff-01
 

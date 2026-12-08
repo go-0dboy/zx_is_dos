@@ -1,0 +1,84 @@
+(;SZ[19]
+(;AB[pp][qm][pc][nd]AW[pf][qj];B[qh]C[Problem 40 Black to play
+
+   Black invades with 1...];W[ph];B[qg];W[pg];B[re]
+(;W[qd]N[PROBLEM 40]C[However, after White 6, Black seems to have been separated from his stones on the upper side of the board.  How can Black play so as to gain the upper hand in this situation?
+]
+(;B[qe]C[Black must play the sequence from 1 to 9. ];W[pd];B[pe];W[od];B[oe];W[oc];B[nc];W[pb];B[nb];W[rd]C[White 10 is necessary to make life in the corner...];B[pi]N[hane]C[...and when Black plays hane with 11, it results in furikawari: Black lets White take the corner area while securing a large advantage for himself on the right side. That is to say, White's stones are now without any roots and are drifting aimlessly in the center of the board.
+]
+)
+(;B[rd]C[The oshi of Black 1 and 3 are very bad. ];W[qc];B[rc];W[qb]TR[pc][nd]C[After White 4, the value of Black's two stones at @ has been negated.
+]))
+(;W[qi]N[Joseki]C[White 6 in Problem 40 is an unreasonable move. It is joseki for White to play 6 as here...];B[qd]C[...after which Black plays 7. In this case, White must be satisfied with his thickness.
+]))
+(;B[qd];W[dc];B[pq];W[oc];B[cp];W[qo];B[ld];W[of];B[qg]
+(;W[qc];B[rc]
+(;W[qf]C[Problem 41 Black to play
+
+   White plays 10 and 12 in the upper right corner. In order to avoid suffering a loss, how should Black play?]N[PROBLEM 41]
+(;B[pc]N[hane-komi]C[Black should play the hane-komi of 1. This will result in furikawari with the sequence to White 4. ];W[pg];B[od];W[qh];B[op]C[After this, Black plays kosumi with 5 which has now become the crucial point for both players.
+])
+(;B[rf]C[If Black responds by playing 1, then both of White's @ stones become kikashi. Next, Black will be pressed with the sequence to 6, resulting in good shape for White. ];W[qe];B[re];W[pd];B[rd];W[qb]TR[qf][qc]C[Furthermore, Black is pressed into an intolerably low position on the right side.
+]))
+(;W[pd]N[Joseki]
+(;B[qe];W[qb]C[The usual way for White to secure his stones is with 1, 3 and 5. In this case, Black can be satisfied with his profit on the right.
+])
+(;B[qb]N[?];W[qe];B[pc]
+(;W[od];B[re];W[qf];B[rf];W[pg];B[qh])
+(;W[pe]))))
+(;W[qf]C[On the other hand, if White plays tsuke at 1, the sequence will continue to the sagari of 6. ];B[rf];W[qe];B[re];W[pd];B[qc]C[This time Black gets profit in the corner, and now White's stones at 1 and 3 are damezumari which leaves bad aji behind. If we compare Answers 41c and this Answer with Answer 41b. Black's loss in 41b is easy to understand. Consequently, Black 1 in Answer 41a is the only way to play.
+]N[sagari]))
+(;AB[qd][od][oc][cp][do][cj][qo][no][nq]AW[dd][cg][jc][mc][qk][qh][eq][iq][pq]
+;B[qq]TR[pq]N[PROBLEM 42]C[Black has played four moves against White @. In spite of this, there is still some aji left. How can White utilize this aji?
+];W[qp]N[ANSWER]C[The hanekomi of White 1 is the correct way to proceed. ]
+(;B[pp];W[rp]
+(;B[rq]C[If Black plays 2 and 4, White will connect with his stone at @ with the sequence up to 11. ]TR[qk];W[po];B[op];W[ro];B[qn];W[rn];B[qm];W[rm]TR[qk])
+(;B[ro]C[If Black should play osae from the outside with 4 in response to White 3, the sequence up to the cut of 11 will take place.]N[osae];W[op];B[po];W[oq];B[qr];W[np];B[mp];W[mq]LB[oo:a][mo:b]C[Now, because of the defects in Black's wall at 'a' and 'b'. White cannot be prevented from escaping.
+]))
+(;B[rp]C[If Black plays ate from underneath with 2, White can escape by the sequence from 3 to 9.
+]N[ate];W[pp];B[rr];W[qr];B[rq];W[po];B[qn];W[on]))
+(;B[qd];W[oc];B[lc]
+(;W[of];B[pg];W[og]N[oshi]
+(;B[ph]N[Problem 43]C[In response to the oshi of 6, Black plays nobi with 7 but this is not a good move. Against 6, what is Black's best response, and how should White continue after Black 7? 
+];W[qe]C[In answer to Black Q, the tsuke of White 1 is the tesuji which initiates the sequence to White 7, resulting in furikawari.
+];B[pd];W[pf];B[od];W[oh]
+(;B[nc];W[pi])
+(;B[pi]C[Black 6 in answer to the oshi of White 5 is bad. ];W[mc]TR[oc]C[Now the aji of @ comes to life when White plays the tsuke of 7.]
+(;B[md];W[nd];B[ne];W[nc];B[oe]C[ When White connects at 11, Black 12 is absolutely necessary...];W[ld];B[me];W[kc]C[...and after White secures himself on the upper side with 15, the opposing groups will fight it out in the center.
+])
+(;B[nd]N[nobi]C[In response to the tsuke of White 7, what about the nobi of Black 8? ];W[md]N[oshi]C[White will play oshi with 9...];B[nc];W[nb];B[ob];W[lb]TR[lc][oc]C[...and after White 13, Black @ has become useless. In addition, White @ still leaves bad aji in the corner. When playing a furikawari sequence, close attention must always be paid to the aji around which the moves focus. ])))
+(;B[pf]N[joseki]C[In response to White 6, Black should draw back with 7 instead of playing the nobi of 7 in the problem diagram. ]
+(;W[oe];B[ph]C[After White plays 8, it would then be possible to play the nobi of 9.
+]N[nobi])
+(;W[oh]C[So, when Black draws back with 7, the nobi of White 8 seems to be in the spirit of the situation. ];B[oe];W[ne];B[nd];W[od];B[pe];W[md];B[nc];W[mc];B[nb];W[mb];B[ob];W[me]C[However up to 19 Black gains a profit of at least 22 points. White gets a very thick wall but must connect at 20, ending in gote. This is not necessarily bad for White because profit versus thickness is a common result in Go but it always depends on the overall situation. Anyway, Black's profit is very large.]
+)))
+(;W[oe]C[In order to understand the reasoning in Answer 43d, consider what happens when White plays ikken-tobi with 4. ]N[ikken-tobi];B[pf]N[keima]C[Of course, Black will play the keima of 5,...];W[of];B[pg];W[og];B[ph]C[...but for White to push Black along the fourth line is very bad since it gives Black too much profit as well as destroying all the aji which exists along the right side. But this is exactly the result in Answer 43d. 
+]))
+(;AB[pd][pp][dp];W[cd];B[ed];W[nc];B[pf];W[gc];B[dd];W[ce];B[cc];W[bc];B[db];W[cb]
+;B[dc];W[bb];B[df];W[de];B[ee];W[ef]N[Problem 44]C[In this three stone game, the sequence to the cut of White 17 has taken place, What is Black's next move?
+];B[hd]N[ANSWER]C[The best way is for Black to play katatsuki with 1. The sequence up to Black 5 results in furikawari.
+]
+(;W[ff];B[gd];W[dg];B[jc])
+(;W[gd]TR[df]C[Because of the aji of Black @, it is impossible for White to resist with 2 and 4. ];B[ge];W[he];B[ff]C[Black plays kikashi with 5...];W[eg];B[hc]C[...and then captures two White stones with the osae of 7. Moreover, Black @ still leaves bad aji behind.
+]N[osae]TR[df]))
+(;AB[dq][do][pq][qp][rq][qo][ro][pn][pm][qm][rm][qd][rd][pc][oc]AW[dc][de][nc][nd][od][pf][re][on][po][pp][oq][qq][qr][qn][rn]
+;B[ic]N[wariuchi];W[gc]N[Problem 45]C[In response to the wariuchi of Black 1, White plays tsume with 2. How should Black answer this move? 
+]
+(;B[lc]TR[nc][nd]C[The first move that the average player would think of is the extension of Black 1. However, this is a bad move as it breaks one of the basic rules regarding thickness: "Don't approach thickness." Since White's two stones at @ are very strong. Black wants to stay as far away from them as possible. ])
+(;B[kd]C[Answer 45b Correct
+There are essentially two correct answers, depending on the style of the individual player: the keima of 1 or the ikken tobi of Black 'a'. Both these moves make an escape route for @.]N[keima]LB[ie:a])
+(;B[ie]N[ikken tobi]))
+(;AB[dp][do][dn][dm][dl][dk][dj][di][eg][ce][dd][cc][pd][pp]AW[co][cn][cm][cl][cj][ci][ch][cb][dc][ec][fd]
+;W[jq]N[Problem 46]C[Against the wariuchi of White 1, how should Black respond? 
+]
+(;B[lq]C[Black should play tsume with 1 from this side in order to drive White toward his strong wall. ];W[qn]LB[qj:a]C[Since Black threatens to extend to 'a', White 2 seems to be imperative. ];B[ko]N[keima]C[Now Black can continue the attack with the keima of 3. ];W[hp]LB[qj:a][gr:b][hn:c]N[keima]C[White responds with the keima of 4, following the principle of not approaching thickness too closely. Another virtue of this move is that besides the option of making eyes at 'b' it is also possible to run away at 'c'.
+])
+(;B[ip]C[It is not good for Black to approach White @ from the left with the intention of making territory with his thickness. ];W[jp]C[In such a case, White would calmly secure the lower side with the sequence from 2 to 8. ];B[jo];W[ko];B[jn];W[iq];B[hp];W[np]C[Now, when looking at Black's potential area in the center of the board, it is clear that it is not yet real profit but will require at least two more moves to become secure. Trying to make territory out of thickness is an inefficient way of playing. Good Go sense demands that thickness be used for attacking.]))
+(;AB[dd][dj][dp][jj][pd][pj][pp];W[nq];B[jq];W[qn];B[pn];W[pm];B[on];W[qq];B[pq]
+;W[qp];B[qo];W[ro];B[po];W[rm];B[om];W[pl];B[ol];W[jo]N[Problem 47]C[This problem is taken from a seven-stone handicap game. Through 16, Black has formed a thick wall while White has made profit in the corner. However, White plays boshi with 17, threatening to nullify the influence of Black's wall. How should Black answer this move?
+]
+(;B[hp]N[keima]C[The keima of Black 1 is the correct answer.];W[kq];B[kp]N[hane]C[ If White attaches at 2 to make sabaki, Black plays hane at 3...];W[jp];B[iq]LB[lp:a]C[...and after drawing back to 5 White cannot play shicho at 'a' because the Black thickness acts as a shicho breaker. As a result, Black has secured the territory on the lower part of the board while White is still drifting in the Black sphere of influence.
+])
+(;B[lp]N[keima]C[The keima of Black 1 in this diagram is a bad move. ];W[iq]TR[jo]C[Now, since @ has become kikashi, White can make sabaki with the sequence from 2 to 10. ];B[ir];W[jr];B[kr];W[jp];B[kq];W[hr];B[js];W[fp]LB[pr:a]C[In addition, White can play hane-tsugi beginning with 'a' at any time and end in sente leaving Black's stones overconcentrated.
+]
+)))

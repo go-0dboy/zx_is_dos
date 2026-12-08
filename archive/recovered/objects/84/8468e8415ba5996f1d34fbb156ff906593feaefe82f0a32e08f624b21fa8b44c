@@ -1,0 +1,115 @@
+(;SZ[19]
+(;AB[br][cq][cp][dp][bo][bn][dn][eq][er][fr][gq][hq][ip][jp][kp][ko][lo][kr][lr][mq][nq][oq][pq][pp][pj][nj][mk][lk][lm][mm][nm][pm][pd][nd][mc][mb][nb][ld][le][je][jc][dd][ce][bf][cg][df][ef][dj]AW[cc][dc][fc][hc][dg][ei][lc][nc][md][me][mf][lf][pg][lj][kk][kl][jo][jn][hn][hp][gp][fp][ep][fq][do][co][cn][cm][qn][pn][on][nn][or][pr][qq][rp][np][mp][lp][lq]
+;W[di]TR[dj]N[Problem 64]C[White has just played 1, threatening to isolate @ and to form a large potential area in the center of the board. How can Black prevent this?
+]
+(;B[ck]C[The kosumi of Black 1 is the correct answer. ]N[kosumi]
+(;W[bm];B[ci]C[White must respond by blocking with 2 allowing Black to connect to his group on the upper left side with the hane of 3. 
+]N[hane]
+(;W[ej];B[ek];W[fk];B[el];W[fl];B[em];W[en];B[fn];W[dm];B[fm];W[gm];B[ho];W[go]
+;B[io];W[gn];B[in];W[im];B[jm]
+(;W[km];B[kn];W[jl])
+(;W[jl];B[km]))
+(;W[el];B[ek];W[fk];B[dl];W[dm];B[fl];W[em];B[fj];W[gk];B[ej];W[gj];B[fi]))
+(;W[ci]C[Answer 64b
+If White tries to keep Black separated by descending with 2,...];B[bm];W[cl];B[bl]TR[dn]C[... the aji of Black Q will come into play. Black will connect underneath with 3 and 5. ]
+(;W[dk]C[If White continues to resist with 4 and 6, Black will capture five White stones with 7 and 9.
+];B[dl];W[ek];B[eo])
+(;W[el];B[ek];W[fk];B[dl];W[dm];B[em];W[dk]
+(;B[eo];W[en];B[dl];W[fm])
+(;B[km];W[jm];B[dl];W[en];B[fl]))))
+(;B[ci]N[hane]C[It is bad for Black to play the hane of 1 immediately. ];W[cj]C[White cuts with 2...];B[ck];W[bj]C[...and after the exchange of Black 3 and White 4, the sequence of Answer 65b no longer works as can be seen here.
+];B[bm];W[cl];B[bl];W[dk];B[dl];W[bk];B[ek]
+;W[ej])
+(;B[cj]N[sagari]C[Answer 64d
+The sagari of Black 1 is a crude way of playing.];W[ci];B[bi];W[bh];B[bj];W[ch];B[bl];W[bd]N[kosumi]C[ Although Black can connect his stones to the group in the lower left corner, his stones on the upper side are seriously weakened after the kosumi of White 8.
+]))
+(;AB[qd][pq][eq][fp][fo][gn][ho][ip][kp][en][cn][em][el][ek][ej][fj][dh][ch][bh][bf][df][ce][fg][hg][cl]AW[cf][cg][bg][be][de][ee][dc][oc][hi][hk][jh][fk][fl][fm][fn][ck][dl][dm][dn][do][eo][cp][hp]TR[cl]N[Problem 65]C[How can Black utilize the aji of his stone @ in conjunction with the aji of his stones in the upper left corner?
+]
+;B[bk]C[The correct way for Black to proceed is to increase his liberties on the left side with the sequence to 7,...];W[bj];B[dk];W[cj];B[bl];W[cm];B[bm];W[bn];B[cd]N[nobi]C[...and then to utilize the aji of his stones in the upper left corner beginning with the nobi of 9. ];W[dg];B[eg]
+(;W[af];B[ah]N[sagari]C[The key move in this sequence is the sagari of Black 13 which forces White to play hane with 14. ];W[ak]N[hane];B[ef]C[Now Black can devastate the upper left corner with the sequence to 17.
+]
+(;W[ag];B[bd])
+(;W[bd]C[If White plays 16 in response to 15, Black will follow the sequence to 21. ];B[ag];W[bf];B[cc];W[bc];B[cb];W[bb];B[db]C[Since White cannot fight a ko in the corner, he must play 22 and after Black 23, the result is very bad for White.
+]))
+(;W[ef]C[Under these circumstances, White 12 may be the best move. However, White's corner is again invaded with the sequence up to Black 15.
+];B[ah];W[ak];B[af]
+(;W[bd];B[ag];W[df];B[cc];W[bc];B[cb];W[bb];B[db]
+(;W[eb];B[ec];W[fc];B[dd];W[fb]
+(;B[fd];W[ed];B[fe];W[dc])
+(;B[ed];W[fe];B[fd];W[ge];B[gd]))
+(;W[ec];B[eb];W[fb];B[fc];W[gb];B[fd];W[ca];B[ed];W[dd];B[fe]))
+(;W[cc];B[ag];W[df];B[bd];W[bc];B[ge]N[??])))
+(;AB[pc][qe][kd][cp][dp][ep][co][cn][cm][dm][el][fl][gl][gj][hj][hi][hm][il][jk][kk][lk][ll][ml][mm][nk][ok][pk][qj][qi][ri][qr][rq][qp][pq][op][oo][po][on][nn][km][be][ce][de][fe][ge][gd][hc]AW[eq][fq][fp][fo][do][dn][em][fm][gm][jq][jm][jl][kl][lm][ln][mn][no][np][nq][or][rp][ro][qo][qm][ql][rk][rj][pl][ol][nl][nm][mk][jh][hh][gh][gi][fj][ej][dh][dk][dl][bd][cd][dd][ec][fd][gc]
+;W[hd]C[White has just cut with 1. How should Black answer this move?
+]N[Problem 66]
+(;B[id]C[The correct way for Black to play is with the ate of 1 and 3...];W[he];B[hf];W[ie];B[jf]C[...followed by the geta of 5. ]
+(;W[ic];B[hb];W[jd];B[je]
+(;W[ib];B[if];W[id];B[gb];W[fc];B[jb]LB[ih:a]C[As can be seen from the sequence to Black 15, it is impossible for White to escape. In addition, the threat of a Black hanekomi at the point 'a' is left behind.
+])
+(;W[kc]N[hane]C[In response to Black 9, the hane of White 10 also fails. ];B[if];W[id];B[ib];W[jc];B[lc]C[After Black 15, there is no way to save the White stones.
+]))
+(;W[gf]C[After the geta of Black 5, White can get furikawari by cutting at 6. ];B[je];W[ee];B[if];W[ef]C[With the sequence to 10, Black captures three stones but White also takes three stones on the left side. ];B[ih]C[However, in this case Black has sente and so he can play the hanekomi of 11 capturing a huge area on the right.
+]))
+(;B[ic]C[Black 1 is not really very good.];W[he];B[hf];W[ie];B[if];W[je];B[kg];W[ke];B[ld];W[gf]C[ After the sequence to Black 9, White cuts with 10 and it is hard to tell how it will turn out. In any case it is not as neat as in the preceding three answers.
+]))
+(;AB[pd][dd][dp][pp][jj];W[cn];B[fp];W[nc];B[jc];W[pf];B[of];W[qc];B[pc];W[qd]
+;B[pe];W[qe];B[ne];W[pg];B[je];W[cf];B[fd];W[mf]N[Problem 67]C[In this five-stone handicap game, White has played at 17, threatening to invade Black's territory on the upper right side. What is the correct way for Black to answer this move?
+]
+(;B[me]TR[mf]C[Black 1 in answer to White @ is not good. White @ has now become kikashi. ];W[og]LB[le:a][pb:b]TR[mf]C[After White plays 2, Black's aji on the right upper side is quite bad since White is threatening to play at 'a' and 'b'. However, White should wait before playing these two moves because it is not yet clear how this aji can be utilized, but in any case the hane of 'b' is White's sente for yose and can be played anytime he chooses. Still, White should not rush to play this move since it is aji-keshi. ])
+(;B[og]TR[mf]C[In response to White @, the oshi of Black 1 is the correct way to play.];W[ld]C[If White invades the upper side with 2,...];B[ph];W[rh];B[qh]C[...Black will press White on the right side with 3 and 5... ];W[rg];B[mh];W[kf];B[kh]C[...after which he will attack White's three stones with 7 and 9. Not only are the White stones in trouble, but Black is building thickness in the center of the board.
+]))
+(;AB[dp][pp][cl][pd][pc][pe][jc][jb][je][ie][he][ge][gg][fd][ed][dd][de][ce][df][bf][hi][ji][jj][kh][li][mh][og][of][ne][ph][qh][fp]AW[be][cf][cd][cc][eb][fc][gd][fe][if][jf][kf][ih][jh][mf][ld][kc][kb][nc][qd][qe][qc][pf][pg][rg][rh][mj][cn]
+;W[hj];B[ii];W[gi];B[hh];W[ob];B[pb];W[mb]C[This problem is taken from the same game as Problem 67. Before saving his stones on the upper side with 5 and 7, White plays kikashi with 1 and 3. ]
+(;B[gk]C[Black now plays nozoki with 8. What is White's answer?
+]N[Problem 68]
+(;W[gl]C[The correct procedure for White is to give up his two stones marked @ and make sabaki with the sequence to 7.]AB[fp];B[hl];W[fk];B[hk];W[el];B[dm];W[gn]TR[gk]C[ Black @ is a bad move in that it violates the principle of dealing with kikashi stones; that is, "Do not attack stones which have played kikashi". By violating this rule. Black has allowed White to make sabaki easily.
+])
+(;W[gj]C[It is bad for White to connect with 1.];B[il]C[ Now Black @ becomes kikashi and White's three stones in the center are heavy. After Black plays 2, it will be very hard for White to escape. Remember the principle: "Do not place importance on stones that have played kikashi". By connecting at 1, White has violated this principle.
+]TR[gk]))
+(;B[el]TR[cn]C[Instead of 8 in Problem 68, Black should have simply played 1 as here. Not only does this move attack the two isolated White stones in the center (from a distance), but it also leaves White @ with less chance to escape.
+]))
+(;AB[pe][qe][pc][of][og][mf][lc]AW[nc][ne][oe][pf][pg][oh][pi]N[Problem 69]C[In this problem, White is asked to escape with his three stones on the upper side.
+]
+(;W[nf];B[ng];W[mg];B[nh];W[me];B[lf]
+(;W[le])
+(;W[ni];B[mh];W[le];B[ke];W[kf];B[lg];W[kd];B[je];W[ld];B[jd]))
+(;W[ld]C[The attachment of White 1 is tesuji. ]
+(;B[mg]C[Because of the bad result in Answer 69a, Black must respond with the nobi of 2 as here. ];W[kc]C[Next White plays 3 resulting in furikawari.
+])
+(;B[kc]C[If Black responds with the nobi of 2, White 1 becomes kikashi and he can capture the Black stones in the center of board with the sequence up to 7.
+];W[mg];B[nf];W[lf];B[me];W[md])))
+(;AB[pd][kc][kb][lb]AW[ld][lc][mb][qf];B[mc]LB[nc:a]N[Problem 70]C[White cannot capture Black @ by playing at 'a' because the presence of a Black stone at the 4-4 point renders the shicho unfavorable. However, White can obtain an advantage in this situation. How should he proceed?
+]
+(;W[pc]C[White should attach with the tsuke of 1. ]
+(;B[md];W[qd]C[If Black rescues his stone at @ by playing at 2, it becomes furikawari when White plays at 3.
+])
+(;B[qc]C[If Black responds with 2, White 1 becomes kikashi and White can proceed to play the sequence up to 9. ];W[nc];B[md];W[me];B[nd];W[od];B[ne];W[pe]LB[nf:a][qd:b]C[The points 'a' and 'b1 have now become miai.
+])
+(;B[qd]C[If Black answers with 2, White 1 is still kikashi and after the sequence to 10, White again captures the corner.
+];W[nc];B[md];W[me];B[nd];W[od];B[ne];W[oe];B[nf]))
+(;W[nc];B[md];W[me];B[nd];W[od];B[ne]C[It is senseless for White to try to play 1, 3 and 5 without first attaching with 1 as in Answer 70a. This way of playing indicates that White has no plan.
+]))
+(;AB[ps][qr][pq][pp][po][pn][qm][ql][ok][nl][mn][lo][lp][lq][kr][jq]AW[pr][or][oq][op][oo][on][om][pm][mp][mq][mr][lr]C[How can White make two eyes for his group of stones?
+]N[Problem 71]
+
+(;W[qq]C[White must cut with 1... ]
+(;B[rq]C[...against which Black responds with 2. ];W[qp]C[White continues to make aji in the corner with the kikashi of 3, 5 and 7. ]
+(;B[qo];W[rp];B[ro];W[rr]
+(;B[sp]
+(;W[os];B[ls];W[qs];B[qq];W[ms];B[no];W[np];B[nr];W[mo];B[nn];W[nm];B[mm];W[ml]
+;B[pk];W[ll];B[km])
+(;W[rs];B[sr];W[ls]))
+(;B[qs];W[rs];B[sp];W[os];B[qq];W[ls]
+(;B[ns];W[no])
+(;B[no];W[np];B[nr];W[ns])))
+(;B[rp];W[rr];B[qo];W[rs]
+(;B[sr]C[Black resists with 8...];W[ls]C[...and now White begins to make eyes by descending to 9. In this case, the sequence will continue to White 13,... ];B[ns];W[nr];B[os];W[ms]C[...but here Black cannot connect at 'a' because of damezumari which is caused by the aji of the White stones at 5 and 7.
+])
+(;B[qs]C[So Black must connect with 8, but now White can easily made eyes with 9 and 11.
+];W[os];B[qq];W[ls])))
+(;B[rr]N[nobi]C[In response to White 1, Black might try to resist by playing nobi with 2. ];W[rq];B[rp];W[rs]C[However, after Black 4, the attachment of White 5 is tesuji against which Black must play 6. ]N[tesuji]
+(;B[sq];W[ls]C[Next White descends with 7 and he can live by the same method applied in Answer 71b.
+])
+(;B[sr];W[sq])))
+(;W[ls];B[ns];W[os];B[no]C[The sequence from 1 to 4 shows that there is no simple way for White to-make two eyes. So he must look for a more clever way.
+])))

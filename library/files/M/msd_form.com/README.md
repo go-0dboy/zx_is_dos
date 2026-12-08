@@ -9,10 +9,10 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [msd_form.com](variant-01-Disk03-Classic/msd_form.com) | 4005 | не исследовано |
 | 2 | [msd_form.com](variant-02-TASiS-540/msd_form.com) | 4522 | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
+| 3 | [msd_form.com](variant-03-Classic-demo-utils/msd_form.com) | 4038 | не исследовано |
+| 4 | [msd_form.com](variant-04-Ilyasov-1/msd_form.com) | 4005 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

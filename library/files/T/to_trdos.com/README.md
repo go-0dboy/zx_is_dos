@@ -9,8 +9,8 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
+| 1 | [to_trdos.com](variant-01-Disk03-Classic/to_trdos.com) | 3158 | не исследовано |
+| 2 | [to_trdos.com](variant-02-Stuff-01/to_trdos.com) | 3112 | не исследовано |
 | 3 | [to_trdos.com](variant-03-TASiS-540/to_trdos.com) | 3158 | не исследовано |
 | 4 | [to_trdos.com](variant-04-Chic-501/to_trdos.com) | 3158 | не исследовано |
 

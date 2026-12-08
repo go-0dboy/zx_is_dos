@@ -1,0 +1,48 @@
+(;C[   One of the virtues the concept of aji teaches us is patience. A person with a panicky temperament will not become a good Go player. Of course, there is always the possibility that one's opponent will play so as to eliminate his own bad aji. This causes the amateurish tendency to try to utilize bad aji too early in the game. However, one must remember that the elimination of bad aji requires an extra move and is thus not so profitable. Hence, if because of aji one can gain a tempo, this is almost always enough compensation.]SZ[19];B[pd];W[dc];B[pp];W[dp];B[de];W[ce];B[dd];W[cd];B[ec];W[cf];B[pj];W[db]
+;B[jd];W[nq];B[pn];W[jp];B[fe]C[    This game gives us an example of aji which existed throughout most of the middle game but could not be immediately utilized. It is the first game of the 1970 Honinbo Sen. Black was played by Sakata Eio, 9-Dan, and White by Rin Kai Ho, Honinbo Meijin. We are not going to carry out a detailed analysis but, instead, focus on only one aspect of this game, the aji which will develop on the right side. The sequence up to Black 17 completes the fuseki stage of this game and now White must consider an invasion on the upper right side of the board.
+];W[qf];B[qe];W[pf];B[nd];W[ph];B[qi];W[oj];B[ok]
+;W[nj]C[    The sequence from White 18 to White 26 is joseki.]N[joseki]
+(;B[nk];W[mj];B[nh]C[ After White 28, Black attacks the White stones with 29 so as to render them eyeless, thereby making them a vulnerable target.]N[Black attacks];W[pk]C[  However, White cuts with 30 and this move provides the theme for our analysis.
+]N[White cuts];B[pi];W[oi];B[qk];W[pl];B[ol];W[oh]C[   Continuing from Dia. 8, Black settles the situation on the right side with the sequence from 31 to 35 forcing White to play 32 and 36 on the outside. ];B[nf]TR[pk]C[ After 37, even though White has managed to get his stones out into the center, they are without any eyes and will become a good target for attack in the future. However, the two White stones ~ and 34 (Q9,Q8) leave Black with bad aji on the right side and this is White's compensation for being left eyeless in the center.
+]
+;W[qc]C[   The invasion of White 38 is the correct procedure since the resulting Black thickness is nullified by the White stones on the right side. ]N[invasion of White];B[re];W[oc];B[od];W[nc];B[pc];W[pb];B[mc];W[mb];B[qb];W[ob];B[rc]
+;W[lc];B[md];W[qa];B[rb];W[jc];B[ic];W[jb]C[White makes life with the sequence to 56 
+]N[White lives];B[kj]C[after which Black continues his attack against the eight White stones with 57.]N[Black attacks];W[mk]TR[pk][pl]C[   In response to Black 57, White plays 58 which, because of the aji of the two white stones marked ~, forces Black to extend to 59.  ]
+;B[om]N[Black extends];W[kk];B[jj];W[ql]C[Next, White plays 62 forcing Black to respond with 63. Note that this move gives White's stones an extra liberty. ];B[rk]
+(;W[jk];B[ik];W[jm];B[il];W[km]N[White escapes ]C[White continues his escape with the sequence up to 68 after which Black seals off the corner with 69.
+];B[pr]N[B seals the corner ]C[   When Black secures his corner with 69 in Dia. 12 it may seem that any further chance to utilize the aji of the three White stones on the right side has become remote. It is at such times that one is apt to succumb to ones panicky temperament and feel it is high time to invade the corner. If after White 62 in Dia. 12, White invades with 1 as in this diagram, Black will exchange 2 for 3 and then play 4. Although it is hard to tell what will happen, White's stones on the upper right side seem to be in great trouble. Consequently, White 64, 66 and 68 in Dia. 12 are calm and collected moves because even though Black has played 69, the aji is still bad along the right side.
+]
+(;W[ij]C[After Black @(Q2) the cut of White 70 is only to be expected and the game continues along the upper side of the board. ]N[White cuts];B[hj];W[ii];B[kh];W[jh];B[lj];W[gh];B[gj];W[lk];B[kg];W[fh];B[ig]
+;W[ih];B[hg];W[hh];B[gl];W[ff];B[ho];W[dn];B[dk];W[ge];B[fd];W[hd];B[hc];W[df]
+;B[ld];W[kc];B[ef];W[eg];B[hq]C[Black 99 aims at both the lower left corner and the White stones on the right side. ];W[eq]C[When White defends with the kosumi of 100 it is certain that Black will begin an attack to try to kill the White stones on the right side.
+
+Problem 72 Black to play
+This problem is taken from the first illustrated game presented in Chapter 2. White has just played kosumi with (c). In the actual game Sakata, Black, launched an attack at 'a' However before playing here, there is a preliminary move he should make. How should Black play?]LB[mp:a]N[Problem 72]
+(;B[mp]N[kata-tsuki]C[Black begins his attack with the kata-tsuki of 1. ];W[iq]
+(;B[hr];W[np];B[in];W[mo];B[lo];W[lp];B[kp]C[In this sequence, both Black and White made very bad mistakes (especially 108 and 109). ]N[very bad mistakes];W[mq];B[kq];W[ko];B[jo];W[ln]
+;B[lr]C[However, we won't go into that here and we will only note that White's stones have become safe and thick in this sector of the board. As a consequence, the aji discussed in Dia. 13 now becomes a possibility.
+]N[aji becomes a possibility.];W[rl]C[With 16, white begins maneuvers to make life in the lower right corner. ];B[rg];W[qq];B[pq];W[qn];B[rm];W[id];B[gf]N[ko]C[However, at the same time, a ko is being fought on the upper side. ];W[gg];B[fg]
+;W[qm];B[qo];W[ff];B[hf];W[je];B[fg];W[ro]
+(;B[rn];W[ff];B[kd];W[gc];B[gd];W[hb];B[jg];W[qp];B[po];W[rq];B[sl];W[sn];B[pm]
+;W[rs]C[In any event, after 46, White is alive in the lower right corner.
+])
+(;B[qp]C[   In Dia. 19, Black played 133 thereby allowing White to make two eyes with the sequence from 140 to 146. What would happen if instead of 133, Black plays 2(R4) as here? ];W[rp];B[rq];W[rr];B[qr];W[sq];B[qq];W[ri];B[qh];W[sk];B[qj];W[sj];B[rh]
+;W[oo];B[po];W[or]C[...This reverts back to Dia. 14, but now because of white's strength on the outside, 15(P5) and 17(P2) become effective moves and Black will lose the resulting semeai by one move. Hence, Black has no choice but to let White live in the corner. When he plays 133 in Dia. 19 he at least is able to save his own stones and capture six of White's.
+]))
+(;B[cq]C[There is only one chance for Black to play the invasion of 1 in Answer 72a. ];W[hr]C[If he waits till after White attaches with 2 as in this diagram to invade with 3, White will play hane with 4. ]N[hane];B[bo];W[cm];B[dr];W[er];B[br]C[Of course Black can live in the corner with the sequence to 9, but White will proceed to destroy the eyes of the Black group in the center with the sequence to 18. To say that Black is in trouble would be an understatement.];W[el];B[ek];W[fk];B[fj]
+;W[fl];B[gk];W[ei];B[ej];W[fn]))
+(;B[cq]C[Black should invade the corner with 1. ];W[cp]C[This move is kikashi in that it forces White to respond with 2. ];B[mp];W[iq]C[Now when White plays kosumi-tsuke with 4,...];B[fq]C[...the aji of Black's stone at 1 comes to life with Black 5. Please note that the stone at 5 prevents White from connecting since if White plays at 'a' Black will answer with 'b' and White cannot cut at 'c'. In the actual game Black had to play at 'a' and this move had no effect on the White corner.]LB[hr:a][gr:b][gq:c]))
+(;W[rl]C[  In order to understand the aji which exists on the right side the sequence in this diagram is shown. ]N[aji];B[rg];W[qq];B[pq];W[qn]
+(;B[rm];W[qm];B[qo];W[ro];B[qp];W[rp];B[rq];W[rr];B[qr];W[sq];B[qq];W[ri];B[qh]
+;W[sk];B[qj];W[sj]
+(;B[rh]C[After Black 22, Black has only one eye for his group along the side. ]N[B has only 1 eye];W[oo];B[po];W[or]LB[np:a]C[However, at this time, White is unable to fight a semeai because even after 23 and 25, White is too thin and Black has no trouble gaining an eye and additional liberties with moves like the attachment at 'a'. However, if at some later stage in the game White becomes strong in this sector of the board, this aji may actually materialize.
+]N[W is too thin])
+(;B[]C[Furthermore, Black cannot neglect playing 22(S12) in Dia. 14. If he does, White can make two eyes with the sequence to 7.
+];W[rh];B[qg];W[rf];B[sf];W[sh];B[sg];W[rj]))
+(;B[qo]C[Please note that against White 5(R6), Black must respond with 6(S7) as in Dia. 14. If he should play osae instead with 6 as in this diagram, it will become ko with the sequence to White 11.
+
+]N[osae];W[pm];B[on];W[ro];B[rn];W[rm])))
+(;W[qq]C[When Black secures his corner with 69 in Dia. 12 it may seem that any further chance to utilize the aji of the three White stones on the right side has become remote. It is at such times that one is apt to succumb to ones panicky temperament and feel it is high time to invade the corner. If after White 62 in Dia. 12, White invades with 1 as in this diagram, ...]N[If W invades];B[pq];W[pr]C[Black will exchange 2 for 3... ];B[jm]C[...and then play 4. Although it is hard to tell what will happen, White's stones on the upper right side seem to be in great trouble. Consequently, White 64, 66 and 68 in Dia. 12 are calm and collected moves because even though Black has played 69, the aji is still bad along the right side.
+]N[great trouble]))
+(;B[pk]C[   Instead of 27 and 29 in Dia. 8, the connection of Black 1 is often recommended for handicap games. ]N[connection];W[mg]C[However, White will jump out into the center with 2 making a good shape. Black 1 is rather dull move and allows White to secure his stones without any problems. On the other hand, this move does secure the area on the right side without leaving any bad aji.
+]N[White will jump]))

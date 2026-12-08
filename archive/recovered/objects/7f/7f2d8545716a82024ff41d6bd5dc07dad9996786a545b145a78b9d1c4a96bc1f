@@ -1,0 +1,214 @@
+(;SZ[19]C[CHAPTER 3
+
+In this chapter we shall start studying the one-space high kakari. How Black handles the open corner is important in a three-stone game. If he is clumsy in joseki and White takes advantage of his mistakes, the game can get close in a hurry.
+];AB[pd][dd][dp]C[   Don't get entangled seeking small profits, but choose a joseki capable of making the handicap stones work their best, and take control of the whole board.]
+(;W[qp]C[1st Stride. First of all, the one-point jump.
+
+Figure 1 shows a teaching game between an 8-dan professional and a 5-dan amateur. I had thought that the amateur was fairly strong, but he got into difficulties in the opening of this game, and was not able to display his strength.];B[op]
+(;W[lp]
+(;B[on]C[The one-point jump to Black 4 is a good answer to White's two-space high pincer at 3. Let 'First of all, the one-point jump' be your guide to this joseki: ii involves the least number of variations.
+]
+(;W[qm]LB[qn:a]C[For White 5 there is also the one-point jump to a, but the faster two-point jump is to be expected in a handicap game.
+]
+(;B[ol]C[The joseki books call Black's second jump to 6 a good move, but it is not. ];W[hq]C[White was more than satisfied to extend to 7 and be able to develop on both sides.
+]
+(;B[qk]C[Perhaps it was only natural for Black to want to halt White with 8, but this definitely went in the wrong direction. Look at Dia. 2. ];W[jc]LB[qn:a][pk:b]C[2nd Stride. Cultivate a sense of direction.
+
+White's invasion at 9 felt perfect, killing Black's outer influence. It had further value in that it aimed at cutting through the knight's move at b.
+]
+(;B[cm]C[Either because he did not notice the cut, or else because he noticed it but could not see how to defend against it. Black made the large knight's move extension to 10. In just these few moves the flow of his stones had become unnatural, and there was a feeling of inconsistency on the board.
+
+Cultivate a sense of direction. In the opening you must determine the direction in which your stones work and always devise ways to keep them working.
+];W[pk]C[The professional cut into the knight's move at once with 11 and started to fight. ];B[pl];W[ql];B[qj]TR[jc]C[Black had no choice but to draw back to 14. Observe that White @ broke the ladder at a.
+]LB[pj:a];W[ok]
+(;B[nl];W[nk]
+(;B[mk];W[oi]
+(;B[ph]LB[pj:a][ml:b][qg:c]C[Black fell into the shape pitfall when he played 20. It would have been wiser for him to have made a two-point extension to c and linked up. Even then, however, he might not have gotten a good result after being cut by White b.
+];W[mj]C[White haned at 21 and forced Black on through 25, ...];B[lk];W[lj];B[kk];W[kj];B[jk];W[pf]TR[ph]C[...then took advantage of his mistake at @ by invading at 27. ]
+
+(;B[oh]C[Black, confident of his strength, fought back by pushing out at 28, but the move that most amateurs seem to make in this kind of situation is the contact play at Black 1 in Dia. 6 below.
+];W[nf]C[White jumped to 29. ];B[mh];W[jj]C[Black jumped too, to 30, but he was in trouble when White started pushing again at 31. Since the dominance of the center was at stake he could not allow White to strike at the head of his line, so he had to endure being pushed along...];B[ik];W[ij];B[hk];W[lg]C[...and White blockaded him with 35. His group was certainly not going to die, but suddenly the game had tilted in White's favor.
+];B[qf]C[Black made the contact play at 36 and fled for his life. ];W[qe];B[pe]
+;W[qg]
+(;B[of];W[rf];B[oe]C[When he had to answer White's ponnuki with the humiliating connection at 42, the game was as good as over.
+];W[qc];B[pc];W[qb]C[White slipped in territory-taking moves at 43 and 45,...];B[md];W[ng]C[...answered Black’s knight’s move at 46 with a nice forcing extension to 47,...];B[og];W[ke]C[...and surrounded Black with 49.
+];B[pb]C[Black 50 looks like enough to keep the black group from dying, but to leave it as it is makes one very uncomfortable, and Black needed to add another stone to it at his first opportunity.]
+
+(;W[mq]LB[cf:a]C[White would have liked to make a kakari at a instead of playing 51, but his group on the lower side was starting to look thin. ])
+(;W[cf];B[jq]C[If Black invaded directly at 1 in Dia. 8 White could respond with 2 to 8 and not suffer any real damage, ];W[jp]
+(;B[kq];W[ip];B[kp];W[ko];B[lq])
+(;B[ip]LB[qq:a]C[or if Black moved 3 in Dia. 8 to 3 in Dia. 9, ...];W[iq];B[kq];W[jo];B[lq]MA[qq]C[...White could manage by extending to 6, but if Black first hit under White's stone at x to gain some footing and then invaded, he might be able to find something stronger. For that reason, our 8-dan professional played safe at White 51.
+];W[ho])))
+(;B[rf];W[pg];B[rg];W[qh];B[rh];W[qi];B[ri]
+(;W[nd];B[pi];W[pj];B[nj])
+(;W[pi])))
+(;B[qf]
+(;W[qg];B[pg];W[qe];B[rf];W[pe];B[re];W[qd];B[rd];W[qc]C[The sequence from White's hane at 2 up to White 10 follows automatically. ];B[ng]LB[og:a]C[Next Black has to jump out to 11 to prevent a white hane at a. He has managed to save himself, but he has lost one of his corner stones. When he makes this kind of shape, his defeat is a foregone conclusion. Take care to avoid this sequence, except in extreme circumstances.])
+(;W[qe]C[It is no good for White to hane on the other side, as in Dia. 7. This gives Black a big corner and a playable position.
+];B[pe];W[qg];B[rf];W[pg];B[rg];W[qh];B[rh])))
+(;B[qg]))
+(;B[ml]C[For Black 18 the extension to b can be considered, but then White would push straight ahead as in Dia. 5. ];W[mk];B[ll];W[lk];B[kl];W[kk];B[jl]C[Black 3, 5, and 7 would all be necessary. Black could not afford to omit any of them and have White strike at the head of his line.];W[pg]C[ When White invades at 8, however, Black is in a pinch.
+]))
+(;B[nk]C[Black 16 may make you think of the proverb that says to hane at the head of two stones, but in this position, White would jump forward to 2 in Dia. 4, make the bamboo joint at 4, attach 6 to Black 5, and finally cut at 8. ];W[pi];B[qi];W[oi];B[qg];W[pg];B[qf];W[nl];B[pn]C[Black would have to make the undesirable bamboo joint at 9, then jump to 11, letting White extend to 12. ];W[qn];B[mn];W[ml]
+;B[kn];W[kl]C[White 14 controls the center, and it is clear that Black is not doing well. I think you can see how suspect these so-called proverbs are.
+]))
+(;B[oj]C[A strong player might have defended against the cut by jumping to 1 in Dia. 3, but a three-stone handicap does not give one enough of a margin to win by playing such tight moves as this. ];W[nc];B[pf];W[cn];B[fq];W[cf];B[fd];W[dj]C[Assuming the sequence from White's kakari at 2 up to 8, White has territory in four places, and Black in only three. That means the balance of territories is already in danger, and the game close.
+]))
+(;B[jd]TR[ol]C[The point that puts Black (•) to work is not a but Black 1 on the upper side. You should remember that the direction in which the stone is pointing is the direction in which it works best.
+]LB[qk:a];W[dj]C[White 2 can be expected: the san-ren-seis are miai. ];B[pg]C[Black 3 puts Black 1 to work. Black may have lost part of his advantage, but he is still very much in the game.
+]))
+(;B[ip]C[3rd Stride. Make a two-space pincer attack after the first jump.
+
+I pointed out Black 6 in Figure 1 as a false move. The true move is for Black to make a two-space pincer attack after his first jump. Black 6 in Dia. 10 brings his position to life and puts his original jump to 4 to work. The same holds true when White makes a one-point jump with 5, as in Dia. 11.]
+(;W[pl]C[What if White comes up with 1 in Dia. 13? ];B[ol]C[Black should gladly attach 2 to it and continue up to 6. ];W[ok];B[nl];W[nk];B[ml]LB[mk:a][ll:b]TR[op]C[If White keeps pushing at a, Black keeps extending with b, and a pushing battle is on, or if White escapes with @, Black turns at a and stops his line cold.
+])
+(;W[fc]C[4th Stride. If your pincer attack is ignored, jump again.
+
+To give you a more detailed understanding of how the strategy outlined on the previous page works, I have tried constructing a model game. It starts with Black 1 in Figure 5 on the next page, which replaces Black 6 in Figure 1.
+
+One often sees White's two-point jump to 2. How would you play if White moved 2 to some other part of the board, as in Dia. 15?];B[ol]LB[ln:a]C[If your pincer attack is ignored, you should jump again to 3. Many people seem to make the capping play at a instead, but I cannot recommend it; it is too small in scale. Don't worry about immediate profit. Take your profit later, and you will get it with interest.
+];W[cf];B[ee];W[cc];B[dj];W[cd];B[in]C[If White continues with the double kakari at 4, you should take sente with Black 5 and 7, then jump again to 9. In other words, if you get the chance, jump on both sides. White seems to be swallowed up in Black's large-scale framework.
+])
+(;W[lm];B[ol];W[pk]C[5th Stride. Press on the knight's move and give White territory.
+
+White's knight's move at 4 in Figure 5 is meant to fool Black into thinking that his own group is under attack. ]N[5th Stride]
+(;B[ok]C[When White plays the knight's move at 4 in the figure, I recommend pushing him with 5 and giving him territory. ];W[pj];B[oj];W[pi];B[oi]C[After the forced sequence up to 8 Black keeps on pushing at 9. ];W[oh];B[nh];W[ng];B[mh]C[White's double hane at l0 and 12 is natural resistance, but Black quietly extends to 13. At first glance it looks as if he is taking a loss, but he is not giving away territory for nothing. Next he is going to get it back and then some.
+]
+(;W[og]C[If you find it hard to make this decisive kind of play, you need to master a way of thinking slightly different from the one you nave been using so far. Don't follow this strategy blindly however. You must not give away territory in advance when it cannot be recovered.
+White 14 is a strong move that invites Black to attack. ]
+(;B[jm]C[6th Stride. Attack and build a box-like shape.
+
+Black 15 is the key attacking point. Now Black is going to start getting some return on his investment.
+]N[6th Stride]
+(;W[kl]LB[nc:a][jk:b]C[White has tried to escape with the diagonal move at 16 in Figure 6 but when he is as hard pressed as this, he might prefer to make a fresh start with the kakari at a.
+];B[ik]C[Use your wall for attacking. That was the original purpose behind making it. Not to lose sight of the original purpose behind stones played previously is one of the prerequisites for becoming a shodan.];W[kj];B[mg];W[ji];B[hi];W[jg];B[me]C[Black 17 to 23 are the kind of sequence that makes the game of go enjoyable. ]
+(;W[hf]LB[nc:a][jk:b][ih:c][jh:d][je:e]C[If White omitted 24, he could not withstand Black c, White d, Black e.
+];B[dj]C[Up to 25 Black has natural built up a square territorial framework. 'Attack and build a box-like shape' is a strategy that everyone should try at least once.]
+(;W[cq]C[White's correct move is the three-three point invasion at 26,...];B[cp];W[dq];B[eq];W[er];B[fr];W[fq];B[ep];W[gr];B[fp];W[fs];B[gq];W[fr]
+;B[dg]C[...but when Black plays 39, White seems to have run out of places to start fights.
+])
+(;W[jl]C[7th Stride. Welcome the cut in your knight's move.
+
+Black has made his big territorial framework on the left side. The question is how much of it White can destroy.
+Is there anybody worried about White's pushing through at a and cutting? That would be a terribly bad move, but if Black answered it incorrectly, he could have his hands full.];B[il]C[First look down at Dia. 20. Black has resisted While's push-through and cut with 4, needlessly courting disaster. ];W[im]
+(;B[jn];W[hm];B[gk];W[gp]C[White 5 and 7 could easily mean the end of the game, especially considering the three-stone advantage in fighting skills that White presumably enjoys.])
+(;B[hm]C[Instead of playing 4 in Dia.20, Black must give atari with 1 in Dia.21. ];W[in];B[hn];W[jn];B[io];W[ko];B[cp]C[White cannot omit 6, lest Black play there, but when Black descends to 7, he has enough territory to win already.
+
+Welcome the cut in your knight’s move. Rather than fearing it, figure out a way to take advantage of it.
+])))
+(;W[ck];B[ih];W[jh];B[je]))
+(;W[nc];B[jk]C[If he did so, Black would not answer, but would make a one-point jump to b. Even if White got the whole right side, the lower side would be bigger beyond comparison.
+]))
+(;B[il]C[Another interesting move would be Black 1 in Dia. 19. ];W[in];B[gp]C[If White jumps in at 2, Black solidifies the lower side with 3,...];W[gn];B[fk];W[lk];B[ji]C[...and White 4 is Black's cue to play 5 and 7. 'Chase the enemy toward your strength and surround him in large scale' is the iron rule of attack.]))
+(;W[in]C[White can also make the capping play at 1 in Dia. 17 and give himself some breathing space with 3, but then all Black has to do is to turn at 4 and jump forward to 6. 
+];B[gp];W[il]
+(;B[mg];W[og];B[me])
+(;B[og];W[ph];B[of]LB[nf:a][qg:b]C[Instead of Black 4 in this diagram, the cut at 1 in Dia. 18 and extension to 3 are powerful, too. Black does not have to capture the white stone in a ladder with a. If he later gets to jump down to b, the contrast between his full development and White's weak development will be striking.
+])))
+(;B[ml]C[Black must resist the temptation to dodge sideways and flee as in Dia. 16. That shows both poor spirit and a poor sense of direction.
+];W[ll];B[mk];W[lk];B[mj];W[lj];B[mi];W[kh];B[mg];W[fp]C[White pushes straight out from 2 to 6, then makes the knight's move at 8 and invasion at 10. The game has already shifted in his favor. Whereas Black's wall is not good for a single thing, White's wall is a powerful weapon, and Black is going to be hard pressed.
+])))
+(;B[jq]C[Many people seem to prefer the low knight's-move pincer at 1 in Dia. 12, but I don't like it...];W[ko]C[...because White can take a position above it with the diagonal play at 2. This low pincer attack clings too tightly to the territory on the lower edge. That is not where the compensation for giving White territory with 1 and 5 is to be sought. Rather, it is to be gotten by attacking White 3.
+]))
+(;W[];B[qn]C[If White plays no move. Black attacks at 1 in Dia. 1. ];W[oq];B[nq];W[pq];B[np]C[After White hits under the black stone at 2 and draws back to 4, Black connects at 5, and White ©, which was played as a pincer attack, loses all its effect.
+]TR[lp])
+(;W[qn];B[ip]N[Dia.11];W[pl]C[The same thing happens when White makes the knight's move at 1 in Dia. 14 from a one-point jump. ];B[ol]C[It is good for Black to attach and extend with 2 and 4. ];W[ok];B[nl];W[pm];B[nn]LB[nk:a][ll:b]TR[lp]C[After the 5-6 exchange, since Black has the outward position, he is not doing badly. If White pushes at a, Black jumps to b, or if White sets © in motion. Black turns at a and keeps pushing.]
+))
+(;B[pn]C[8th Stride. Don't play long joseki.
+
+I dare say that from the foregoing example and model games you have grasped the destructive power of the one point jump in the two-space high pincer joseki. The basic idea is to make profit while attacking. To do that, you must advance into the center, ignoring small territories, and choosing moves that make the three handicap stones work to their utmost.
+Now I would like briefly to consider some of the other joseki that often appear in actual play. Ruminate on them until you well understand what they are fit for.]N[8th Stride];W[oo]C[The sequence from Black's knight's move at 4 to White's link-up at 11 in Dia.22 is considered a joseki. ];B[po];W[pp];B[no];W[oq];B[on];W[nq];B[jd]C[Black follows with the san-ren-sei at 12, and with the strength of his pon-nuki, his position is not unplayable, but there is no need for him to take such a territorial loss right at the beginning, either. After all, he does not have any target yet that he can attack to get his loss back.])
+(;B[qo]C[If Black hits outside White's stone with 1 in Dia. 23, White will probably play 2 and cut at 4. ]
+(;W[pp];B[po];W[oo]C[This is a difficult joseki. Considering that there are even professionals who say they do not understand it, if amateurs get into trouble when they play it, what else can one expect?
+])
+(;W[po]C[White can also reply with the hane at 1 in Dia. 24 against Black's outer contact play. ];B[pp]C[If Black cuts at 2, the sequence up to White 7 is natural. ];W[qn];B[ro];W[qq];B[rn];W[oo]C[So far this follows a joseki, but the continuation is hard. ];B[no]C[For example, if Black hanes at 8,...];W[pm]C[...White will make the diagonal connection at 9. ];B[qm];W[np]
+;B[pn];W[on];B[om];W[nn];B[pl];W[mo]C[The development from Black's atari 10 to White's capture at 17 is then forced, and perhaps you have noticed that this shape closely resembles a variation of the avalanche joseki.];N[avalanche]AB[pp]AE[pl][om][pn][qm][rn][ro][qo][qp][qq][pp][po][oo][on][nn][mo][np][op][lp][dp][dd][pd]
+;B[qp]C[Dia. 25 shows the avalanche joseki.];W[op];B[oq];W[pp];B[pq];W[qo];B[np];W[qq];B[rp];W[qr];B[ro];W[pn];B[qn]
+;W[nq];B[po];W[oo];B[on];W[no];B[pm];W[mp]C[ If you compare Dias. 24 and 25, you will immediately note that White's territory in Dia. 24 is one line higher than in Dia. 25. Black's hane at 8 is responsible for this, but anyone who can get this far is already high-level player, so I am not inclined to dwell on these variations. Black is much more likely to fall into something far worse.]))
+(;B[pm]C[The large knight's move at Black 1 in Dia. 26 is also popular. ];W[oo];B[no];W[on];B[pp]C[The joseki runs from White's attachment at 2 to Black's contact play at 5, then branches into two next moves for White. First there is a, which leads into Dia. 27 and gives Black three cutting points. Where should he connect?
+]LB[po:a][qn:b]
+(;W[po];B[qq]
+(;W[ro];B[rp];W[qo]C[ First there is a, which leads into Dia. 27 and gives Black three cutting points. Where should he connect?
+]
+(;B[rq];W[np]C[If he connects at 1 in Dia. 28, White will cut at 2 and become strong in the center. This is no good for Black.
+];B[nq];W[mp])
+(;B[nq];W[rq];B[rr];W[sp]LB[pr:a]C[The joseki continues up to White 4 in Dia. 29, after which Black turns elsewhere. There seem to be many people who immediately make the diagonal connection at a, but they aren't qualified to play this joseki. That connection causes them to fall behind.]))
+(;W[rq]C[In addition, White's double hane at 1 in Dia. 30 is hard to solve, and the variations in which he draws off to 1 in Dia. 31 are not easy, either.
+];B[qo];W[rp];B[qn];W[np]))
+(;W[qn];B[qq];W[qo]C[... and the variations in which he draws off to 1 in Dia. 31 are not easy, either.
+
+These joseki branch at every move, and if you do not understand every branch, you cannot grasp the whole. Until you have reached the shodan level, try not to make the outer contact play and large knight's move. In general, don't play long joseki. If you start with short joseki, then gradually attempt the longer ones, you need never venture out of your depth.])))
+(;W[mq]C[9th Stride. Don't even look at the corner profit.
+
+Now that we are through with the two-space high pincer attack, let's look at the knight's-move pincer attack. It has fewer variations, so you will be able to master it at once.
+]N[9th Stride];B[no]LB[qq:a]C[Against the knight's-move pincer at White 3 in Dia. 32, always, unconditionally, make the diagonal play at 4 and aim toward the center. The most usual move is to hit under the white stone at a, but that asks only for profit and security, so I cannot recommend it.
+]
+(;W[qm];B[lp];W[oq];B[lq];W[pp]C[The sequence from While 5 to 9 is a joseki. White's corner looks big, but it is less than twenty points, and Black's outer strength is worth at least that much.
+];B[dj]LB[qq:a][jd:b][fp:c]C[   Next Black 10, making a san-ren-sei on the left side, is a good move. This is the direction in which Black's outer strength is working. If White now plays toward the point b, Black can build up a perfect territorial framework with c.
+])
+(;W[];B[lp]C[Without hesitation he should press down at 1 in Dia. 33.];W[lq];B[kp];W[kq];B[jp];W[iq];B[ip];W[hq];B[hp]C[ If While crawls with 2 and 4 and jumps out to 6, Black should keep pressing him down with 7 and 9. If he can link his wall to the handicap stone, he has the game won.])
+(;W[kp];B[pm]C[If White, not wanting to be pressed down, plays the knight's move at 1 in Dia. 34, Black 2 puts the lid on him. ];W[rm];B[ql];W[rl];B[qk]C[If he is good enough to play 3 and crawl with 5, Black 4 and 6 are sheer profit.])
+(;W[mo]C[10th Stride. Ignore the presence of forcing stones.
+
+Dia. 35 shows another joseki. ]N[10th Stride];B[mn];W[mp]C[White's contact play at 1 and connection at 3...];B[ln];W[oq]C[...are preparation for linking up at 5, but I don't see how it can be good to let Black extend to such an important point as 4.];B[pp];W[pq];B[qo];W[rp];B[jd]LB[nn:a]C[ After White 9 Black can occupy the handicap point on the upper side and get quite a good opening.
+
+What you have to beware of in this joseki is the cutting point at a. ]
+;W[nn]
+(;B[on];W[nm];B[om];W[nl];B[ol];W[nk]TR[no][op][pp][qo]C[If, when White cuts with 1 in Dia. 36, you try to save the four stones marked (•) and give atari at 2, then push out with 4 and 6, you lose the game.])
+(;B[nm]C[If, however, you do the opposite and give atari with 1 in Dia. 37, sacrificing the four stones marked <•>, you have won the game with one mighty effort.];W[on];B[om];W[pn];B[pm];W[qn];B[qm];W[rn]C[ Ignore the presence of forcing stones, and you will stay out of trouble.
+])))
+(;W[jq]C[If White answers Black's high kakari with a pincer move like the one in Dia. 38, Black may be puzzled.]
+(;B[qq]C[Many people hit under the white stone with Black 2,... ];W[rq];B[pq];W[ro];B[lq]C[...draw back to 4, then triumphantly extend to 6, but that makes things easy for White, who can extend himself to 7. ];W[gq]C[Of course this isn't bad for Black, but this negative way of playing is what White was hoping for, so it does not deserve any praise.])
+(;B[pn]C[Let's advance to a higher level and try to think of some way to make White's pincer attack ineffective. The knight's move at 2 in Dia. 39 is a good idea. ]
+(;W[oq]C[If White hits under at 3, Black runs along with 4,...];B[pp];W[pq];B[qo]C[...blocks at 6, ...];W[qq];B[np];W[mq];B[mp];W[lq]MA[iq][ip][jp][kp][kq]C[...and by White 11 the original pincer move at 1 has completely ceased to work. This same method works against a white pincer at any of the points marked x. ]
+)
+(;W[qn]C[If White makes the contact play at 3 in Dia. 40, Black need not mind answering with 4 and 6.
+];B[pm];W[qm];B[pl])))
+(;W[fq]C[11th Stride. First a pincer attack, then the knight’s move.
+
+We have studied White's two-space high pincer, knight's-move pincer and irregular pincers against the one-space high kakari. To summarize our findings against the two-space high pincer, make a one-point jump and look for a chance to attack; against the knight's-move pincer, make the diagonal play and set yourself up in the center; against the irregular pincers, try to find a way of making them ineffective.
+   Since I am leaving White's hitting under, hitting on top, etc. for the next chapter, what remains is the question of the proper responses when White answers Black’s high kakari by making a kakari against the handicap stone in the lower left corner. This is shown in Dia. 41. ];B[jp]C[Black's pincer move on the handicap point at 2 is thought to be the best way of dealing with this maneuver.
+];W[cn]C[White's double kakari at 3 is natural, and Black makes the ordinary diagonal move at 4. ];B[eo];W[cq];B[dq];W[cp];B[em]LB[dl:a][el:b]
+(;W[jd]LB[dl:a][el:b]C[After Black 8, White's invasion at 9 looks like the biggest point. If White makes the knight's move at a, Black should, of course, push straight ahead with b etc.
+];B[pn]C[After White 9, Black's knight's move at 10 becomes ideal. The pincer at 2 was what paved the road for Black 10 and made it effective.    ‘First a pincer attack, then the knight's move' is the general rule. Black should actually thank White for making the kakari at 1.
+    As you take each stride, chew on the meaning contained in the short space you have covered until you understand it. If you grasp only the surface form, there is no telling what kinds of mistakes you will make.])
+(;W[dl];B[el])))
+(;N[Problems]C[Black to play]
+(;AB[pp][bp][ep][eq][fp][dl][fl][de][df][cf][hd][kd][md][mf][oc][ob][pf][qg][qh][qj][pj]AW[ce][cd][cc][eb][nb][nc][nd][ne][nf][ng][pg][ph][lh][pk][nq][fq][gq][gp][fo][fn][dn]LB[cm:a][hl:b][kp:c][pn:d][jh:e]N[Problem 5]
+;N[Answer]LB[cm:a][hl:b][kp:c][pn:d][jh:e]C[A=2
+B=8
+C=4
+D=6
+E=10]
+(;B[cm]N[A=2]C[A: Looks like a good point, but threatens nothing. ];W[ih]C[It would not be pleasant to have White answer at p.
+])
+(;B[hl]N[B=8]MA[go]C[B: This feels big, since it aims both at cut at q and an attack on the white group in the upper right. ]
+(;W[hn];B[jh]C[If White defends at r, Black 1 makes a great continuation,... ])
+(;W[ih]C[but White will probably play p, so this is not as good as the correct answer.
+]))
+(;B[kp]N[C=4]C[C: The White group to the left is strong,...];W[no]MA[pn][kn]C[...and a white jump to s makes t and D miai. ]
+(;B[kn];W[pn]C[If Black runs out to t, White D, Black u, White v, Black 4, White w,...];B[qq];W[im];B[kl];W[jk]C[...and it looks as if White may be able to link his lower groups together while attacking.])
+(;B[pn];W[kn]))
+(;B[pn]N[D=6]MA[ok]C[D: The ordinary move, and perhaps good enough for a handicap game, but if Black is going to play here, he should really play x.];W[qq]C[ Black D makes White y a good reply.
+])
+(;B[jh]N[E=10]C[Black 1 builds up a territorial framework in the center while attacking the white group coming down from the upper right. ];W[lj];B[jj]C[If White runs with 2, Black chases him with 3, and the territorial framework begins to look like territoty. ];W[kl];B[il]C[Next White 4 makes Black 5 perfect.
+]))
+(;AE[dd]AB[pp][on][om][pj][qd][nc][of][pf][og][el][cl][bl][ak][bj][bi][ci][di][dg][cg][cf][bf][ce][de][dd][db][dc][eb][fb][hb][hc][ed][fd][gd][ge][hf][hg]AW[bk][ck][cj][dj][ej][ei][eh][fg][gf][fe][ee][bg][af][be][bd][cd][cc][cb][bb][ec][hd][he][ic][if][ih][qe][qf][pg][ph][oj][ol][pl][pm][dd][je]LB[hj:a][pn:b][jq:c][dq:d][kc:e]N[Problem 6]
+;N[Answer]LB[hj:a][pn:b][jq:c][dq:d][kc:e]C[A=4
+B=8
+C=10
+D=6
+E=2]
+(;B[hj]N[A=4];W[hh]MA[hk]C[A: White answers at p and Black loses the potential he had for moving out at p (H12) or making a forcing play at q (x).])
+(;B[pn]N[B=8];W[jq]C[B: A very big point, but it leaves White the invasion at 1.])
+(;B[jq]N[C=10]C[Black 1 takes the last remaining big point. Black can expect a large territory to either the right or the left, and should be able to hold his lead this way. If he lefts White invade at 1, the game becomes difficult. Black 1 is really the critical point.])
+(;B[dq]N[D=6]C[D: Another good point, but too tight. White will invade at 1 or r.]
+(;W[jq])
+(;W[kq]))
+(;B[kc]N[E=2]C[E: Black is aiming at the cut at 1 in the reference diagram,...]
+(;W[jq];B[id];W[ie];B[jd];W[ke]C[...but what with White's extension to 4, Black does not get all too much, certainly not enough to make E worth playing now.
+])
+(;W[kq]))
+(;B[hh]N[?!];W[hi];B[ig];W[jg]
+(;B[ii];W[jh];B[gi];W[hj];B[gh];W[gj])
+(;B[id];W[ie];B[jd];W[kd];B[jc];W[kc];B[jb];W[ke])))))

@@ -14,12 +14,12 @@
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
 | 1 | [delete.com](variant-01-Disk03-Classic/delete.com) | 709 | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 2 | [delete.com](variant-02-Stuff-01/delete.com) | 673 | не исследовано |
+| 3 | [delete.com](variant-03-ISDBASE1/delete.com) | 635 | не исследовано |
 | 4 | [delete.com](variant-04-TASiS-540/delete.com) | 709 | не исследовано |
-| 5 | нет сохранённых байтов | — | не исследовано |
-| 6 | нет сохранённых байтов | — | не исследовано |
-| 7 | нет сохранённых байтов | — | не исследовано |
+| 5 | [delete.com](variant-05-Classic-demo-utils/delete.com) | 2501 | не исследовано |
+| 6 | [delete.com](variant-06-Ilyasov-7/delete.com) | 618 | не исследовано |
+| 7 | [delete.com](variant-07-Ilyasov-9/delete.com) | 663 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

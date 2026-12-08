@@ -1,0 +1,114 @@
+(;SZ[19]
+(;B[pd]SZ[19];W[ed];B[oq];W[do];B[cd];W[nc];B[pf];W[cc];B[bc];W[dc];B[be];W[ic];B[dq]
+;W[qh];B[qk];W[oh];B[nf];W[fp];B[co];W[cp];B[dp];W[cq];B[cr];W[br];B[dr];W[bo]
+;B[cn];W[bn];B[cm];W[eo];B[bs];W[bq];B[gq];W[hp];B[ck];W[bm];B[bl];W[dl];B[cl]
+;W[am];B[fq];W[hq];B[gp];W[go];B[hr];W[ir];B[ho];W[gn];B[gs];W[io]C[Problem 23 Black to play
+   This problem is taken from a game between two amateur players. The joseki from White 18 to White 50 is a long and complicated one but well-known to most players. ];B[dg]C[After Black 51,... ]
+
+(;W[qp]C[...White plays kakari at 52 which is a very big point. However, there is still the bad aji of Black 47 left behind. How should Black take advantage of this aji?]TR[ho]N[PROBLEM 23];B[pi]N[ANSWER]C[Black should play kikashi at 1...];W[ph];B[ni]TR[ho]C[...followed by 3. This last move forces White to capture Black Q with 4. ];W[hn];B[nh]C[Next, Black plays 5 and White is in serious trouble on the upper right side.
+])
+(;W[hn]N[Correct]C[Instead of 52 in Problem 23, it is of the utmost importance that White capture with 1. ];B[qp]C[Of course, Black will make a shimari with 2, but this is unavoidable. The point 2 may be very large, but it is a rule of Go strategy that urgent points like 1 take precedence over big points like 2. A move like the capture of 1 must, as said before, be played as soon as possible.
+]))
+(;AB[cc][dd][fd][pd][qd][mc][dp][fp][mq][pp][qo]AW[cn][bd][cf][ci][qf][ph][ql]
+;W[hc]C[Problem 24 Black to play
+
+   Against the kakari of White 1, how should Black answer?
+]N[PROBLEM 24]
+(;B[jc]C[Clearly, the natural way for Black to play is to make a hasami on the upper side. However, the ikken basami of 1 in this answer, although severe, is not good.];W[he];B[ff]C[ The reason is that after the exchange of White 2 for Black 3, there is bad aji in the upper right corner...];W[oc]C[...and White can invade with 4, making life with the sequence to 12. 
+];B[od];W[nc]
+(;B[md];W[rc];B[rd];W[qb];B[mb];W[oa];B[nd])
+(;B[nd]C[Instead of 7 in Answer 24a, Black 7 here is also ineffective in preventing White from making life which is accomplished with 8 and 10.
+];W[mb];B[lc];W[qb]))
+(;B[kc]LB[oc:a]C[The correct answer is for Black to play niken basami with 1. ];W[he];B[ff]LB[oc:a]C[Now, after 3, White can no longer make a successful invasion at 'a'.
+];W[oc]C[If White should invade with 4, Black will play 5 and 7,...];B[od];W[nc];B[nd];W[mb]N[hane];B[lb]TR[kc]C[...but now after the hane of White 8, the osae of Black 9 is possible because of the presence of Black Q. This is the move which makes it impossible for White to live.
+]N[osae]
+))
+(;AB[pd][pp][dp];W[de];B[dc];W[fd];B[ce];W[cf];B[cd];W[bf];B[fb];W[gf];B[cm];W[gb]C[Problem 25 Black to play
+   In this three-stone handicap game, the sequence to 9 is joseki. In answer to White 9, Black plays ogeima with 10. In this game, White attached with 11 in order to confine Black to the corner. What is Black's correct response from the point of view of yose?
+]N[PROBLEM 25]
+
+(;B[fc]N[tsuki-atari];W[gc];B[ed];W[fe]C[The tsuki-atari of Black 1 looks like the most logical move, but it is not really so good because after White 4, there is bad aji left in the corner.
+];B[];W[bc]C[After the sequence in Answer 25a, White will play kikashi with 1 and Black must connect with 2. ];B[cc];W[eb]C[Next, White plays tsuke with 3. This move is yosu-miru and White's subsequent moves will depend on Black's response.
+]N[tsuke]
+(;B[ea]N[hane];W[ba];B[db];W[bd];B[be];W[ae];B[ca];W[bb];B[cb]C[If Black responds to 3 with the hane of 4, White will play the sequence from 5 to 11 and Black lives but with gote when he plays at 12.
+])
+(;B[bb]C[On the other hand, if Black plays at 4 in answer to 3, White will play elsewhere leaving the situation as is. ];W[]
+(;B[];W[ec]C[When the time is right he can capture two stones with 3 and 5, but this is gote and hence must be postponed until yose.
+];B[db];W[fa])
+(;B[ga]TR[eb]C[It should be noted that the presence of White @ prevents Black from making the hane of 1 since now White need only capture two stones with 2. If White @ were not present, Black 1 would be a good yose, ending with Black's sente.
+];W[ec]TR[eb])))
+(;B[eb]C[Hence, the correct answer to the tsuke of White @ is for Black simply to draw back to 1 and if White plays 2, he will end in gote. ];W[gc]TR[gb]C[Consequently, White should not rush to play a move like @ and should wait until a bit later in the game.
+]))
+(;AB[qd][pe][of][kc][ci][cf][df][cp][ep][op][pq][qp][qo]AW[po][pn][qn][pj][qg][qb][oc][md][fd][dd][ce][ck]
+;W[ic]TR[of][pe][qd]C[Problem 26 Black to play
+
+   White has just played hasami with ~ attacking the isolated Black stone on the upper side. When considering this problem, attention must be paid to the weakness of Black's three stones @. How should Black respond to White ~?
+]N[PROBLEM 26]
+(;B[pg]C[The kosumi-tsuke of Black 1 is the correct answer. ]N[kosumi-tsuke];W[qh]C[White is forced to respond with 2 and Black makes a living shape with 3. ];B[qf];W[jd]C[To secure these stones in this way is of prime importance. But now White plays kosumi with 4 which seems to take the territory on the upper side. How does Black continue?
+]N[kosumi];B[nc]C[After White 4, Black attaches with 5 followed by the hane of 7. ];W[nd];B[ob]N[hane];W[pc]C[The sequence continues to 11 with Black making life on the upper side. ];B[mc]
+;W[ld];B[jb]LB[od:a]C[Moreover, White must still worry about the bad aji of the cut at 'a'.
+])
+(;B[nc]C[If Black immediately tries to use the aji of @ and plays 1 and 3, after Black 5, White will play nobi with 6. ];W[nd];B[ob];W[pc];B[mc];W[qf]LB[od:a]C[Now Black's cut at 'a' is useless and furthermore, his three stones on the right side no longer have eye shape. This is an example of using aji too soon. Since it takes White two moves to eliminate the aji of Q, Black has time to secure his stones as in Answer 26a. Hence there is no need to rush to-save this stone. When utilizing aji, one must be patient.
+]N[nobi]))
+(;AB[pd][pp][dp];W[cd];B[ec];W[gc];B[cg]C[Problem 27  Black to play
+
+   In response to White 3, Black plays a counter hasami with 4. ];W[ed]C[Once again, White plays tsuke at 5... ]N[tsuke];B[dd];W[de];B[dc]
+(;W[fd]C[...and the sequence continues as in the joseki studied in Dia. 28 of Chapter 2. However, because of the presence of Black 4, White 9 is not a good move. How should Black take advantage of this mistake?]N[PROBLEM 27];B[ce]N[ANSWER]C[The correct way for Black to continue is to cut at 1. ]
+(;W[cc]C[If White resists with 2,... ];B[cb];W[bb]C[...4 and... ];B[db]
+(;W[ba]C[... and 6, Black can easily win the fight in the corner... ];B[be];W[bc];B[gb];W[hb];B[fb]LB[ea:a][ee:b][hc:c]C[...because after drawing back with 11, Black can make life by playing at 'a', or by cutting at both 'b' and 'c'.
+])
+(;W[be]N[ate]C[After the connection of Black 5, White can live in the corner by playing ate at 6,... ];B[cf];W[ba]N[sagari]C[...followed by the sagari of 8. ];B[ee];W[df];B[ef];W[dg];B[dh]C[However, Black's stones in the corner can easily escape by playing shicho with 9, 11 and 13.
+]))
+(;W[cf]C[It is also impossible for White to capture the Black stones in the corner by playing the sequence in this diagram. ];B[be];W[bf];B[df];W[ee];B[bg];W[bd];B[af];W[cb];B[cc];W[bc];B[bb];W[ab]
+;B[ba];W[ca];B[ad];W[aa];B[bb];W[ba];B[ae];W[eb];B[ac];W[db];B[bb]C[Up to Black 25, it turns out badly for White. 
+]))
+(;W[ee]N[Joseki]C[Instead of 9 in the problem diagram, the connection of 9 here is the correct procedure. The sequence up to White 15 is joseki.
+];B[fc];W[gd];B[cc];W[be];B[bc];W[gf]))
+(;AB[pd][dp];W[cd];B[qp];W[oq];B[ec];W[gc];B[cg];W[ed];B[dd];W[de];B[dc];W[fd]LB[ce:a]C[Problem 28 Black to play
+
+   The same joseki takes place in the upper left corner except that this is a two-stone handicap game instead of a three-stone one as before, Please consider the effect of White 3 on the joseki being played in the left corner. Should Black again play the cut at 'a'?
+]N[PROBLEM 28]
+
+(;B[ce]N[ANSWER]C[In this case, it is still alright for Black to cut at 1. ];W[cc];B[cb];W[bb];B[db];W[be];B[cf];W[fb];B[ee]TR[de];W[df];B[eg]N[kake]C[However, after 9, Black cannot capture White @ because the shicho is unfavorable. Consequently, Black plays kake with 11, followed by shibori with 13 and 15, utilizing his five stones in the corner as aji to make a thick wall. ]
+;W[ef];B[ff]N[shibori];W[fe];B[dg];W[ee];B[gf]LB[hb:a]C[Finally, Black plays nobi with 17 and even though the Black stones in the corner seem to be dead, they still have some aji, such as Black 'a' which threatens to revive them.
+]N[nobi])
+(;B[cc]C[Black 1 and 3 may seem like a good way, ...];W[be];B[bc];W[ck]TR[cg]C[...but now Black @ becomes nullified under the shadow of White's resulting wall and, after White 4, one gets the feeling that it has become a wasted move. In any event, this way of playing is on a very small scale when compared to the way in Answer 28a.
+]))
+(;AB[pd][pp][dp];W[cd];B[ec];W[hc];B[mc];W[dc];B[ed];W[df]C[Problem 29 Black to play
+
+   In this three-stone handicap fuseki, White attempts to make Black heavy by playing 5 and 7. How can Black make sabaki?
+]N[PROBLEM 29];B[ge]N[ANSWER]C[The keima of Black 1 is the correct answer. ]
+(;W[dh];B[id]N[kake]C[If White defends the left side with 2, Black will play kake with 3, severely pressing White's isolated stone on the upper side.
+])
+(;W[kc];B[ce]N[tsuke-koshi]C[In response to Black 1, if White defends the upper side by extending to 2, there is some bad aji in the upper left corner which Black can exploit by playing tsuke-koshi with 3. ];W[de];B[dd]N[sashi-komi]
+(;W[be]C[If White continues with the sequence to 8, Black can take the corner with 7 and 9.
+];B[cc];W[cf];B[bc])
+(;W[cc]C[In answer to the sashi-komi of Black 5, White would probably resist by connecting at 6. ];B[cf];W[cg];B[bg];W[dg];B[bh]C[In this case, Black will play 7, 9 and 11, after which White secures the corner with the sequence to 18. ];W[bd];B[be];W[ae];B[bf];W[eb];B[fb]
+;W[da];B[di]C[Finally, Black makes good shape on the left side by playing 19. Now, White has four stones drifting in the center and Black can be satisfied with this result.
+]))
+(;W[he]N[tsuke]C[There is also the tsuke of White 2. ]
+(;B[hd]N[hane-komi]C[In this case, the hane-komi of Black 3 is the proper procedure. ];W[id];B[gd]
+(;W[ie]C[If White connects with 6, Black easily makes life with 7 and 9. ];B[ic];W[jc];B[ib]LB[ce:a][hf:b]C[Besides, White's aji in the corner is still bad and Black can aim to play at 'a'. ])
+(;W[ic];B[hf]C[On the other hand, if White connects at 7 with his move 6, Black will play kikashi at 'b' followed by the tsuke of 'a'. 
+];W[ie];B[ce]))
+(;B[hf]C[It is bad for Black to reply to the tsuke of White 2 with a simple hane at 3. ];W[ie];B[gf];W[dh]C[After Black connects at 5, White can defend at 6 and Black's stones are still heavy.
+])))
+(;AB[pd][dp];W[cd];B[pq];W[po];B[ec];W[hc];B[mc];W[ed]C[Problem 30 Black to play
+
+   This fuseki is similar to the one in Problem 29. However, in this case, it is a two-stone game and White has played tsuke at 7. How should Black answer? Be sure to consider the effect of White 3 in relation to the shicho which can develop in the upper left corner.]N[PROBLEM 30]
+(;B[fd]N[ANSWER]C[Answer 30a Correct 
+Black should answer with the hane of 1. ];W[fc]C[Because of the presence of @, White can cut with 2. ];B[gc];W[fb];B[dd];W[ee];B[de];W[dc];B[ef]C[The sequence continues up to White 8 at which time the ate of Black 9 becomes an important kikashi. ]
+(;W[fe];B[cc];W[eb];B[ce]C[After this, Black plays 11 and with the sequence up to 17,... ]
+(;W[df];B[bd];W[dg]C[...Black takes the corner while White has thickness. However, Black Q nullifies this thickness to some extent so Black should be satisfied with this result. Besides, there is still some aji left in Black's stone at 9.
+])
+(;W[cb]C[Answer 30c
+White could also play at 14 in answer to Black 13. ];B[bd]LB[df:a]C[This reduces the size of Black's corner area but, after Black captures at 15, White can no longer cut at 'a'.
+]))
+(;W[eb]C[Answer 30b
+In response to Black 9, if White captures Q with 10,... ];B[fe];W[ec];B[ff]LB[gb:a][ce:b][df:c][dg:d]C[...Black will play 11 and 13, after which he can aim at 'a' to make thickness along the upper side. However, if White plays at 'a'. Black will play kikashi at 'b' and then play elsewhere. Now, if White cuts at 'c'. Black will sacrifice three stones and make thickness along the upper right side beginning with the ate at 'd'.];W[gb];B[ce];W[bd];B[];W[df]
+;B[dg];W[cf];B[cg];W[be]))
+(;B[dd]N[hane-komi]TR[po]C[Answer 30d
+Because of the presence of (c), Black can't play the hane-komi of 1. ];W[dc];B[de];W[cc]LB[fd:a]C[After White connects at 4, the shicho at 'a' is unfavorable for Black. ])
+(;B[dc]N[nobi]C[Answer 30e
+If Black plays nobi at 1, White will reply by connecting at 2. Up to 9, Black gets the corner but is completely confined by White's thick wall. In addition, White has sente.
+];W[dd];B[gc];W[gd];B[fc];W[hd];B[cc];W[bd];B[bc])))

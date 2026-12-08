@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [new_cats.com](variant-01-Disk03-Classic/new_cats.com) | 814 | не исследовано |
 | 2 | [new_cats.com](variant-02-TASiS-540/new_cats.com) | 797 | не исследовано |
 | 3 | [new_cats.com](variant-03-Chic-501/new_cats.com) | 797 | не исследовано |
 

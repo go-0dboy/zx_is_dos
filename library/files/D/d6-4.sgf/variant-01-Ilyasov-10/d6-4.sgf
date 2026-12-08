@@ -1,0 +1,4 @@
+(;AB[pd][pp][dp][dd]SZ[19];W[nq];B[pn];W[pr];B[qq];W[kq];B[jc];W[qf];B[nd];W[]C[  Consider the situation in the upper right corner. It is Black's turn to play. How should he prevent White from making sabaki?]
+
+(;B[qe]N[kosumi-tsuke]C[   The kosumi-tsuke of Black 1 forces White to play tachi with 2. ];W[pf]N[tachi]LB[qj:a][pj:b]C[From this formation, White, in order to make an ideal shape, would like to play at either 'a' or 'b'. ];B[qi]C[However, it is Black's turn to play and he attacks with a severe hasami at 3. With this move, the two White stones take on a heavy shape and cannot easily make eyes.]N[hasami])
+(;B[qi]C[   However, if Back reverses the order of moves and plays at 1 first, ];W[qd]C[White can expand his corner by playing sabaki with 2, 4, 6 and 8. ];B[qc];W[rc];B[rb];W[rd];B[pc];W[sb];B[ra];W[of]C[Playing in this way, White can get at least one eye after which he can run away lightly into the center with 10.]))

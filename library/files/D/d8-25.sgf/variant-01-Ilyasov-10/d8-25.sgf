@@ -1,0 +1,14 @@
+(;C[   As seen from the above examples, there are many ways to play yosu-miru. There are also many ways to respond to such a move. The choice of a yosu-miru move or a response may depend on the circumstances but it often depends on the temperament or style of an individual player.  It is really impossible to judge whether moves such as these are good or bad. However, there are tactical situations where a yosu-miru type move is the only recourse by which to obtain a satisfactory result. Here is an example.
+
+Dia. 25
+   White has played tsume with 1 which threatens to invade the Black formation at 'at. How should Black defend against this move?]SZ[19];AB[pd][pc][ne][qi][oi][de][df][cf][cj][jq][jo][lp][mp][mo][on][pp][qp]AW[ce][cd][dc][ed][kc][nc][qk][ok][mk][qn][mn][ln][lo][gq][dq][cn]
+;W[cl]LB[ch:a]C[Dia. 25
+   White has played tsume with 1 which threatens to invade the Black formation at 'a'. How should Black defend against this move?]N[tsume]
+(;B[dd]LB[ec:a][cc:b]C[   Black should play the sashikomi (insertion) of 2 in response to the tsume of White 1. White must now connect at either 'a' or 'b'.
+]N[sashikomi]
+(;W[ec]C[   In answer to Black 2, if White connects at 3,... ];B[cc]N[B cuts]C[...Black will cut at 4... ];W[bc];B[cb]C[...and after White 5, descend to 6.];W[bb]N[osae]C[ White must play osae with 7... ];B[bf]C[...and now Black can utilize the aji of his stones 4 and 6 by playing 8 with sente... ];W[ad]N[kaketsugi]C[...forcing White to defend with the kaketsugi of 9. ]
+(;B[ae];W[bd]LB[ch:a]C[Because of his stone at 8, Black need no longer worry about an invasion at 'a' and can proceed to play another big point.])
+(;B[];W[ch]C[   The presence of Black 9 makes the invasion of White 1 meaningless. ];B[ci]N[tsuki-atari]C[Black plays tsuki-atari with 2... ];W[dh];B[bh]C[...and easily connects underneath with 4.]))
+(;W[cc]C[   The other possibility is for White to play 3 in response to Black 2.];B[ej]LB[ec:a][gc:b][ic:c]C[ In this case, Black will simply defend his formation by jumping to 4 leaving behind the aji of a cut at 'a'. This aji will be annoying to White when Black invades the upper side. Depending on the circumstances Black may choose to begin this invasion by playing 'b' or 'c'.]))
+(;B[ic]TR[cl]C[   If Black plays 1 in response to White @,... ];W[ch]C[...White will invade with 2 immediately... ];B[dh];W[bh];B[di];W[bf]LB[dd:a][ec:b]C[...and after Black 3 and 5, it is White who connects underneath with 6, leaving the Black stones drifting without eyes in the center. If Black now plays sashikomi with 'a', White will connect at 'b' and Black has no aji to exploit.]N[sashikomi];B[dd];W[ec]
+))

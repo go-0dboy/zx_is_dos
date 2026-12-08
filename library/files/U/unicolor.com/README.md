@@ -9,12 +9,12 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 1 | [unicolor.com](variant-01-Disk03-Classic/unicolor.com) | 2016 | не исследовано |
+| 2 | [unicolor.com](variant-02-Stuff-01/unicolor.com) | 1923 | не исследовано |
+| 3 | [unicolor.com](variant-03-TASiS-540/unicolor.com) | 2016 | не исследовано |
 | 4 | [unicolor.com](variant-04-Chic-501/unicolor.com) | 2016 | не исследовано |
 | 5 | [unicolor.com](variant-05-TASiS-541-Evo/unicolor.com) | 2016 | не исследовано |
-| 6 | нет сохранённых байтов | — | не исследовано |
+| 6 | [unicolor.com](variant-06-Ilyasov-7/unicolor.com) | 1923 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

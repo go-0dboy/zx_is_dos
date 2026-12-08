@@ -10,7 +10,7 @@
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
 | 1 | [viewtune.com](variant-01-Disk03-Classic/viewtune.com) | 933 | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
+| 2 | [viewtune.com](variant-02-Stuff-01/viewtune.com) | 996 | не исследовано |
 | 3 | [viewtune.com](variant-03-TASiS-540/viewtune.com) | 996 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic

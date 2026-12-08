@@ -1,0 +1,64 @@
+(;C[CHAPTER 5
+
+We are ready to put the finishing touches on out study of Black's one-space high kakari against a white stone on the three-four point.
+];AB[pd][dp][dd]C[Figure 1 show's a game in which I took three stones against a student professional. At first glance it looks very ordinary, but it exhibits the guaranteed three-stone winning strategy of pushing hard and building up your own power, always with some concealed aim, as we shall see.];W[qp];B[op];W[oq]C[1st Stride. Don't let the enemy play both stones of a miai
+
+White 3 and 5 are a favorite joseki among professionals. Territorial players like Rin Kaiho in particular seem to use this joseki in almost all circumstances. It ends with Black 8.
+]N[1st Stride];B[nq];W[pq];B[np];W[po];B[jp];W[cn]
+;B[fp];W[cj]C[White played 9 and extended to 11, leaving the san-ren-sei at 12 for me to take. ];B[jd];W[qf];B[nd]
+(;W[pi]C[Next came White 13 and 15 on the right side, and now there was a point on the board too important to be missed.
+];B[nm]C[That was the two-point jump to Black 16. Black 16 and an extension in the direction of White 15 can be thought of as miai.];W[fc];B[ec];W[fd];B[df]
+(;W[hd]C[2nd Stride. Descent, threatening to cap.
+
+While 21 may be a narrow extension, but it is probably the best move. ]N[2nd Stride];B[eb]C[Even after White has defended at 21, descending to Black 22 is a good move. If you always just attack, your opponent may be able to slip away, leaving you empty-handed. If you attack while taking actual profit, you need not fear this happening.]
+(;W[gg]LB[lc:a][ld:b][pl:c][hf:d]C[White 23 was an excellent move, giving White lots of reserve and leaving the invasion at a or b for later. If White omitted 23 in order to get to c on the right side ahead of Black, he would face a strong capping attack at d, as in Dia. 4.
+];B[bp]C[3rd Stride. Welcome the link-up on the second line.
+
+Black's closing the corner at 24 was a good, big move. ]N[3rd Stride];W[lr]C[White's placement on the second line at 25 is one of the stronger player's standard techniques, and perhaps most of my readers have come to grief over it at one time or another.]
+(;B[lq]C[After thinking a little, I pressed on top of the White stone with Black 26. ];W[kq]C[White haned at 27...];B[kp]
+(;W[mq];B[lp];W[nr]C[...and linked up with 31,...];B[mp];W[mr];B[jq]C[...but I gave atari at 32 and 34 and felt quite satisfied.
+
+Try laying out the moves up to Black 34 on the go board, then stand back and take a look at them. I think you will agree that Black's thickness is quite powerful. It is worth much more than the small amount of profit White has gotten.
+    For that reason, I was perfectly willing to play along with White in this sequence. He took profit but gave me thickness, which was to prove costly to him later.
+When White makes his placement at 25, he may look as if he wants to link up, but he is actually hoping that Black will stop him. If Black does not stop him and start fighting, the game will not get complicated.
+   The weaker player, convinced that his opponent is trying to link up, puts forth an unnecessary show of strength, with sad consequences. Try to maintain a detached view, and do not fall into this psychological trap. Welcome the link-up on the second line.
+   Of course there are exceptions to this rule, and when you cannot permit White to link up, fearlessly challenge him to a fight.];W[pl];B[ch]LB[qk:a]C[White 35 and Black 36 could be called miai. White 35 at 36 would have been a good move, but then I would have invaded at a. White's jump to 37 was unavoidable to protect his weakness.]
+(;W[ej]LB[qk:a][lc:b][cl:c][ld:d][jf:e]C[If White invaded the upper side at b instead of playing 37, Black could attach 2 in Dia. 10 to his stone. Even after 7, White's territory is still open at the edge, therefore not worth much, and after being bombed by Black c, the left side looks untenable.]
+(;B[ic]C[4th Stride. Combine offense and defense.
+
+There were now two good points on the board, neither any worse than the other. I chose the diagonal play at 38. This prevented the white invasion outlined in the last figure, and glared at the weakness of the white stones to the left. It also gave me the link-up at a for use in possible emergencies.]N[4th Stride]LB[gb:a];W[qc]C[There was no choice about White 39. If White had let me make both the diagonal move at 38 and the one-point jump down to 41, there would have been no place left for him to start a fight.];B[qd];W[rd]
+(;B[pc]C[The diagonal play aims to attack, the one-point jump aims to invade. Offense and defense - try to master moves that aim at two or more different things. If you play a move that has only one aim, the enemy can usually thwart it easily, but if your move has two or more aims, it will not be so easy for him to handle. If you can learn to use these kinds of moves, the middle game fighting should become much easier for you.];W[rb];B[qb];W[rc];B[qe];W[re];B[pf];W[qg];B[jf]LB[gb:a][qh:b][gi:c][cl:d]C[I made some simple forcing plays from Black 44 to 48, then jumped out to 50. This enlarged my own territory while threatening a capping play at c or some such move that would cut White directly in two. ]
+;W[gj]C[White could probably not help defending at 51. ];B[em]LB[gb:a][qh:b][gi:c][cl:d]C[Black 52 was another dual-purpose move, enlarging my territorial framework on the lower side while threatening to invade the left side at d.];C[Here White simply resigned. Let's estimate the score and see whether this was appropriate.
+   White's territory: 50 points on the right side; 10 points on the left side, assuming he makes his next move there; total, 60 points. Black's territory: at least 20 points on the upper side; 20 points in the upper left corner; 30 points on the lower side; total, 70 points. Add on to that 10 points or more that Black is going to get in the center, and you have a wide margin.
+    You do not have to get fancy to win at handicap go. Just keep making thick, multi-purpose moves and maintain a steady pressure on White.]
+(;W[kr]C[Finally, let's compute the value of the two largest endgame plays on the board. One is White's connection at 1 in Dia. 15. Assuming the sequence up to Black 6 and comparing it with what would happen if Black captured the white stone, Black's territory has decreased by six points and White's has increased by three Points, making this a nine-point endgame play.];B[jr];W[js];B[is];W[ks];B[ir])
+(;W[pb];B[ob];W[qa];B[]C[If White cuts and captures with 1 and 3 in Dia. 16, Black will not reply. ];W[oa];B[nb];W[na];B[ma];W[pa];B[mb]C[Assuming the continuation up to Black 10 and comparing it with Black's connecting at 1, we get a difference of twelve points or a little less, but this is gote for White, so Dia. 15 is bigger.
+]))
+(;B[re]C[This was not the time to cut White off with Black 1 in Dia. 11. ];W[rc];B[qe];W[ob]TR[ic]C[If White were allowed to spoil the corner with the sequence up to 6, Black @ would cease to work. Next let's investigate the invasion at b that a black one-point jump down to 41 would have aimed at.]))
+(;B[rd]MA[qh]C[The other good move was the one-point jump down to Black 41. Needless to say, this would aim at a follow-up invasion at x. The choice was a matter of taste, but what both moves had in common was that neither was a purely offensive or defensive move; both combined offense with defense.];W[]C[Next let's investigate the invasion at b that a black one-point jump down to 41 would have aimed at.];B[qh]
+(;W[ph]C[If White presses from above with 4 in Dia. 12, Black can reply with the sequence up to 9, stealing territory from White and making it into territory for himself, which is quite good.];B[qg];W[pg];B[rf];W[qi];B[pf]C[ White's way of playing here is too direct.
+])
+(;W[qi]C[It looks better for White to press from the side, at 2 in Dia. 13.]
+(;B[qg]C[ Black's head-on contact play at 3 is important. ])
+(;B[ph]C[Many players seem happy to press at 1 in Dia. 14 and turn in at 3 when White makes the hane at 2, ...];W[oh];B[pg];W[rh];B[rg];W[ri];B[qg]C[...but the sequence up to Black 7 leaves them with bad shape. Don't you do this. Such a small territorial gain as this can hardly be called profit. Rather, it should be called loss, because it makes White stronger.]))))
+(;W[lc]C[If White invaded the upper side at b instead of playing 37,...];B[ld]C[...Black could attach 2 in Dia. 10 to his stone. ];W[kc];B[kd];W[jc];B[mc];W[id];B[cl]C[Even after 7, White's territory is still open at the edge, therefore not worth much, and after being bombed by Black c, the left side looks untenable.])
+(;W[ld];B[jf]C[Another possibility would be the high invasion at d, but Black could jump out to e and fight well enough.
+]))
+(;W[jq]C[At 29, it looks as if White can crawl forward to 1 in Dia. 9... ];B[iq];W[ir];B[hr]C[...but Black can stop him with the double hane at 2 and 4. ];W[jr];B[hq];W[mq];B[lp];W[nr];B[mp];W[mr]C[White seems to make a lot of profit, but he gets it in gote, so it is pretty small.
+]))
+(;B[mr]C[Let's study Black's answers to White 25. The move one sees most often is the diagonal contact play at 1 in Dia. 5, which denies White his connection to the right. ];W[lp];B[ko];W[iq]C[After White jumps up to 2 and plays 4, however, chances are that he is going to be able to take care of himself.
+])
+(;B[kq]C[Next there is Black's diagonal play at 1 in Dia. 6. ]
+(;W[nr];B[kr]C[If White links up at 2 and lets Black play 3, there is no cause for complaint, but White is not likely to obey orders like this.
+]N[Dia.6])
+(;W[iq]C[A strong player would probably tickle his opponent with White 1 in Dia. 7. ]
+(;B[kr];W[ho]C[If he were cut off by Black 2, he could come out at 3, and Black would have little chance of catching him.])
+(;B[ip];W[kr]C[If Black compromises with 1 in Dia. 8 on the next page, however, White crawls forward to 2 and Black loses a fair amount of territory. Compare this with Dia. 6.
+];B[jq];W[jr];B[hq];W[nr]))))
+(;W[pl];B[hf];W[ie]C[White can get out with 2 in Dia. 4,...];B[ld];W[if];B[hh]C[...but Black first defends at 3, then jumps out to 5. ];W[ke];B[kd];W[jh]C[White peeps at 6 and makes the knight's move to 8,...];B[ij]C[...but Black 9 continues an attack that is flowing as naturally as water downhill. If this happened, Black's power on the lower side would start to work to its fullest, and the game would probably be over quickly. The descent to 22 looks like a slow move, but it prepares for a lightning-like attack.
+];C[The real way to attack is not to brandish a sword above your opponent's head and threaten to kill him. The real way to attack is more solid and stable, like this. Develop the power to strangle your opponents slowly and pay them back for the hard times they have been giving you.
+]))
+(;W[pl];B[hd]C[Without it, Black 1 in Dia. 3 hits the key point.];W[ff];B[eb]C[ If White jumps out to 2, the trick is to descend to Black 3, so as not to let him shift into the three-three point, and make a large-scale attack.]))
+(;W[nn]
+(;B[qj]C[At White 15 it would be nice to develop upward with White 1 in Dia. 1, but then Black would invade below the handicap point at 2. Black must absolutely not overlook: the invasion at 2 and let White build up the right side with @ in Dia. 2. That would give him the best formation he could possibly hope for.])
+(;B[cg];W[pi]C['Don't let the enemy play both stones of a miai’ applies not only to the opening, but to life and death, the endgame - everything. The reverse of it is 'play both stones'. If you can devise sequences in which your opponent has to look on while you take both points when he was sure that he would get one, you are playing at a high level.])))

@@ -10,7 +10,7 @@
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
 | 1 | [copytune.com](variant-01-Disk03-Classic/copytune.com) | 1011 | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
+| 2 | [copytune.com](variant-02-Stuff-01/copytune.com) | 2226 | не исследовано |
 | 3 | [copytune.com](variant-03-TASiS-540/copytune.com) | 1011 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic

@@ -1,0 +1,84 @@
+(;SZ[19]
+(;AB[dd][pd][pp][dp]W[cf];B[fd];W[cn];B[fp];W[dj];B[qj];W[nc];B[jc];W[qf];B[oe]
+;W[qc];B[pc];W[qd];B[pg];W[je]N[Problem 48]C[In this four-stone handicap game, Black makes a wall with 10, 12 and 14. Again White strikes at the vital point with the boshi of 15. How should Black respond to this move?
+]
+(;B[hd]C[The keima of Black 1 is again the correct answer. There is a proverb which says, "Always play keima against boshi." ]
+(;W[kc]
+(;B[jd]C[If White attaches with 2, Black will play 3 and 5 utilizing his wall on the right side to isolate the three White stones on the upper side. ];W[kd];B[ke]LB[ob:a][pb:b]C[It should be noted that if White tries to make eyes by playing at 'a', the sagari of Black 'b' has an effect on the life of the White group in the upper right corner.
+];W[ob];B[pb])
+(;B[kb]C[Black 3 in answer to 2 allows White to make life with the sequence to 10.
+]N[hane];W[jb];B[ib];W[jd];B[ic];W[lb];B[ja];W[ld]))
+(;W[ld]N[keima]C[When White plays the keima of 2 he aims to attack the Black stones on the right. ];B[qg];W[rf];B[ng]C[Consequently, Black must make sabaki with 3 and 5. ];W[jd];B[ic];W[kc]LB[pb:a][rb:b][mb:c]C[White is now forced to make good shape with 6 and 8 after which Black secures the upper left corner with 9. Later, Black can descend to 'a' threatening to kill the White stones in the upper right corner by playing at 'b' or to deprive the White group on the upper side of eyes by playing at 'c'.
+]))
+(;B[ld]C[The keima of Black 1 on this side must be rejected for the same reasons as in Answer 47b. ]N[keima];W[ic]LB[pb:a]C[After the tsuke of 2 it is too easy for White to make sabaki on the left. Also, there remains the hane of Black 'a' as aji and Black's shape will be korigatachi.
+]N[tsuke]))
+(;AB[pd][pj][pm][pn][po][pp][pq][oq][or][jp][fq][ci]AW[dd][jd][dp][dn][qm][qn][qp][qq][qr][pr][nq]
+;W[kn]N[Problem 49]C[How should Black respond to the keima keshi of White 1?
+]
+(;B[jn]N[ANSWER]C[The correct answer is for Black to attach at 1. ]
+(;W[jm];B[km]C[The hane of White 2 is natural, but after the cut of Black 3, White has no really good continuation. ];W[jo];B[in]C[When White plays 4, Black extends to 5.];W[ln]C[ Now, in order to defend against the Black ate at 'a', White must extend to 6...]LB[ko:a];B[io]LB[ko:a][lm:b]C[...and after 7, Black threatens to play at 'b'. It should be noted that with respect to 2 and 3, all shicho favor Black.
+])
+(;W[jo]N[hane-komi]C[If White plays the hane-komi of 2 in response to Black 1,... ];B[io];W[ko];B[kp];W[km]N[nobi]C[...he cannot avoid playing nobi at 6 after Black 3 and 5. ];B[in]C[Finally, Black connects at 7 and White's stones are heavy and drifting in the center. ]))
+(;B[lo]N[keima]TR[kn]C[Answer 49c
+If Black answers with the keima of 1, White @ becomes kikashi. ];W[hq]N[uchikomi]C[Next, White will play uchikomi at 2 making life with the sequence up to 10. ];B[hp];W[ip];B[io];W[iq];B[gp];W[jq];B[kp];W[lr]C[This result is very bad for Black and so he has no choice but to play as in Answer 49a or 49b.
+]
+))
+(;AB[dc][dd][fd][fe][pd][pb][qf][dp][cm][iq][pp][qp][np][on][pn][nm][nl][nk][oj][pk][ni]AW[ec][fc][gd][cf][ck][nc][oh][ph][qh][oi][pj][qi][ol][om][pm][ql][qn][qo]
+;W[ho];B[gp]N[keima]C[In response to White 1, Black plays keima with 2.];W[mp]N[Problem 50]C[ Next, White tries to make sabaki by attaching at 3. How can Black utilize his thick wall to prevent White from carrying out his plans?
+]
+(;B[kp]C[The correct answer is for Black to play the keima of 1. This is the vital point for both players. Now there is no way for White to make sabaki or to escape. The sequence to Black 7 shows one variation.
+]N[keima];W[nq];B[oq];W[mn];B[lo];W[mo];B[lm])
+(;B[mq]C[It is bad for Black to play hane at 1.]N[hane];W[lq]C[ After 2, there is no way for Black to prevent White from making sabaki.
+])
+(;B[mo]N[hane]C[If Black plays hane from above with 1, White easily makes sabaki with the sequence to 6.];W[nq];B[oq];W[no];B[op];W[kp]TR[ho]C[ It should be noticed that @ will be of use when White is escaping. 
+])
+(;B[nq]C[If Black descends with 1, White @ becomes kikashi and White immediately lumps to 2.];W[kp]C[ Black will not be able to capture these White stones and so Black's wall is rendered useless. The lesson that should be learned from this example is that when one is strong in one part of the board, he should not become embroiled in a fight because his opponent will easily be able to make sabaki. In Answer 50a, Black hit White's vital point of sabaki before he could execute his kikashi. Black, however, was able to do this because of his stable formation in this part of the board which rendered White's subsequent kikashi useless.]))
+(;B[cp];W[pp];B[qd];W[dc];B[eq];W[od];B[mc];W[qc];B[pc];W[pd];B[oc];W[nc];B[nd]
+;W[nb];B[qb];W[rc];B[ob];W[qe];B[mb];W[ne];B[md];W[cf];B[qn];W[qk];B[qq];W[qp]
+;B[pq];W[op];B[rp];W[ro];B[rq];W[qo];B[nq];W[mo];B[mq];W[lp]N[Problem 51]C[In this fuseki, up to 34, White has mapped out a large prospective territory on the right side. However, the kosumi of White 36 is a lukewarm move and not really to the point. How should Black play to make sabaki on the right?
+]
+(;B[ok]N[boshi]C[The boshi of Black 1 is just the right point.];W[pi]N[keima];B[on]C[ When White plays keima with 2, Black plays kikashi with 3 forcing White to defend with 4. ];W[no];B[rn]LB[so:a][ql:b]C[After Black 5, White's stones on the lower right have become heavy while Black has made sabaki, being able to connect at either 'a' or form eyes by attaching at 'b'.
+])
+(;B[pj]N[katatsuki]C[The katatsuki of Black 1 is not a very good move. ];W[qj];B[pi];W[ol];B[qi];W[of]C[After the sequence to Black 5, White defends his weak point with the kaketsugi of 6 and it is now Black whose stones have become heavy.
+]N[kaketsugi]))
+(;B[qd];W[cd];B[pq];W[oc];B[cp];W[po];B[mc];W[ne];B[qg];W[pf];B[qf];W[qc];B[rc]
+;W[pd];B[qe];W[ld]N[Problem 52]C[White has just played 16. How should Black deal with the upper side?
+]
+(;B[ic]LB[lc:a][ec:b]C[The correct answer is Black 1. Now the points 'a' and 'b' are miai.
+]
+(;W[fc]N[shimari];B[lc]C[In response to Black 1, if White makes a shimari with 2, Black will play at 3 securing a position for himself on the upper side
+])
+(;W[lc];B[ec]C[On the other hand, if White blocks with 2, Black will play kakari at 3 and under these circumstances it will be satisfactory for him.
+]N[kakari]))
+(;B[ec]N[kakari];W[ic]C[An immediate kakari with Black 1 is not good since it allows White to play hasami with 2.
+]N[hasami])
+(;B[kc]C[In certain cases, Black 1 is a way to make a light shape. However, here it is not a good move. ];W[hc]C[White plays tsume with 2...]N[tsume];B[kd];W[ed]C[...and after Black 3, White makes an ideal formation on the upper left side. Furthermore, Black's position still has many weaknesses which can be attacked later.
+]))
+(;AB[pj][qj][pd][pp][pq][qq][rr][oo][np][jp][jd][nd][qo]AW[qf][qp][rp][rq][po][pn][qn][ql]
+;W[qd];B[qc];W[rc]N[Problem 53]C[White plays ni-dan bane with 1 and 3. Taking the situation on the right side into account, how should Black respond? 
+]
+(;B[pc]N[joseki]C[Black 1 is joseki,...];W[re]TR[pj][qj]C[...but after White plays at 2, Black's two stones at have become isolated and are heavy. Hence, Black 1 must be rejected.
+])
+(;B[qe]N[ate];W[rd];B[re]C[In this case, the ate of 1 followed by 3 are Black's best moves. ];W[pe];B[rf]C[After White cuts at 4, Black continues by securing the right side with 5, 7 and 9. ];W[pf];B[qg];W[pg];B[qh]
+(;W[od]N[ate]C[Next, White plays ate with 10 ...];B[pc];W[oc];B[ob];W[nc];B[nb];W[mc];B[rb]C[..and with the sequence to 17, Black secures almost twenty-five points in the upper right while White gets thickness. However, this thickness is really not so influential in this position.
+])
+(;W[pc]C[Instead of 10 in Answer 53b, it would also be possible for White to take the corner with 10 and 12. ];B[od];W[pb];B[og]C[However, with 13 Black captures four White stones making an immense outside thickness while White is confined to a small life in the corner. This result is even more unbearable than the one in Answer 53b.
+])))
+(;AB[dp][pp][pd][dd][dn][dj][pj][pl][qm][oj][oi][fd][ic][kd][ld][mc][nc][nd][od][pc][qe][re][ne][nf][mf]AW[fq][lq][cf][pi][qi][qj][qk][pf][qf][rf][qc][pb][ob][oc][nb][mb][lc][kc][me]
+;W[cd];B[cc];W[bc]N[Problem 54]C[As in Problem 53, White again plays ni-dan bane with 1 and 3. Should Black respond in the same way as in Problem 53? 
+]
+(;B[ce]C[Black 1 and 3 are again the correct answer. ];W[bd];B[be]
+(;W[de];B[bf];W[df];B[cg];W[dg];B[ch];W[ed];B[dc];W[ec];B[eb];W[fc];B[fb];W[gc]
+;B[bb]C[If the sequence continues up to Black 17, the White wall on the left and the Black wall on the right cancel each other out while Black still retains the corner profit.
+])
+(;W[dc]C[If White decides to take the corner with 4,...];B[de];W[db]C[...Black will connect with 5 and after White plays 6, Black has sente as well as an enormous sphere of influence in the center of the board. There can be no doubt that this result is quite favorable for Black.
+]))
+(;B[dc];W[be]C[Suppose that Black @ is exchanged for White @. Later there is the sequence from White 1 through Black 8. ];B[];W[jc];B[id];W[jd];B[je];W[ib];B[hb];W[jb];B[gc]C[Since White ends with sente, these moves may be considered his option. When we look at the resulting position Black's area on the upper side is small and overconcentrated; in other words, korigatachi. So considering this, the sequence in Answer 54a is the best choice.
+]))
+(;AB[dd][de][df][dg][dh][ec][fb][ei][dj][dk][fj][jc][je][pd][pp][dp]AW[cc][cd][ce][cg][ch][ci][cj][di][gb][fc][hc][fe][he]C[This problem is taken from a game between Honinbo Shusai, the 21st Honinbo, and Kitani Minoru (now 9-Dan) when he was a young boy.]
+;W[fh]LB[eh:a]N[Problem 55]C[ White (played by Shusai) has just made a nozoki with 1. Is this move kikashi, forcing Black to connect at 'a'? If not, how should Black answer this move? ]
+(;B[eh];W[lc]TR[fh]C[If Black connects at 1, then White @ becomes kikashi. Next White invades with 2 starting a fight along the upper side.
+])
+(;B[fg]C[In the actual game, Black attached at 1 and this was a very good move. ];W[jf]C[White plays kikashi with 2 after which Black sacrifices his stone at @ with the shibori sequence to 9. ]TR[ei];B[ke];W[eh];B[gh];W[fi];B[gi];W[ej];B[eg];W[ei];B[if]
+;W[eb]C[Finally, when Black plays II, White must play 12 ending in gote and Black is left with thickness throughout the center of the board. This result is clearly superior to that of Answer 55a.
+])))

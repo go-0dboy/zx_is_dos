@@ -1,0 +1,113 @@
+(;C[   PART II  Problems and Answers
+        
+   In order to improve one's skill in Go, the first step is to understand the tactical and strategic principles of the game. The next step, and perhaps the most difficult, is to put those principles into practice. This is the experience phase. Playing games is, of course, one way to gain experience in utilizing Go principles. However, without the guidance of a professional teacher, the student often reaches a plateau beyond which it is almost impossible to progress. Fortunately, there is another way to obtain experience; to study problems in which the student can utilize Go principles, The problems in this section all utilize the concepts introduced in Part I and by trying to solve them, the reader can accustom himself to the kind of thinking involved and hopefully apply these concepts to his own games. However, the reader should not be discouraged by failure to solve the problems, The real benefit comes from thinking seriously about each and then compare one's answer with the solution provided. This is the best way to discover and correct your own blind spots.]SZ[19]
+(;B[cd];W[ed];B[ec];W[fc];B[dd];W[ee];B[db]C[Problem 1  White to play
+  After the sequence to White 6, the kaketsugi of Black 7 makes good shape for securing the corner with no bad aji. In any case, it is now White's turn to play. What is the correct continuation?]N[PROBLEM 1]
+(;W[eb]N[Correct]C[The ate of White 1 is kikashi forcing Black to connect with 2. After this, White defends his defect at 'a' with the kaketsugi of 3 making a good shape.
+];B[dc]
+(;W[gd]LB[fd:a]N[kaketsugi];B[];W[];B[fb]C[Eventually, Black may want to play at 1, but now, because of the presence of White (c), White 2 is sente forcing Black to capture with 3.
+]TR[eb];W[gb];B[ea])
+(;W[fb]C[After the connection of Black 2, White must not connect at 3. ];B[cg]LB[fd:a]C[In response, Black will quietly extend to 4 leaving behind the cutting point at 'a' as bad aji.
+];W[];B[gd]C[Later on, the nozoki of Black 1 followed by the tobi of 3 is one possible way to attack. This leaves the White stones with a heavy shape. Hence, it is seen that the kaketsugi of White 3 in Answer la is essential for making good shape.
+]N[nozoki];W[fd];B[id]N[tobi]))
+(;W[gd];B[fb]C[If White neglects to play 1 as in Answer 1a, but instead simply connects at (c), Black will be able to play 1...];W[gb]LB[ga:a]C[...and White 2 is no longer sente. Furthermore, Black 'a' may also be possible for some additional points in yose.
+]))
+(;AB[dd][jd][pd][pj][jj][dj][dp][jp][pp];W[qf];B[nd];W[qd];B[qc]N[osae]C[Problem 2 Black to play
+  In response to the osae of Black 4,... ];W[pc]N[White cuts]C[...White cuts with 5,... ]
+;B[oc]C[...followed by the ate of Black 6... ]N[ate];W[pb]C[...and the sagari of White 7. After this, how should Black continue in order to take complete advantage of this situation?
+]N[PROBLEM 2]
+(;B[rd]N[ANSWER]C[The correct answer is for Black to play kikashi with the ate of 1. ];W[qe];B[qb]C[When White connects with 2, Black captures two White stones with 3. Let us now consider the effect of Black's kikashi.
+]N[osae])
+(;B[qb]N[osae]C[Suppose that Black neglects to play kikashi as in Answer 2a, and instead simply plays osae with 1. ];W[pe]C[In this case, White will play ate with 2 (this is also kikashi)...];B[od];W[rd]LB[rb:a]C[...and then play sagari with 4. White's shape is now very good and he can easily make life by playing shibori beginning with the attachment of 'a'. White's shape in Answer 2a, on the other hand, is very heavy and these stones will have problems making two eyes.]N[sagari])
+(;B[qe];W[rd];B[pe]C[Black 1 and 3 comprise a vulgar tesuji. ];W[re];B[qb]C[After White 4, Black must play 5. ];W[pf]TR[pd][pc][pb]C[Next, White plays 6 and his stones will have no difficulty escaping because Black's stones 1, 3 and @ are damezumari. Furthermore, eyes in the corner can easily be made with a tsuke at 'a'. In short, the aji of the two White stones @ ensures the safety of White's group on the right side. The kikashi of Black 1 in Answer la prevents the utilization of this aji, thereby leaving White with a heavy, insecure group on the right side.]LB[rb:a]))
+(;AB[pd][dd][pp][dp];W[qf];B[nd];W[nq];B[pn];W[ql];B[qi];W[oi]N[boshi]C[Problem 3 Black to play
+
+   The sequence in this problem was taken from a four-stone handicap game. In response to the boshi of White 7,... ];B[oj]C[...Black attaches with 8... ];W[pj]
+;B[pi];W[oh]C[...followed by the natural exchange of 10 and 11, What should Black do now?]N[PROBLEM 3]
+(;B[pk]N[ANSWER];W[qj]C[Again the correct answer is for Black to play kikashi with the ate of 1 which forces White to respond with 2. ];B[ri]LB[qk:a][pg:b]C[Next, Black plays sagari with 3. Now the points 'a' and 'b' have become miai; that is, if White plays at 'a'. Black will play 'b' leaving the White stones effectively separated.])
+(;B[ri];W[pk]C[If Black neglects to play the kikashi of 1 in Answer 3a and, instead, simply descends with 1 as here. White will respond by drawing back with 2. ];B[pg]C[Black has no choice but to jump to 3,...];W[nj];B[ok];W[nl]C[...after which White plays 4 and 6 to capture two Black stones. The kikashi of Black 1 in Answer 3a can be thought of as a suppression move to prevent this White counterattack.]))
+(;AB[pd][pp][jd][dd][dp][jp];W[nc];B[oc];W[nd];B[pf];W[ld];B[jc];W[];B[qj];W[oj]N[boshi]C[Problem 4 Black to play
+
+  In response to the boshi of White 1,... ]
+;B[pl]N[keima]C[...Black plays the keima of 2. ];W[qi];B[pi];W[pj]C[The sequence continues with 3, 4 and 5 resulting in a cross cut. There is a proverb which says, "When caught in a cross cut, extend." However, in this case, Black must not follow this rule, but instead adopt a more aggressive attitude. What is Black's best move?]N[PROBLEM 4]
+(;B[qh]C[The ate of Black 1, which is kikashi, is the correct answer. ]N[Correct];W[ri];B[qk]C[After White descends with 2, Black draws back with 3. ];W[ph];B[oi];W[qg]C[White must now cut with 4 followed by the ate of 6,... ];B[oh];W[pg];B[og]C[...but Black utilizes the aji of his stone at 1 to make thickness on the outside with 7 and 9. Furthermore, after Black 9, White needs to play another move to ensure his stones on the right side of life. Now the three White stones on the upper side will come under attack because of the Black thickness.
+])
+(;B[qk];W[ph];B[oi];W[ni]TR[ld]C[If Black neglects to play the kikashi of 1 in Answer 4a, but instead follows the proverb about the cross cut and draws back with 1, because of the presence of White (c), White can capture Black @ in shicho with 2 and 4. The kikashi of Black 1 in Answer 4a prevents this shicho from materializing.
+])
+(;B[ph]C[The extension of Black 1 in this answer also follows the proverb cited in the problem diagram. In addition, it also prevents the shicho. ];W[qk];B[rj];W[ql];B[ri]C[However, Black is forced to play 3 and 5 in reply to 2 and 4...];W[pm];B[ob]C[...and, after White 6, Black must defend against White's threatened invasion at 'a' by descending with 7. ];W[nq]C[Next, White will play kakari at 8. Although this way is not exactly bad for Black, the method of Answer 4a is both better and simpler. Answer 
+]))
+(;AB[ec][ed][fe][ff][ef]AW[dc][dd][de][ce][ee];W[gc]C[Problem 5 Black to play
+         
+   White has just played nozoki with 1 aiming to cut at 'a'. Should Black prevent this cut? If not, what is the correct way for Black to play?
+]LB[fd:a]N[PROBLEM 5]
+(;B[eb]C[The sagari of Black 1 is the correct answer to White @. ]N[Correct]
+(;W[db];B[gd]C[If White replies with 2, Black will play kaketsugi at 3 giving his stones good shape while restricting the movement of White @.
+])
+(;W[fd]C[White 1 in Problem 5 aims to cut, so it is natural to consider what would happen if White cuts at 2 in response to the sagari of Black 1. ]N[if W cuts];B[gd];W[fc];B[hc]C[In this case, Black plays 3 and 5. ];W[hd]N[ate];B[gb];W[ge];B[fb]C[Now, when White plays ate with 6, Black plays shibori with 7 and 9.];W[gd];B[ic]C[ If White connects with 10, Black plays nobi at II. White's resulting shape is-called "dango" (an eyeless clump of stones) and Black can feel confident in any fighting that may develop around these stones.
+]N[nobi]
+))
+(;B[gd]C[It is out of the question for Black to play the kaketsugi of 1 in response to White (c). ]N[kaketsugi];W[eb]TR[ed][ec][gc]C[After White 2 there is no way to prevent White 2 and (c) from connecting.
+])
+(;B[fd]C[The connection of Black 1 is also bad since Black's stones become heavy. Black 1 is too submissive, causing White (c) to become kikashi.
+]TR[gc]))
+(;AB[ab][cb][bc][dc][cd][dd][de][gc][pd][dp][dn][np][ck][bj][ci][dh][dg][eg][ef][ff]AW[ac][ad][bd][ce][cf][bf][df][cg][bh][bi][ee][fe][ge][gf][fg][fh][fj][qp][pq][jp]C[Problem 6 White to play
+
+    As was seen in Problem 5, moves which seem to be kikashi may not necessarily be so. However, such a move may actually become kikashi if it is obediently answered. ]
+;B[gi]LB[fi:a][gg:b]C[In this problem, Black plays nozoki with I aiming to push through at a. In addition, White must also consider the effect of a Black cut at 'b'. How should White respond to Black 1?]N[PROBLEM 6]
+(;W[hh]C[The jump of White 1 is the correct answer to the nozoki of Black Q. Because of this move. Black cannot push through at 'a'.
+]N[correct]LB[fi:a];B[fi];W[ei]C[Against White 1, if Black pushes through with 2, White will block with 3. ];B[ej];W[di]C[If Black persists by cutting with 4, White can take advantage of the bad aji of the stones marked Q by playing 5 and 7, forcing Black to respond with 6 and 8. ];B[ch];W[dj];B[cj];W[ek]LB[eh:a][dk:b][hj:c]TR[ff][ef][eg][dg][dh][ci]C[Finally, White captures one stone with 9, leaving the points 'a' and 'b' as miai. That is, if Black cuts at 'a'. White plays 'b' which is sente against the Black clump of stones on the left side, followed by White 'c' capturing two stones by geta.
+]
+)
+(;W[fi]TR[gi]C[If White meekly responds to Black Q with the connection of 1, Q becomes kikashi. ];B[gg]C[Next, Black cuts with 2 and the sequence to Black 12 follows naturally. ];W[hg];B[gh];W[hj];B[hh];W[ih];B[ig];W[hf];B[ii];W[jh]
+;B[hi]C[However, White is now separated into two eyeless groups and Black has the advantage in the fight that will follow.
+]))
+(;AB[bd][ce][de][ee][fe][ge][jd][ic][hd][he][gc][qd][oc][pq][qp][qo][nq]AW[bc][cd][dc][ed][fd][gd][hc][hb][gb][ch][eh][cq][po][qn][pm][qf][qi]
+;B[di]C[Problem 7 White to play
+
+    Considering the presence of the thick Black wall on the upper side, how should White respond to the nozoki of Black 1?
+]N[PROBLEM 7]
+(;W[dj]C[The tsuke of White 1 is the correct tesuji. ];B[ci]C[After Black 2, White proceeds to play sabaki...];W[cj];B[bi];W[ei];B[dh];W[fk]C[...ending the sequence with a keima connection at 7. White is left with a good shape radiating throughout the central part of the board, while Black's stones are overconcentrated (korigatachi) and his wall is no longer so influential.
+])
+(;W[dh];B[dk]TR[di]C[If White connects with 1, @ becomes kikashi and Black will jump lightly to 2. White's three stones are now heavy and, since they fall under the shadow of Black's thick wall, they will be subject to severe attack.
+]))
+(;AB[bc][bd][be][ce][dd][dc][ec][df][ef][ge][gd][qd][pc][oc][nb][bq][dq][gp][dl]AW[bb][cb][db][cc][cd][de][ee][ed][fd][fc][gc][hd][nc][od][qp][oq][co][dn][fn]
+;B[eo]C[Problem 8  White to play
+
+   This is similar to Problem 7. White must find a good tesuji to make sabaki against the nozoki of Black 1.
+]N[PROBLEM 8]
+(;W[en]C[It is bad for White to connect with 1 in reply to the nozoki of Black @. This results in Black @ becoming kikashi. ];B[fl];W[hn]C[Next Black jumps to 2, forcing White to run away with 3. ];B[ip]C[Now Black 4 makes territory along the lower side. In addition to this Black has also formed a potentially large area on the left side of the board. More importantly, White's stones have now become heavy and will make a good target for attack. Hence White 1 must be rejected. 
+])
+(;W[cl]C[The attachment of White 1 is the correct answer. ];B[ck];W[dk];B[cm];W[bl];B[dm];W[bm]N[magari]
+(;B[en]C[The sequence continues to the magari of 7 and Black will be able to form a thick wall with 8. ];W[cj]LB[em:a]C[However, with 9, White establishes a position on the left side, at the same time nullifying Black's wall on the upper left. Furthermore, because of the White shimari in the lower right corner and the bad aji in Black's formation at 'a', the resulting Black wall is not so effective.
+])
+(;B[cj]C[Instead of 8 in Answer 8b, what happens if Black plays nobi with 8 as here? ];W[dj];B[ci];W[en];B[el]C[White will first play kikashi with 9 forcing Black 10, and now when White connects at II, Black must play 12. ];W[cn];B[ek]C[White 13 also forces Black 14... ];W[iq]LB[bp:a]C[...after which White attacks the Black group in the lower left corner with 15. Notice the effect here of the kikashi of White 9. This move gives White one more liberty allowing him to play 11 and 13 with sente which results in furikawari. Moreover White's stones 9 and @ still have some aji left, so Black cannot regard the area on the left side as completely secure. On the other hand, White need not worry about his group since he can easily make life by playing the kosumi-tsuke at 'a'.])))
+(;AB[bc][ce][df][eg][cj][dn]AW[cq][fp][dc][fd][ff][dh];W[dj];B[dk];W[ck];B[ci]TR[dh]C[Problem 9 White to play
+
+    In order to extricate White @, White initiates the sequence from 1 to 4. After this, how can white make sabaki?
+]N[PROBLEM 9]
+
+(;W[dm]N[ANSWER]C[ The correct answer is for White to attach with 1 which makes sabaki. ]
+(;B[ek]N[tachi];W[em]C[If Black responds to this with the tachi of 2, a furikawari sequence results up to White 5. ];B[cl];W[cm]C[White is satisfied with this result because he has successfully utilized the aji of the three White stones marked @ to obtain a large profit on the lower left side.
+])
+(;B[en]N[tachi];W[ek];B[dl];W[el];B[cl];W[cm];B[bl];W[bm];B[bk]C[If Black responds directly to the tsuke of 1 with the tachi of 2 as here, White will play kikashi with 3, 5, 7 and 9. ];W[em]C[After Black captures one stone with 10, White connects with 11 and Black's resulting shape is very bad. For example, if Black tries to escape by playing at 'a'. White can attack with 'b', building territory on the lower side at the same time. Also, since White can connect at 'c' at almost any time, his stones on the left side are in no danger. Notice that by connecting at 'c' White leaves no bad aji behind in the lower left corner.
+]LB[fn:a][ho:b][cp:c]
+)
+(;B[cm]N[hane]C[Another way for Black to respond to the tsuke of White 1 is with the hane of 2. ];W[dl];B[ek];W[cl];B[cn];W[fm]C[White, however, plays 3, 5 and 7 and this is also bad for Black since his three stones cannot escape.
+]))
+(;W[dl]N[ate-tsugi];B[ek];W[cl];B[el]C[It will turn out badly for White if he plays the ate-tsugi of 1 and 3 since Black 4 is very severe.
+])
+(;W[di]C[It is also bad for White to connect at 1. ];B[cl];W[bk];B[bl];W[ek];B[dl];W[ch];B[bj]C[White 5 and 7 may be kikashi but the resulting White stones are heavy. Furthermore, now that the Black group on the left side is secure, the White shimari in the lower left corner has become quite thin.
+]))
+(;AB[bd][be][ce][dd][dc][ec][gc][gd][pc][qe][qk][qn][jq][eq][fp][gp][ho][fn]AW[cd][cf][de][ed][ee][ef][dg][id][ld][qp][op][lq][lo][cq][dp][dn][go][dl][qi]
+;B[pj]TR[qi]C[Problem 10 White to play
+
+   Black has just played the kosumi of 1, attacking White @. How can White make sabaki?
+]N[Problem 10]
+(;W[qf]N[Correct]C[The correct response to Black Q is for White to play tsuke with 1 and,...]
+(;B[pf];W[qg]C[ ...in reply to Black 2, draw back with 3. ];B[pe]C[These moves are kikashi since they evoke a Black response in this part of the board. ];W[oh];B[nj];W[mh]C[After Black 4, White can run away with good feeling by jumping to 5 and 7. 
+])
+(;B[pe]N[tachi]C[Besides 2 in Answer l0a, Black could also respond to the tsuke of White 1 with the tachi of 2 as here. In this case, White would again play kikashi with 3 and after Black 4, run away with 5 and 7 as before.
+];W[re];B[rd]C[In this case, White would again play kikashi with 3 and after Black 4, run away with 5 and 7 as before.
+];W[oh];B[nj];W[mh]))
+(;W[oh]C[If White neglects to play kikashi as in the preceding two answers and simply plays keima with 1 as here, he cannot make sabaki.]N[keima];B[qg]C[ In response, Black will play the vital point of 2 forcing White to defend with 3.];W[pi];B[oj]C[ Next, Black plays nobi with 4 and White's shape is heavy.
+]N[nobi])))

@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [sansan-hoshi-nobi-nobi-keima.sgf](variant-01-Ilyasov-10/sansan-hoshi-nobi-nobi-keima.sgf) | 497 | не исследовано |
 
 ### Вариант 1 — Ilyasov-10
 

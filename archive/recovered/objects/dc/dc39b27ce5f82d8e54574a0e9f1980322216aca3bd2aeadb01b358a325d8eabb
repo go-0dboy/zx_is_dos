@@ -1,0 +1,312 @@
+(;N[CHAPTER 10]SZ[19]C[CHAPTER 10
+
+Life and death and tesuji are parts of the same thing, so if you are good at one, you will be good at the other. The problems in this chapter cover both subjects. See what you can make of them before you look at the answers.]
+(;N[Problem 1]
+(;AB[pd][oc][pf][jd]AW[nd][nc][qc]N[Problem])
+(;AB[pd][jd]N[Sequence];W[nc];B[oc];W[nd];B[pf];W[qc]
+(;B[ob]N[Answer];W[qe];B[pe]
+(;W[qd];B[qf];W[rf];B[rg];W[rb];B[ld];W[nf])
+(;W[qf];B[qg];W[rg];B[qd];W[rd];B[rh];W[rf];B[qh]))
+(;B[pc];W[rd]
+(;B[rf]
+(;W[qe];B[pe];W[qf];B[qg];W[qb];B[qd];W[re];B[rg]
+(;W[sc])
+(;W[pb];B[ob];W[sc];B[se];W[ra];B[pa];W[sb]))
+(;W[pb];B[ob];W[rb];B[pa];W[qb];B[re];W[sc]))
+(;B[qd];W[qb];B[re];W[sc]
+(;B[rb];W[ra];B[pb];W[sb])
+(;B[pb];W[rb])))
+(;B[qd];W[ob];B[pb];W[pc];B[qb];W[od];B[rc];W[kc];B[jc];W[kd];B[ke];W[le]))
+(;AB[pd][pf]N[Sequence];W[nc];B[oc];W[nd];B[jd];W[qc]C[Sequence to problem 1.
+
+Although Black's diagonal contact play at 1 and pincer at 3 form an ideal attack, many people seem to get into trouble when White plays 4 at the three-three point.
+]
+(;B[ob]N[Answer]C[Answer to problem 1.
+
+Black's descent to 2 in Dia. 1 is correct; it refuses to let White make shape. ]
+(;W[qe];B[pe];W[qf];B[qg];W[rg];B[qd];W[rd]C[After pushing through at 8 Black can cut at a and take the corner,...]LB[rc:a]
+(;B[rh]C[...but he can also make the double hane at 10...];W[rf];B[qh]LB[rc:a]C[...and thicken his outer position with 12. If White ignores this, what can Black do next?];W[jj]
+(;B[qb]C[It is sad to see so many people satisfying themselves with the clamp at 1...];W[rb];B[pc]N[Dia. 2]C[...and atari at 3 in Dia. 2. ];W[rc];B[ra];W[se])
+(;B[rb]C[Instead of this, the placement at 1 in Dia. 3 is possible. Clearly Dia. 3 is better for Black than Dia. 2.]
+(;W[rc];B[qb];W[se])
+(;W[qb]C[It is dangerous for White to answer Black's placement by blocking at 2 in Dia. 4. ];B[rc];W[ra];B[sd];W[re];B[sb];W[se];B[sg]C[Black cuts at 3, gives atari at 5, turns down at 7, and has a one-sided ko.];W[sc]N[ko])))
+(;B[rc]
+(;W[rb];B[re];W[sc];B[rf])
+(;W[re];B[rb];W[qh])))
+(;W[re]C[Instead of peeping at 3 in Dia. 1, White can make the knights move at 1 in Dia. 5, but this is just an escaping move and Black need have no fear of it; provided, that \[is\] he does not try to block White's exit with 2. ]
+(;B[rf]N[Dia.5];W[qe];B[qf];W[pe];B[oe];W[od];B[pc];W[qb]C[That leads to White 3 to 9; Black seems to be trying to capture his own stones.])
+(;B[qe]C[Black 1 in Dia. 6, not Black 2 in Dia. 5, is correct. If White lives in gote with 4, Black can be more than satisfied.]N[Dia. 6];W[rd];B[rf];W[rb])))
+(;B[qd]C[To block White with 8 instead would be a disgraceful compromise. ])))
+(;N[Problem 2]
+(;N[Problem]AB[pd][oc][nd][ne][mc][qj]AW[qc][re][nc][md])
+(;B[pd]N[Sequence];W[];B[qj];W[nc];B[nd];W[md];B[ne];W[qc]C[Sequence to problem 2.
+
+White's three-three-point invasion at 5 emphasizes actual profit,...];B[oc];W[re];B[mc]C[...but the strong position Black gets by cutting at 8 is thought to be favorable. The reason will soon become clear.]
+(;W[jj]
+(;B[qf];W[rf];B[qg];W[rg];B[rh];W[qh];B[ri];W[qe];B[pe];W[ph];B[og];W[rb])
+(;B[rg]C[Answer to problem 2.
+
+Black's blocking extension at 1 in Dia. 8 is one key point. ]
+(;W[pb];B[ob];W[qd]C[If White defends with 2 and 4 he is safe, but he has been badly forced. Perhaps he will ignore the corner again instead. Does Black know what to do next?])
+(;W[ki];B[qd]N[Dia. 9]C[Just pushing at Black 1 in Dia. 9,...];W[rd];B[qb];W[rb];B[pb]C[...then clamping and drawing back with 3 and 5, is a strong attack. ]
+(;W[rf];B[qg];W[ra];B[sf];W[se];B[sc]C[If White spreads out with 6 and 8, Black 9 and 11 kill him. ])
+(;W[qf]C[What if White makes the diagonal extension toward the center at 1 in Dia. 10 instead of the contact play at 6 in Dia. 9? ];B[qg];W[pf];B[pg];W[of];B[mg]C[After pushing him with 2 and 4, Black can shut him in with 6.])))
+(;B[rf]N[Dia. 11]C[Instead of leaving White a one-space cushion, as in Dia. 7, Black can also knock right up against him with 1 in Dia. 11. ];W[qf];B[qd]C[If he hanes at 2, Black first pushes at 3,...]
+(;W[rd];B[rg]C[...then pulls back at 5, (the order is important). ];W[qe];B[qb];W[rb];B[pb];W[qg];B[qh];W[ph];B[qi];W[og]C[White 6 to 14 can be expected, and Black has robbed White of his eye shape. ])
+(;W[rg];B[rd]C[If White moves 4 in this diagram to 1 in Dia. 12, Black can get a favorable exchange by splitting him with 2.])))
+(;W[qg]C[White should reinforce himself with something like 1 in Dia. 7, but in most cases he cannot afford to take time for such a move and he leaves the corner as it is.]N[Dia.7])))
+(;N[Problem 3]
+(;N[Problem]AB[pd][pe][pf][oc][ob][qi]AW[qd][qe][nc][nd][jc];W[jj])
+(;B[pd]N[Sequence];W[nc];B[oc];W[nd];B[pf];W[jc];B[qi];W[jj];B[ob];W[qe]TR[ob]C[Sequence to problem 3.
+
+Even though Black has strengthened his corner with ©, White has peeped at 1...];B[pe]
+;W[qd]C[...and crawled forward to 3. If Black defends in the wrong way, the stone marked @ can easily go to waste, so he must proceed with caution. There are many possible variations.]
+(;B[qf]N[Dia. 22]C[The correct answer is extremely simple. Black should block White at 1 in Dia. 22. ]
+(;W[rf];B[rg];W[qb]C[If White plays the hane at 1 in Dia. 23, the end result is the same.]N[Dia. 23];B[re];W[rd];B[sf];W[sb];B[ra]
+(;W[pc];B[pb];W[qc];B[od];W[qa];B[rb];W[sd];B[rc])
+(;W[pb]
+(;B[qc]
+(;W[pc];B[rc];W[sd];B[rb])
+(;W[rc];B[pc]
+(;W[rb];B[sd])
+(;W[sd];B[rb])))
+(;B[rb]
+(;W[pc];B[od];W[rc];B[pa])
+(;W[rc];B[sd]
+(;W[pc];B[pa];W[od];B[qa];W[nb];B[qc])
+(;W[qa];B[pc])))))
+(;W[qb];B[re]C[If White jumps to 2, Black hanes at 3 and connects,...];W[rd];B[rf];W[sb];B[ra]C[...and with 6 and 7 as miai White cannot live. ]))
+(;B[qc];W[rc]
+(;B[rb]N[Dia. 13]C[Answer to problem 3.
+
+To take a bad example first. Black's double hane at 1 and 3 in Dia. 13 looks like a tesuji, but really it is a terrible mistake. ];W[qb]C[White's atari at 6 is good,...];B[pc];W[sb]
+(;B[ra];W[re]C[...and White 10 gives Black the worst possible result. ];B[qa];W[qg])
+(;B[rd]N[Dia. 14]C[For Black to move 7 to 1 in Dia. 14, however, is no good either.];W[ra];B[re]C[ White lives by capturing with 2, and Black can only get two stones in gote.]))
+(;B[qb]N[Dia. 15]C[Rather than play the double hane, it would be better for Black to descend quietly to 1 in Dia. 15. ]
+(;W[rg]C[White will probably make the knight's move to 2, and Black's next play is difficult. ]
+(;B[qg]C[If he hits on top of White 2 with Black 3,...]
+(;W[rf]C[...White will draw back at 4 and live with 6 and 8.];B[rh];W[rb];B[ra];W[sd])
+(;W[qf]N[Dia. 16]C[White might like to play 1 and 3 in Dia. 16 instead of drawing back to 4 in Dia. 15, but this would be a mistake on his part. ];B[rh];W[pg];B[qh];W[sg];B[se]C[After his descending to 5, Black would make a placement attack at 6 and kill him with 8.];W[re];B[sd];W[rd];B[sh];W[sc];B[sf]
+;W[rf];B[se];W[rb];B[ra]))
+(;B[rh]N[Dia. 17]C[What if Black tries the diagonal contact play at 1 in Dia. 17, instead of hitting on top of White's stone as he did in Dia. 15? ];W[qg];B[oh];W[re]C[White 2 and Black 3 are forced, and then White has a good move at 4. ];B[sd];W[rb]
+(;B[se]C[After Black 5 and White 6, Black 7 looks like a beautiful tesuji,...];W[qf];B[sg];W[sf]C[...but White widens his eye space with 8, and the result is a ko. This is most unsatisfactory for Black.]N[ko];B[rf])
+(;B[ra]N[Dia. 18]C[If instead of playing 7 in Dia. 17 Black just makes the ordinary hane at 1 in Dia. 18, White lives unconditionally with 2 to 6. ];W[qf];B[sf];W[sg];B[se];W[sb]LB[rd:a]C[Eventually he will connect at a, making a seki.])))
+(;W[qg]N[Dia. 19]C[It is also possible for White to jump out to 1 in Dia. 19. ];B[qf];W[rf];B[rh]C[If Black tries to capture him by pushing through at 2, peeping at 4,...];W[rg];B[oh]C[...and surrounding him at 6,...];W[rb]C[...he can play 7, ...];B[ra];W[pg];B[og];W[of]LB[pi:a]C[...then push through and cut with 9 and 11. Since Black has White a to worry about, he is unlikely to be able to kill the corner.]
+)
+(;W[rh]N[Dia. 20]C[Another good move for White is the large knight's move at 1 in Dia. 20. ]
+(;B[rf]N[tesuji];W[qh]C[Black 2 is a tesuji, but White pushes up at 3,...];B[pg];W[ph]C[...then out at 5, and strikes a good bargain. ])
+(;B[qf];W[rf];B[rg]C[For Black to push down at 1 and wedge at 3 in Dia. 21, however, is pretty crass. ];W[qg];B[re];W[sg];B[rd];W[qj]C[White can be satisfied with the shape that the attachment at 8 gives him.
+
+The conclusion to be drawn from all this is that no matter how Black proceeds from the hane at 1 in Dia. 13, he cannot get a good result.]))))
+(;B[rf]
+(;W[qf];B[qg];W[re];B[rg]
+(;W[qb];B[rc];W[qc];B[rb])
+(;W[rb]
+(;W[rc];B[qb];W[qc];B[rb])
+(;B[qc];W[rc];B[se];W[rd])))
+(;W[qb]
+(;B[qf];W[pc];B[pb];W[qc];B[od];W[re];B[sc];W[sb];B[se];W[sd];B[rd];W[rc])
+(;B[rc];W[qf];B[qg];W[re];B[rg];W[qc];B[rb];W[ra];B[sb])))))
+(;N[Problem 4]
+(;N[Problem]AB[pa][pb][pc][pd][pe][pf][qf][rf][oc][nf][ph][qj]AW[qh][nb][nc][nd][ob][jc][qb][qc][qd][qe][re]
+)
+(;B[pd]N[Sequence];W[nc];B[oc];W[nd];B[pf];W[jc];B[qj];W[];B[nf];W[qh]
+(;B[qf]C[Sequence to problem 4.
+
+Black 2 was a cool answer to White's invasion at 1. ];W[ob]C[White has haned at 3...];B[pb];W[nb]C[...and connected at 5, waiting for Black to make the next move. ];B[ph]C[To defend the corner with, say Black 9 (san-san) would show lack of spirit, so Black has made the contact play at 6...]
+(;W[qb]C[...and let White clamp him at 7. ];B[pa];W[qc];B[pc];W[re];B[rf];W[qe];B[pe]
+(;W[qd]C[Would you be able to kill the group that White has constructed up to 15?]
+(;B[qa]N[Dia. 26]C[Answer to problem 4.
+
+There are two ways for Black to expose White's unreasonable play. One is to push at 1 in Dia. 26,...];W[ra]
+(;B[rb];W[sb]C[Black must be careful not to cut with 3 at 4, or White will play 4 at 3 and have a ko.];B[rc]
+(;W[sc];B[sa]N[ko])
+(;W[rd];B[sa]N[ko]))
+(;B[sb]N[Dia.26]C[...then play 3 at the one-two point. ]
+(;W[rb];B[sd];W[se];B[rc]C[If White connects at 4, Black 5 and 7 kill him, (the bulky five shape),...])
+(;W[rc]C[...and White 4 at 7 would not work either. ]
+(;B[sd];W[se];B[sc];W[];B[sf];W[rb])
+(;B[se];W[sd];B[sf];W[sc])
+(;B[sa];W[sc])
+(;B[rb];W[sc];B[se]))))
+(;B[sd]N[Dia. 27]C[Another way is for Black to make the placement at 1 in Dia. 27. ];W[se];B[qa];W[ra];B[rb]C[After White 2 he can push through and cut with 3 and 5, and White dies from a shortage of liberties.];W[sb];B[rc]))
+(;W[sb]N[Dia. 28]C[If White changes the sequence diagram by playing 1 in Dia. 28,...];B[ra];W[qa];B[se]C[...Black can still kill him with the placement at 2 and hane at 4.];W[sd];B[qd];W[rd];B[rc]))
+(;W[pa]N[Dia. 25]C[White's usual move in the corner is not the clamp at 7 but the endgame hane at 1 in Dia. 25. ]
+(;B[qa]C[Black has to give way and answer at 3, for if he blocks at 2, White cuts at 3 and lives with the sequence up to 9, causing Black a considerable loss.];W[qb];B[oa];W[qc];B[pc];W[ra]
+(;B[pa];W[sb])
+(;B[rb];W[pa]N[ko]))
+(;B[qb]C[Black has to give way and answer at 3, for if he blocks at 2, White cuts at 3 and lives with the sequence up to 9, causing Black a considerable loss.])))
+(;B[ph]N[Dia. 24]C[Before proceeding to the answer, let's examine the foregoing sequence a little more. What if Black, instead of descending to 2, attaches his stone directly to White's as in Dia. 24? ];W[qe]C[White will peep at 3, and it will be impossible to capture him.])))
+(;N[Problem 5]
+(;N[Problem]AB[pd][pe][pf][jd]AW[nc][oe][og][qh])
+(;N[Answer]B[pd];W[nc];B[pf];W[qh];B[jd];W[oe]C[Sequence to problem 5
+
+Perhaps everyone has been surprised at some time by seeing his pincer attack at Black violently answered by White's peeping at 5 and jumping ahead to 7.];B[pe]
+(;W[og]C[ Among trick plays, this combination is said to have the highest percentage of success, so you should lose no time in learning how to defeat it.];B[of];W[nf]N[Dia. 29]C[Answer to problem 5.
+
+As usual, we shall start with a bad example. There is nothing wrong with Black's pushing out at 1 in Dia. 29,...]
+(;B[pg]C[...but many people do White the kindness of pushing again at 3...];W[ph];B[ng]C[...before cutting at 5. ];W[oh];B[ne];W[mf]
+(;B[od];W[me]C[Anyone that kind will probably fall completely into the trap by cutting at 7 and capturing at 9, letting White turn at 10,...];B[nd];W[md];B[mc]N[Dia. 30]C[...then make matters worse by pushing through with 1 and cutting with 3 in Dia. 30. ];W[lc];B[mb];W[jc]C[White has a fine tesuji combination at 4 and 6,...];B[nb];W[id]C[...and although Black takes a fair amount of profit with 7, his original pincer move gets swallowed up by White 8.])
+(;B[me]N[??]
+(;W[le];B[lf];W[mg];B[lg];W[mh];B[ld]
+(;W[od];B[pc];W[ke];B[md])
+(;W[ke]
+(;B[kd];W[od];B[md];W[pc])
+(;B[od];W[kd];B[kc];W[lc];B[md];W[jc];B[kb]
+(;W[jb];B[lb]
+(;W[mc];B[je];W[kf];B[kg])
+(;W[id];B[je];W[kf];B[kg];W[jf];B[ie];W[he];B[if];W[jg];B[ig];W[jh]
+(;B[hd];W[hc]
+(;B[ic];W[ib];B[hb];W[id];B[gd];W[gb])
+(;B[gd];W[gc]))
+(;B[ic];W[hd];B[hc])))
+(;W[id];B[je];W[kf];B[ic];W[jf];B[ie];W[if];B[he];W[kh]))))
+(;W[od];B[lf];W[mg];B[lg];W[mh];B[pc]
+(;W[le];B[ld];W[ke];B[md];W[kd];B[kc];W[lc];B[je]
+(;W[mc];B[kf])
+(;W[kb]
+(;B[mc];W[jc];B[mb])
+(;B[jc];W[mc];B[kf];W[jb];B[ib];W[ob];B[pb];W[oc]
+(;B[qg])
+(;B[ma];W[na]
+(;B[lb];W[mb];B[ka];W[la])
+(;B[ka];W[mb];B[ja];W[la];B[lb];W[kb])))))
+(;W[md];B[ld];W[nd];B[le];W[lc];B[kc];W[kb]
+(;B[lb];W[mb];B[la];W[ma];B[mc])
+(;B[jb];W[mb];B[ob];W[nb];B[ka];W[la];B[lb]))))
+(;B[nd]C[If instead of capturing at 9 in Dia. 29 Black pushes straight ahead with 1 in Dia. 31, he gets the same type of bad result. ]N[Dia.31];W[md];B[me];W[le];B[od];W[lf]C[White holds him in with 2 and 4 and connects at 6. ];B[ld];W[kd];B[mc];W[lc]C[If Black cuts at 7 White resists with 8 and 10; Black cannot hope for much from this.]))
+(;B[ng]C[The correct answer is to cut at 1 in Dia. 32, without first pushing out at 3 in Dia. 29,...]N[Dia. 32]
+(;W[oh];B[nd]C[...and then to make the attachment at 3. ]N[Dia. 32];W[md];B[me]C[If White hanes at 4, Black's counterhane at 5 is another good move. White's troubles can only deepen from this point on.];W[mf];B[le];W[ne];B[od])
+(;W[mf]N[?!]
+(;B[pg];W[ph];B[oh];W[pk];B[nd]
+(;W[od];B[ne];W[oc];B[md];W[ld];B[mc];W[lc];B[mb];W[lb];B[pc];W[me];B[nb];W[ke]
+)
+(;W[md];B[mc];W[lc];B[me];W[mb];B[le]
+(;W[od];B[ne];W[oc];B[lg])
+(;W[ne];B[od];W[ke];B[kd];W[ld];B[lf];W[kf];B[mg];W[jb])))
+(;B[oh]
+(;W[ph];B[pg])
+(;W[pg];B[ph];W[qg]
+(;B[qi];W[nh];B[mg];W[ni];B[oj];W[lg])
+(;B[ni];W[pc];B[qc];W[qb];B[pb];W[oc]
+(;B[rb];W[qd];B[rc];W[qe];B[od];W[nd])
+(;B[rc];W[rb]
+(;B[qi];W[re];B[rf];W[qf];B[qe];W[rg];B[rd];W[sf];B[sb];W[ob])
+(;B[rf];W[qf];B[qe];W[rg];B[rd];W[sf];B[se];W[re];B[sb];W[ob];B[rf];W[qj];B[sg]
+;W[ri])))))
+(;B[nd];W[md];B[ne];W[me];B[od];W[oh]))))
+(;W[oh]C[If White makes the one-point jump to 1 in Dia. 33, Black can use the same sequence.]N[Dia. 33];B[of];W[nf];B[ng];W[og];B[nd])))
+(;N[Problem 6]
+(;N[Problem]AB[pd][pf]AW[nc][pj][re])
+(;B[pd]N[Sequence];W[nc];B[pf];W[pj];B[];W[re]C[Sequence to problem 6.
+
+This sneak attack is a favorite move of White's, mostly because of its psychological effect on Black in the opening. You must learn to see through it. It is really not worth being afraid of, being down so low on the second line.]
+(;B[qc];W[qg]C[Answer to problem 6.
+
+The diagonal move at 1 in Dia. 34 is the simplest answer, but White can link up very effectively at 2.])
+(;B[rf]C[Black can make the contact play at 1 in Dia. 35, and start a fight, but that is just what White is waiting for. ];W[qe]N[Dia.35];B[qf];W[pe];B[oe];W[qc]C[After pushing up with 2 and 4 he jumps to 6. ];B[pc];W[qb];B[nd]C[Black 7 and 9 may be natural,...];W[of]C[...but once Black is cut by White 10, he cannot expect to escape without some damage. ]
+(;B[pb];W[qd]C[If he presses at 11 White can live with 12. Black is in for trouble on one side or the other.])
+(;B[qd];W[rd];B[se];W[sc];B[pb]
+(;W[ne];B[od];W[md]
+(;B[me];W[nf];B[mc];W[ld]
+(;B[lc];W[nb];B[kd];W[le];B[ke];W[lf])
+(;B[mb]))
+(;B[rb];W[ra];B[nf];W[og];B[me];W[ld]))
+(;W[rb];B[nf];W[og])))
+(;B[qe];W[qc]N[Dia.36]C[If Black makes the diagonal contact play at 1 in Dia. 36, White's three-three-point invasion is predictable. ];B[pc];W[pb];B[ob];W[qb];B[oc];W[rf];B[nd]C[After Black 3 to 9, White 8 is working well and he can be satisfied.])
+(;B[qg]N[Dia.37]C[The diagonal move at Black 1 in Dia. 37 is not bad. ];W[pc]
+(;B[qc];W[qd]C[White follows with the contact play at 2, and cross-cuts at 4 if Black hanes at 3. This gives him the corner profit while Black makes outer thickness. As explained in chapter 1, this exchange is judged slightly favorable to White, and accordingly Black should give way by playing 3 at 4.];B[qe];W[rd];B[oc];W[pb];B[od];W[ob];B[rf];W[rc])
+(;B[qd]C[As explained in chapter 1, this exchange is judged slightly favorable to White, and accordingly Black should give way by playing 3 at 4.];W[qc];B[rd];W[rc];B[sc];W[od];B[oe];W[ne];B[nf];W[mf];B[me];W[nd]
+(;B[mg];W[lf];B[ng])
+(;B[ng]
+(;W[mg];B[mh];W[lh];B[li];W[nh];B[mi])
+(;W[lf]))))
+(;B[rd]N[Dia.38]C[In general, however, Black's best defense is the attachment at 1 in Dia. 38. ];W[qe];B[qd];W[pe];B[oe];W[qg]C[White will push with 2 and 4, then link up with 6. ];B[oc];W[nd];B[od]C[Black makes the diagonal contact play at 7, and against White 8, he need only connect at 9. White's linkage is thin, and the overall result is bad for him.];W[kc]N[?];B[qf]
+;W[rf];B[pg];W[qh])))
+(;N[Problem 7]
+(;N[Problem]AB[pd][pf][qc][jd]AW[nc][pc][qb])
+(;B[pd]N[Sequence];W[];B[pf];W[nc];B[jd];W[pc];B[qc];W[qb]C[Sequence to problem 7.
+
+When Black makes the pincer attack at 1, White's double hane at 2 and 4 appears frequently. This is a basic shape, and it leads to relatively few variations.]
+(;B[qd]N[Dia. 39]C[Answer to problem 7.
+
+If Black chooses to make the peaceful connection at 1 in Dia. 39,...]
+(;W[ob]C[...White will make shape with the diagonal connection at 2, accomplishing his purpose. There is nothing really wrong with this sequence, but anyone who wishes to be shodan or stronger should distrust Black 1 as being too lukewarm. For one thing.... ])
+(;W[jj]N[tenuki]C[...White can treat the preceding moves as forcing plays and turn elsewhere without connecting at 2. ];B[oc]N[Dia.40]C[If Black later gives atari at 1 in Dia. 40,...];W[ob];B[pb];W[pa]C[...White can answer at 2 and 4, threatening a ko; ]
+(;B[pc];W[mb]C[if Black connects at 5, White 6 makes good shape.])
+(;B[nb];W[pc]N[ko])))
+(;B[oc]N[Dia. 43]C[Black can also give atari at 1 in Dia. 43...]
+(;W[pb]
+(;B[nd]C[...and press straight ahead with 3 etc., but remember, these plays are only effective during the opening.]N[Dia.43];W[ob];B[od];W[mc];B[md];W[lc];B[ld];W[kc];B[kd])
+(;B[ob];W[od];B[nb]
+(;W[qd];B[pe];W[rc]
+(;B[nd];W[rf])
+(;B[qe];W[mc];B[nd];W[oe];B[ne];W[of];B[og]))
+(;W[nd];B[mc];W[pe];B[qd];W[qe];B[rb];W[re];B[rc];W[md];B[lc];W[ld];B[kd];W[of]
+)))
+(;W[ob];B[pb];W[pa];B[pc];W[mb]))
+(;B[rb]N[Dia.41]C[In a low-handicap game Black should be ready with the strong double hane at 1 in Dia. 41. ]
+(;W[ob];B[qa]C[When White makes his diagonal connection at 2, Black gives atari at 3,...];W[od]
+(;B[pe]C[...and if White pushes at 4, Black connects at 5. ];W[pb];B[rd]C[Next White and Black connect at 6 and 7 respectively, but Black has the better end of this exchange; he can attack later at a.]LB[lc:a];W[];B[lc];W[mb])
+(;B[pb]N[Dia.42]C[Instead of connecting at 5 in Dia. 41, Black can also capture at 1 in Dia. 42,...];W[pe]
+(;B[qd]C[...but he must not then give way as shown at 3. ];W[of];B[qe];W[og];B[oe];W[ne]C[White 4 to 8 mean an excellent development for a formerly weak white group. ])
+(;B[oc]C[Black must be prepared to play 3 at a and fight the ko.])))
+(;W[od]C[Eugene Matveev ];B[pb];W[ob];B[qa];W[pe]))))
+(;N[Problem 8]
+(;N[Problem]AB[pd][nd][pc][qc][mf][nf][og][pg][qg][nh][rh][qi][pj][sg]AW[rc][qd][re][rf][rg][qf][pf][of][ng][mg][mh][nj]
+)
+(;AB[pd][pj][pp][dp][dj][dd]N[Sequence]C[The next three problems are more likely to occur in high-handicap games than in low-handicap games.];W[qf];B[nd];W[pm];B[np];W[nj]C[Sequence to problem 8.
+
+White 1,3 and 5 are a standard opening maneuver in handicap go,...];B[pg]C[...but they are met here by a strong shoulder play at 6. The diagram shows a popular continuation. ]
+(;W[qd];B[qc];W[rc];B[pc];W[pf];B[og];W[of];B[nf];W[ng];B[nh];W[mg];B[mf];W[mh]
+;B[qg];W[rg];B[rh];W[re];B[sg];W[rf];B[qi];W[fc]C[The question is whether or not anything can be done to the white group in the corner.];B[rb]N[Answer];W[sb]
+(;B[qb]N[Dia.46]C[Answer to problem 8.
+
+The worst thing Black can do in the problem diagram is to hane at 1 and connect at 3 in Dia. 46,...];W[pe]C[...letting White live with 4. ])
+(;B[sd]N[Dia.47]C[Black's correct play is the placement at 1 in Dia. 47. ];W[sc];B[rd]C[If White connects at 2, Black plays 3, sacrificing two stones,...];W[se];B[rd]C[...then throws in a third at 1 in Dia. 48. This gives him a one-sided ko, and White may as well resign. ]
+(;W[pe];B[qe]N[ko])
+(;W[sd]N[wrong];B[pe];W[qb];B[ra];W[pb];B[ob];W[sa]
+(;B[pa];W[qa];B[qe];W[oa];B[nb])
+(;B[qe];W[oc];B[nc]))
+(;W[qb];B[ra]C[If White cuts with 2 at a, Black descends to b.])))
+(;W[pf]N[Dia.44]C[At 7 in this sequence, if White first pushes at 1 in Dia. 44,...];B[og];W[qd];B[qc];W[rc];B[rd]C[...then makes the double hane at 3 and 5, Black can resist with 6 and 8. ];W[qe];B[rb];W[pc];B[qb];W[od];B[oc]
+;W[pe];B[ne]C[Cutting at 12 and extending to 14, he has White surrounded and in trouble.];W[pb];B[nb]N[Dia.45]C[If White comes out at 1 in Dia. 45, Black should make the diagonal connection at 2. ];W[sc]C[White descends to 3 to take away Black's eye shape,...];B[sd];W[qa];B[ra];W[sb];B[sa];W[sc]
+;B[pa]
+(;W[ob];B[oa];W[nc];B[mc]C[...but with 14 his trouble deepens. ])
+(;W[oa];B[ob];W[qa];B[na]C[If he plays 11 at 12, Black 12 at 11 traps him in a shortage of liberties.];W[pd];B[pa]))))
+(;N[Problem 9]
+(;N[Problem]AB[pd][od][nd][qc][pg][pj]AW[qd][qf][oe][og][nj])
+(;AB[pd][pj][pp][dd][dj][dp]N[Sequence];W[qf];B[nd];W[pm];B[np];W[nj];B[pg];W[oe]C[Faced with Black's shoulder move at 6, White has peeped at 7,...];B[od]
+;W[qd];B[qc];W[og]C[...then made attachments at 9 and 11.]
+(;B[pf];W[pe];B[of]C[White wants Black to push through with 1 and 3 in Dia.49...]N[Dia.49];W[ne];B[nf];W[me];B[qg];W[md]C[...and let him turn at 8. ];B[mc];W[lc];B[mb]C[If Black hanes at 1 and descends to 3 in Dia.50,...]
+;W[rc]C[...White will hurt him again with 4. ];B[rd];W[qe];B[qb]LB[rb:a][lb:b]C[Black 7 settles the corner, but White can still apply pressure at a or b.])
+(;B[oh]C[If Black hanes at 2 in Dia.51...]N[Dia.51];W[ng];B[nh];W[mh]C[...White will extend to 2, then bend around Black 3 with 4. Black's position is not unplayable, but neither is it easy.])
+(;B[ph]C[Drawing back to Black 1 in Dia.52 is quite strong. ]N[Dia.52]
+(;W[re]C[White can only try to make shape with 2,...];B[rd];W[qe];B[rc];W[of]C[...but after Black 3 and 5 he has to reinforce his position again with 6. ];B[ok]C[The diagonal extention to 7 gives Black a superb result. White's stones are heavy and cumbersome.])
+(;W[ok]N[???]
+(;B[pf];W[pe];B[rd];W[qe];B[of];W[ne];B[md];W[nf];B[ng]
+(;W[oh];B[oi];W[nh];B[ni];W[mh];B[mi];W[lh]
+(;B[mj])
+(;B[lj]))
+(;W[mg];B[nh];W[mh];B[mf];W[ni];B[oh];W[me];B[lf];W[le]
+(;B[kf];W[qi];B[qg]
+(;W[pi];B[oi];W[qj];B[oj];W[pk];B[mi];W[lh];B[li];W[kh];B[ki];W[rg];B[nk];W[mj]
+;B[mk];W[lj];B[kj])
+(;W[qj];B[oj];W[pk];B[mi];W[li];B[nk];W[mj];B[qk];W[ql];B[rk];W[rj]))
+(;B[qg];W[qk];B[pk];W[pl];B[qj])))
+(;B[qe];W[pe];B[re];W[pf])))
+(;B[of]C[Black's simplest move is the wedge at 1 in Dia.53. ]N[Dia.53];W[pf];B[nf];W[ph]C[White 2 and 4 are forced. ];B[ng];W[oh];B[nh]C[Since Black's Strategy is to sacrifice his isolated stone on the side, he plays 5 and 7 in sente,...];W[ni];B[nm]C[...then caps White at 9.
+
+White's territory is not so large, considering all the stones he has invested in it, and this exchange is certainly better for Black than Dias.49 and 50.])))
+(;N[Problem 10]
+(;N[Problem]AB[pd][nd][ng][nj][pj]AW[pg][qd])
+(;AB[pd][pj][pp][dd][dj][dp]N[Sequence];W[pg];B[nd];W[];B[nj];W[];B[ng];W[qd]C[Again White is trying to make shape. The question is how Black should answer his attachment to the handicap stone. ]
+(;B[qc]C[In almost all cases, he can hane at 1 in Dia.54. ]N[Dia.54]
+(;W[pe];B[od];W[re]C[With the counter hane at 2 and diagonal connection at 4 White is trying to develop eye shape,...];B[rd];W[qe];B[rc]C[...but Black 5 and 7 harden the corner,...];W[qi];B[qj];W[rj];B[rk];W[ri]C[...and even if 12 makes White alive, he has not gained anything.])
+(;W[rc]C[White, accordingly, may make his counter-hane at 1 in Dia.55 instead of at 2 in Dia.54. ]N[Dia.55]
+(;B[qe]N[wrong]C[Black must not give atari at 2 and connect at 4. ];W[rd];B[pc];W[qf];B[pe];W[re]C[He loses a lot of territory when White links up with 5 and 7. ])
+(;B[rd]C[Nor should he give atari with 1 in Dia.56; that is overdoing it. ]N[Dia.56];W[qe];B[rb];W[pc];B[qb];W[re];B[sc];W[od]C[4 and 8 give White the best conceivable result, and Black the worst.])
+(;B[pc]N[correct]C[Black's connection at 1 in Dia.57 is the correct answer. This way he solidifies his own position and waits for the enemy to make the next move. ];W[qe];B[rb]C[White can only pull back to 2, and Black 3 leaves him in just as much trouble as before.])))
+(;B[qe]C[Black 1 in Dia.58, the other hane, is also possible.]
+(;W[pe]N[wrong]C[ White must not cross-cut at 2, since he has no good answer to Black's strong descent to 3. ];B[re];W[pc];B[od];W[rd];B[pf];W[ob];B[nb];W[rb]C[He can live as shown up to 10, but Black gets both a strong position and a big profit, with which he can hardly feel unsatisfied.])
+(;W[re]C[White must, therefore, make the counter hane at 1 in Dia.59. ];B[pe]C[Black's connection at 2 is the same type of move as his connection at 1 in Dia.57. ];W[rd];B[rf];W[pc];B[oc];W[pb];B[qg]LB[rb:a]C[White 3 to Black 8 can be expected, and since Black is still threatening a placement at a, he can be satisfied.])))))

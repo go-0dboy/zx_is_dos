@@ -10,10 +10,10 @@
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
 | 1 | [eliminat.com](variant-01-Disk03-Classic/eliminat.com) | 741 | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 2 | [eliminat.com](variant-02-Stuff-01/eliminat.com) | 767 | не исследовано |
+| 3 | [eliminat.com](variant-03-ISDBASE1/eliminat.com) | 461 | не исследовано |
 | 4 | [eliminat.com](variant-04-TASiS-540/eliminat.com) | 741 | не исследовано |
-| 5 | нет сохранённых байтов | — | не исследовано |
+| 5 | [eliminat.com](variant-05-Ilyasov-1/eliminat.com) | 741 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

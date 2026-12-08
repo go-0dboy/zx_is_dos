@@ -9,7 +9,7 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [hoshi-sangen hasami-takagakari.sgf](variant-01-Ilyasov-10/hoshi-sangen%20hasami-takagakari.sgf) | 364 | не исследовано |
 
 ### Вариант 1 — Ilyasov-10
 

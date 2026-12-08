@@ -9,12 +9,12 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
-| 2 | нет сохранённых байтов | — | не исследовано |
-| 3 | нет сохранённых байтов | — | не исследовано |
+| 1 | [from_trd.com](variant-01-Disk03-Classic/from_trd.com) | 4307 | не исследовано |
+| 2 | [from_trd.com](variant-02-Stuff-01/from_trd.com) | 4092 | не исследовано |
+| 3 | [from_trd.com](variant-03-Stuff-05/from_trd.com) | 4092 | не исследовано |
 | 4 | [from_trd.com](variant-04-TASiS-540/from_trd.com) | 4301 | не исследовано |
 | 5 | [from_trd.com](variant-05-Chic-501/from_trd.com) | 4301 | не исследовано |
-| 6 | нет сохранённых байтов | — | не исследовано |
+| 6 | [from_trd.com](variant-06-Classic-demo-utils/from_trd.com) | 4301 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 

@@ -13,11 +13,11 @@
 
 | № | Оригинал | Размер | Текст / состояние |
 |---|---|---:|---|
-| 1 | нет сохранённых байтов | — | не исследовано |
+| 1 | [ide_tune.com](variant-01-Disk03-Classic/ide_tune.com) | 1561 | не исследовано |
 | 2 | [ide_tune.com](variant-02-TASiS-541-Evo/ide_tune.com) | 1200 | не исследовано |
 | 3 | [ide_tune.com](variant-03-TASiS-541-Evo/ide_tune.com) | 1138 | не исследовано |
-| 4 | нет сохранённых байтов | — | не исследовано |
-| 5 | нет сохранённых байтов | — | не исследовано |
+| 4 | [ide_tune.com](variant-04-Ilyasov-15/ide_tune.com) | 1456 | не исследовано |
+| 5 | [ide_tune.com](variant-05-TASiS-541-ATM/ide_tune.com) | 1205 | не исследовано |
 
 ### Вариант 1 — Disk03-Classic
 
