@@ -1,0 +1,104 @@
+# izhnews/0d — оригинальный архив выпуска
+
+Источник: https://zxpress.ru/ru/ezines/izhnews/0d
+
+Исходный ZIP: periodicals/zxpress/IZHNEW0D.ZIP; SHA-256: fb24e962647d08e2567ac1188b4392081a16c0dd501ef3033fbfe420d6181ecd
+
+Оригинальные извлечённые байты. UTF-8 — машинная копия, не вычитанное издание. Файлы TR-DOS сохранены целыми выделенными секторами; это не отдельные статьи.
+
+| Файл | Тип | Байт | Текст |
+|---|---|---:|---|
+| [IN_#0D_2.TRD](members/IN_%230D_2.TRD) | zip-member | 655360 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/-KORUND-.-](disk-files/IN_%230D_2.TRD/-KORUND-.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~2.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/HIGH_ST+.B](disk-files/IN_%230D_2.TRD/HIGH_ST%2B.B) | trdos-file | 34304 | — |
+| [IN_#0D_2.TRD/HYPSYS'S.B](disk-files/IN_%230D_2.TRD/HYPSYS%27S.B) | trdos-file | 65280 | — |
+| [IN_#0D_2.TRD/JBLADE2+.B](disk-files/IN_%230D_2.TRD/JBLADE2%2B.B) | trdos-file | 31232 | — |
+| [IN_#0D_2.TRD/JBLADE2r.B](disk-files/IN_%230D_2.TRD/JBLADE2r.B) | trdos-file | 24320 | — |
+| [IN_#0D_2.TRD/STORM_L2.B](disk-files/IN_%230D_2.TRD/STORM_L2.B) | trdos-file | 65280 | — |
+| [IN_#0D_2.TRD/storm_l2.C](disk-files/IN_%230D_2.TRD/storm_l2.C) | trdos-file | 18432 | — |
+| [IN_#0D_2.TRD/RIPTOFF+.B](disk-files/IN_%230D_2.TRD/RIPTOFF%2B.B) | trdos-file | 47616 | — |
+| [IN_#0D_2.TRD/RIPMAIN.S](disk-files/IN_%230D_2.TRD/RIPMAIN.S) | trdos-file | 9728 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~3.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/--HARD--.-](disk-files/IN_%230D_2.TRD/--HARD--.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~4.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/slot.z](disk-files/IN_%230D_2.TRD/slot.z) | trdos-file | 7424 | — |
+| [IN_#0D_2.TRD/zxbus.z](disk-files/IN_%230D_2.TRD/zxbus.z) | trdos-file | 28928 | — |
+| [IN_#0D_2.TRD/3floppy.C](disk-files/IN_%230D_2.TRD/3floppy.C) | trdos-file | 6912 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~5.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/-SOURCE-.-](disk-files/IN_%230D_2.TRD/-SOURCE-.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~6.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/larcrft.h](disk-files/IN_%230D_2.TRD/larcrft.h) | trdos-file | 65280 | — |
+| [IN_#0D_2.TRD/larcrft.0](disk-files/IN_%230D_2.TRD/larcrft.0) | trdos-file | 2048 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~7.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/-PoS-WT-.-](disk-files/IN_%230D_2.TRD/-PoS-WT-.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~8.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/GRID-2.B](disk-files/IN_%230D_2.TRD/GRID-2.B) | trdos-file | 11264 | — |
+| [IN_#0D_2.TRD/GRID-3.B](disk-files/IN_%230D_2.TRD/GRID-3.B) | trdos-file | 512 | — |
+| [IN_#0D_2.TRD/GR3.C](disk-files/IN_%230D_2.TRD/GR3.C) | trdos-file | 16128 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~9.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/RGI/PoS.-](disk-files/IN_%230D_2.TRD/RGI/PoS.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~10.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/RRoM2.o1.R](disk-files/IN_%230D_2.TRD/RRoM2.o1.R) | trdos-file | 16384 | — |
+| [IN_#0D_2.TRD/BASIC_48.R](disk-files/IN_%230D_2.TRD/BASIC_48.R) | trdos-file | 16384 | — |
+| [IN_#0D_2.TRD/RC_v2.3.R](disk-files/IN_%230D_2.TRD/RC_v2.3.R) | trdos-file | 16384 | — |
+| [IN_#0D_2.TRD/DOS6.07+.R](disk-files/IN_%230D_2.TRD/DOS6.07%2B.R) | trdos-file | 16384 | — |
+| [IN_#0D_2.TRD/TETR/XVW.V](disk-files/IN_%230D_2.TRD/TETR/XVW.V) | trdos-file | 16384 | — |
+| [IN_#0D_2.TRD/FUTv2.1+.V](disk-files/IN_%230D_2.TRD/FUTv2.1%2B.V) | trdos-file | 15616 | — |
+| [IN_#0D_2.TRD/X-PLAYER.V](disk-files/IN_%230D_2.TRD/X-PLAYER.V) | trdos-file | 15104 | — |
+| [IN_#0D_2.TRD/HRUST.V](disk-files/IN_%230D_2.TRD/HRUST.V) | trdos-file | 10752 | — |
+| [IN_#0D_2.TRD/PUSHER-.V](disk-files/IN_%230D_2.TRD/PUSHER-.V) | trdos-file | 16384 | — |
+| [IN_#0D_2.TRD/ASM>PT_3.V](disk-files/IN_%230D_2.TRD/ASM_PT_3.V) | trdos-file | 12800 | — |
+| [IN_#0D_2.TRD/Editor.V](disk-files/IN_%230D_2.TRD/Editor.V) | trdos-file | 7680 | — |
+| [IN_#0D_2.TRD/RRoM2.o1.T](disk-files/IN_%230D_2.TRD/RRoM2.o1.T) | trdos-file | 25600 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~11.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/-WL/MUS-.-](disk-files/IN_%230D_2.TRD/-WL/MUS-.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~12.-) | trdos-file | 256 | — |
+| [IN_#0D_2.TRD/wl-scr.j](disk-files/IN_%230D_2.TRD/wl-scr.j) | trdos-file | 18688 | — |
+| [IN_#0D_2.TRD/wl-scr.p](disk-files/IN_%230D_2.TRD/wl-scr.p) | trdos-file | 6912 | — |
+| [IN_#0D_2.TRD/--------.-](disk-files/IN_%230D_2.TRD/--------~13.-) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD](members/IN_%230D_1.TRD) | zip-member | 655360 | — |
+| [IN_#0D_1.TRD/boot.B](disk-files/IN_%230D_1.TRD/boot.B) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/IN_#0D.B](disk-files/IN_%230D_1.TRD/IN_%230D.B) | trdos-file | 65280 | — |
+| [IN_#0D_1.TRD/speccy.-](disk-files/IN_%230D_1.TRD/speccy.-) | trdos-file | 65280 | — |
+| [IN_#0D_1.TRD/rulez.-](disk-files/IN_%230D_1.TRD/rulez.-) | trdos-file | 65280 | — |
+| [IN_#0D_1.TRD/4eva.-](disk-files/IN_%230D_1.TRD/4eva.-) | trdos-file | 65280 | — |
+| [IN_#0D_1.TRD/!!!.-](disk-files/IN_%230D_1.TRD/%21%21%21.-) | trdos-file | 26368 | — |
+| [IN_#0D_1.TRD/--------.-](disk-files/IN_%230D_1.TRD/--------.-) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/ASCii'02.-](disk-files/IN_%230D_1.TRD/ASCii%2702.-) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/--------.-](disk-files/IN_%230D_1.TRD/--------~2.-) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/X-COLOR.B](disk-files/IN_%230D_1.TRD/X-COLOR.B) | trdos-file | 6400 | — |
+| [IN_#0D_1.TRD/comments.W](disk-files/IN_%230D_1.TRD/comments.W) | trdos-file | 3840 | — |
+| [IN_#0D_1.TRD/photo01.Y](disk-files/IN_%230D_1.TRD/photo01.Y) | trdos-file | 17152 | — |
+| [IN_#0D_1.TRD/photo02.Y](disk-files/IN_%230D_1.TRD/photo02.Y) | trdos-file | 15104 | — |
+| [IN_#0D_1.TRD/photo03.Y](disk-files/IN_%230D_1.TRD/photo03.Y) | trdos-file | 16640 | — |
+| [IN_#0D_1.TRD/photo04.Y](disk-files/IN_%230D_1.TRD/photo04.Y) | trdos-file | 17920 | — |
+| [IN_#0D_1.TRD/photo05.Y](disk-files/IN_%230D_1.TRD/photo05.Y) | trdos-file | 16896 | — |
+| [IN_#0D_1.TRD/photo06.Y](disk-files/IN_%230D_1.TRD/photo06.Y) | trdos-file | 18176 | — |
+| [IN_#0D_1.TRD/photo07.Y](disk-files/IN_%230D_1.TRD/photo07.Y) | trdos-file | 17408 | — |
+| [IN_#0D_1.TRD/photo08.Y](disk-files/IN_%230D_1.TRD/photo08.Y) | trdos-file | 13824 | — |
+| [IN_#0D_1.TRD/photo09.Y](disk-files/IN_%230D_1.TRD/photo09.Y) | trdos-file | 16384 | — |
+| [IN_#0D_1.TRD/photo10.Y](disk-files/IN_%230D_1.TRD/photo10.Y) | trdos-file | 15360 | — |
+| [IN_#0D_1.TRD/photo11.Y](disk-files/IN_%230D_1.TRD/photo11.Y) | trdos-file | 16384 | — |
+| [IN_#0D_1.TRD/photo12.Y](disk-files/IN_%230D_1.TRD/photo12.Y) | trdos-file | 14848 | — |
+| [IN_#0D_1.TRD/photo13.Y](disk-files/IN_%230D_1.TRD/photo13.Y) | trdos-file | 16128 | — |
+| [IN_#0D_1.TRD/photo14.Y](disk-files/IN_%230D_1.TRD/photo14.Y) | trdos-file | 17664 | — |
+| [IN_#0D_1.TRD/photo15.Y](disk-files/IN_%230D_1.TRD/photo15.Y) | trdos-file | 15616 | — |
+| [IN_#0D_1.TRD/photo16.Y](disk-files/IN_%230D_1.TRD/photo16.Y) | trdos-file | 15872 | — |
+| [IN_#0D_1.TRD/photo17.Y](disk-files/IN_%230D_1.TRD/photo17.Y) | trdos-file | 16896 | — |
+| [IN_#0D_1.TRD/photo18.Y](disk-files/IN_%230D_1.TRD/photo18.Y) | trdos-file | 15104 | — |
+| [IN_#0D_1.TRD/photo19.Y](disk-files/IN_%230D_1.TRD/photo19.Y) | trdos-file | 16128 | — |
+| [IN_#0D_1.TRD/--------.-](disk-files/IN_%230D_1.TRD/--------~3.-) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/-SAGmus-.-](disk-files/IN_%230D_1.TRD/-SAGmus-.-) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/--------.-](disk-files/IN_%230D_1.TRD/--------~4.-) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/mus_01.C](disk-files/IN_%230D_1.TRD/mus_01.C) | trdos-file | 3072 | — |
+| [IN_#0D_1.TRD/mus_02.C](disk-files/IN_%230D_1.TRD/mus_02.C) | trdos-file | 1792 | — |
+| [IN_#0D_1.TRD/mus_03.C](disk-files/IN_%230D_1.TRD/mus_03.C) | trdos-file | 3072 | — |
+| [IN_#0D_1.TRD/mus_04.C](disk-files/IN_%230D_1.TRD/mus_04.C) | trdos-file | 3584 | — |
+| [IN_#0D_1.TRD/mus_05.C](disk-files/IN_%230D_1.TRD/mus_05.C) | trdos-file | 3072 | — |
+| [IN_#0D_1.TRD/mus_01.B](disk-files/IN_%230D_1.TRD/mus_01.B) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/mus_02.B](disk-files/IN_%230D_1.TRD/mus_02.B) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/mus_03.B](disk-files/IN_%230D_1.TRD/mus_03.B) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/mus_04.B](disk-files/IN_%230D_1.TRD/mus_04.B) | trdos-file | 256 | — |
+| [IN_#0D_1.TRD/mus_05.B](disk-files/IN_%230D_1.TRD/mus_05.B) | trdos-file | 256 | — |

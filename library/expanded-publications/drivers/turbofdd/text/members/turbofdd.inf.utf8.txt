@@ -1,0 +1,11 @@
+Стартовые адреса программ:
+
+creat5.com	- 24000
+creat7.com	- 24000
+form_hd.com	- 24000
+#0r_driv.blk	- 32768
+sys_driv.blk	- 43701
+tr-dos.blk	- 50000
+tr-dos0.blk	- 50000
+
+Тимонин Максим 2004 год.

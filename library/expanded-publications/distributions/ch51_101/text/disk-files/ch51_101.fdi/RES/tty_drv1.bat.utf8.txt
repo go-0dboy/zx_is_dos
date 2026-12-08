@@ -1,0 +1,4 @@
+;Стандартный драйвер Chic
+Q:RES\set Q:RES\t42_rom.typ /e
+Q:RES\set Q:RES\ty64chic.typ /e
+Q:RES\set Q:RES\t42_rom.typ /r

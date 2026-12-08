@@ -1,0 +1,184 @@
+ansiview /p3 S:INSTALL\INFORM\cls.ans
+ansiview /p3 S:INSTALL\INFORM\infos01.ans
+echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ:
+echo              0%°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: SHELL\
+mkdir T:SHELL
+mkdir T:SHELL\HELP
+copy S:SHELL\copy.com T:SHELL\HELP\
+CAT T:
+T:SHELL\HELP\copy S:SHELL\mkdir.com T:SHELL\HELP
+T:SHELL\HELP\copy S:INSTALL\delete.com T:SHELL\HELP
+T:SHELL\HELP\copy S:SHELL\echo.com T:SHELL\HELP
+T:SHELL\HELP\copy S:SHELL\echo0.com T:SHELL\HELP
+T:SHELL\HELP\copy S:MY_PROGS\FIDOSOFT\ansiview.com T:SHELL\HELP
+T:SHELL\HELP\mkdir T:SHELL\MNU
+T:SHELL\HELP\mkdir T:SHELL\GRAFICA
+T:SHELL\HELP\mkdir T:SHELL\GRAFICA\HELP
+T:SHELL\HELP\echo              1%Ы°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: UTIL\
+T:SHELL\HELP\mkdir T:UTIL
+T:SHELL\HELP\mkdir T:UTIL\HELP
+T:SHELL\HELP\mkdir T:UTIL\DSKUTILS
+T:SHELL\HELP\mkdir T:UTIL\DSKUTILS\HELP
+T:SHELL\HELP\echo              4%ЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: SERVICE\
+T:SHELL\HELP\mkdir T:SERVICE
+T:SHELL\HELP\mkdir T:SERVICE\HELP
+T:SHELL\HELP\mkdir T:SERVICE\–‚…’Ђ
+T:SHELL\HELP\mkdir T:SERVICE\ЏЂ‹€’ђ›
+T:SHELL\HELP\mkdir T:SERVICE\‡Ђ‘’Ђ‚Љ€
+T:SHELL\HELP\mkdir T:SERVICE\‡Ђ‘’Ђ‚Љ€\HELP
+T:SHELL\HELP\echo              5%ЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: EDIT\
+T:SHELL\HELP\mkdir T:EDIT
+T:SHELL\HELP\mkdir T:EDIT\HELP
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: PRINT\
+T:SHELL\HELP\mkdir T:PRINT
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: BOOT\
+T:SHELL\HELP\mkdir T:BOOT
+T:SHELL\HELP\mkdir T:BOOT\HDD
+T:SHELL\HELP\mkdir T:BOOT\HDD\HELP
+T:SHELL\HELP\mkdir T:BOOT\FLOPPY
+T:SHELL\HELP\mkdir T:BOOT\HELP
+T:SHELL\HELP\echo              8%ЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: RES\
+T:SHELL\HELP\mkdir T:RES
+T:SHELL\HELP\mkdir T:RES\HELP
+T:SHELL\HELP\mkdir T:RES\PRINT
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos02.ans
+T:SHELL\HELP\mkdir T:RES\PRINT\HELP
+T:SHELL\HELP\mkdir T:RES\BLK
+T:SHELL\HELP\mkdir T:RES\BLK\HELP
+T:SHELL\HELP\mkdir T:RES\BLK\HDDPAGES
+T:SHELL\HELP\mkdir T:RES\TRANS
+T:SHELL\HELP\mkdir T:RES\TRANS\HELP
+T:SHELL\HELP\mkdir T:RES\TRANS\TABL
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: HELP\
+T:SHELL\HELP\mkdir T:HELP
+T:SHELL\HELP\echo             12%ЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: MY_PROGS\
+T:SHELL\HELP\mkdir T:MY_PROGS
+T:SHELL\HELP\mkdir T:MY_PROGS\HELP
+T:SHELL\HELP\mkdir T:MY_PROGS\VTRDOS
+T:SHELL\HELP\mkdir T:MY_PROGS\VTRDOS\HELP
+T:SHELL\HELP\mkdir T:MY_PROGS\VTRDOS\VTRDSOFT
+T:SHELL\HELP\mkdir T:MY_PROGS\AY_PLAY
+T:SHELL\HELP\mkdir T:MY_PROGS\AY_PLAY\HELP
+T:SHELL\HELP\mkdir T:MY_PROGS\FIDOSOFT
+T:SHELL\HELP\mkdir T:MY_PROGS\FIDOSOFT\HELP
+T:SHELL\HELP\mkdir T:MY_PROGS\CD_SOFT
+T:SHELL\HELP\mkdir T:MY_PROGS\CD_SOFT\HELP
+T:SHELL\HELP\mkdir T:MY_PROGS\ADAPTED
+T:SHELL\HELP\echo             15%ЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: MY_DOCS\
+T:SHELL\HELP\mkdir T:MY_DOCS
+T:SHELL\HELP\mkdir T:MY_DOCS\PICTURES
+T:SHELL\HELP\mkdir T:MY_DOCS\MUSIC
+T:SHELL\HELP\mkdir T:MY_DOCS\TEXTS
+T:SHELL\HELP\mkdir T:MY_DOCS\SOURCES
+T:SHELL\HELP\mkdir T:MY_DOCS\џђ‹›Љ€
+T:SHELL\HELP\mkdir T:MY_DOCS\PAZHOE
+T:SHELL\HELP\echo             18%ЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 ‘®§¤ Ґ¬ Є в «®ЈЁ: MY_SOFT\
+T:SHELL\HELP\mkdir T:MY_SOFT
+T:SHELL\HELP\mkdir T:MY_SOFT\MY_SYST
+T:SHELL\HELP\mkdir T:MY_SOFT\MY_SYST\UCDB
+T:SHELL\HELP\mkdir T:MY_SOFT\MY_GAMES
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos03b.ans
+T:SHELL\HELP\mkdir T:MY_SOFT\MY_DEMOS
+T:SHELL\HELP\mkdir T:MY_SOFT\PAZHOE
+T:SHELL\HELP\mkdir T:MY_SOFT\PAZHOE\HELP
+T:SHELL\HELP\echo             20%ЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 Љ®ЇЁагҐ¬ д ©«л:
+T:SHELL\HELP\echo             20%ЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\HELP\echo0 Љ®ЇЁагҐ¬ д ©«л: SHELL\
+T:SHELL\HELP\copy S:SHELL T:SHELL
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos04.ans
+T:SHELL\HELP\delete /i T:SHELL\HELP\copy.com
+T:SHELL\HELP\delete /i T:SHELL\HELP\mkdir.com
+T:SHELL\HELP\delete /i T:SHELL\HELP\echo.com
+T:SHELL\HELP\delete /i T:SHELL\HELP\echo0.com
+T:SHELL\HELP\delete /i T:SHELL\HELP\delete.com
+T:SHELL\copy S:SHELL\MNU T:SHELL\MNU
+T:SHELL\copy S:SHELL\GRAFICA T:SHELL\GRAFICA
+T:SHELL\echo             39%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: UTIL\
+T:SHELL\copy S:UTIL T:UTIL
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos05.ans
+T:SHELL\copy S:UTIL\DSKUTILS T:UTIL\DSKUTILS
+T:SHELL\echo             52%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: SERVICE\
+T:SHELL\copy S:SERVICE T:SERVICE
+T:SHELL\copy S:SERVICE\–‚…’Ђ T:SERVICE\–‚…’Ђ
+T:SHELL\copy S:SERVICE\ЏЂ‹€’ђ› T:SERVICE\ЏЂ‹€’ђ›
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos06.ans
+T:SHELL\copy S:SERVICE\‡Ђ‘’Ђ‚Љ€ T:SERVICE\‡Ђ‘’Ђ‚Љ€
+T:SHELL\echo             64%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: EDIT\
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos07.ans
+T:SHELL\copy S:EDIT T:EDIT
+T:SHELL\echo             72%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: PRINT\
+T:SHELL\copy S:PRINT T:PRINT
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: BOOT\
+T:SHELL\copy S:BOOT T:BOOT
+T:SHELL\copy S:BOOT\HDD T:BOOT\HDD
+T:SHELL\copy /‘ S:BOOT\HDD\bootlba.sys T:BOOT\HDD\boot.sys
+T:SHELL\copy /C S:BOOT\FLOPPY\is_dos.rom T:BOOT\HDD\
+T:SHELL\copy S:BOOT\HDD\HELP T:BOOT\HDD\HELP
+T:SHELL\copy S:BOOT\FLOPPY\con.com T:BOOT\FLOPPY
+T:SHELL\copy S:BOOT\FLOPPY\t_boot.com T:BOOT\FLOPPY
+T:SHELL\copy S:BOOT\FLOPPY\floppy.hlp T:BOOT\FLOPPY
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos08.ans
+T:SHELL\copy S:BOOT\FLOPPY\boot_t.sys T:BOOT\FLOPPY
+T:SHELL\copy S:BOOT\HELP T:BOOT\HELP
+T:SHELL\echo             80%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: RES\
+T:SHELL\copy S:RES T:RES
+T:SHELL\copy S:RES\PRINT T:RES\PRINT
+T:SHELL\copy S:RES\PRINT\HELP T:RES\PRINT\HELP
+T:SHELL\copy S:RES\BLK T:RES\BLK
+T:SHELL\copy S:RES\BLK\HDDPAGES T:RES\BLK\HDDPAGES
+T:SHELL\copy S:RES\TRANS T:RES\TRANS
+T:SHELL\copy S:RES\TRANS\TABL T:RES\TRANS\TABL
+T:SHELL\HELP\ansiview /p3 S:INSTALL\INFORM\infos09.ans
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: HELP\
+T:SHELL\copy S:HELP T:HELP
+T:SHELL\echo             92%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: MY_PROGS\
+T:SHELL\copy S:MY_PROGS T:MY_PROGS
+T:SHELL\copy S:MY_PROGS\VTRDOS T:MY_PROGS\VTRDOS
+T:SHELL\copy S:MY_PROGS\VTRDOS\VTRDSOFT T:MY_PROGS\VTRDOS\VTRDSOFT
+T:SHELL\copy S:MY_PROGS\AY_PLAY T:MY_PROGS\AY_PLAY
+T:SHELL\copy S:MY_PROGS\FIDOSOFT T:MY_PROGS\FIDOSOFT
+T:SHELL\delete /i T:SHELL\HELP\ansiview.com
+T:SHELL\copy S:MY_PROGS\CD_SOFT T:MY_PROGS\CD_SOFT
+T:SHELL\copy S:MY_PROGS\ADAPTED T:MY_PROGS\ADAPTED
+T:SHELL\echo             96%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: MY_DOCS\
+T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\infos10.ans
+T:SHELL\copy S:MY_DOCS\џђ‹›Љ€ T:MY_DOCS\џђ‹›Љ€
+T:SHELL\echo             98%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л: MY_SOFT\
+T:SHELL\copy S:MY_SOFT\MY_SYST T:MY_SOFT\MY_SYST
+T:SHELL\copy S:MY_SOFT\MY_SYST\UCDB T:MY_SOFT\MY_SYST\UCDB
+T:SHELL\copy S:MY_SOFT\PAZHOE\HELP T:MY_SOFT\PAZHOE\HELP
+T:SHELL\echo            100%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ д ©«л:
+T:SHELL\copy S:INSTALL\ROOT T:
+T:SHELL\echo0
+T:SHELL\echo
+T:SHELL\copy S:INSTALL\copylib.bat T:
+T:SHELL\copy S:INSTALL\load_lib.bat T:
+T:SHELL\copy S:INSTALL\load_lib.mnu T:
+;T:SHELL\copy S:INSTALL\load_sys.mnu T:
+T:SHELL\menu T:load_lib.mnu
+;CAT S:
+T:SHELL\delete /i T:copylib.bat
+T:SHELL\delete /i T:load_lib.bat
+T:SHELL\delete /i T:load_lib.mnu
+;T:SHELL\delete /i T:load_sys.mnu
+T:SHELL\menu S:INSTALL\mainmenv.mnu
+;@bat S:INSTALL\start2.bat
+

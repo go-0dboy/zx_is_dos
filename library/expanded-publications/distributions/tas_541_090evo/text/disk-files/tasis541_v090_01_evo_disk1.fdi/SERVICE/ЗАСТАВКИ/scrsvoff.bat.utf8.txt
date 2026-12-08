@@ -1,0 +1,1 @@
+Q:SHELL\copy /u Q:SERVICE\ЗАСТАВКИ\scrsvoff.com Q:SHELL\scrsave.com

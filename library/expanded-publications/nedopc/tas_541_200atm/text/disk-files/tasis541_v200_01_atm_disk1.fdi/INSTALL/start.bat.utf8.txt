@@ -1,0 +1,5 @@
+;  Запуск инсталлятора ОС TASiS v5.41
+cls
+ansiview /p7 S:INSTALL\header.ans
+@bat S:INSTALL\TEMP\dsk_x.bat
+menu S:INSTALL\install.mnu

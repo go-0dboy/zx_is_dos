@@ -1,0 +1,95 @@
+
+	  История дистрибутивов OS iS-DOS Chic v5.01
+
+-------------------------------------------------------------
+Дистрибутив v1.01 (релиз 29.12.2018):
+
+Изменения по ставнению с v1.00:
+
+Чтобы дополнить систему на вашем жестком диске с v1.00 до
+v1.01 без переустановки всей системы, необходимо:
+
+В каталоге:
+SHELL\ добавить	echo.com
+		shell.com
+		treepart.com (утилита переключения разделов на HDD)
+		treepart.txt
+       заменить	extkey.txt
+
+SHELL\HELP\ добавить treepart.hlp
+
+SHELL\MNU\ земенить  about.mnu
+
+UTIL\ заменить	date.com
+
+SERVICE\ добавить ispack.com
+                  unispack.com
+	заменить  demon.com
+
+SERVICE\HELP\ добавить	ispack.hlp
+			unispack.hlp
+	      заменить	demon.hlp
+
+RES\BLK\ заменить hddblk_1.bat
+		  hddblk_2.bat
+		  hddblk_3.bat
+	 удалить  CHi2_HDD.blk *
+		  CHi3_HDD.blk *
+		  Chi4_HDD.blk *
+		  hdH_tune.com
+		  hdd_tune.com
+	 добавить mchs_ch.blk *
+		  schs_ch.blk *
+		  chs_tune.com *
+* Как видно, полностью меняется вся систем драйверов винта 
+и утилит их настройки. Так что прежде чем удалять старые
+драйвера, запомните их настроечные данные и внимательно
+почитайте файлы помощи к прилагаемым новым утилитам
+настройки и драйверам.
+
+RES\BLK\HELP\  удалить	hdH_tune.hlp
+			hdd_tune.hlp
+	       добавить	chs_tune.hlp
+			mchs_ch.hlp
+			schs_ch.hlp
+
+RES\BLK\HDDPAGES\ удалить  hddpage1.mnu
+			   hddpage2.mnu
+			   hddpage3.mnu
+			   hddpage4.mnu
+		  заменить hddpages.mnu
+		  добавить part_f.mnu
+			   part_g.mnu
+			   part_h.mnu
+
+MY_PROGS\	добавить   modplay.com
+
+MY_PROGS\HELP\	добавить   modplay.hlp
+
+MY_PROGS\FIDOSOFT\  добавить modplay.com
+
+MY_PROGS\FIDOSOFT\HELP\  добавить modplay.hlp
+
+MY_PROGS\AY_PLAY\  добавить tfmplay.com
+
+MY_PROGS\AY_PLAY\HELP\  добавить tfmplay.hlp
+
+BOOT\HDD\  заменить set_boot.com
+		    boot.sys
+		    bootuni.sys
+
+MY_DOCS\POCTURES\  добавить chic.scr
+
+В корневом каталоге - 
+		заменить extent.txt
+		         autoexec.bat
+
+-------------------------------------------------------------
+Дистрибутив v1.00 (релиз 4.11.2005):
+
+Первый, официально вышедший в свет. Является базовым для всех
+последующих версий.
+
+====================================================
+(C) 22.05.2006 Максагор/NedoPC group
+====================================================

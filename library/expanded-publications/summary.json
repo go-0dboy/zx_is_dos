@@ -1,0 +1,25 @@
+{
+  "archives": 60,
+  "files_by_kind": {
+    "zip-member": 324,
+    "isdos-file": 2886,
+    "trdos-file": 279
+  },
+  "texts_by_status": {
+    "no_text_layer": 3,
+    "machine_unreviewed": 1483,
+    "failed": 1
+  },
+  "roles": {
+    "document-candidate": 1450,
+    "container": 59,
+    "other": 1838,
+    "source-candidate": 142
+  },
+  "issues_by_status": {
+    "inner_format_not_decoded": 2,
+    "disk_not_decoded": 3,
+    "isdos_entry_error": 26,
+    "large_member_kept_in_zip": 1
+  }
+}

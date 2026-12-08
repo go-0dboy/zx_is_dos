@@ -1,0 +1,35 @@
+; Номера функций SupremeGUI 1.oo
+
+Window	     EQU 0
+Win	     EQU Window+1
+Winn	     EQU Win+1
+Filer	     EQU Winn+1
+DOS_FUNC     EQU Filer+1
+FDOS	     EQU DOS_FUNC+1
+GET_NUM	     EQU FDOS+1
+PUTARW	     EQU GET_NUM+1
+GETARW	     EQU PUTARW+1
+DIRSCN	     EQU GETARW+1
+EDIT	     EQU DIRSCN+1
+SL_BANK	     EQU EDIT+1
+NOKEY	     EQU SL_BANK+1
+WAITKEY	     EQU NOKEY+1
+REDEF	     EQU WAITKEY+1
+MOVES	     EQU REDEF+1
+RAMKA	     EQU MOVES+1
+ARW_SCN	     EQU RAMKA+1
+BUTTON	     EQU ARW_SCN+1
+Spisok	     EQU BUTTON+1
+Filer_	     EQU Spisok+1
+SORT	     EQU Filer_+1
+pr_51	     EQU SORT+1
+FormExt	     EQU pr_51+1
+LOAD_CAT     EQU FormExt+1
+STOP_ARW     EQU LOAD_CAT+1
+IniAdr	     EQU STOP_ARW+1
+PUT_INT	     EQU IniAdr+1
+GET_INT	     EQU PUT_INT+1
+ASCII	     EQU GET_INT+1
+HOT_KEY	     EQU ASCII+1
+ARW_NEW	     EQU HOT_KEY+1
+ARW_OLD	     EQU ARW_NEW+1

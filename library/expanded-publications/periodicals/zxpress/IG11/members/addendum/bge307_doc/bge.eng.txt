@@ -1,0 +1,446 @@
+
+                    [burial gfx editor 3.o7]
+
+                   - (c) sinn/dtr/fdm'2oo1 -
+                      - delirium tremens -
+                          - freedom -
+
+
+                            Enter...
+---------------------------------------------------------- BGE -
+
+
+
+
+
+
+
+
+
+
+                          Cut out...
+
+
+
+
+
+
+
+
+
+- BGE ----------------------------------------------------------
+                            ...Exit
+
+
+                             Control:
+
+                           Sinclair 2
+                         Q,A,O,P, Space
+                         Kempston Stick
+                         Kempston Mouse
+                    Break, Edit, Cancel - exit
+
+                        In string editor:
+
+                         Ext.Mode - exit
+                          Edit - rus/lat
+                       SS+Q - begin of line
+                         SS+W - ins/ovr
+                       SS+E - end of line
+
+                         In file window:
+
+                  1,2,3,4,5 - change disk drive
+                   (corresponds to A,B,C,D,E)
+                        R - re-read disk
+               Cursor keys - move the scrollbar
+                         T.V. - page up
+                        I.V. - page down
+
+                   Also in DOS prompt windows
+                    you can use "Enter", "N"
+("Enter" - the first option, "N" - second, cancel - decline:
+                "Записать поверх" (Save over) - Enter
+                "Перезаписать" (Delete and save) - N
+                   "Отмена" (Cancel) - Cancel)
+
+3-byte extensions are not fully supported - the files are saved
+with 3-byte extension, but files are searched on the disk by
+9 symbols instead of 11 (with 1-byte extension). I can make full
+support (this won't even change the gui size). However I asked
+Tiden to poll in ZXNet, and the people erected only after two
+weeks or even more. So if the World doesn't need this, I give
+up - I can live without any extensions.
+
+             The hot keys in BGE are as follows...
+
+                        [In Main menu]
+
+E      - show/hide Main menu
+B      - correct colors with a Box
+C      - Colors menu
+	C — Close;                                          **
+	E — Exchange ink-paper;                             **
+	W — Transparent colors on/off;                      **
+	B — Bright on off;                                  **
+	T - Take color from screen.                         **
+D      - doublescreen
+F      - textured fill
+G      - bright grid on (keeping the bright)
+H      - bright grid off (restoring the bright)
+SS+H   - Remove bright on whole screen
+L      - Exchange screens
+M      - Magnify x4
+N      - solid fill
+S      - Windows 1x1
+V      - try it                                         *
+W      - Windows 8x8
+J      - call Shapes menu
+ J     - Eraser
+	D - Dots;                                           **
+	L - Lines;                                          **
+	K - Continuing Line;                                **
+	T - Triangle;                                       **
+	S - Square;                                         **
+	C - Circle;                                         **
+	E - Ellipse;                                        **
+	R - Rays;                                           **
+U      - Undo
+X      - run the current plug-in
+Y      - copy the screen into Undo buffer
+Z      - show the list of plug-ins
+SS+K   - save screen on disk
+SS+L   - load screen from disk
+CS+K   - save doublescreen in .img format
+CS+L   - load doublescreen in .img format
+SS+J   - load compressed screen .BLC (Laser Compact 5.2)
+SS+R   - take from page
+SS+T   - put into page
+SS+W   - wash with texture
+CS+W   - wash with screen 2
+SS+X   - clear screen
+SS+Z   - load plug-in in 128k
+SS+1   - coords on/off (works everywhere)
+SS+2   - the same but the coords are divided by 8
+         (by characters)
+К+...  - change color (mini-RGB menu)
+К+1,2  - -/+ ink
+K+3,4  - -/+ paper
+K+5    - -/+ bright
+K+6    - -/+ flash
+K+9    - transparent colors
+K+0    - standard colors
+SS+?   - set the current attributes on the screen
+SS+D   - change drive
+ 1     - A
+ 2     - B
+ 3     - C
+ 4     - D
+ 5     - E (RamDisk)
+CS+J   - call Brushes
+CS+I   - screen Addressing
+T.V.   - load the previous screen from disk
+I.V.   - load the next screen (aka slideshow)
+Enter  - try it
+Cancel - try it. Needed for people having rats
+
+  There is a possibility to make a plug-in for changing hotkeys,
+however there are problems with will and desire - tension like
+the fight between good and evil. So if any ingenious people
+will guess how to console me (with a bottle or a cup), the
+tensions might end and there will be the golden age of good.
+Or else you will be doomed to ever knock about the editor,
+obeying to by whims and desires. Marionettes...
+
+/*
+                          [chr font]
+                       = vector fonts =
+
+         In edit mode:
+Edit  - rus/lat
+Break - exit
+SS+ Q - pixel zooming in
+SS+ E - pixel zooming out
+SS+ W - returns the scale 1.00 for X,Y
+T.V.  - remove a pixel line left
+I.V.  - remove a pixel line right
+Del   - delete the last entered character
+*/
+
+                          [fnt шрифт]
+                  = raster fonts 2048, 768 =
+
+                         Sapienti sat.
+
+           ------------------------------------------
+              To see my importance for this world,
+           I needed a very powerful magnifying glass,
+            and I could see it, with a big trouble...
+           ------------------------------------------
+
+                           [Magnify]
+
+1      - XOR [default]
+2      - OR  [set]
+3      - AND [reset]
+4      - NOP [nothing]
+C      - select colors
+D      - cursor transparency on/off
+CS+D   - doublescreen
+F      - pixel grid on/off
+E      - tool panel on/off
+G      - bright grid on (keeping the bright)
+H      - bright grid off (restoring the bright)
+SS+H   - Remove bright on whole screen
+I         – take color                             **
+CS+I      - invert a character                     **
+SS+L   - load screen from disk
+SS+K   - save screen to disk
+J      - call Tools
+ J     - pencil [default]
+ N     - solid fill
+ M     - line
+ ...   - all the others require clicking buttons
+K      - mini-RGB menu
+L      - switch screens
+M      - select a new place to magnify
+Т      - Cells Shower
+V      - view all the screen until any keypress
+U      - UNDO
+W      - on/off attribute change
+Y      - copy the screen into Undo buffer
+ All the nervous, please go now: CS+Q, CS+A, CS+O, CS+P -
+guess from 4 attempts, what pokemon is it?
+Cancel - exit
+Enter  - view all screen
+Cursor keys also work
+
+           ------------------------------------------
+             Keeping myself in some framework that
+             help me to live in society, sometimes
+            I forget that this is just a framework...
+           ------------------------------------------
+
+                          [Windows x8]
+
+C     - color menu
+E     - window x8 => window x1
+I     - invert window
+J     - copy window to page
+K     - copy window
+L     - exchange                                         *
+M     - move window
+R     - scroll
+S     - select window
+W     - select window
+Y     - copy the screen into Undo buffer
+U     - Undo
+Z     - whole screen
+SS+ C - change color
+Break - break
+Enter - hides the menu temporarily
+Methods of overlay: Put, Or, Xor, And, Msk
+
+                         [Windows x1]
+
+E     - window x1 => window x8
+I     - invert window
+J     - copy window to page
+K     - copy window
+L     - exchange                                         *
+M     - move window
+S     - select window
+W     - select window
+Y     - copy the screen into Undo buffer
+U     - Undo
+Z     - whole screen
+Break - break
+Enter - hides the menu temporarily
+Methods of overlay: Put, Or, Xor, And, Msk
+
+           ------------------------------------------
+            Internal emptiness can't be filled from
+             inside. The emptiness is hard to fill
+         with anything, particularly the internal one...
+           ------------------------------------------
+
+                            [fill]
+
+Y - copy the screen into Undo buffer
+
+           ------------------------------------------
+                   The shape is so primitive...
+           ------------------------------------------
+
+                           [Shapes]
+
+Delete - undo the drawn shape
+
+                          [Cells 8x8]
+
+  I should note, that the overlay methods: Put, Or, Xor, And
+work with both copying from screen 1 to screen 2, and copying
+from screen 2 to screen 1. I predict the great possibilities...
+C     - palette
+K     - mini-palette
+J     - call Boxes menu
+L     - exchange                                         *
+
+                        [Sprite scan]
+         = Analogue to SpScann plug-in for BGE2.41 =
+
+  This function is for viewing the disk as graphics. I
+think everybody has seen FDE utility, and this feature is
+somehow like it.
+
+                     Now the manual itself:
+
+  Open... - open the "disk" from the track corresponding to
+the beginning of file (64 sectors).
+  Scanner - you can find the needed sprite here.
+
+                           Control:
+                           Standard
+
+  If you will hold fire with control keys, you can increase,
+decrease sprite size.
+  Also with keys "-", "+" you can decrease, increase the
+step(speed) of scan.
+  "N" - next track/sector (+64 sec).
+  To screen - with this option you can copy the graphics
+ from the scanner to the main screen, to edit it.
+  To disk - I made all of this just for this cool marasmus.
+This allows you to save the changed screen (track) on disk...
+
+
+              The working procedure for "To disk..."
+                       !_W A R N I N G_!
+
+1. Open, for example, a file with sprites
+2. Enter the scanner, find the sprite to edit, exit
+3. Select "To screen"
+4. Exit
+5. Enter (for example) Magnify, change the sprite a little
+6. Select the option again
+7. Select option "To disk"
+8. If you need to edit the file again, i.e. if there is another
+   sprite below, then go to 2 or 1.
+
+NB! Don't make any other manipulations between the points 2-7,
+including the operations with scanner, other plug-ins, other
+editor functions that corrupt the data page (read about it
+below). For example, .fnt fonts, .chr fonts, dithering corrupt
+the data page if they loaded their data.
+If anybody hasn't understood than forgive the fool.
+I just don't know how to explain another way. I just want to
+say - I am delighted with this function.
+
+                            [Undo]
+
+Or a recycle bin. Key U by default. The opposite key is Y
+(put screen in buffer). You might be disappointed by this
+neighborhood, but nobody complained, so everything will be
+as I say...
+
+                           [plug-ins]
+                     = expansion modules =
+
+  I won't exert myself here as in the manual for BGE2.41,
+so if anyone wants details, he can read the old manual.
+  Also I should mention the so called data page in BGE.
+This is a page (#14) that holds data for one or another plug-in
+or a function of BGE. For example, .fnt font, .chr font,
+dithering, group of sectors from sprite scanner. Any data load
+in this page will lead, as the quick-witted reader might guess,
+to losing the old data. So you can't keep in memory both .chr
+font and .fnt font. What you want, that are the costs of 128
+memory...
+  The list of plug-ins is saved with exension .lst, it looks
+like a text file but only looks, so I don't recommend to edit
+it in a text editor. I don't recommend to edit anything at all,
+and I also don't recommend to work in BGE.
+
+                           [creator]
+
+- sinn (BGE, Supreme GUI)
+- others of dtr - shit support
+
+                           [olympus]
+                  alasm 4.42 rc 1.96 hrust 1.2
+                       <ecstatic things>
+
+                          [Рус-почта]
+               656o57, Алтайский край, г.Барнаул
+                      ул.Панфиловцев 14-45
+                    Трофимову Кириллу (sinn)
+
+                            [e-mail]
+/*
+                        sinn_dt@mail.ru
+                       tiden_dt@mail.ru
+*/
+                  dmitry.alonecoder@gmail.com     **
+
+                           [fidonet]
+                   2:5oo2/47.8 Maxim Shelepov
+
+                        [Internal hallos]
+
+-  Delirium  Tremens:  Sinn,  Tiden, Wizard, J.Krueger, Hrumer,
+Craz, Clown, Predator, etc...
+- Freedom:  Delirium  Tremens, Energy Minds, Smash Hacker Band,
+CFHG
+- Black Forest: all
+- Digital Psychoz: VladTepes, Sinn...
+
+                        [External hallos]
+
+                             GAS 13
+                            FIL/ATS
+                             Hrumer
+                            Surv!vor
+                            AntiPod
+                            Vitamin
+                          Viator/RUSH                              pROF
+                              ZSV
+                              Alco
+                           Max/CBX/PG
+                        Cardinal/BDA/PG
+                         Maxx/FreeStyle
+                           BrainWave
+                          Energy Minds
+                           Jason/ATS
+                       Smash Hackers Band
+                            Triumph
+                            RealSoft
+                            Smokers
+                          Znahar/RUSH
+                            PlayGear
+                              PHG
+                            Phantasy
+                           Partizans
+                             Flash
+                        Brutal Creators
+                            CSP'xxxx
+                             Etc...
+
+                [moral support or the things
+                 for that I'm ready to die...]
+
+                            my girl
+                           my family
+                           my friends
+                            my love
+                            my hate
+                            nothing
+                            nigtwish
+                           gathering
+                            therion
+                          black forest
+                              ddt
+                          and others,
+                      that I love and hate
+
+           ------------------------------------------
+                         I'm still dead...
+           ------------------------------------------ 

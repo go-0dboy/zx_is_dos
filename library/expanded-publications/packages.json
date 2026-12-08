@@ -1,0 +1,422 @@
+[
+  {
+    "archive": "books/ISDOS_RP_1.ZIP",
+    "title": "iS-DOS 1.0. Руководство пользователя, 1992",
+    "source": "https://zxpress.ru/ru/books/145",
+    "sha256": "82c0936c4b66629c9a13a29e8e82840f43964f2a0f418dea7ff06003e3bd8966",
+    "folder": "books/ISDOS_RP_1"
+  },
+  {
+    "archive": "books/ISDOSPOL.ZIP",
+    "title": "iS-DOS. Руководство пользователя, Картавцев, 1992 по карточке каталога",
+    "source": "https://zxpress.ru/ru/books/44",
+    "sha256": "7a3bc68d678c66646be9b6e23f546d7172b022502fffce4c61b43de46ce02b13",
+    "folder": "books/ISDOSPOL"
+  },
+  {
+    "archive": "books/ISDOSPRG.ZIP",
+    "title": "Программирование в среде iS-DOS. С. В. Криштопа, 1993 по карточке каталога",
+    "source": "https://zxpress.ru/en/books/129",
+    "sha256": "2317db1842b20e5ce4dac478ca31c73464aaa8ae68d641af59496f355f360918",
+    "folder": "books/ISDOSPRG"
+  },
+  {
+    "archive": "books/ISDOS1.ZIP",
+    "title": "iS-DOS — первое знакомство. В. А. Елисеев",
+    "source": "https://zxpress.ru/ru/books/40",
+    "sha256": "e8df4048d3e85f2a8a1fd749c77c90510729d9726b84158d43bb1f729d95eeef",
+    "folder": "books/ISDOS1"
+  },
+  {
+    "archive": "api/ISD_REST.ZIP",
+    "title": "Пакет документации о рестартах iS-DOS, приложения и листинги",
+    "source": "https://zxpress.ru/book.php?id=110",
+    "sha256": "48dc9a4e836db8d376844c2433e8807b031d7a351e9677f15e622b4e62c34d4d",
+    "folder": "api/ISD_REST"
+  },
+  {
+    "archive": "api/is-dos-tasis_docs.zip",
+    "title": "Несортированный комплект документации по рестартам iS-DOS/TASiS в Word",
+    "source": "http://atmturbo.nedopc.com/atmcpm.htm",
+    "sha256": "78a03fc710c1b0c86f1de791f48f871b4a70888d45e20d112a9913f5afd93ced",
+    "folder": "api/is-dos-tasis_docs"
+  },
+  {
+    "archive": "distributions/tas_541_090evo.zip",
+    "title": "TASiS 5.41 ZX-Evolution, дистрибутив 0.90.01",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "2dee1a102a94532a528ba62eef33faaa783245161de0f98841229d231a05802f",
+    "folder": "distributions/tas_541_090evo"
+  },
+  {
+    "archive": "distributions/ch51_101.zip",
+    "title": "iS-DOS Chic 5.01, дистрибутив 1.01",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "e0552565cf0319c2b89870da3f0d5d1f72adadb74b2d334d05fe69656c92cf8b",
+    "folder": "distributions/ch51_101"
+  },
+  {
+    "archive": "tools/ansiview_manual.zip",
+    "title": "Документация ANSI Viewer",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "bcf636602540ec69df923713d757e27a1a7b9dfacdeb8cbf6591d8f6c51ef5be",
+    "folder": "tools/ansiview_manual"
+  },
+  {
+    "archive": "drivers/is_hdd.zip",
+    "title": "Пакет драйверов HDD для iS-DOS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "ad3eebb94e6c1b3c210ff53943d14a8321564b0968b3686ce2a63aaeefe6beac",
+    "folder": "drivers/is_hdd"
+  },
+  {
+    "archive": "drivers/is_boot.zip",
+    "title": "Загрузчик iS-DOS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "d62a5f7fa4f8e1b1edd3664d1cd0748873caad312a8107f7bf3a266f860b67a9",
+    "folder": "drivers/is_boot"
+  },
+  {
+    "archive": "drivers/turbofdd.zip",
+    "title": "Поддержка FDD повышенной ёмкости",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "100f166eab8f6095708332750976d566e4e6403387eeb43a857d3232ef35128a",
+    "folder": "drivers/turbofdd"
+  },
+  {
+    "archive": "drivers/ed_atm.zip",
+    "title": "RAM-диск ATM",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "9b786dfcaf39b7010f9cd3638d7f3d207bc03fdc80acbffedce6aa78f11f6257",
+    "folder": "drivers/ed_atm"
+  },
+  {
+    "archive": "drivers/ed_atm2t.zip",
+    "title": "RAM-диск ATM, другая редакция",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "4b4034de9f9c74222401de0f6b4455a59813e5b0800f94c82056cedccc1da0f0",
+    "folder": "drivers/ed_atm2t"
+  },
+  {
+    "archive": "tools/ispc_isd.zip",
+    "title": "iS-Packer для Classic/Chic",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "2cd28f3224dc52394449d781d2b39874719bbafe3862d25650802f72aa69fb45",
+    "folder": "tools/ispc_isd"
+  },
+  {
+    "archive": "tools/ispc_tas.zip",
+    "title": "iS-Packer для TASiS",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "98dd5f7e2ec146a997adc5de7b3557e1321ae1a24ed78ac1e2431c6680c64479",
+    "folder": "tools/ispc_tas"
+  },
+  {
+    "archive": "tools/modp_is.zip",
+    "title": "MOD Player, iS-DOS, комплект исходников",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "40511c5e15283ef448558e52ef002b75049e716207e38556f46f85c44536a7f9",
+    "folder": "tools/modp_is"
+  },
+  {
+    "archive": "tools/modp_tas.zip",
+    "title": "MOD Player, TASiS, комплект исходников",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "af33f639f1d153e44a2affa1b759e7bcc8eb967509184fb55fa62676b658290a",
+    "folder": "tools/modp_tas"
+  },
+  {
+    "archive": "periodicals/zxpress/IG11.zip",
+    "title": "info-guide/11 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/info-guide/11",
+    "sha256": "11ce672e48ccca89fbf1de2838be308463c013ffef08f40f56e560b094250fb5",
+    "folder": "periodicals/zxpress/IG11"
+  },
+  {
+    "archive": "periodicals/zxpress/AVRNEWS4.ZIP",
+    "title": "avro-news/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/avro-news/04",
+    "sha256": "d7368d4dc3686c0d1de195554fa1753ad5b5d7c1239eba095640295b383d7cb5",
+    "folder": "periodicals/zxpress/AVRNEWS4"
+  },
+  {
+    "archive": "periodicals/zxpress/IZHNEW0D.ZIP",
+    "title": "izhnews/0d — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/izhnews/0d",
+    "sha256": "fb24e962647d08e2567ac1188b4392081a16c0dd501ef3033fbfe420d6181ecd",
+    "folder": "periodicals/zxpress/IZHNEW0D"
+  },
+  {
+    "archive": "periodicals/zxpress/ZX-FORM1.ZIP",
+    "title": "zx-format/01 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/01",
+    "sha256": "9bdd227d234f3d8f541e4fd8e08174a5f8a7fec5325217a0d057949ab45d464f",
+    "folder": "periodicals/zxpress/ZX-FORM1"
+  },
+  {
+    "archive": "periodicals/zxpress/ZX-FORM2.ZIP",
+    "title": "zx-format/02 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/02",
+    "sha256": "3f18e425a5478586a1b140e2480d9d1c2502eb1c036a9c4eea1e28f28d57db28",
+    "folder": "periodicals/zxpress/ZX-FORM2"
+  },
+  {
+    "archive": "periodicals/zxpress/ZX-FORM3.ZIP",
+    "title": "zx-format/03 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/03",
+    "sha256": "2c1883c29ba1a454e47cc3f853fdd826066371d0d3687848ba37f87d381096a3",
+    "folder": "periodicals/zxpress/ZX-FORM3"
+  },
+  {
+    "archive": "periodicals/zxpress/ZX-FORM4.ZIP",
+    "title": "zx-format/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/04",
+    "sha256": "2da966cdf53af30ece82b60600b3ae5b1dccd7d3b93c543a1b3ce6201e9a8e91",
+    "folder": "periodicals/zxpress/ZX-FORM4"
+  },
+  {
+    "archive": "periodicals/zxpress/ZX-FORM5.ZIP",
+    "title": "zx-format/05 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/05",
+    "sha256": "0c0e9ca1d506003416a0768c6035db0e85adbd0167f3c76abc6eb2acb2458fac",
+    "folder": "periodicals/zxpress/ZX-FORM5"
+  },
+  {
+    "archive": "periodicals/zxpress/ZX-FORM6.ZIP",
+    "title": "zx-format/06 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/06",
+    "sha256": "516b860a68bee786436d4cbd719e5fafdd69ecf5d168cadbaf856870f560d054",
+    "folder": "periodicals/zxpress/ZX-FORM6"
+  },
+  {
+    "archive": "periodicals/zxpress/ZX-FORM8.ZIP",
+    "title": "zx-format/08 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-format/08",
+    "sha256": "e9efcca43699de9ce013ad80f052527922010b6459f858d131d0a3225490cfb1",
+    "folder": "periodicals/zxpress/ZX-FORM8"
+  },
+  {
+    "archive": "periodicals/zxpress/ZXNEWS39.ZIP",
+    "title": "zx-news/39 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/zx-news/39",
+    "sha256": "bdab39e205a92d21c2aa24a011bb50c35e6658bfaf8bd739efe9e0de0d138949",
+    "folder": "periodicals/zxpress/ZXNEWS39"
+  },
+  {
+    "archive": "periodicals/zxpress/NEMOFAQ3.ZIP",
+    "title": "nemofaq/03 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/nemofaq/03",
+    "sha256": "60b1e29bc95defb17fee6d3177b253b9af900c1b7152bc8efd5ad189d4c061b6",
+    "folder": "periodicals/zxpress/NEMOFAQ3"
+  },
+  {
+    "archive": "periodicals/zxpress/NEMOFAQ4.ZIP",
+    "title": "nemofaq/04 — оригинальный архив выпуска",
+    "source": "https://zxpress.ru/ru/ezines/nemofaq/04",
+    "sha256": "328116c37a3ddafd3162068832226e3488424c9f8ea283cede9b8d46362a5b95",
+    "folder": "periodicals/zxpress/NEMOFAQ4"
+  },
+  {
+    "archive": "zxbyte/restarts.zip",
+    "title": "ZXByte — restarts.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "a21257a590d385648ed5362782ad540c7b11ae23c02043d8dbfb10a2132e7948",
+    "folder": "zxbyte/restarts"
+  },
+  {
+    "archive": "zxbyte/hddboot.zip",
+    "title": "ZXByte — hddboot.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "e5a93659e89dd32ef5699f34c99cbc80f5bed05c0df413293471ac5b18f1cab2",
+    "folder": "zxbyte/hddboot"
+  },
+  {
+    "archive": "zxbyte/LBA_KAY.zip",
+    "title": "ZXByte — LBA_KAY.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "4e9d3eeb9efb55f26a432f281e9ba7884bc9e3ea1c55be3b0516f810769f8b85",
+    "folder": "zxbyte/LBA_KAY"
+  },
+  {
+    "archive": "zxbyte/LBA_ATM.zip",
+    "title": "ZXByte — LBA_ATM.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "871774efd5cdd4ce72c16f3282478b82cde0e90d33da5309fffaacc3875fbf81",
+    "folder": "zxbyte/LBA_ATM"
+  },
+  {
+    "archive": "zxbyte/MULTYKAY.zip",
+    "title": "ZXByte — MULTYKAY.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "49ed1f5ca8fa30ac175379d87d50ee593a6b1c79f2dc352d15f83c42114b17e7",
+    "folder": "zxbyte/MULTYKAY"
+  },
+  {
+    "archive": "zxbyte/MULTYATM.zip",
+    "title": "ZXByte — MULTYATM.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "174cbc10cbe5aed45261d2807a60159ef03a1635339700adcceb200602195a2c",
+    "folder": "zxbyte/MULTYATM"
+  },
+  {
+    "archive": "zxbyte/protect.zip",
+    "title": "ZXByte — protect.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "2ce0805f8c7acbe5a1d9fab27653ac604fa95e248094f0a8a01a7f07c8ff3341",
+    "folder": "zxbyte/protect"
+  },
+  {
+    "archive": "zxbyte/romdisk.zip",
+    "title": "ZXByte — romdisk.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "f807e43294ae2dcc24add336cebfdb882fe757fc1e0d7f5750fa5c524ff8e254",
+    "folder": "zxbyte/romdisk"
+  },
+  {
+    "archive": "zxbyte/kformat.zip",
+    "title": "ZXByte — kformat.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "aef329afa1c22617fce97006a78e77ad4f435cdd6aa4dcede6f73c1babad8fae",
+    "folder": "zxbyte/kformat"
+  },
+  {
+    "archive": "zxbyte/kdi2flp.zip",
+    "title": "ZXByte — kdi2flp.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "e993c680ad772708df45509f0784b95eaef867ee2b5faf5d325023b6944a17ef",
+    "folder": "zxbyte/kdi2flp"
+  },
+  {
+    "archive": "zxbyte/ima2flp.zip",
+    "title": "ZXByte — ima2flp.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "a1ec74c11ebae95247f830d29592d1e7d56c12ed541ae3ed868990d694a6eaf2",
+    "folder": "zxbyte/ima2flp"
+  },
+  {
+    "archive": "zxbyte/diskname_iSDOS.zip",
+    "title": "ZXByte — diskname_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "f972f87bd56e8c1bde2ec909c2282681d3fe26b873608d7bba5af4bd2af420cb",
+    "folder": "zxbyte/diskname_iSDOS"
+  },
+  {
+    "archive": "zxbyte/menu_iSDOS.zip",
+    "title": "ZXByte — menu_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "52922347012e444f067ab704e90b4e82007011ad6a290b0b79301f7e00eba4c6",
+    "folder": "zxbyte/menu_iSDOS"
+  },
+  {
+    "archive": "zxbyte/trd_ram.zip",
+    "title": "ZXByte — trd_ram.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "04f84814ba0e462849627c4cd82783341c3b67d18e0feb4fdb39f8cd26c33b6a",
+    "folder": "zxbyte/trd_ram"
+  },
+  {
+    "archive": "zxbyte/sv_trd.zip",
+    "title": "ZXByte — sv_trd.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "e02482be47d35a3e6b3bb728146cce0ee47be652605aa9ae397fd0845ff37481",
+    "folder": "zxbyte/sv_trd"
+  },
+  {
+    "archive": "zxbyte/sv_image.zip",
+    "title": "ZXByte — sv_image.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "84c609c80068559f450b383fa720a60ac85fc7a857ff33abdba6a02c40d8aa23",
+    "folder": "zxbyte/sv_image"
+  },
+  {
+    "archive": "zxbyte/ISPACK_iSDOS.zip",
+    "title": "ZXByte — ISPACK_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "5a2d4eae5b18678f033d42735e28ab2228d3a526573fc5224c25e5877ad15282",
+    "folder": "zxbyte/ISPACK_iSDOS"
+  },
+  {
+    "archive": "zxbyte/ISPACK_TASiS.zip",
+    "title": "ZXByte — ISPACK_TASiS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "9d15e4674e91e3ab8f2bb345da8b7439734726cc8bd6a48a94264be9903e8f79",
+    "folder": "zxbyte/ISPACK_TASiS"
+  },
+  {
+    "archive": "zxbyte/cod2obj.zip",
+    "title": "ZXByte — cod2obj.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "4e69632a9c52c07dc121275fa8e6342f293fac3bba11f779e469c70bd3ea06d0",
+    "folder": "zxbyte/cod2obj"
+  },
+  {
+    "archive": "zxbyte/crw_iSDOS.zip",
+    "title": "ZXByte — crw_iSDOS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "791f73ce9d3e741a9f88a655619f2a53e06347f708d06c25c7e9c3f4a2e77600",
+    "folder": "zxbyte/crw_iSDOS"
+  },
+  {
+    "archive": "zxbyte/cutter.zip",
+    "title": "ZXByte — cutter.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "59e1505462cf47cb492bc330b9b8e3a7e8070d2d18e5dd9f1a34179208590b0e",
+    "folder": "zxbyte/cutter"
+  },
+  {
+    "archive": "zxbyte/calc_TASiS.zip",
+    "title": "ZXByte — calc_TASiS.zip",
+    "source": "https://zxbyte.org/?id=102",
+    "sha256": "93aeb474c4458cfb3fad914254caef1cf6a76977273078c67985625cf3a37638",
+    "folder": "zxbyte/calc_TASiS"
+  },
+  {
+    "archive": "nedopc/ATM_HDD.zip",
+    "title": "NedoPC — ATM_HDD.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "5cec7a1a7b61c9914da9fcf818f9672aac4d8ca4ab294d6dfac8717f19c5cc27",
+    "folder": "nedopc/ATM_HDD"
+  },
+  {
+    "archive": "nedopc/tas_541_200atm.zip",
+    "title": "NedoPC — tas_541_200atm.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "8f8fc854b5171eb50c6d454712746cf83147fd7920e7d29790b46ca6f88d544f",
+    "folder": "nedopc/tas_541_200atm"
+  },
+  {
+    "archive": "nedopc/t540_104.zip",
+    "title": "NedoPC — t540_104.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "86c42b51838870742adc743b4dac47485d6c48e19d30e4120654dd752f22e1ad",
+    "folder": "nedopc/t540_104"
+  },
+  {
+    "archive": "nedopc/palitra.zip",
+    "title": "NedoPC — palitra.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "bb44d2586b1df2e66020626d02b64f0c76d3a01fcd4d207abac0c6c38d8cc611",
+    "folder": "nedopc/palitra"
+  },
+  {
+    "archive": "nedopc/edit_tas.zip",
+    "title": "NedoPC — edit_tas.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "a84610839d1ff20ee31f1d0660bafae24788bae0a76b56c44cdb826060f9807f",
+    "folder": "nedopc/edit_tas"
+  },
+  {
+    "archive": "nedopc/exe.zip",
+    "title": "NedoPC — exe.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "19e87572e6b77de8700c720ab1e5b8429ddeb536185b9317fa3895e204f0c40b",
+    "folder": "nedopc/exe"
+  },
+  {
+    "archive": "nedopc/magic.zip",
+    "title": "NedoPC — magic.zip",
+    "source": "http://atmturbo.nedopc.com/load_isdos.htm",
+    "sha256": "a900f9068735a7fec9e20cb966cb7bc420293b5c0c20cf8faf6e374372a566a6",
+    "folder": "nedopc/magic"
+  }
+]

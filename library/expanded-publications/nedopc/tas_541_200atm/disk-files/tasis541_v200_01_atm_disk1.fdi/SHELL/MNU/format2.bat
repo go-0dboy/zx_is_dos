@@ -1,0 +1,1 @@
+;Created autoload disksCAT Q:UTIL\DSKUTILS\formatclscopy Q:BOOT\FLOPPY\is_dos.sys A:copy Q:BOOT\FLOPPY\is_dos.rom A:copy Q:BOOT\FLOPPY\t_boot.com A:t_boot.comcopy Q:BOOT\FLOPPY\boot_t.sys A:boot_t.sysQ:BOOT\FLOPPY\con A:is_dos.sysCAT A:t_boot.comdelete t_boot.comdelete boot_t.sys

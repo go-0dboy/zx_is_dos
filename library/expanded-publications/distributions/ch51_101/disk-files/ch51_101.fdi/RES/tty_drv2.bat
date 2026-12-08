@@ -1,0 +1,1 @@
+;Оба драйвера вместе (стандартный - первый)Q:RES\set Q:RES\t42_rom.typ /eQ:RES\set Q:RES\ty64chic.typ /e;Q:RES\set Q:RES\t42_rom.typ  ty64chic /rQ:RES\set Q:RES\ty64chic.typ /r

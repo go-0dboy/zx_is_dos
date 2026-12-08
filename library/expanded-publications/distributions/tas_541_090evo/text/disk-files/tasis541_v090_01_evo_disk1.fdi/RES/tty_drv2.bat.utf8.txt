@@ -1,0 +1,4 @@
+;Драйвер c "цветовыми" ESC-кодами
+Q:RES\set Q:RES\esc.typ /e
+Q:RES\set Q:RES\TASiS.typ /e
+Q:RES\set Q:RES\esc.typ /r

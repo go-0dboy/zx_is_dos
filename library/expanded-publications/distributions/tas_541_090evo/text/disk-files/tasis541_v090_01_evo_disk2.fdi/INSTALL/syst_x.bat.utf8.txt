@@ -1,0 +1,15 @@
+L_S /T
+L_Q /T
+CAT S:BOOT
+CAT T:BOOT\HDD
+cls
+sv
+turbocon
+CAT T:BOOT
+delete /i bootsysX.com
+cr_boot
+;L_S /A
+;L_Q /A
+CAT S:
+copy /M /U T:BOOT\bootsys*.com T:BOOT\bootsysX.com
+T:BOOT\bootsysX.com

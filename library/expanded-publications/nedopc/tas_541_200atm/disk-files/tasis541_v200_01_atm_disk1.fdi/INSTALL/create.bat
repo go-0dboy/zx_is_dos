@@ -1,0 +1,1 @@
+clscreate@bat S:INSTALL\start2.bat

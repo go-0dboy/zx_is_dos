@@ -1,0 +1,41 @@
+;cls
+T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\cls.ans
+;T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\cls2.ans
+T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\inflb01.ans
+CAT S:LIBRARY
+T:SHELL\echo0 Љ®ЇЁагҐ¬ ЎЁЎ«Ё®вҐЄг:
+T:SHELL\echo              0%°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ ЎЁЎ«Ё®вҐЄг: SHELL\
+T:SHELL\copy S:LIBRARY\SHELL\HELP T:SHELL\HELP
+T:SHELL\copy S:LIBRARY\SHELL\GRAFICA\HELP T:SHELL\GRAFICA\HELP
+T:SHELL\echo             20%ЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ ЎЁЎ«Ё®вҐЄг: UTIL\
+T:SHELL\copy S:LIBRARY\UTIL\HELP T:UTIL\HELP
+T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\inflb02.ans
+T:SHELL\copy S:LIBRARY\UTIL\DSKUTILS\HELP T:UTIL\DSKUTILS\HELP
+T:SHELL\echo             31%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ ЎЁЎ«Ё®вҐЄг: SERVICE\
+T:SHELL\copy S:LIBRARY\SERVICE\HELP T:SERVICE\HELP
+T:SHELL\copy S:LIBRARY\SERVICE\‡Ђ‘’Ђ‚Љ€\HELP T:SERVICE\‡Ђ‘’Ђ‚Љ€\HELP
+T:SHELL\echo             56%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ ЎЁЎ«Ё®вҐЄг: EDIT\
+T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\inflb03.ans
+T:SHELL\copy S:LIBRARY\EDIT\HELP T:EDIT\HELP
+T:SHELL\echo             69%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°°°°°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ ЎЁЎ«Ё®вҐЄг: RES\
+T:SHELL\copy S:LIBRARY\RES\HELP T:RES\HELP
+T:SHELL\copy S:LIBRARY\RES\BLK\HELP T:RES\BLK\HELP
+T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\inflb04.ans
+T:SHELL\copy S:LIBRARY\RES\TRANS\HELP T:RES\TRANS\HELP
+T:SHELL\echo             88%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ°°°°°°100%
+T:SHELL\echo0 Љ®ЇЁагҐ¬ ЎЁЎ«Ё®вҐЄг: MY_PROGS\
+T:SHELL\copy S:LIBRARY\MY_PROGS\HELP T:MY_PROGS\HELP
+T:SHELL\copy S:LIBRARY\MY_PROGS\VTRDOS\HELP T:MY_PROGS\VTRDOS\HELP
+T:SHELL\copy S:LIBRARY\MY_PROGS\AY_PLAY\HELP T:MY_PROGS\AY_PLAY\HELP
+T:SHELL\copy S:LIBRARY\MY_PROGS\FIDOSOFT\HELP T:MY_PROGS\FIDOSOFT\HELP
+T:MY_PROGS\FIDOSOFT\ansiview /p3 S:INSTALL\INFORM\inflb05.ans
+T:SHELL\copy S:LIBRARY\MY_PROGS\CD_SOFT\HELP T:MY_PROGS\CD_SOFT\HELP
+T:SHELL\echo            100%ЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ100%
+T:SHELL\echo0
+T:SHELL\echo
+;T:SHELL\menu S:INSTALL\mainmenu.mnu

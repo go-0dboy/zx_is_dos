@@ -1,0 +1,1 @@
+Q:RES\set Q:RES\univ.resQ:RES\set Q:RES\ren.res rn@univ rn /z /HQ:RES\set rn.res /eQ:RES\set univ.res /eQ:SHELL\menu Q:SHELL\MNU\set_attr.mnu

@@ -1,0 +1,1 @@
+;Q:UTIL\dev TASi_FLP.blk /-cQ:UTIL\dev TASi_RAM.blk /-cQ:UTIL\dev TASi_RAM.blk /-hQ:RES\set Q:RES\BLK\mchs_tas.blk /rQ:UTIL\dev mchs_tas.blk /+c /+d /+e /+f /+g /+h

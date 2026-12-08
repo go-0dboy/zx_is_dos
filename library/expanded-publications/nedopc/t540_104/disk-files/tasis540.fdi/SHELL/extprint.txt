@@ -1,0 +1,1 @@
+as :Q:PRINT\printasm:Q:PRINT\printbat:Q:PRINT\printdoc:Q:PRINT\printshw:Q:PRINT\printtxt:Q:PRINT\printhlp:Q:PRINT\printmnu:Q:PRINT\printwet:Q:PRINT\printprn:Q:PRINT\prnscr:Q:PRINT\PL\ps

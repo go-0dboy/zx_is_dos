@@ -1,0 +1,1 @@
+L_T /Ccopy /U S:INSTALL\CHANGES\disk_c.mnu S:INSTALL\TEMP\disk_x.mnucopy /U S:INSTALL\CHANGES\disk_c.bat S:INSTALL\TEMP\disk_x.batcopy /U S:INSTALL\CHANGES\dsk_c.bat S:INSTALL\TEMP\dsk_x.batmenu S:INSTALL\TEMP\disk_x.mnu

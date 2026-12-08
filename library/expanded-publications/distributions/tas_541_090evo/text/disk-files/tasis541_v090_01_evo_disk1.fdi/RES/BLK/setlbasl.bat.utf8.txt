@@ -1,0 +1,6 @@
+;  Настройка драйвера IDE LBA slave
+cls
+rename S:RES\BLK\slba_tas.blk S:RES\BLK\zlba_sys.blk
+lba_tune
+rename S:RES\BLK\zlba_sys.blk S:RES\BLK\slba_tas.blk
+cls

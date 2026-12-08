@@ -1,0 +1,8 @@
+;CAT S:SHELL\
+;CAT S:
+T:SHELL\delete /i T:copylib.bat
+T:SHELL\delete /i T:load_lib.bat
+T:SHELL\delete /i T:load_lib.mnu
+T:SHELL\delete /i T:load_sys.mnu
+CAT S:INSTALL
+T:SHELL\menu S:INSTALL\mainmenv.mnu

@@ -1,0 +1,13 @@
+
+                    Описания add-модулей.add
+                    Manuals for add plug-ins
+
+add.add  - небольшой прикал (small joke)
+add1.add - большой прикал (big joke)
+           (грузится в память bge картинка под
+           именем "bge.scr" для последующй работы с ней)
+           (loads a file named "bge.scr" to edit it)
+addx.add - ну, если кто напишет... (if anyone writes...)
+
+                           The End...
+

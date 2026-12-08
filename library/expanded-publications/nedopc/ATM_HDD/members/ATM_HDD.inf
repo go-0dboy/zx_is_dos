@@ -1,0 +1,36 @@
+HDD Parameters:
+
+Bytes:		206438400 (197Mb)
+
+Cilinders:	400
+Heads:		16
+Sectors:	63
+
+LBA:		403200 blocks
+
+=====================
+
+CP/M disks:
+
+A: RAM-Disk
+B: Floppi Disk 0
+C: Floppy Disk 1
+D: HDD Master - 5 Cyls from Cyl 1 to 5 - 2520 Kb (Cyl 0 - reserved for config boots) - main SYSTEM
+E: HDD Master - 16 Cyls from Cyl 6 to 21 - 8064 Kb - GFX and MUSIC progs and files
+F: HDD Master - 16 Cyls from Cyl 22 to 37 - 8064 Kb - diffenetn system progs
+G: HDD Master - 16 Cyls from Cyl 38 to 53 - 8064 Kb - games
+
+From Cyl 54 to 69 free space (16 Cyls)
+
+iS-DOS/TASiS disks:
+
+A: Floppy disk 0 /HDD Master - 33 Cyls from Cyl 103 to 135 - 16Mb 
+B: Floppy disk 0 /HDD Master - 33 Cyls from Cyl 70 to 102 - 16Mb
+C: HDD Master - 33 Cyls from Cyl 103 to 135 - 16Mb (OS TASiS v5.40)
+D: HDD Master - 33 Cyls from Cyl 136 to 168 - 16Mb (OS iS-DOS Chic v5.01)
+E: HDD Master - 33 Cyls from Cyl 169 to 201 - 16Mb (empty iS-DOS disk)
+F: HDD Master - 33 Cyls from Cyl 202 to 234 - 16Mb (empty iS-DOS disk) 
+G: HDD Master - 33 Cyls from Cyl 235 to 267 - 16Mb (empty iS-DOS disk)
+H: HDD Master - 33 Cyls from Cyl 268 to 300 - 16Mb (empty iS-DOS disk)
+
+From Cyl 301 free space

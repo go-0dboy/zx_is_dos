@@ -1,0 +1,24 @@
+scr:Q:SHELL\GRAFICA\scr
+bmp:Q:SHELL\GRAFICA\bmp
+bms:Q:SHELL\GRAFICA\bmsview
+inf:Q:SHELL\tv
+let:Q:SHELL\tv
+txt:Q:SHELL\tv
+bat:Q:SHELL\tv
+bak:Q:SHELL\tv
+doc:Q:SHELL\tv
+dpr:Q:SHELL\tv
+wet:Q:SHELL\tv
+hlp:Q:SHELL\tv
+shw:Q:SHELL\tv
+as :Q:SHELL\tv
+asm:Q:SHELL\tv
+ass:Q:SHELL\tv
+mnu:Q:SHELL\tv
+sh :Q:SHELL\tv
+sgf:Q:SHELL\tv
+Sgf:Q:SHELL\tv
+SGF:Q:SHELL\tv
+log:Q:SHELL\tv
+tag:Q:SHELL\tv
+uue:Q:SHELL\tv

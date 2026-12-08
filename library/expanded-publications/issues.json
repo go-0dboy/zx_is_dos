@@ -1,0 +1,187 @@
+[
+  {
+    "origin": "periodicals/zxpress/IG11.zip::addendum/multicolor_scroll120fix48K.zip",
+    "status": "inner_format_not_decoded"
+  },
+  {
+    "origin": "periodicals/zxpress/IG11.zip::addendum/multicolor_scroll120fix48_128K.zip",
+    "status": "inner_format_not_decoded"
+  },
+  {
+    "origin": "periodicals/zxpress/ZX-FORM3.ZIP::ZX-FORM3.TRD",
+    "status": "disk_not_decoded",
+    "error": "invalid or overlapping TRD extent at slot 16"
+  },
+  {
+    "origin": "periodicals/zxpress/ZX-FORM6.ZIP::ZX-FOR61.TRD",
+    "status": "disk_not_decoded",
+    "error": "invalid or overlapping TRD extent at slot 1"
+  },
+  {
+    "origin": "periodicals/zxpress/ZX-FORM6.ZIP::ZX-FOR62.TRD",
+    "status": "disk_not_decoded",
+    "error": "invalid or overlapping TRD extent at slot 0"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "] !!  )\u0001.] !",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "\u0005M))\r])).] !",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "] !) )\u0001.] !",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]! ] .!\u0000]",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]! ] .!\u0000]",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]\u0001\u0000] .!\u0000]",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]\u0001 \u0005.!\u0000]",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "┼!! !!.  \u0001",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "_ !\u0001_ )\u0001._ )",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0001_▀\u0001\u0000_.)\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": ")\u0000__\u0001\u0000_.!\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000_▀\u0001\u0000_ .)\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/trd_ram.zip::TRD_RAM.IMG",
+    "status": "isdos_entry_error",
+    "path": ")\u0000__\u0001\u0000\u0005 .)\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "▌ !!  )\u0001._ !",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "\t]))]M)).] !",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "] !!  )\u0001.] !",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]! ] .!\u0000]",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]! ] .!\u0000]",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]! ] .!\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000]]\u0001 M.!\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "█ !! )!.  \u0001",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "_ !\u0001_▀)\u0001._ !",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0001_▀\u0001\u0000_.)\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000_▀\u0001\u0000_ .!\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000_▀\u0001\u0000_ .!\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "zxbyte/cutter.zip::CUTTER.IMG",
+    "status": "isdos_entry_error",
+    "path": "!\u0000_▀\u0001\u0000O .!\u0000_",
+    "error": "invalid name"
+  },
+  {
+    "origin": "nedopc/ATM_HDD.zip::ATM_HDD.HDD",
+    "status": "large_member_kept_in_zip",
+    "size": 206438400,
+    "sha256": "c4aa842d7c73b3afc28fb90f0d49a8595a7f5d98155605bda9874769f003a6f1"
+  }
+]

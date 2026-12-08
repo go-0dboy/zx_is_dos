@@ -1,0 +1,1 @@
+clsQ:UTIL\path Q:UTIL\path.txtdate;cache /6;ansiview /c /p0 Q:MY_PROGS\ansi_tas.anscache /20@bat S:INSTALL\start.bat;menu.com Q:start.mnucls

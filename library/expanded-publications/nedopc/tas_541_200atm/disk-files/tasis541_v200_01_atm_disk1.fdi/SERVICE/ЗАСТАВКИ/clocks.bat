@@ -1,0 +1,1 @@
+Q:SHELL\copy /u Q:SERVICE\‡€‘’€‚Šˆ\clocks.com Q:SHELL\scrsave.com

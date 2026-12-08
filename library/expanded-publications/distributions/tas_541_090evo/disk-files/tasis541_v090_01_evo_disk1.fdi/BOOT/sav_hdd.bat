@@ -1,0 +1,1 @@
+CAT S:BOOT\HDDdelete /i is_dos.syssvturboconCAT S:

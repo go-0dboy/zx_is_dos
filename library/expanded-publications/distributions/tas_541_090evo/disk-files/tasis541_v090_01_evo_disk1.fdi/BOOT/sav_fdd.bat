@@ -1,0 +1,1 @@
+CAT S:BOOT\FLOPPYdelete /i is_dos.syssvcon is_dos.sysCAT S:

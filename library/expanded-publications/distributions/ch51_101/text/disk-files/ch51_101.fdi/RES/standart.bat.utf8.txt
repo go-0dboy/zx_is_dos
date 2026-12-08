@@ -1,0 +1,8 @@
+Q:RES\set Q:RES\gmen.res /r
+Q:RES\set Q:RES\mkdir.res /r
+Q:RES\set Q:RES\mon.res /r
+;Q:RES\set Q:RES\bat.res /r
+;Q:RES\set Q:RES\real_cl.res /r
+;@real_cl
+;Q:RES\set Q:RES\tag.res /r
+Q:RES\set Q:RES\calc.res /r

@@ -1,0 +1,18 @@
+	NAME	basic_loader
+	PUBLIC	basic_loader
+	RSEG	BASIC
+basic_loader
+str1	
+	defb	0x00,0x01,LOW(str1len),HIGH(str1len),0xfd,0xb0,'\"24575\"\r'			; 1 CLEAR VAL "24575"
+str1len=$-str1-4	
+str2	
+	defb	0x00,0x02,LOW(str2len),HIGH(str2len),0xf9,0xc0,0xb0,'\"15619\":'		; 2 RANDOMIZE USR VAL "15619":
+	defb	0xea,':',0xef,'\"code\"',0xaf,'24576\r'										; 	REM:LOAD "code" CODE 24576
+str2len=$-str2-4	
+str3	
+	defb	0x00,0x03,LOW(str3len),HIGH(str3len),0xf9,0xc0,0xb0,'\"24576\"\r'		; 3 RANDOMIZE USR VAL "24576"
+str3len=$-str3-4	
+endbas	
+	defb	0x80
+	END
+	

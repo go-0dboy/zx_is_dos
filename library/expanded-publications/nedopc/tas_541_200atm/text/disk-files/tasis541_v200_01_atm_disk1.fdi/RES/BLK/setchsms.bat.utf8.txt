@@ -1,0 +1,6 @@
+;  Настройка драйвера IDE CHS master
+cls
+rename S:RES\BLK\mchs_tas.blk S:RES\BLK\zchs_sys.blk
+chs_tune
+rename S:RES\BLK\zchs_sys.blk S:RES\BLK\mchs_tas.blk
+cls

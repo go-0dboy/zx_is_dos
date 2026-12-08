@@ -1,0 +1,1 @@
+Q:SHELL\copy /u Q:SERVICE\ЗАСТАВКИ\songln.com Q:SHELL\scrsave.com

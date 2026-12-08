@@ -1,0 +1,1 @@
+Q:SHELL\copy /u Q:SERVICE\ЗАСТАВКИ\3d_fig.com Q:SHELL\scrsave.com
