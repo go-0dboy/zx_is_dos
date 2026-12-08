@@ -1,0 +1,3399 @@
+[
+  {
+    "path": "SHELL/GARBAGE/wait.com",
+    "size": 111,
+    "sha256": "66d24fe55419459eb8a3ef81087a6607d99a1728cf847cb17ac2779be6f4911d",
+    "entry": "7761697420202020636f6d43a8616f00008e000000000000000064cd00007618",
+    "extents": [
+      [
+        142,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/GARBAGE/wait.com"
+  },
+  {
+    "path": "SHELL/GARBAGE/help.com",
+    "size": 129,
+    "sha256": "ce7ddc5442fe9bb18ce8db56e96c3444bfbbc842f8a244692e3743d7f06f2e16",
+    "entry": "68656c7020202020636f6d4300608100008f0000000000000000d4d10000b818",
+    "extents": [
+      [
+        143,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/GARBAGE/help.com"
+  },
+  {
+    "path": "SHELL/GARBAGE/exepac.com",
+    "size": 681,
+    "sha256": "8b168aeae3601a3e08c361ff4a9c97255e655640b8237ee06938258ed1f33886",
+    "entry": "6578657061632020636f6d437869a90200c80400000000000000c4ea00007f1c",
+    "extents": [
+      [
+        1224,
+        3
+      ]
+    ],
+    "stored": "files/SHELL/GARBAGE/exepac.com"
+  },
+  {
+    "path": "SHELL/GARBAGE/check.com",
+    "size": 109,
+    "sha256": "1d5b1b95eebbd3f5c0b6686b0e3620158a3221087241e387ceaaffae5d762dd6",
+    "entry": "636865636b202020636f6d43c05d6d0000960000000000000000b1d20a009c1d",
+    "extents": [
+      [
+        150,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/GARBAGE/pause.com",
+    "size": 4,
+    "sha256": "b629cab36ae8d10fdd884e6ad802df8b68885003e765eeab33e90e2d0372199a",
+    "entry": "7061757365202020636f6d43c05d0400009900000000000000004bfe00000f1f",
+    "extents": [
+      [
+        153,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/GARBAGE/flush.com",
+    "size": 77,
+    "sha256": "d36913990fcd2a3d07c5a99e2029d49be46db01fb41b7ccdbcfbede72facb94c",
+    "entry": "666c757368202020636f6d43c05d4d0000b00000000000000000c5e301009f21",
+    "extents": [
+      [
+        176,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/GARBAGE/extprint.bak",
+    "size": 170,
+    "sha256": "44faccf446ae321b461c50e43124b0fb1186257ef2fe190c8566b9eaccf35ef8",
+    "entry": "6578747072696e7462616b43bca1aa0000b1090000000000000032c60400cc24",
+    "extents": [
+      [
+        2481,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/GARBAGE/extprint.bak"
+  },
+  {
+    "path": "SHELL/GARBAGE/abc+.com",
+    "size": 598,
+    "sha256": "0af8b4291997943f9de0ec2f213bc64ed3091acd3b52ca7ab028a5f11338afb7",
+    "entry": "6162632b20202020636f6d43c05d560200b2090000000000000045260b00a724",
+    "extents": [
+      [
+        2482,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/GARBAGE/copyrigh.txt",
+    "size": 151,
+    "sha256": "026f65fe179547c9aa503f173186694a13b12d395f8d87082808ad111e90499e",
+    "entry": "636f707972696768747874430000970000b50900000000000000f6d404008524",
+    "extents": [
+      [
+        2485,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/GARBAGE/copyrigh.txt"
+  },
+  {
+    "path": "SHELL/exescr.com",
+    "size": 286,
+    "sha256": "631b302ff41048faafedffd3f13bd89eec12e6078eb379e31694a36405178e03",
+    "entry": "6578657363722020636f6d43b45f1e0100900000000000000000af860000e818",
+    "extents": [
+      [
+        144,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/exescr.com"
+  },
+  {
+    "path": "SHELL/remove.com",
+    "size": 160,
+    "sha256": "8f1a3cec45d061d2b1f0c0b6088de9a5a8e04af0b3d159421694201118d000c0",
+    "entry": "72656d6f76652020636f6d43c05da00000920000000000000000f9c70000ce1a",
+    "extents": [
+      [
+        146,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/remove.com"
+  },
+  {
+    "path": "SHELL/put.com",
+    "size": 90,
+    "sha256": "96a8743ee8c813a846fbf386c209a5e1aa19141bd4b87234f6d68ad47cb7e3fc",
+    "entry": "7075742020202020636f6d43c45d5a00009300000000000000004ed700005b1d",
+    "extents": [
+      [
+        147,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/get.com",
+    "size": 153,
+    "sha256": "7cbfda1cff874286b97c4c655e2b6e0de85b0950d125aee94ff3b2203f6d1e9a",
+    "entry": "6765742020202020636f6d43c05d9900009400000000000000001ec90b00621d",
+    "extents": [
+      [
+        148,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/pan.com",
+    "size": 146,
+    "sha256": "05c0863793d069b38a39a8f119294afd433503649f400216d6d1abb80643ea6d",
+    "entry": "70616e2020202020636f6d43c05d9200009500000000000000008ebc0000971d",
+    "extents": [
+      [
+        149,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/pan.com"
+  },
+  {
+    "path": "SHELL/CPod.bat",
+    "size": 207,
+    "sha256": "5cc64ba284e5fb4d7ef2efb92aad05d348aacdb8fb4ec10d74627435d946b2ae",
+    "entry": "43506f6420202020626174430000cf00008b000000000000000099c41000231e",
+    "extents": [
+      [
+        139,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/CPod.bat"
+  },
+  {
+    "path": "SHELL/cpOD.bat",
+    "size": 191,
+    "sha256": "fdecf14dc7b9d50ae7b3da0a5c98af467dbb5439cf0d523c2a66426e2b69813e",
+    "entry": "63704f4420202020626174430000bf00008c000000000000000036c90900231e",
+    "extents": [
+      [
+        140,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/cpOD~variant-2.bat"
+  },
+  {
+    "path": "SHELL/exebat.com",
+    "size": 245,
+    "sha256": "4a17562c4d3235c44376b950782b750fb0865d0f9acb6de5453d242bd4bf3a06",
+    "entry": "6578656261742020636f6d43005bf50000970000000000000000a58f0800281e",
+    "extents": [
+      [
+        151,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/exebat.com"
+  },
+  {
+    "path": "SHELL/CPodM.bat",
+    "size": 181,
+    "sha256": "16bc4a6c3e79a7abc45c76a7c59b36734b9bb4742c372f40edc9079e4a2a6880",
+    "entry": "43506f644d202020626174430000b500008d00000000000000005fcc14004f1f",
+    "extents": [
+      [
+        141,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/CPodM.bat"
+  },
+  {
+    "path": "SHELL/viewtune.com",
+    "size": 933,
+    "sha256": "50685c4fa81edf9cbb46bd86a3ea5cea4bce5d73a2f910fde65f234dfd2476b5",
+    "entry": "7669657774756e65636f6d43c05da50300aa000000000000000010a40c002520",
+    "extents": [
+      [
+        170,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/viewtune.com"
+  },
+  {
+    "path": "SHELL/extview.txt",
+    "size": 293,
+    "sha256": "b529d3fc63e0dc3df7eb4b191ac944a26c2eeebcac6a26742702a1b796a4812f",
+    "entry": "657874766965772074787443bca1250100d70000000000000000eaa207006523",
+    "extents": [
+      [
+        215,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/extview.txt"
+  },
+  {
+    "path": "SHELL/gmen.com",
+    "size": 218,
+    "sha256": "8f67296550bfdb958be3dfa70b067bea7da75547e938baef1119c7a9a2f30727",
+    "entry": "676d656e20202020636f6d43c05dda0000b500000000000000001dab05007823",
+    "extents": [
+      [
+        181,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/isunzjr.com",
+    "size": 4207,
+    "sha256": "fd76dbcd81b2aabc899f653397117cd3d00671cc38e410945e42903eb825b8ff",
+    "entry": "6973756e7a6a7220636f6dc300606f1000ba00000000000000008e7500002224",
+    "extents": [
+      [
+        186,
+        17
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/bad_98.com",
+    "size": 982,
+    "sha256": "ff063bc550dee3a0bfd6b5842f7c35c8d4ca18fe257842565c13aea674133cd1",
+    "entry": "6261645f39382020636f6d43c05dd60300a9090000000000000047900e007f24",
+    "extents": [
+      [
+        2473,
+        4
+      ]
+    ],
+    "stored": "files/SHELL/bad_98.com"
+  },
+  {
+    "path": "SHELL/move.com",
+    "size": 467,
+    "sha256": "b3ab261b8019f508403560e6085cca258c580479cafe483c2a33a6d41469b37b",
+    "entry": "6d6f766520202020636f6d43cc5dd30100d20000000000000000943824009b24",
+    "extents": [
+      [
+        210,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/move.com"
+  },
+  {
+    "path": "SHELL/subst.com",
+    "size": 379,
+    "sha256": "48aa5c07d44b8908d41b4d2c03c4ab4a4367bf051cd58cd28810b3335b8883b2",
+    "entry": "7375627374202020636f6d41c05d7b0100540200000000000000b97a0e00bd24",
+    "extents": [
+      [
+        596,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/cache.com",
+    "size": 47,
+    "sha256": "c3dd9b5776968aa520b439abf6f406b6ac2cced8a40b150f61b9c245b1d767de",
+    "entry": "6361636865202020636f6d41a8612f000098000000000000000051ec0200c426",
+    "extents": [
+      [
+        152,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/cache.com"
+  },
+  {
+    "path": "SHELL/copy.com",
+    "size": 1975,
+    "sha256": "d7eb99e0e07d317c9ece59674909bf5608f550ed7350479a887b2e5da01a45cb",
+    "entry": "636f707920202020636f6d41c05db707009a00000000000000003eb40b00f826",
+    "extents": [
+      [
+        154,
+        8
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/copy25.com",
+    "size": 1974,
+    "sha256": "bc51cad9b6a6efbca1712bc93e1df00c279092909549fe40d38d3dd5af8f32f1",
+    "entry": "636f707932352020636f6d41a861b60700a2000000000000000007ac0b00f826",
+    "extents": [
+      [
+        162,
+        8
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/extprint.txt",
+    "size": 163,
+    "sha256": "ca832fa812d2840c414427ecf56f6ab22296c6ad02be5c682e19cb4cac140a15",
+    "entry": "6578747072696e7474787441bca1a30000d60000000000000000f2c80700f826",
+    "extents": [
+      [
+        214,
+        1
+      ]
+    ],
+    "stored": "files/SHELL/extprint.txt"
+  },
+  {
+    "path": "SHELL/abc.com",
+    "size": 1098,
+    "sha256": "a2f958d31ce168c972c1b2791b341e06ff0ac7ec0a298b3117288c61216039e6",
+    "entry": "6162632020202020636f6d41c45d4a0400d90000000000000000ab5525001b27",
+    "extents": [
+      [
+        217,
+        5
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/coca_99.com",
+    "size": 505,
+    "sha256": "6e4cb263131a5d6b9c2ce29173e091ee2872450f2bd6ce6702c16a76c2af792e",
+    "entry": "636f63615f393920636f6d43c85df90100ad0900000000000000c0400b001b27",
+    "extents": [
+      [
+        2477,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/tv.com",
+    "size": 4496,
+    "sha256": "207f66182634097dc19192226720add05ce07ad1244dcb798feb77af7fa25cf6",
+    "entry": "7476202020202020636f6d41a861901100260500000000000000257d2c013527",
+    "extents": [
+      [
+        1318,
+        18
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/new_cats.com",
+    "size": 814,
+    "sha256": "3104fd159f6f1aec0a0a8b9c0cd77cd5650e18ce14200e8438aa0aef6a1c8045",
+    "entry": "6e65775f63617473636f6d43c05d2e0300b6000000000000000024be29004e27",
+    "extents": [
+      [
+        182,
+        4
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/extkey.txt",
+    "size": 1075,
+    "sha256": "b0646010b52589dbf85383532b85004a6f337a84db05638c43453725f2126a10",
+    "entry": "6578746b65792020747874430000330400ba030000000000000071ad30005827",
+    "extents": [
+      [
+        954,
+        5
+      ]
+    ],
+    "stored": "files/SHELL/extkey.txt"
+  },
+  {
+    "path": "SHELL/hdd_99.mnu",
+    "size": 479,
+    "sha256": "d042c222e5df5e08652e88fae6fed2e287d99172f5c7ad63648469ee51ab802a",
+    "entry": "6864645f393920206d6e75430000df0100af09000000000000001e7e0f006527",
+    "extents": [
+      [
+        2479,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/hdd_99.mnu"
+  },
+  {
+    "path": "SHELL/set.mnu",
+    "size": 366,
+    "sha256": "7b5be3b46a56f4ac403811332fe96a4b897f73afda801528836ab8083f55bbce",
+    "entry": "73657420202020206d6e754100006e0100d40000000000000000d48f0d006527",
+    "extents": [
+      [
+        212,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/set.mnu"
+  },
+  {
+    "path": "SHELL/menu.txt",
+    "size": 486,
+    "sha256": "5aff44381fb59376e5ae4b56b0e1cbb8603d76a3a8ddffccbf3a4d1e480eacf7",
+    "entry": "6d656e7520202020747874414aa4e601002000000000000000009a7436006e27",
+    "extents": [
+      [
+        32,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/menu.txt"
+  },
+  {
+    "path": "SHELL/trans.mnu",
+    "size": 409,
+    "sha256": "8bd245a9273c401e04b65824b2d1b87f7f72db52f9edc426de99c03e6c26e294",
+    "entry": "7472616e732020206d6e75410000990100cd0000000000000000158706006e27",
+    "extents": [
+      [
+        205,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/trans.mnu"
+  },
+  {
+    "path": "SHELL/bad.com",
+    "size": 990,
+    "sha256": "763a1c2b672b5d4fcc841aac988ae55d5a06341e8bd07d7c2e22a16378e8576c",
+    "entry": "6261642020202020636f6d41c05dde0300b100000000000000008c9214006528",
+    "extents": [
+      [
+        177,
+        4
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/mkdir.com",
+    "size": 495,
+    "sha256": "09fc8462663d7b1ee23b617057ab30a1e2abccdc76e2a1ace6f9839e13fe84f7",
+    "entry": "6d6b646972202020636f6d41a861ef0100cb0000000000000000f64618006628",
+    "extents": [
+      [
+        203,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/nmi.com",
+    "size": 471,
+    "sha256": "3ca6ab7c09ce29e327a4798aaae095fe734d237941636e863a6d80f3be02befa",
+    "entry": "6e6d692020202020636f6d41c05dd70100ae0000000000000000203a0a006728",
+    "extents": [
+      [
+        174,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SHELL/hdd.mnu",
+    "size": 489,
+    "sha256": "1e60935187b1d0e92830e8c3d4597692bff697df9a251f3e1e0e265c6c5b8fea",
+    "entry": "68646420202020206d6e75410000e90100560200000000000000247c11008328",
+    "extents": [
+      [
+        598,
+        2
+      ]
+    ],
+    "stored": "files/SHELL/hdd.mnu"
+  },
+  {
+    "path": "SHELL/coca.com",
+    "size": 526,
+    "sha256": "62c4e17e1069cc9ba9e8c41304d345c2755a44c33a3f85c16b6525ef9ff2bce5",
+    "entry": "636f636120202020636f6d41c85d0e02003900000000000000003c430d00a228",
+    "extents": [
+      [
+        57,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/treefile.com",
+    "size": 1020,
+    "sha256": "1c80554b2e6fd3f15e39b95d75a864236e48c78af7f44e6bed5dd8b75c70865c",
+    "entry": "7472656566696c65636f6d43c05dfc0300130200000000000000128700009019",
+    "extents": [
+      [
+        531,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/УТИЛЬ/treefile.com"
+  },
+  {
+    "path": "UTIL/УТИЛЬ/path.com",
+    "size": 108,
+    "sha256": "34201df5b7cd3c3de61b31a371c0b0e17c30a344beae17f97ab30864c6f15beb",
+    "entry": "7061746820202020636f6d43c05d6c000017020000000000000040c70000681b",
+    "extents": [
+      [
+        535,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/УТИЛЬ/path.com"
+  },
+  {
+    "path": "UTIL/УТИЛЬ/fdir.com",
+    "size": 1011,
+    "sha256": "17fe82e5184671b8ab3d2f3cc13100b381f7d23b16f368bf21bdb9bee31405e5",
+    "entry": "6664697220202020636f6d43e85df3030018020000000000000065830f003e1e",
+    "extents": [
+      [
+        536,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/УТИЛЬ/fdir.com"
+  },
+  {
+    "path": "UTIL/УТИЛЬ/msdos.com",
+    "size": 4154,
+    "sha256": "2889bb07985f611befcce644e2b4bfcabb6d4937194787fd18a2b02967f7d6e1",
+    "entry": "6d73646f73202020636f6d43c45e3a1000760200000000000000a3965b004620",
+    "extents": [
+      [
+        630,
+        17
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/treecat.com",
+    "size": 503,
+    "sha256": "24b16eac9acc4e7db4cfd565507c765c9d761fcd041b2a3ff07886b59c5f557c",
+    "entry": "7472656563617420636f6d43fc5df70100870200000000000000593f20005c20",
+    "extents": [
+      [
+        647,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/mask.com",
+    "size": 323,
+    "sha256": "06d2c7b39939fdfbd676f4fd48f85592f54d749997613708ccd62a4af9035302",
+    "entry": "6d61736b20202020636f6d43c05d430100890200000000000000859905008820",
+    "extents": [
+      [
+        649,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/УТИЛЬ/mask.com"
+  },
+  {
+    "path": "UTIL/УТИЛЬ/to_msdos.com",
+    "size": 4216,
+    "sha256": "c91009552d2779616692bac203130c75df07963c31a40bc8d0fb5e3fa8686344",
+    "entry": "746f5f6d73646f73636f6d41c45e781000f50300000000000000cf474e00f826",
+    "extents": [
+      [
+        1013,
+        17
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/to_trdos.com",
+    "size": 3158,
+    "sha256": "7a7d31d4298b68da5bd35252b7f98f21a767f8c040f0c24e7f348919ddb017df",
+    "entry": "746f5f7472646f73636f6d41c161560c00220200000000000000a1ec3900f826",
+    "extents": [
+      [
+        546,
+        13
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/from_msd.com",
+    "size": 5202,
+    "sha256": "2c9dd220546d0e42c42fe46cc7f6d92c6a0d30b8b5fed6085b804350c838561b",
+    "entry": "66726f6d5f6d7364636f6d43c45e5214002f020000000000000066e09a004f27",
+    "extents": [
+      [
+        559,
+        21
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/unicolor.com",
+    "size": 2016,
+    "sha256": "367f410602c56e438226a54d360791060bceb19a08d615b79a1a0962e4062308",
+    "entry": "756e69636f6c6f72636f6d43245ee007009002000000000000005cec3c004f27",
+    "extents": [
+      [
+        656,
+        8
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/find.com",
+    "size": 1571,
+    "sha256": "68dda870926f45aab9955ced9d60212485962b04a352edc80df1796ba09b2634",
+    "entry": "66696e6420202020636f6d41265e230600040200000000000000919f6700a428",
+    "extents": [
+      [
+        516,
+        7
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/date.com",
+    "size": 1371,
+    "sha256": "5c47332da563b03666611e2e703759b19dcdb73cdc4e8fc514ee631fbd2551db",
+    "entry": "6461746520202020636f6d41a8615b0500b201000000000000001cbd0d006428",
+    "extents": [
+      [
+        434,
+        6
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/УТИЛЬ/path.txt",
+    "size": 30,
+    "sha256": "e3454b195aad09c6b2e66de3c83488a2c220fcd3c2f214e4eab7b72b679aa365",
+    "entry": "70617468202020207478744300001e00008b0200000000000000d1f80000651c",
+    "extents": [
+      [
+        651,
+        1
+      ]
+    ],
+    "stored": "files/UTIL/УТИЛЬ/path.txt"
+  },
+  {
+    "path": "UTIL/menu.com",
+    "size": 1174,
+    "sha256": "37ae3729e4168baa8d029cbb4968ed20be86c3fc23bd3f710e2b2a0ec38d544e",
+    "entry": "6d656e7520202020636f6d43a45d960400b80100000000000000b21900009e19",
+    "extents": [
+      [
+        440,
+        5
+      ]
+    ],
+    "stored": "files/UTIL/menu.com"
+  },
+  {
+    "path": "UTIL/mon.com",
+    "size": 92,
+    "sha256": "0f002e0ea201f806d542e304a4df5db5d6faeac7fed912d44311a13ed2bdf47c",
+    "entry": "6d6f6e2020202020636f6d43645d5c0000bd010000000000000088d60000a21a",
+    "extents": [
+      [
+        445,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/eliminat.com",
+    "size": 741,
+    "sha256": "cd04cc49a9854ca1f4f81be959e35344e2730f332cc87dcf37d3ded2c1c46621",
+    "entry": "656c696d696e6174636f6d43c05de50200be0100000000000000c2e70200331e",
+    "extents": [
+      [
+        446,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/eliminat.com"
+  },
+  {
+    "path": "UTIL/mark.com",
+    "size": 606,
+    "sha256": "77ab04fda6eb279ab3bdd2142f1dc1e5487fa6f7a1d17025b52f84688d7ea966",
+    "entry": "6d61726b20202020636f6d43c05d5e0200c1010000000000000070290300461e",
+    "extents": [
+      [
+        449,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/mark.com"
+  },
+  {
+    "path": "UTIL/dev.com",
+    "size": 712,
+    "sha256": "84da9dc3bac69823d29c4d1d819d47e162959e8cd97deb135e91ce7cd9f14c65",
+    "entry": "6465762020202020636f6d43a861c80200c7010000000000000072041100ba1e",
+    "extents": [
+      [
+        455,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/dev.com"
+  },
+  {
+    "path": "UTIL/copytune.com",
+    "size": 1011,
+    "sha256": "791ca6c432081de1d7b1fce55802fb4a42bcf458bf4b42b7298e328dac8484ad",
+    "entry": "636f707974756e65636f6d43c05df30300cf010000000000000025930b009b1f",
+    "extents": [
+      [
+        463,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/copytune.com"
+  },
+  {
+    "path": "UTIL/sort.com",
+    "size": 453,
+    "sha256": "a53bbb067794b308e984f64069aabc6533d65f991e19b203351c36b5c54f1625",
+    "entry": "736f727420202020636f6d43c05dc50100d60100000000000000d93d19006320",
+    "extents": [
+      [
+        470,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/sort.com"
+  },
+  {
+    "path": "UTIL/qu.com",
+    "size": 732,
+    "sha256": "b99c402e15288e36f3bf6109e12135828835877ec5a9b9132e27161bc6e2533b",
+    "entry": "7175202020202020636f6d43c05ddc0200dc010000000000000063fb0b007f20",
+    "extents": [
+      [
+        476,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/qu.com"
+  },
+  {
+    "path": "UTIL/kit-kat.com",
+    "size": 426,
+    "sha256": "c5ccc8314c6cc99c557b5625a6357f56eb0a69aa1608a9e8da3c4c03f588d011",
+    "entry": "6b69742d6b617420636f6d43c05daa0100f00100000000000000fe5f1c00e220",
+    "extents": [
+      [
+        496,
+        2
+      ]
+    ],
+    "stored": "files/UTIL/kit-kat.com"
+  },
+  {
+    "path": "UTIL/eradicat.com",
+    "size": 615,
+    "sha256": "3cc450a010f5ee7cbed3870ca60703f7d8f2f466a7b09ddbd3a8fdbc32952d84",
+    "entry": "6572616469636174636f6d43c05d670200fc0100000000000000281e3a002a22",
+    "extents": [
+      [
+        508,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/tree.com",
+    "size": 682,
+    "sha256": "346c627eec17956f84011a633e2b92884100c5411692c9d4e1a6140e619ae616",
+    "entry": "7472656520202020636f6d43fc5daa02000102000000000000006bcd16003922",
+    "extents": [
+      [
+        513,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/tree.com"
+  },
+  {
+    "path": "UTIL/cmp.com",
+    "size": 819,
+    "sha256": "858ed257cdf655d0b413bac0a0e1330a7316236c7fabb958836d610e1d43d51b",
+    "entry": "636d702020202020636f6d43c05d3303000f020000000000000089cd27007624",
+    "extents": [
+      [
+        527,
+        4
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/cd+.com",
+    "size": 803,
+    "sha256": "5a43179725fcfb62717a1df581645a53b23d706b6d75601f55fb2cd0b2368c74",
+    "entry": "63642b2020202020636f6d41c05d2303005c0000000000000000ebf81f00a924",
+    "extents": [
+      [
+        92,
+        4
+      ]
+    ],
+    "stored": "files/UTIL/cd+.com"
+  },
+  {
+    "path": "UTIL/rename.com",
+    "size": 2523,
+    "sha256": "5d1bfc0b000b2790a28f254b1d1089116df696f885047f5621eb0758b4ade082",
+    "entry": "72656e616d652020636f6d43a861db0900f20100000000000000663217004b27",
+    "extents": [
+      [
+        498,
+        10
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/delete.com",
+    "size": 709,
+    "sha256": "816a87985245db89cd315b2049298381f7df408ebdc37dd36462a25b5ef030af",
+    "entry": "64656c6574652020636f6d41c05dc50200d30100000000000000e6eb1c005d25",
+    "extents": [
+      [
+        467,
+        3
+      ]
+    ],
+    "stored": "files/UTIL/delete.com"
+  },
+  {
+    "path": "UTIL/filecopy.com",
+    "size": 2854,
+    "sha256": "228b1e1c765eb65ded8e43924e4ef0fbb170827ec1ef9c9278853b4bd26a5c59",
+    "entry": "66696c65636f7079636f6d43c05d260b00d8030000000000000096a435004f27",
+    "extents": [
+      [
+        984,
+        12
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/show.com",
+    "size": 1269,
+    "sha256": "aa32ed1eb52c9eda40c473287837dc689a8a6f73f26ee5ba6f48417e91617766",
+    "entry": "73686f7720202020636f6d41c05df50400ca0100000000000000485c1400c726",
+    "extents": [
+      [
+        458,
+        5
+      ]
+    ],
+    "stored": "files/UTIL/show.com"
+  },
+  {
+    "path": "UTIL/fileshow.com",
+    "size": 1107,
+    "sha256": "97992c1b8a2778a099f52b7218962158073d1a4c3dff5d6e404603d788c9421c",
+    "entry": "66696c6573686f77636f6d41c05d53040041050000000000000084828100cd26",
+    "extents": [
+      [
+        1345,
+        5
+      ]
+    ],
+    "stored": "files/UTIL/fileshow.com"
+  },
+  {
+    "path": "UTIL/from_trd.com",
+    "size": 4307,
+    "sha256": "ad3d391084af6f7bb90f4efc0187f089690738b8c4c8e7b8405ee74368a7a6b4",
+    "entry": "66726f6d5f747264636f6d41c45ed31000df01000000000000000d6060006e27",
+    "extents": [
+      [
+        479,
+        17
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "UTIL/netto.com",
+    "size": 449,
+    "sha256": "7d4e26613009723c1a3a9a0a484af339fc4dd831b999ba5639453776e18f5263",
+    "entry": "6e6574746f202020636f6d41fc5dc10100ff0100000000000000516b45009e28",
+    "extents": [
+      [
+        511,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/IDE/fil_tune.bat",
+    "size": 79,
+    "sha256": "0664af2faf0fc9795813bbb1429d8202942ae395e6f6c9eab4f8af0eab759842",
+    "entry": "66696c5f74756e656261744100004f000053050000000000000069da0500432a",
+    "extents": [
+      [
+        1363,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/IDE/fil_tune.bat"
+  },
+  {
+    "path": "BOOT/IDE/ide+3.blk",
+    "size": 1003,
+    "sha256": "ca18d9af8300d806d53d8d91875b9f92e5e0c4c733d35fee08bdff3e40d61d70",
+    "entry": "6964652b33202020626c6b430010eb0300570500000000000000a1c32400a224",
+    "extents": [
+      [
+        1367,
+        4
+      ]
+    ],
+    "stored": "files/BOOT/IDE/ide+3.blk"
+  },
+  {
+    "path": "BOOT/IDE/ide+3sby.blk",
+    "size": 1083,
+    "sha256": "e4cf08b13107f5da98385c330709eaf970c3281634ae7e8574abc1fdc045ea32",
+    "entry": "6964652b33736279626c6b4100103b0400e000060000000000000ca12000a824",
+    "extents": [
+      [
+        224,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/ide+3sby.blk"
+  },
+  {
+    "path": "BOOT/IDE/ide+4.blk",
+    "size": 1041,
+    "sha256": "d19923aa6ec1c5732dd87c1684a60ed29ff83a01f1ae437abba4f0d1cc68a272",
+    "entry": "6964652b34202020626c6b4100101104003c0506000000000000cfb11e004f25",
+    "extents": [
+      [
+        1340,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/ide+4.blk"
+  },
+  {
+    "path": "BOOT/IDE/ide+5.blk",
+    "size": 1120,
+    "sha256": "e5438158bc86c256644140e200a30a30f6a6bc152fedb527cdd1b921522e6497",
+    "entry": "6964652b35202020626c6b4100106004008d0406000000000000df852b00af26",
+    "extents": [
+      [
+        1165,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/ide+5.blk"
+  },
+  {
+    "path": "BOOT/IDE/ide+5sby.blk",
+    "size": 1199,
+    "sha256": "d0cc03487394793b973415d482843eb667965fd8a6e89bbf528698f5c7aae585",
+    "entry": "6964652b35736279626c6b410010af0400560406000000000000a3662f001127",
+    "extents": [
+      [
+        1110,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/ide+5sby.blk"
+  },
+  {
+    "path": "BOOT/IDE/uni_con.com",
+    "size": 490,
+    "sha256": "f2eff997329cca6907812fa3d4d0c91d701ffd7df4ad9cc1bdae80a81eb3fc8c",
+    "entry": "756e695f636f6e20636f6d41c05dea01005b050000000000000072631d00bb24",
+    "extents": [
+      [
+        1371,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/IDE/ide_tune.com",
+    "size": 1561,
+    "sha256": "a29b26044a96970f804d85c221f9ef00eb8bceb7f32a9718116a73058fca316b",
+    "entry": "6964655f74756e65636f6d41c05d190600cf030000000000000018ae54006227",
+    "extents": [
+      [
+        975,
+        7
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/IDE/uni_Chic.sys",
+    "size": 645,
+    "sha256": "3f6491e78b7a83fe03ccfe4d80d31d4a232bca3606a64958ef3a41922460983a",
+    "entry": "756e695f43686963737973410061850200320400000000000000cccc3f00bb24",
+    "extents": [
+      [
+        1074,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/IDE/uni_Chic.sys"
+  },
+  {
+    "path": "BOOT/IDE/uni_Clas.sys",
+    "size": 628,
+    "sha256": "288966f960650ab2d7ad5cfed112464a7535897c3c8c5db076754fdc5cb2b057",
+    "entry": "756e695f436c61737379734100617402006802000000000000000ad34200bb24",
+    "extents": [
+      [
+        616,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/IDE/uni_Clas.sys"
+  },
+  {
+    "path": "BOOT/IDE/mem_tune.bat",
+    "size": 82,
+    "sha256": "77d51a242bf44b872ab5f6c40161b4cbe7b7fe38f894de2da9767e02591a3f43",
+    "entry": "6d656d5f74756e65626174410000520000610c00000000000000add90600432a",
+    "extents": [
+      [
+        3169,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/IDE/mem_tune.bat"
+  },
+  {
+    "path": "BOOT/IDE/ide+3_22.blk",
+    "size": 1048,
+    "sha256": "58aef3b9e8bc4c7e73f5190d0122a772f7f6424efc896d1cdc6e13995d777c95",
+    "entry": "6964652b335f3232626c6b4300101804004c0b0600000000000073a616007f24",
+    "extents": [
+      [
+        2892,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/ide+3_22.blk"
+  },
+  {
+    "path": "BOOT/IDE/IDE_55.blk",
+    "size": 1099,
+    "sha256": "0be1b1ed2650f52cd50eeed1fda72c50b705d3c9d4a1e294aed03368c958ce53",
+    "entry": "4944455f35352020626c6b4300104b0400510b000000000000001aa22600a324",
+    "extents": [
+      [
+        2897,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/IDE_55.blk"
+  },
+  {
+    "path": "BOOT/IDE/step_8.blk",
+    "size": 1099,
+    "sha256": "cc2ac25a32c8eda7625033d057b19614d7abcf6b6930e341174d4844c34092c5",
+    "entry": "737465705f382020626c6b4300104b0400560b00000000000000308c2500a324",
+    "extents": [
+      [
+        2902,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/step_8.blk"
+  },
+  {
+    "path": "BOOT/IDE/ide+5+.blk",
+    "size": 1120,
+    "sha256": "4da146e2f46447519399a5a26ab3b6da9689fbde9e25471a8fb8d7245d361211",
+    "entry": "6964652b352b2020626c6b4300106004005b0b06000000000000cf862d00af26",
+    "extents": [
+      [
+        2907,
+        5
+      ]
+    ],
+    "stored": "files/BOOT/IDE/ide+5+.blk"
+  },
+  {
+    "path": "BOOT/CLASSIC/con.com",
+    "size": 435,
+    "sha256": "fc7fcf693d762d08098c3bbd9573419d38570a02398f2352df48a1f6d52fd5a4",
+    "entry": "636f6e2020202020636f6d430060b30100960400000000000000225d0500961f",
+    "extents": [
+      [
+        1174,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/CLASSIC/con.com"
+  },
+  {
+    "path": "BOOT/CLASSIC/sv.com",
+    "size": 578,
+    "sha256": "f3d13c7bb01d997fdb7f7305ee9d7ec7f4ab80eaa8fb9013df11f9aabf915b68",
+    "entry": "7376202020202020636f6d43a861420200980400000000000000e31d04005122",
+    "extents": [
+      [
+        1176,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/CLASSIC/sv.com"
+  },
+  {
+    "path": "BOOT/CLASSIC/boot.com",
+    "size": 2424,
+    "sha256": "ab0d06e8d62da304eebef298f58a15f85e89105dac1ea224e8f78564ec5c55f5",
+    "entry": "626f6f7420202020636f6d4118607809006b048b610000000000247800005c25",
+    "extents": [
+      [
+        1131,
+        10
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/CLASSIC/is_dos.sys",
+    "size": 25088,
+    "sha256": "b8501c840d68561cfd500f84b766c45dadbabd6c4f8765895cae785f9bfbebf2",
+    "entry": "69735f646f73202073797341009e0062004201eef7803b00000085930000432a",
+    "extents": [
+      [
+        322,
+        98
+      ]
+    ],
+    "stored": "files/BOOT/CLASSIC/is_dos.sys"
+  },
+  {
+    "path": "BOOT/HELP/con.hlp",
+    "size": 268,
+    "sha256": "4a2cd6a2104e2564020dc9de6f5049c726158a485e6f59f5e15e85ff64c16b1a",
+    "entry": "636f6e2020202020686c704100000c0100020100000000000000e7750100b824",
+    "extents": [
+      [
+        258,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/HELP/con.hlp"
+  },
+  {
+    "path": "BOOT/HELP/uni_con.hlp",
+    "size": 3502,
+    "sha256": "f37f11fe3edb8e5ed26c2c9159a73b211ee10a524c2ffc2972114b59569da8bf",
+    "entry": "756e695f636f6e20686c70410000ae0d00a401000000000000001d070400bc24",
+    "extents": [
+      [
+        420,
+        14
+      ]
+    ],
+    "stored": "files/BOOT/HELP/uni_con.hlp"
+  },
+  {
+    "path": "BOOT/HELP/ide_tune.hlp",
+    "size": 9200,
+    "sha256": "4b009082d37dd7caef953bdaabb4172bb281be1e6556c9413f09d9bab4a8cb59",
+    "entry": "6964655f74756e65686c70410000f023001e0100000000000000c6940e006627",
+    "extents": [
+      [
+        286,
+        36
+      ]
+    ],
+    "stored": "files/BOOT/HELP/ide_tune.hlp"
+  },
+  {
+    "path": "BOOT/HELP/Chic_ZS.hlp",
+    "size": 457,
+    "sha256": "760fb8e890e997d1864a1be8c9c85df1d4156f6fec5a906efcf8d00d4f82ecab",
+    "entry": "436869635f5a5320686c70410000c901000b0200000000000000344e0200a128",
+    "extents": [
+      [
+        523,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/HELP/Chic_ZS.hlp"
+  },
+  {
+    "path": "BOOT/ROM/prof3rom.asm",
+    "size": 155,
+    "sha256": "c62089e91cddd0934cc28385823f3d342d93c74fa5a3ce74257d1b34cf420e39",
+    "entry": "70726f6633726f6d61736d4100009b00001d010000000000000095dc0200c726",
+    "extents": [
+      [
+        285,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/ROM/prof3rom.asm"
+  },
+  {
+    "path": "BOOT/ROM/kay_3rom.asm",
+    "size": 155,
+    "sha256": "64ee488931247ccd5798c6feea6648001127a1159881705c1690f738cdc12717",
+    "entry": "6b61795f33726f6d61736d4100009b00000e0200000000000000a8dc0200d126",
+    "extents": [
+      [
+        526,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/ROM/kay_3rom.asm"
+  },
+  {
+    "path": "BOOT/ROM/kay_256m.rom",
+    "size": 36,
+    "sha256": "03b61afc816bf70dfab6db3bffdba8d2f68ad78c4221ef16a10c570bf512338b",
+    "entry": "6b61795f3235366d726f6d433b00240000d703000000000000000aed0d006320",
+    "extents": [
+      [
+        983,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/kay_256n.rom",
+    "size": 12,
+    "sha256": "2589b3edf1dcf4ccbce41407a08b0d58afe65dc27338a34a320277194bb4129c",
+    "entry": "6b61795f3235366e726f6d4369000c0000e600000000000000005fff07006320",
+    "extents": [
+      [
+        230,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/pr_rom_m.rom",
+    "size": 41,
+    "sha256": "c520c849dd7a7c86af8965f8d4a072884cc87f0f315cdb1e44ca8389588c0c90",
+    "entry": "70725f726f6d5f6d726f6d413b00290000370400000000000000f1ea0b006320",
+    "extents": [
+      [
+        1079,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/pr_rom_n.rom",
+    "size": 60,
+    "sha256": "a2b895534c76d543a371397647cc3b0c157795e74c845a4b367c759f88612791",
+    "entry": "70725f726f6d5f6e726f6d4169003c00006f00000000000000002ff807006320",
+    "extents": [
+      [
+        111,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/zs_rom_m.rom",
+    "size": 36,
+    "sha256": "03b61afc816bf70dfab6db3bffdba8d2f68ad78c4221ef16a10c570bf512338b",
+    "entry": "7a735f726f6d5f6d726f6d433b00240000dd04000000000000000aed0d006320",
+    "extents": [
+      [
+        1245,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/zs_rom_n.rom",
+    "size": 12,
+    "sha256": "2589b3edf1dcf4ccbce41407a08b0d58afe65dc27338a34a320277194bb4129c",
+    "entry": "7a735f726f6d5f6e726f6d4369000c0000de04000000000000005fff07006320",
+    "extents": [
+      [
+        1246,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/kay_1m.rom",
+    "size": 39,
+    "sha256": "e6cea6631e481349fe7d2d6a27b9993560ad2b207cc835b0a529e0b1605e439f",
+    "entry": "6b61795f316d2020726f6d433b00270000df04000000000000008dea12007424",
+    "extents": [
+      [
+        1247,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/kay_1n.rom",
+    "size": 60,
+    "sha256": "2f823105d3956e4a67fc7960c88cbd3e7858e89b729d482e3181460e94221a1b",
+    "entry": "6b61795f316e2020726f6d4369003c0000e004000000000000002fe608009724",
+    "extents": [
+      [
+        1248,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/kay_3.rom",
+    "size": 5,
+    "sha256": "e8d0264cbafb63053c2b05e84173788f5da5b5a4cd11407c0e5f7864ebe03348",
+    "entry": "6b61795f33202020726f6d41fa00050000780000000000000000b3fe0100c726",
+    "extents": [
+      [
+        120,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/ROM/profi3.rom",
+    "size": 5,
+    "sha256": "3cead97c9f382c2328c31a71454c14f705131a242f8bb17533698cf5769b258b",
+    "entry": "70726f6669332020726f6d41fa0005000035040000000000000002fe0200c726",
+    "extents": [
+      [
+        1077,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/boot_kay.bat",
+    "size": 61,
+    "sha256": "88c3a19706743d63097446210d16896214aa01595f4a95200c44d89f46ea98f2",
+    "entry": "626f6f745f6b61796261744100003d0000d10400000000000000e8eb0800c826",
+    "extents": [
+      [
+        1233,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/boot_kay.bat"
+  },
+  {
+    "path": "BOOT/kay-1024.bat",
+    "size": 220,
+    "sha256": "31cb27a64b3c1aab89e0a7cf5578fee709d127083f02ab038a1685450cb6a699",
+    "entry": "6b61792d31303234626174410000dc0000540500000000000000649d0300c826",
+    "extents": [
+      [
+        1364,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/kay-1024.bat"
+  },
+  {
+    "path": "BOOT/kay-256.bat",
+    "size": 224,
+    "sha256": "ae3421f09d135a36467c1c0c82c3fd1230436786059de5016f6720fa02d1c7d2",
+    "entry": "6b61792d32353620626174410000e00000d704000000000000008c9c0400c826",
+    "extents": [
+      [
+        1239,
+        1
+      ]
+    ],
+    "stored": "files/BOOT/kay-256.bat"
+  },
+  {
+    "path": "BOOT/con.com",
+    "size": 435,
+    "sha256": "fc7fcf693d762d08098c3bbd9573419d38570a02398f2352df48a1f6d52fd5a4",
+    "entry": "636f6e2020202020636f6d430060b30100750400000000000000225d0500961f",
+    "extents": [
+      [
+        1141,
+        2
+      ]
+    ],
+    "stored": "files/BOOT/con.com"
+  },
+  {
+    "path": "BOOT/sv.com",
+    "size": 578,
+    "sha256": "f3d13c7bb01d997fdb7f7305ee9d7ec7f4ab80eaa8fb9013df11f9aabf915b68",
+    "entry": "7376202020202020636f6d43a861420200770400000000000000e31d04005122",
+    "extents": [
+      [
+        1143,
+        3
+      ]
+    ],
+    "stored": "files/BOOT/sv.com"
+  },
+  {
+    "path": "BOOT/boot_kay.com",
+    "size": 2569,
+    "sha256": "5e4ef8d7e72b91c5bec3a70e1cdbcff8aec42c2753291d6eba3374f54a4bb458",
+    "entry": "626f6f745f6b6179636f6d431860090a006b028b610000000000524600007e23",
+    "extents": [
+      [
+        619,
+        11
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "BOOT/is_dos_.rom",
+    "size": 16384,
+    "sha256": "816dbbfb476c5029eb5467749be16c64474a0cb871220a2bfbb82dde7648b437",
+    "entry": "69735f646f735f20726f6d410000004000e104000000000000005e3d00003527",
+    "extents": [
+      [
+        1249,
+        64
+      ]
+    ],
+    "stored": "files/BOOT/is_dos_.rom"
+  },
+  {
+    "path": "BOOT/is_dos_.sys",
+    "size": 12544,
+    "sha256": "a2d45c5e616b0f930004cc8a099d88614b7a16f87bbbac2ddd7c778928915073",
+    "entry": "69735f646f735f207379734100cf0031007a03a3fe8006000000d8360000d828",
+    "extents": [
+      [
+        890,
+        49
+      ]
+    ],
+    "stored": "files/BOOT/is_dos_.sys"
+  },
+  {
+    "path": "EDIT/dry.com",
+    "size": 443,
+    "sha256": "ca154e221bfa8e8ef38dcbacffba7f2f197140066dac4577d742f3bc625b8a5a",
+    "entry": "6472792020202020636f6d43245ebb01004a0500000000000000635200004d1d",
+    "extents": [
+      [
+        1354,
+        2
+      ]
+    ],
+    "stored": "files/EDIT/dry.com"
+  },
+  {
+    "path": "EDIT/cut.com",
+    "size": 765,
+    "sha256": "2bbb6531d6dd6c9ce7ed7e2131396b4f35dedfb93aa3da88879bddfe442dde31",
+    "entry": "6375742020202020636f6d43d462fd02002f0400000000000000161204004f1d",
+    "extents": [
+      [
+        1071,
+        3
+      ]
+    ],
+    "stored": "files/EDIT/cut.com"
+  },
+  {
+    "path": "EDIT/editor.com",
+    "size": 1748,
+    "sha256": "f37948fda228ebfa9bb0e6193b2f95124c7814579de48ed5546d8e7f297a52b6",
+    "entry": "656469746f722020636f6d43645dd406005f0500000000000000dc6f0b00361e",
+    "extents": [
+      [
+        1375,
+        7
+      ]
+    ],
+    "stored": "files/EDIT/editor.com"
+  },
+  {
+    "path": "EDIT/wet.com",
+    "size": 449,
+    "sha256": "803af0b7999dcdf19cf3363a8aeb83decfb447908148834870a49a61d0b9f7d7",
+    "entry": "7765742020202020636f6d43245ec101005d05000000000000004a6a0d004724",
+    "extents": [
+      [
+        1373,
+        2
+      ]
+    ],
+    "stored": "files/EDIT/wet.com"
+  },
+  {
+    "path": "EDIT/edit+.com",
+    "size": 6465,
+    "sha256": "218ad06731f98148dc92daa7608b9be7ba3a8ca57df8052f026ed5b34c00e9c2",
+    "entry": "656469742b202020636f6d41286e411900e70000000000000000d5f9f400cb26",
+    "extents": [
+      [
+        231,
+        26
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "EDIT/ed2+.ovr",
+    "size": 1821,
+    "sha256": "be8d0315e7bf757bd13bf1e075f2710980179764d0deff293596747cb4f728c0",
+    "entry": "6564322b202020206f76724382641d07006d05000000000000003d792700661f",
+    "extents": [
+      [
+        1389,
+        8
+      ]
+    ],
+    "stored": "files/EDIT/ed2+.ovr"
+  },
+  {
+    "path": "EDIT/ed4++.ovr",
+    "size": 561,
+    "sha256": "dd3260d402a953de4549d9b1d7ae9699a08120b9d47f71eb07fe71954663844d",
+    "entry": "6564342b2b2020206f767243826431020023050000000000000046162900ca20",
+    "extents": [
+      [
+        1315,
+        3
+      ]
+    ],
+    "stored": "files/EDIT/ed4++.ovr"
+  },
+  {
+    "path": "EDIT/ed4+.ovr",
+    "size": 509,
+    "sha256": "549f5ddab18f72b6daec480e34cf8188341898149f72427da255ddcb76845f5f",
+    "entry": "6564342b202020206f7672438264fd0100210500000000000000a3262c00e120",
+    "extents": [
+      [
+        1313,
+        2
+      ]
+    ],
+    "stored": "files/EDIT/ed4+.ovr"
+  },
+  {
+    "path": "EDIT/ed3+.ovr",
+    "size": 1758,
+    "sha256": "38d0a6642387bc537852579de01f9c54e283409f5b27f226b728041a0847c3e4",
+    "entry": "6564332b202020206f7672410164de06007a04000000000000006e134500c426",
+    "extents": [
+      [
+        1146,
+        7
+      ]
+    ],
+    "stored": "files/EDIT/ed3+.ovr"
+  },
+  {
+    "path": "EDIT/ed6+.ovr",
+    "size": 1180,
+    "sha256": "afe18b8f0e809176937b2d7e24655c8ad062a90e1eba05f05747149e3e4d4cea",
+    "entry": "6564362b202020206f76724182649c04008104000000000000000f2f9600c426",
+    "extents": [
+      [
+        1153,
+        5
+      ]
+    ],
+    "stored": "files/EDIT/ed6+.ovr"
+  },
+  {
+    "path": "EDIT/ed0+.ovr",
+    "size": 2368,
+    "sha256": "e0ff465d8877691244adef45714ec52f8853cddf5f29b9c1e8f4dafc09d59bc9",
+    "entry": "6564302b202020206f767241a264400900250400000000000000ffeb7100e426",
+    "extents": [
+      [
+        1061,
+        10
+      ]
+    ],
+    "stored": "files/EDIT/ed0+.ovr"
+  },
+  {
+    "path": "EDIT/ed7+.ovr",
+    "size": 1385,
+    "sha256": "2a385744a9d30a8c03817b3f7f95301c5aee066800fc38c051b829976e90c40a",
+    "entry": "6564372b202020206f76724182646905001c0200000000000000156873000627",
+    "extents": [
+      [
+        540,
+        6
+      ]
+    ],
+    "stored": "files/EDIT/ed7+.ovr"
+  },
+  {
+    "path": "EDIT/ed1+.ovr",
+    "size": 1916,
+    "sha256": "e52e77d79c9ed56a509e78e19bf86ad7f68633ddea47fe515270f1811ff87615",
+    "entry": "6564312b202020206f76724382647c0700e4030000000000000065cd8b004f27",
+    "extents": [
+      [
+        996,
+        8
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "EDIT/ed5+.ovr",
+    "size": 2188,
+    "sha256": "864542dab48c3a9f2838d1b26d6cac7663f2d25259d9f86a3724d42df2463da1",
+    "entry": "6564352b202020206f76724382648c0800ec03000000000000005fc555005127",
+    "extents": [
+      [
+        1004,
+        9
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "EDIT/ed_ext.txt",
+    "size": 73,
+    "sha256": "da724978f914cd8a414bd7e666823888aa730f7847434be08e82e1a37e9d5797",
+    "entry": "65645f6578742020747874430000490000b9030000000000000052e907006523",
+    "extents": [
+      [
+        953,
+        1
+      ]
+    ],
+    "stored": "files/EDIT/ed_ext.txt"
+  },
+  {
+    "path": "EDIT/ed_mac.txt",
+    "size": 1729,
+    "sha256": "42b7abc1e2d2cca55545d8795d5c9285602c9b296d9b71e8dbe6d2624e12b931",
+    "entry": "65645f6d61632020747874410000c10600660500000000000000c37574008528",
+    "extents": [
+      [
+        1382,
+        7
+      ]
+    ],
+    "stored": "files/EDIT/ed_mac.txt"
+  },
+  {
+    "path": "SERVICE/AZZURO.img",
+    "size": 95232,
+    "sha256": "aa45a68072fd930e7605c69e39143a65371416ebf2be83e096aa7e74a2520e6d",
+    "entry": "415a5a55524f2020696d67010000007401d709000000000000009c0800008b27",
+    "extents": [
+      [
+        2520,
+        255
+      ],
+      [
+        2775,
+        117
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/BLK/ed128ram.blk",
+    "size": 234,
+    "sha256": "b913f21fe38b6e799eaa7257943b0e6634c68bfa26b47ad326eba410dbb6476f",
+    "entry": "656431323872616d626c6b4350c3ea0000040100000000000000aa8609006420",
+    "extents": [
+      [
+        260,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/BLK/ed128ram.blk"
+  },
+  {
+    "path": "SERVICE/BLK/ed128-b.blk",
+    "size": 193,
+    "sha256": "aa6ca690d385b5757294b464a885accc86ede06c9dda7df6ee736cf8a89eddd3",
+    "entry": "65643132382d6220626c6b430000c1000008040000000000000014b306000221",
+    "extents": [
+      [
+        1032,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/BLK/ed128-b.blk"
+  },
+  {
+    "path": "SERVICE/BLK/ed_ram+b.blk",
+    "size": 258,
+    "sha256": "4386a0800efa078bff8610e700cdd5e9daaaa7834e663f83fe68a63c63ba45bc",
+    "entry": "65645f72616d2b62626c6b4150c3020100050100000000000000257d0a000221",
+    "extents": [
+      [
+        261,
+        2
+      ]
+    ],
+    "stored": "files/SERVICE/BLK/ed_ram+b.blk"
+  },
+  {
+    "path": "SERVICE/BLK/edkay-b.blk",
+    "size": 236,
+    "sha256": "cc5a9fb34be3725cab5b378e2c9644e44872940199e84732928323e185eda8f8",
+    "entry": "65646b61792d6220626c6b430000ec0000070400000000000000d89f08000221",
+    "extents": [
+      [
+        1031,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/BLK/edkay-b.blk"
+  },
+  {
+    "path": "SERVICE/BLK/edprof-b.blk",
+    "size": 202,
+    "sha256": "5b61ed3966aa1c645695f54a4866fa5184458daa2de92f34333a9ee36913c63c",
+    "entry": "656470726f662d62626c6b430000ca0000060400000000000000b0aa05000221",
+    "extents": [
+      [
+        1030,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/BLK/edprof-b.blk"
+  },
+  {
+    "path": "SERVICE/BLK/edsco-b.blk",
+    "size": 219,
+    "sha256": "ac205fc13df62f6f88468640325505f4764e6dd93c0493d798fe675fe7f75aa7",
+    "entry": "656473636f2d6220626c6b430000db000001010000000000000010a607000221",
+    "extents": [
+      [
+        257,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/BLK/edsco-b.blk"
+  },
+  {
+    "path": "SERVICE/BLK/edkay1mb.blk",
+    "size": 269,
+    "sha256": "6d65d19010affd7957e9569ae569068c63afd726907ccd9b1547b32f51574587",
+    "entry": "65646b6179316d62626c6b4100000d0100480500000000000000288d0b00b924",
+    "extents": [
+      [
+        1352,
+        2
+      ]
+    ],
+    "stored": "files/SERVICE/BLK/edkay1mb.blk"
+  },
+  {
+    "path": "SERVICE/ANALECTA/ATOMIZER/atomiz+4.com",
+    "size": 515,
+    "sha256": "4be3fb9dd8e21a02adff6d4d35789b5ab67ee0cf0a762470e19b83cc17f6ec7a",
+    "entry": "61746f6d697a2b34636f6d41c05d030200ce0400000000000000a2342b003527",
+    "extents": [
+      [
+        1230,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/ATOMIZER/rezimo+4.com",
+    "size": 392,
+    "sha256": "1920c08b4c09695a2b55469f7b0f2c05939efa3b2bd58afd3676aa0309ecc511",
+    "entry": "72657a696d6f2b34636f6d41c05d8801002b00000000000000004d7c21003527",
+    "extents": [
+      [
+        43,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/ATOMIZER/black+05.ink",
+    "size": 25,
+    "sha256": "a272d289b03915cc836dd72c272a0b46e2e0665383f476e8b8dd1f535a6773ec",
+    "entry": "626c61636b2b3035696e6b430000190000550000000000000000a1fb00007a20",
+    "extents": [
+      [
+        85,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ANALECTA/ATOMIZER/black+05.ink"
+  },
+  {
+    "path": "SERVICE/ANALECTA/ATOMIZER/black+07.ink",
+    "size": 25,
+    "sha256": "afe77055aa0c26ae76f36699fcefc7f0ff8e3f0732324333acc9b15ae5f98897",
+    "entry": "626c61636b2b3037696e6b4300001900004c000000000000000009fb00007a20",
+    "extents": [
+      [
+        76,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ANALECTA/ATOMIZER/black+07.ink"
+  },
+  {
+    "path": "SERVICE/ANALECTA/ATOMIZER/blue+.ink",
+    "size": 25,
+    "sha256": "d27f4b6a38e3b54f7b32f93b3a6e8149babb238f13a79dad901a94ef86a641eb",
+    "entry": "626c75652b202020696e6b430000190000490000000000000000cffb00007a20",
+    "extents": [
+      [
+        73,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ANALECTA/ATOMIZER/blue+.ink"
+  },
+  {
+    "path": "SERVICE/ANALECTA/ATOMIZER/shell.ink",
+    "size": 25,
+    "sha256": "e16e8955f1a177ca8c56d8f7bed992c9666228d0376b0e3defc3729dfaaa59e8",
+    "entry": "7368656c6c202020696e6b43000019000043000000000000000059fb00005d23",
+    "extents": [
+      [
+        67,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/ANALECTA/ATOMIZER/shell.ink"
+  },
+  {
+    "path": "SERVICE/ANALECTA/DOCTOR/msd_form.com",
+    "size": 4005,
+    "sha256": "ebd5cedd65bbebf19ad749813d11f0e0569ec9f558220c0daf76a89ce9b02edc",
+    "entry": "6d73645f666f726d636f6d41c05da50f00440200000000000000b52f81003427",
+    "extents": [
+      [
+        580,
+        16
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/DOCTOR/doctor.com",
+    "size": 3804,
+    "sha256": "1797f9f51921799c4953fc18e3cc8b3ccf6e6670aa8bca7609595a77d6cfddfc",
+    "entry": "646f63746f722020636f6d41c05ddc0e00c00300000000000000ab574d006428",
+    "extents": [
+      [
+        960,
+        15
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/DOCTOR/format.com",
+    "size": 4472,
+    "sha256": "0a6a49ddffd2f6b0353b04e84fc7ddfee82123aa9c4ce9ba958c9517adb01e4b",
+    "entry": "666f726d61742020636f6d41c05d781100380400000000000000f8736a006428",
+    "extents": [
+      [
+        1080,
+        18
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/blk_tune.com",
+    "size": 870,
+    "sha256": "ca1c772610e3740c05cfda94e46a25a12dcb8bc11a23785158ff835120fe36fe",
+    "entry": "626c6b5f74756e65636f6d43245e660300380500000000000000bdcf00007e1b",
+    "extents": [
+      [
+        1336,
+        4
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/ktest_2.com",
+    "size": 317,
+    "sha256": "92f289e2845830ae8f11cfdb5bac5bac6923e9cda2daaaf9e5cd19363a0cc691",
+    "entry": "6b746573745f3220636f6d43c05d3d0100af0300000000000000c79d07009624",
+    "extents": [
+      [
+        943,
+        2
+      ]
+    ],
+    "stored": "files/SERVICE/ANALECTA/ktest_2.com"
+  },
+  {
+    "path": "SERVICE/ANALECTA/uns_trd.com",
+    "size": 613,
+    "sha256": "87ab1a45a3f0e0d7c38470dc6d42d156f7bebdb253dac078ff7f1ed38b25382c",
+    "entry": "756e735f74726420636f6d43c05d650200c50400000000000000e22b2a009824",
+    "extents": [
+      [
+        1221,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/standby.com",
+    "size": 17,
+    "sha256": "11d762148ff893d8a8ff24403627b3671ea5811b00c4138faf2f1daa58b86f7d",
+    "entry": "7374616e64627920636f6d41c05d110000a2040000000000000033f42200a824",
+    "extents": [
+      [
+        1186,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/ram_trd.com",
+    "size": 982,
+    "sha256": "2cbc3162eb6b0a10ab47ef8590b6671bffee00c0956f8599e19f6dd05a8eec11",
+    "entry": "72616d5f74726420636f6d410060d60300070100000000000000e79a1d00c726",
+    "extents": [
+      [
+        263,
+        4
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/uns_head.com",
+    "size": 258,
+    "sha256": "33f1a12525f3c52f7f2962fc0a27f3e2bcf40b8f9a81442c6d3099c4e3d1734e",
+    "entry": "756e735f68656164636f6d41c05d0201004605000000000000006faa0900de26",
+    "extents": [
+      [
+        1350,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/sv_head.com",
+    "size": 177,
+    "sha256": "806b167b762355300838bdc9fb07fdc146e104693487f376744ddf91fa8519d6",
+    "entry": "73765f6865616420636f6d41c05db100000b01000000000000005ecb0500e126",
+    "extents": [
+      [
+        267,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/sv_trd.com",
+    "size": 943,
+    "sha256": "ed82d26ef881d71ee2f020ba72730ce8a7a8f8d8fd31936171847730fc7b83ca",
+    "entry": "73765f7472642020636f6d41c05daf03003c000000000000000012ae2b003627",
+    "extents": [
+      [
+        60,
+        4
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/calculat.com",
+    "size": 2037,
+    "sha256": "dbf6e2c66f659b750326c46c1ee1c6738d172fe7898253a75a67b0632225764b",
+    "entry": "63616c63756c6174636f6d438264f50700a3040000000000000065f346005127",
+    "extents": [
+      [
+        1187,
+        8
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/trd_ram.com",
+    "size": 2492,
+    "sha256": "d91d43da55e053831a81eea5934e46983f1c76ed86c7fca62c1f54ae43377e16",
+    "entry": "7472645f72616d20636f6d410060bc0900600000000000000000026a85006728",
+    "extents": [
+      [
+        96,
+        10
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/ANALECTA/mtyp64.typ",
+    "size": 1220,
+    "sha256": "a64e4c76ae53addc5af2c92199c0ceebef8c89246a1b6895218b009a84d94f0f",
+    "entry": "6d74797036342020747970431da4c40400730000000000000000d2b500004d1e",
+    "extents": [
+      [
+        115,
+        5
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/C_image.bat",
+    "size": 56,
+    "sha256": "9573beb4eabbb74db51b42ae64a6ff54c230200a28b97c965d3eb36d9df18a61",
+    "entry": "435f696d616765206261744100003800000d010000000000000080f00900ad24",
+    "extents": [
+      [
+        269,
+        1
+      ]
+    ],
+    "stored": "files/SERVICE/C_image.bat"
+  },
+  {
+    "path": "SERVICE/demon.com",
+    "size": 5818,
+    "sha256": "431ff7b9e7adf4aaa27a9050b72fb91195a359ed87454dd95744ca81a069f69a",
+    "entry": "64656d6f6e202020636f6d43c05dba1600ae0400000000000000d6d345008a1d",
+    "extents": [
+      [
+        1198,
+        23
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/image.com",
+    "size": 1027,
+    "sha256": "66609a84e4aaa392340857c5073a0fe97a7d48905e4393bba4eb2a5bbd3e3418",
+    "entry": "696d616765202020636f6d41c85d030400d204000000000000001d711a001b27",
+    "extents": [
+      [
+        1234,
+        5
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/sv_image.com",
+    "size": 1032,
+    "sha256": "62febaecd147926f95b749b9070f4dc65efa9ee8768a308fb641609dc1fb9952",
+    "entry": "73765f696d616765636f6d41c05d080400d804000000000000002d8526003627",
+    "extents": [
+      [
+        1240,
+        5
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/arzt+.com",
+    "size": 3751,
+    "sha256": "ed21251b8c2ed327341bb39357661174f6373bcc19a5b1c68f2bb0967e96dd59",
+    "entry": "61727a742b202020636f6d43185fa70e000e01000000000000005f7d16014e27",
+    "extents": [
+      [
+        270,
+        15
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "SERVICE/create.com",
+    "size": 3991,
+    "sha256": "f2110b83bc76157dc4d5debd91ef6fbaa7854a497f85c28f2eaef56da774c26d",
+    "entry": "6372656174652020636f6d41c05d970f00580200000000000000001e47006628",
+    "extents": [
+      [
+        600,
+        16
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/OLD/bas_is.com",
+    "size": 383,
+    "sha256": "4d9734bfd5378a02b71697b128017c262eafa4c37129f0e462b403e9e48e8691",
+    "entry": "6261735f69732020636f6d43c05d7f0100ba090000000000000056770000341b",
+    "extents": [
+      [
+        2490,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/OLD/bas_is.com"
+  },
+  {
+    "path": "RES/TRANS/OLD/delta.com",
+    "size": 388,
+    "sha256": "472ee9cfc9fe78d46b1be1b75bc7f1d0cc917e6a56f990952fb27d553e37f094",
+    "entry": "64656c7461202020636f6d43c05d840100bc0900000000000000f67300005a1c",
+    "extents": [
+      [
+        2492,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/OLD/is_ibm.com",
+    "size": 319,
+    "sha256": "f1fe30f452eb09105316c12c44e69be54cdc2bb2578533e3cfe397f624f6e3ab",
+    "entry": "69735f69626d2020636f6d43c05d3f0100be0900000000000000958501005f1d",
+    "extents": [
+      [
+        2494,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/OLD/ibm_is.com",
+    "size": 389,
+    "sha256": "6489cd57b27785d4b429d780c4cb61fafa307c0c5c5a2df49aed04b36f337335",
+    "entry": "69626d5f69732020636f6d43c05d850100c00900000000000000656e1400c31e",
+    "extents": [
+      [
+        2496,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/OLD/gens_is+.com",
+    "size": 537,
+    "sha256": "c80e8777a3f2dc0095f0fb145d37e31638fc0d7d900a5f1ac65465a5be4c8266",
+    "entry": "67656e735f69732b636f6d43c05d190200c209000000000000001e2d1b00591f",
+    "extents": [
+      [
+        2498,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/OLD/gens_is+.com"
+  },
+  {
+    "path": "RES/TRANS/OLD/is_gens+.com",
+    "size": 553,
+    "sha256": "ac7465a1d23df82986e1a8d1e73def2512c533ade3d69a3dee12da8c3886c3df",
+    "entry": "69735f67656e732b636f6d43c05d290200c50900000000000000e92a0f00591f",
+    "extents": [
+      [
+        2501,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/OLD/is_gens+.com"
+  },
+  {
+    "path": "RES/TRANS/OLD/saw.com",
+    "size": 485,
+    "sha256": "b5b5cbcf192c31c26a765920acd418ff14a65f242b4665b4d038741062fe6897",
+    "entry": "7361772020202020636f6d43c05de50100c809000000000000009b3e1f00971f",
+    "extents": [
+      [
+        2504,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/OLD/saw.com"
+  },
+  {
+    "path": "RES/TRANS/OLD/bas_is.res",
+    "size": 708,
+    "sha256": "8773d112a832cc3db278d789ef8e744df8643cdde13835e921e59da42e1d45dc",
+    "entry": "6261735f697320207265734350c3c40200ca090000000000000006420000341b",
+    "extents": [
+      [
+        2506,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/OLD/bas_is.res"
+  },
+  {
+    "path": "RES/TRANS/OLD/is_ibm.res",
+    "size": 382,
+    "sha256": "360d8e64be78a9b70b1621afb173317851e86b0b157883a4e5176d537d0a7868",
+    "entry": "69735f69626d202072657343c05d7e0100cd09000000000000007e7000005f1d",
+    "extents": [
+      [
+        2509,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/OLD/ibm_is.res",
+    "size": 472,
+    "sha256": "0b5b25693b2f396659f7607d9c07a78ee5209ed470855057b3d42e3fba81a564",
+    "entry": "69626d5f6973202072657343c05dd80100cf0900000000000000bd471400c31e",
+    "extents": [
+      [
+        2511,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/OLD/gens_is+.res",
+    "size": 621,
+    "sha256": "e4024ba803aa4410791eda2840f1ae84566142e38aeddb5bfc0f8d03e6eae5b0",
+    "entry": "67656e735f69732b72657343c05d6d0200d10900000000000000800a1b00591f",
+    "extents": [
+      [
+        2513,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/OLD/gens_is+.res"
+  },
+  {
+    "path": "RES/TRANS/OLD/is_gens+.res",
+    "size": 659,
+    "sha256": "bedfaf4cc5cf98eea9010c7d0a096ca40efe44c5100ebce5c93e9808e528368b",
+    "entry": "69735f67656e732b72657343c05d930200d40900000000000000fbfc0f00591f",
+    "extents": [
+      [
+        2516,
+        3
+      ]
+    ],
+    "stored": "files/RES/TRANS/OLD/is_gens+.res"
+  },
+  {
+    "path": "RES/TRANS/TAB/cv.com",
+    "size": 602,
+    "sha256": "4cd9ca98d3e18084545ce8701293be9bee6b1581394ccfb99e10402e45c19a3f",
+    "entry": "6376202020202020636f6d43c05d5a0200c4010000000000000039031700761d",
+    "extents": [
+      [
+        452,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/inv.com",
+    "size": 169,
+    "sha256": "aa99e3c535640f9227f4f3864e0ef7f40a9f1947e8e8b2bacba58dba1aaba54c",
+    "entry": "696e762020202020636f6d43c05da900007b000000000000000092bf02009821",
+    "extents": [
+      [
+        123,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/junc.com",
+    "size": 168,
+    "sha256": "8b43d258a0167b0a7a329454584ee77e5a7b0d21b78cff6dabda4a72f07d116f",
+    "entry": "6a756e6320202020636f6d43c05da8000086000000000000000094ba01009821",
+    "extents": [
+      [
+        134,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/junc.com"
+  },
+  {
+    "path": "RES/TRANS/TAB/cv.res",
+    "size": 667,
+    "sha256": "106169e63edbef983d5174b0e9d61ed6992666664893fa8e94da1772d56b9c8d",
+    "entry": "637620202020202072657343c05d9b0200ab040000000000000037e21700761d",
+    "extents": [
+      [
+        1195,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/tran.res",
+    "size": 342,
+    "sha256": "2843ab609b794f1b80c4ac091ca9503c11ef3e8bf42bd3dd3ab8448abb049e1f",
+    "entry": "7472616e202020207265734350c356010044000000000000000013e203002b23",
+    "extents": [
+      [
+        68,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/Xa_d0.tab",
+    "size": 256,
+    "sha256": "35e00c0b6d98d0b575137339caf1a42b1f0778755544730591eb9513308c89d4",
+    "entry": "58615f643020202074616243009e000100b60300000000000000ae7f0000241b",
+    "extents": [
+      [
+        950,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/a_d.tab",
+    "size": 256,
+    "sha256": "4a06a290ac8abb1e4a38848223339bc138abe646fda2b696c993592885cd3d7e",
+    "entry": "615f64202020202074616243009e0001004a0400000000000000567f0000241b",
+    "extents": [
+      [
+        1098,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/voca_alt.tab",
+    "size": 256,
+    "sha256": "15ebd1a2841ac2c6c5488a67e030ed71689681c08630559ec9180a5f66f246c6",
+    "entry": "766f63615f616c7474616241009e000100b20300000000000000ec760000241b",
+    "extents": [
+      [
+        946,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/voca_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/01234567.tab",
+    "size": 256,
+    "sha256": "aaddf4aeb221d53dbf8c341a1bd753e67f3ea46fdbef534693eec62b449681c3",
+    "entry": "3031323334353637746162410000000100d6030000000000000043800000bc24",
+    "extents": [
+      [
+        982,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/alt_fido.tab",
+    "size": 256,
+    "sha256": "01b2f4e6d62d46ee6afd33728cc79ecb98afad218858cff04d5fcc2320f2cd96",
+    "entry": "616c745f6669646f74616241000000010055050000000000000090850000bc24",
+    "extents": [
+      [
+        1365,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/alt_koi.tab",
+    "size": 256,
+    "sha256": "430d4793c004e3e902968c4577c904b18c7f506bad8e652fbb2d2890fe37c466",
+    "entry": "616c745f6b6f6920746162410000000100b5030000000000000065810000bc24",
+    "extents": [
+      [
+        949,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/alt_koi.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/koi_alt.tab",
+    "size": 256,
+    "sha256": "32e4929050e860205001755b3f80c50b9812d80d6aa9e729e5f0dbd59e8c1351",
+    "entry": "6b6f695f616c742074616241000000010082000000000000000082800000bc24",
+    "extents": [
+      [
+        130,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/koi_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/MIC_alt.tab",
+    "size": 256,
+    "sha256": "c7420cd197b26834661df47d2a34aec84f910e297b580a273fc983244af16eea",
+    "entry": "4d49435f616c7420746162410000000100950400000000000000f27d0000b326",
+    "extents": [
+      [
+        1173,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/MIC_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/alt_MIC.tab",
+    "size": 256,
+    "sha256": "cec8e0b29a08f421e5dd092c5e5ba071141502a5ddf883a244b1b1797c0da4d3",
+    "entry": "616c745f4d4943207461624100000001004c0500000000000000a08b0000b326",
+    "extents": [
+      [
+        1356,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/alt_MIC.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/alt_mai.tab",
+    "size": 256,
+    "sha256": "97f798c8f1c0de3d3c421529de50677aa994798f1af62aed693f00d1227b222c",
+    "entry": "616c745f6d616920746162410000000100420000000000000000bd800100b326",
+    "extents": [
+      [
+        66,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/alt_mai.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/alt_tasw.tab",
+    "size": 256,
+    "sha256": "ab6eaad62e740d8cada8fc3cb9ec511768022a24241f7214a4275691d3647abc",
+    "entry": "616c745f746173777461624100000001004b0400000000000000769a0000b326",
+    "extents": [
+      [
+        1099,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/alt_tasw.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/mai_alt.tab",
+    "size": 256,
+    "sha256": "cd8c85c740c76a2eb501aa9b15ff693e664326ed456424eb10d0f8802cc0203c",
+    "entry": "6d61695f616c74207461624100000001001b000000000000000043800100b326",
+    "extents": [
+      [
+        27,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/mai_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/tasw_alt.tab",
+    "size": 256,
+    "sha256": "146639f900d465c8d85e890cc5b1b8d5102cdcbfa422d070ef61eb00efb02ee1",
+    "entry": "746173775f616c747461624100000001000c0100000000000000927b0000b326",
+    "extents": [
+      [
+        268,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/tasw_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/alt_ansi.tab",
+    "size": 256,
+    "sha256": "013608e368902a38b779e0604e66898572bf526e1eff7af4711ef76feee35a60",
+    "entry": "616c745f616e7369746162410000000100a10400000000000000a19e0400bd26",
+    "extents": [
+      [
+        1185,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/alt_ansi.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/ansi_alt.tab",
+    "size": 256,
+    "sha256": "84ba8b7ddd92a76ec5b697e94b87cd5347cec15987d85b1cca0d6fabbaf175aa",
+    "entry": "616e73695f616c74746162410000000100a00400000000000000bd750400bd26",
+    "extents": [
+      [
+        1184,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/TAB/ansi_alt.tab"
+  },
+  {
+    "path": "RES/TRANS/TAB/zxnt_alt.tab",
+    "size": 256,
+    "sha256": "af7d25d19e42d8f2ebb63069d576e205bce77a86c61fc8696ce461491fd85ee1",
+    "entry": "7a786e745f616c74746162410000000100560500000000000000e57e01001027",
+    "extents": [
+      [
+        1366,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/TAB/xxxx_alt.tab",
+    "size": 256,
+    "sha256": "e578fa772c3f1ed38d55b03c60209fc5a94ead628e22d9f73d37359af3ce686b",
+    "entry": "787878785f616c747461624300000001000d0200000000000000438d01005327",
+    "extents": [
+      [
+        525,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/gens_is.bat",
+    "size": 60,
+    "sha256": "36e720e20477ead2a51edf6d886f6b938de34e99a3cba381240e9539face8caf",
+    "entry": "67656e735f6973206261744300003c00008f020000000000000049ec0400771c",
+    "extents": [
+      [
+        655,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/gens_is.bat"
+  },
+  {
+    "path": "RES/TRANS/is_gens.bat",
+    "size": 60,
+    "sha256": "52aeb3af373ac8f9ca8cd4fb6f8efe5620102bc9468506be81f03c6938dae546",
+    "entry": "69735f67656e73206261744300003c0000ae030000000000000049ec0400771c",
+    "extents": [
+      [
+        942,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/is_gens.bat"
+  },
+  {
+    "path": "RES/TRANS/ibm_is.bat",
+    "size": 77,
+    "sha256": "3968884f37f43ad0de8a79ff3b5d9a313a0228ed47a8a5f303706ba8302fd402",
+    "entry": "69626d5f697320206261744300004d0000130400000000000000f5e604001523",
+    "extents": [
+      [
+        1043,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/ibm_is.bat"
+  },
+  {
+    "path": "RES/TRANS/unix_is.bat",
+    "size": 120,
+    "sha256": "7824d76b7c73ba113d0c6067f9c2ec74f1ddc0a511fc047c727b252724f163ff",
+    "entry": "756e69785f6973206261744300007800009b0400000000000000ead804001523",
+    "extents": [
+      [
+        1179,
+        1
+      ]
+    ],
+    "stored": "files/RES/TRANS/unix_is.bat"
+  },
+  {
+    "path": "RES/TRANS/gens_is.com",
+    "size": 485,
+    "sha256": "dfad4b821a1721ab39f252b06523ed55454d3929ae923e95aa82c10f5905b2c9",
+    "entry": "67656e735f697320636f6d43c05de501005a0000000000000000e1491a001e1f",
+    "extents": [
+      [
+        90,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/is_gens.com",
+    "size": 509,
+    "sha256": "bf9f8a3b8ff698ed481bfdeb9105795f3fc7fb2f8580861c17f2cf2f93c57ecc",
+    "entry": "69735f67656e7320636f6d43c05dfd0100de0000000000000000fb440e001e1f",
+    "extents": [
+      [
+        222,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/saw.com",
+    "size": 485,
+    "sha256": "b5b5cbcf192c31c26a765920acd418ff14a65f242b4665b4d038741062fe6897",
+    "entry": "7361772020202020636f6d43c05de501006a00000000000000009b3e1f00971f",
+    "extents": [
+      [
+        106,
+        2
+      ]
+    ],
+    "stored": "files/RES/TRANS/saw.com"
+  },
+  {
+    "path": "RES/TRANS/ibm_is+.com",
+    "size": 667,
+    "sha256": "8c163326d669319cadd6132b15624e75689288a688f539bea35d21ed7e2de385",
+    "entry": "69626d5f69732b20636f6d41c05d9b02008c0200000000000000c70f27002f28",
+    "extents": [
+      [
+        652,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/is_ibm+.com",
+    "size": 601,
+    "sha256": "e6de854e5284284a8aeb7a75f86e0493987b5867aef0943e53316a28c7d67c05",
+    "entry": "69735f69626d2b20636f6d41c05d590200920400000000000000221e14002f28",
+    "extents": [
+      [
+        1170,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/gens_is.res",
+    "size": 570,
+    "sha256": "b1e1f9e964ee4c4ec4de77030c52921e47c28fbd675461150bde8fbbfe9fd519",
+    "entry": "67656e735f69732072657343c05d3a0200520000000000000000b12c1a001e1f",
+    "extents": [
+      [
+        82,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/is_gens.res",
+    "size": 616,
+    "sha256": "64e214929e968d4aa4c6f9d57a34dbf2e37078614972ee17bc7854f589d5d9ab",
+    "entry": "69735f67656e732072657343c05d68020046000000000000000090160e001e1f",
+    "extents": [
+      [
+        70,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/ibm_is+.res",
+    "size": 780,
+    "sha256": "f42c5860a6ed1352a13d72d4f6bf47c60c3e53394bab97a0b34b53165cb265af",
+    "entry": "69626d5f69732b2072657341c05d0c03009c040000000000000038dc27002f28",
+    "extents": [
+      [
+        1180,
+        4
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/TRANS/is_ibm+.res",
+    "size": 694,
+    "sha256": "2518aa605ab41818c8995d57a4219e63d07335de310f1e893a783e7e732f1a6a",
+    "entry": "69735f69626d2b2072657341c05db60200cb040000000000000093f314002f28",
+    "extents": [
+      [
+        1227,
+        3
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/both.bat",
+    "size": 67,
+    "sha256": "6eacf0a401692e7bfb03c361d7326b7c5d7c4d50c3c15f2e81051650d9467427",
+    "entry": "626f746820202020626174430000430000220000000000000000f5ea0000351b",
+    "extents": [
+      [
+        34,
+        1
+      ]
+    ],
+    "stored": "files/RES/both.bat"
+  },
+  {
+    "path": "RES/contig.bat",
+    "size": 54,
+    "sha256": "93a184b274fdba2e1263ad9497e1087a69578ca32e01042cd08f11530fb3cc37",
+    "entry": "636f6e74696720206261744300003600001f000000000000000099ee0100a41c",
+    "extents": [
+      [
+        31,
+        1
+      ]
+    ],
+    "stored": "files/RES/contig.bat"
+  },
+  {
+    "path": "RES/calc.bat",
+    "size": 100,
+    "sha256": "4a5f829531b9de2c6ab37022b721518ba99dcb4c413a873f143ec96c71100e6f",
+    "entry": "63616c63202020206261744300006400001c00000000000000001ce001006720",
+    "extents": [
+      [
+        28,
+        1
+      ]
+    ],
+    "stored": "files/RES/calc.bat"
+  },
+  {
+    "path": "RES/ren.bat",
+    "size": 50,
+    "sha256": "4caa01348e61ca5f763444e4d3ec7aae24659e9c0d1850326bfb47f0d2fcf078",
+    "entry": "72656e20202020206261744300003200000c0000000000000000c8ef02006523",
+    "extents": [
+      [
+        12,
+        1
+      ]
+    ],
+    "stored": "files/RES/ren.bat"
+  },
+  {
+    "path": "RES/channel.com",
+    "size": 254,
+    "sha256": "c200ba122650ec08f0843f28b5c7e266b733f919a57e5752954cd24fe3096b79",
+    "entry": "6368616e6e656c20636f6d43c05dfe000026000000000000000025900600611f",
+    "extents": [
+      [
+        38,
+        1
+      ]
+    ],
+    "stored": "files/RES/channel.com"
+  },
+  {
+    "path": "RES/junc.com",
+    "size": 168,
+    "sha256": "8b43d258a0167b0a7a329454584ee77e5a7b0d21b78cff6dabda4a72f07d116f",
+    "entry": "6a756e6320202020636f6d43c05da800002f000000000000000094ba01009821",
+    "extents": [
+      [
+        47,
+        1
+      ]
+    ],
+    "stored": "files/RES/junc.com"
+  },
+  {
+    "path": "RES/set.com",
+    "size": 1685,
+    "sha256": "7a177cbd99f6a6f7d2c27b5b4195ef1d60df5fe398791d4ccb6087587132d5eb",
+    "entry": "7365742020202020636f6d43a861950600860400000000000000e61d1a007e23",
+    "extents": [
+      [
+        1158,
+        7
+      ]
+    ],
+    "stored": "files/RES/set.com"
+  },
+  {
+    "path": "RES/calc.com",
+    "size": 354,
+    "sha256": "f2b5f56a638f38ed16dbec43c2fadd18cab29a5e3e3ffac4bf48bdd7fda9cd89",
+    "entry": "63616c6320202020636f6d43c05d62010060040000000000000069791600a424",
+    "extents": [
+      [
+        1120,
+        2
+      ]
+    ],
+    "stored": "files/RES/calc.com"
+  },
+  {
+    "path": "RES/ch.com",
+    "size": 501,
+    "sha256": "ffe2edeac6656abc598adf6c63c9dc110e088e15df24cea1550c62a91ea97af9",
+    "entry": "6368202020202020636f6d43c05df501004d00000000000000006a401200a424",
+    "extents": [
+      [
+        77,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/ch+2.com",
+    "size": 1045,
+    "sha256": "3a488f6858c204d0852ad649e1b784693f8e3fa461fa1791913796977550d9b2",
+    "entry": "63682b3220202020636f6d411e5e1504005b04000000000000002b763900a228",
+    "extents": [
+      [
+        1115,
+        5
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/bat.res",
+    "size": 352,
+    "sha256": "5c6382e376dcd3bfd9c71e7ec93e73f38703736d57be5872bf64341c4a1e85bc",
+    "entry": "62617420202020207265734350c36001004d050000000000000057550000c618",
+    "extents": [
+      [
+        1357,
+        2
+      ]
+    ],
+    "stored": "files/RES/bat.res"
+  },
+  {
+    "path": "RES/indi.res",
+    "size": 134,
+    "sha256": "6009b0ccaf29706f8bf82ef00e2a17c840be750fd2a0227494430290063b2eb8",
+    "entry": "696e6469202020207265734394a6860000b1030000000000000041c700009b19",
+    "extents": [
+      [
+        945,
+        1
+      ]
+    ],
+    "stored": "files/RES/indi.res"
+  },
+  {
+    "path": "RES/mon.res",
+    "size": 581,
+    "sha256": "e1f452a938a5cd50d39410373923e93f00721165eed3ceb9d7bec6c961edb582",
+    "entry": "6d6f6e2020202020726573430000450200330000000000000000506d1300541f",
+    "extents": [
+      [
+        51,
+        3
+      ]
+    ],
+    "stored": "files/RES/mon.res"
+  },
+  {
+    "path": "RES/calc.res",
+    "size": 72,
+    "sha256": "692a81ae9deb88706ac23a12caff061a829ee8e55e6d7980772632fcfb449eb9",
+    "entry": "63616c6320202020726573430000480000360400000000000000bae300002220",
+    "extents": [
+      [
+        1078,
+        1
+      ]
+    ],
+    "stored": "files/RES/calc.res"
+  },
+  {
+    "path": "RES/mon+.res",
+    "size": 632,
+    "sha256": "bbeb485f84c35787bd0f1af073dc7ae24fe2dce3a2d16b91cf8fbbc2308c1a5a",
+    "entry": "6d6f6e2b202020207265734300007802004f0000000000000000bf581e003820",
+    "extents": [
+      [
+        79,
+        3
+      ]
+    ],
+    "stored": "files/RES/mon+.res"
+  },
+  {
+    "path": "RES/date+3.res",
+    "size": 299,
+    "sha256": "492308279627354363d4157c7b7996d849724b92ec37c5d5f0c9bff8cebb4627",
+    "entry": "646174652b3320207265734300102b01004a0000000000000000189b05006520",
+    "extents": [
+      [
+        74,
+        2
+      ]
+    ],
+    "stored": "files/RES/date+3.res"
+  },
+  {
+    "path": "RES/ren.res",
+    "size": 262,
+    "sha256": "0d07cc5be522c9d31bcae31eda8c67dd8654c486fc0ec88dd33238884204d877",
+    "entry": "72656e20202020207265734350c3060100560000000000000000de8b0300d220",
+    "extents": [
+      [
+        86,
+        2
+      ]
+    ],
+    "stored": "files/RES/ren.res"
+  },
+  {
+    "path": "RES/scan.res",
+    "size": 404,
+    "sha256": "43a409c8c874837a5703f1beaab4343908988a91ae41c86f62678fdfb70b7752",
+    "entry": "7363616e2020202072657341000094010079000000000000000019811d00a628",
+    "extents": [
+      [
+        121,
+        2
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "RES/univ.res",
+    "size": 321,
+    "sha256": "3d9a99f9e08200306f5ccc71f6b34d89694f171be4f4396ced1e6fec221b97ce",
+    "entry": "756e6976202020207265734350c3410100b70300000000000000017506005922",
+    "extents": [
+      [
+        951,
+        2
+      ]
+    ],
+    "stored": "files/RES/univ.res"
+  },
+  {
+    "path": "RES/contig.res",
+    "size": 177,
+    "sha256": "5ba89004743222a793f019e5e748756e9df9bf8654133e19a4ada048c78a1678",
+    "entry": "636f6e7469672020726573410000b10000e500000000000000001dc70a006e27",
+    "extents": [
+      [
+        229,
+        1
+      ]
+    ],
+    "stored": null
+  },
+  {
+    "path": "=NEW=/Chic!.txt",
+    "size": 3383,
+    "sha256": "49ffe932577d410fd6288c72abef7698ec854859adcee3347ab8c1239a4487fa",
+    "entry": "4368696321202020747874410000370d004b0c000000000000003a010b00a328",
+    "extents": [
+      [
+        3147,
+        14
+      ]
+    ],
+    "stored": "files/=NEW=/Chic!.txt"
+  },
+  {
+    "path": "=NEW=/iSnews00.txt",
+    "size": 1369,
+    "sha256": "6a073ec3b1147e6cb57db451ea190e9deb3eb15b3d1d7334aff04999debedcf5",
+    "entry": "69536e65777330307478744100005905007c0000000000000000c8be0f00a628",
+    "extents": [
+      [
+        124,
+        6
+      ]
+    ],
+    "stored": "files/=NEW=/iSnews00.txt"
+  },
+  {
+    "path": "=NEW=/Chic.txt",
+    "size": 2410,
+    "sha256": "fa6ba7eee9ffc552b56074350b6352b77b633e947d384e158639f90278dc49bf",
+    "entry": "43686963202020207478744100006a09004c040000000000000065cd0c00b528",
+    "extents": [
+      [
+        1100,
+        10
+      ]
+    ],
+    "stored": "files/=NEW=/Chic.txt"
+  },
+  {
+    "path": "=NEW=/SrcPrice.txt",
+    "size": 9016,
+    "sha256": "9ec2f473c0af5b0117c4c25c84a6fb9a670a7e4aa2d0796c7c56df647ac6eef7",
+    "entry": "5372635072696365747874410000382300ea0b0000000000000023d84c009829",
+    "extents": [
+      [
+        3050,
+        36
+      ]
+    ],
+    "stored": "files/=NEW=/SrcPrice.txt"
+  },
+  {
+    "path": "=NEW=/iS_pri_S.txt",
+    "size": 3337,
+    "sha256": "7c687b4b907cec5fa19d27734e03f29d9badd1c77833ef78552cb418cf9df6ab",
+    "entry": "69535f7072695f53747874410000090d00170400000000000000890731009829",
+    "extents": [
+      [
+        1047,
+        14
+      ]
+    ],
+    "stored": "files/=NEW=/iS_pri_S.txt"
+  },
+  {
+    "path": "=NEW=/iS_price.txt",
+    "size": 15614,
+    "sha256": "d666579df0617b9481e3f32a95e769dd357ee278405a5870538e3bb3401ab72b",
+    "entry": "69535f7072696365747874410000fe3c000e0c00000000000000bbb934009829",
+    "extents": [
+      [
+        3086,
+        61
+      ]
+    ],
+    "stored": "files/=NEW=/iS_price.txt"
+  },
+  {
+    "path": "=NEW=/1999.zip",
+    "size": 57832,
+    "sha256": "afbc010aa90bd31468d9933e36f0bf48b2d5a1bef38b21007801ba43c622fa8b",
+    "entry": "31393939202020207a6970410000e8e100980200000000000000d0920000a628",
+    "extents": [
+      [
+        664,
+        226
+      ]
+    ],
+    "stored": "files/=NEW=/1999.zip"
+  },
+  {
+    "path": "=NEW=/=NEW=.zip",
+    "size": 57014,
+    "sha256": "17c740c43e51cbbfd354e8f98a82c5195bde41e85c3a8f39836825f71b8e8bff",
+    "entry": "3d4e45573d2020207a6970410000b6de00ce0500000000000000e0990000a628",
+    "extents": [
+      [
+        1486,
+        223
+      ]
+    ],
+    "stored": "files/=NEW=/=NEW=.zip"
+  },
+  {
+    "path": "=NEW=/Larkoff.zip",
+    "size": 22773,
+    "sha256": "34185023ee470622e05414f735667a8c58d886c62f23a3ae60051b63ad91db38",
+    "entry": "4c61726b6f6666207a6970410000f558007505000000000000008ba80000a628",
+    "extents": [
+      [
+        1397,
+        89
+      ]
+    ],
+    "stored": "files/=NEW=/Larkoff.zip"
+  },
+  {
+    "path": "=NEW=/eliseev.zip",
+    "size": 33926,
+    "sha256": "6ce24a05f8d32811a74249eec1ad8761c3774178aca345539d7f2dc213184d4c",
+    "entry": "656c6973656576207a6970410000868400650b0000000000000037f10000a628",
+    "extents": [
+      [
+        2917,
+        133
+      ]
+    ],
+    "stored": "files/=NEW=/eliseev.zip"
+  },
+  {
+    "path": "HELP/autoexec.hlp",
+    "size": 765,
+    "sha256": "d554dddbb56d2847055f54a44cee681cba80e4caffb50a9d089cb80ca0a0eeb2",
+    "entry": "6175746f65786563686c70430000fd0200cf000000000000000075680000cc1a",
+    "extents": [
+      [
+        207,
+        3
+      ]
+    ],
+    "stored": "files/HELP/autoexec.hlp"
+  },
+  {
+    "path": "HELP/extent.hlp",
+    "size": 717,
+    "sha256": "3bf1481637f6906674f85671d418c9ccd664cfdd4ce27ea4014b1fac4ea4547e",
+    "entry": "657874656e742020686c70430000cd02001404000000000000008e890000cc1a",
+    "extents": [
+      [
+        1044,
+        3
+      ]
+    ],
+    "stored": "files/HELP/extent.hlp"
+  },
+  {
+    "path": "HELP/shelhelp.hlp",
+    "size": 2094,
+    "sha256": "b9c55dd215f7d06fb0e8f405bb66c611e15837dc146106fb12f45001b99ba0ce",
+    "entry": "7368656c68656c70686c7043a8612e080062040000000000000070ea0000cc1a",
+    "extents": [
+      [
+        1122,
+        9
+      ]
+    ],
+    "stored": "files/HELP/shelhelp.hlp"
+  },
+  {
+    "path": "HELP/crDIR.hlp",
+    "size": 978,
+    "sha256": "d2a6a5af88cd1da0dcadc1f1bb375635ece00836021d057ea54e48c26b8fc8bc",
+    "entry": "6372444952202020686c70430000d20300d8010000000000000027fb000088b8",
+    "extents": [
+      [
+        472,
+        4
+      ]
+    ],
+    "stored": "files/HELP/crDIR.hlp"
+  },
+  {
+    "path": "HELP/sysmenu.hlp",
+    "size": 1749,
+    "sha256": "d20d276dbfb16e73a8719a7ca7c22548a4d2f00564fd7cd9e4434582e3672409",
+    "entry": "7379736d656e7520686c70430000d50600090400000000000000f771000088b8",
+    "extents": [
+      [
+        1033,
+        7
+      ]
+    ],
+    "stored": "files/HELP/sysmenu.hlp"
+  },
+  {
+    "path": "HELP/edit.zip",
+    "size": 28121,
+    "sha256": "673969b03f38106eeda9d1f6c1d45d3f568709285b017fa710b85a91cd208f0c",
+    "entry": "65646974202020207a6970410000d96d00ad06000000000000002cc200001229",
+    "extents": [
+      [
+        1709,
+        110
+      ]
+    ],
+    "stored": "files/HELP/edit.zip"
+  },
+  {
+    "path": "HELP/res.zip",
+    "size": 30940,
+    "sha256": "56d8ec4f1687414b4ce7cb04e4707fb5d18f473c916cdec2d787e864b2a68173",
+    "entry": "72657320202020207a6970410000dc7800300900000000000000dea600001229",
+    "extents": [
+      [
+        2352,
+        121
+      ]
+    ],
+    "stored": "files/HELP/res.zip"
+  },
+  {
+    "path": "HELP/service.zip",
+    "size": 45745,
+    "sha256": "d2a7c9cca984fd3e6e848da8c545fb3e86feafb84b1d442ecfb151bfdb476b70",
+    "entry": "73657276696365207a6970410000b1b2001b0700000000000000f8da00001229",
+    "extents": [
+      [
+        1819,
+        179
+      ]
+    ],
+    "stored": "files/HELP/service.zip"
+  },
+  {
+    "path": "HELP/shell.zip",
+    "size": 32346,
+    "sha256": "ffbdcba3aa735d634616fe2f4563191153a0b60637cf71e5ebf0bf70fa7e2bb0",
+    "entry": "7368656c6c2020207a69704100005a7e00ce0700000000000000d24e00001229",
+    "extents": [
+      [
+        1998,
+        127
+      ]
+    ],
+    "stored": "files/HELP/shell.zip"
+  },
+  {
+    "path": "HELP/util.zip",
+    "size": 32512,
+    "sha256": "c5254e325144ef4c138cb93b4f0eec42af05fb528ec9c62aaaf40b730ed61ce2",
+    "entry": "7574696c202020207a6970410000007f004d08000000000000002bf300001229",
+    "extents": [
+      [
+        2125,
+        127
+      ]
+    ],
+    "stored": "files/HELP/util.zip"
+  },
+  {
+    "path": "HELP/УТИЛЬ.zip",
+    "size": 25461,
+    "sha256": "5049ddf2fbd93471882cee26c18fc36ebb0c59bce9f0bdfe41c77dcac76976cb",
+    "entry": "9392888b9c2020207a6970410000756300cc080000000000000003ec00001229",
+    "extents": [
+      [
+        2252,
+        100
+      ]
+    ],
+    "stored": "files/HELP/УТИЛЬ.zip"
+  },
+  {
+    "path": "treecat.txt",
+    "size": 449,
+    "sha256": "792573673ed7571503fd3484790d0953cb6d05b24edaaf001e148a89caf8bbc7",
+    "entry": "7472656563617420747874430000c101008700000000000000001a5b00005f23",
+    "extents": [
+      [
+        135,
+        2
+      ]
+    ],
+    "stored": "files/treecat.txt"
+  },
+  {
+    "path": "extent.txt",
+    "size": 509,
+    "sha256": "1e12c08b8df116cd996123ea2e23b971276b4df865882a88d947aad0421cf259",
+    "entry": "657874656e74202074787441caa2fd010089000000000000000015592900d026",
+    "extents": [
+      [
+        137,
+        2
+      ]
+    ],
+    "stored": "files/extent.txt"
+  },
+  {
+    "path": "readme.txt",
+    "size": 823,
+    "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+    "entry": "726561646d6520207478744100003703004f0500000000000000c77b04002d27",
+    "extents": [
+      [
+        1359,
+        4
+      ]
+    ],
+    "stored": "files/readme.txt"
+  },
+  {
+    "path": "B.com",
+    "size": 1975,
+    "sha256": "d7eb99e0e07d317c9ece59674909bf5608f550ed7350479a887b2e5da01a45cb",
+    "entry": "4220202020202020636f6d41c05db70700590c000000000000003eb40b00f826",
+    "extents": [
+      [
+        3161,
+        8
+      ]
+    ],
+    "stored": null
+  }
+]

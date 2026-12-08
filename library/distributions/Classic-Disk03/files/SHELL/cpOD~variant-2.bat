@@ -1,0 +1,1 @@
+Q:SHELL\cacheQ:SHELL\pan /3Q:SHELL\pan /#FQ:UTIL\cd+ /o/dQ:SHELL\pan /1Q:UTIL\delete /Q:SHELL\pan /3Q:SHELL\pan /4Q:UTIL\cd+ /aQ:SHELL\pan /1Q:UTIL\filecopy /c/aQ:SHELL\cache /29
