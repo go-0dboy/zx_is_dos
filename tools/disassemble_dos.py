@@ -8,7 +8,7 @@ from skoolkit.z80 import Assembler
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'research/kernel/disassembly'
 K=ROOT/'research/kernel'
-SELECT={'classic-demo':'96b62c992ab07867','chic-501':'a18e5c4760ff0dad','tasis-541-atm':'8a129c5571c10656','tasis-541-evo':'06b955b3821556b5'}
+SELECT={'classic-pentagon-disk03':'b8501c840d68561c','classic-demo':'96b62c992ab07867','chic-501':'a18e5c4760ff0dad','tasis-541-atm':'8a129c5571c10656','tasis-541-evo':'06b955b3821556b5'}
 def digest(b):return hashlib.sha256(b).hexdigest()
 def load(p):return json.loads(p.read_text(encoding='utf-8'))
 def save(p,o):p.write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
