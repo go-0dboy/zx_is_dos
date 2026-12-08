@@ -8,6 +8,8 @@ on:
       - 'tools/build_disk03.py'
       - 'tools/build_distributions.py'
       - 'tools/import_recovery.py'
+      - 'tools/expand_publications.py'
+      - 'tools/test_expand_publications.py'
       - 'isdos-recovery-2026-12-08.zip'
   workflow_dispatch:
 permissions:
@@ -19,7 +21,7 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -28,6 +30,12 @@ jobs:
           python3 tools/build_disk03.py
           python3 tools/build_distributions.py
           python3 tools/build_research_library.py
+      - name: Install document converters
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils djvulibre-bin antiword
+      - name: Expand verified publication packages
+        run: |
+          python3 -m unittest discover -s tools -p test_expand_publications.py
+          python3 tools/expand_publications.py
       - name: Commit verified human-readable library
         run: |
           git config user.name 'github-actions[bot]'
