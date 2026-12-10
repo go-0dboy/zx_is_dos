@@ -1,0 +1,23 @@
+ROM boot PC=15e8 SP=ff4a IY=5c3a DOS=0
+TRD file NEMODIAGB len=8517 sectors=34 start=1:0
+EDIT E_LINE=5ccc K_CUR=5ccc WORKSP=5cce STKBOT=5cce STKEND=5cce PC=15e8
+DOS prompt PC=10b0 DOS=0
+EDIT E_LINE=5d3c K_CUR=5d3c WORKSP=5d4b STKBOT=5d4b STKEND=5d4b PC=10b0
+ROM RUN: entry reached=1 payload differences=0 RAMTOP=7fff PROG=5d3b PC=9243
+key=12 PASS=1 FAIL=0 stage=32 status=50 locked=0 PC=9239
+key=8 PASS=2 FAIL=0 stage=32 status=50 locked=0 PC=922a
+matrix passed=56 skipped=0
+key=11 PASS=3 FAIL=0 stage=32 status=50 locked=0 PC=9209
+matrix passed=56 skipped=0
+key=13 PASS=4 FAIL=0 stage=32 status=50 locked=0 PC=9211
+matrix passed=56 skipped=0
+key=14 PASS=5 FAIL=0 stage=32 status=50 locked=0 PC=9231
+matrix passed=56 skipped=0
+await confirmation commands=0
+key=17 PASS=6 FAIL=0 stage=04 status=50 locked=0 PC=9239
+write patterns=84 commands=88 injected=0
+await confirmation commands=88
+key=17 PASS=7 FAIL=0 stage=04 status=50 locked=0 PC=9237
+write patterns=189 commands=370 injected=0
+key=6 PASS=7 FAIL=0 stage=04 status=50 locked=0 PC=15fe
+SUMMARY PASS=7 FAIL=0 injected=0 early_count=0 nodrq_reads=0 write_commands=370

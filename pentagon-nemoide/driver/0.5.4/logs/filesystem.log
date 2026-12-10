@@ -1,0 +1,165 @@
+EDIT E_LINE=5ccc K_CUR=5ccc WORKSP=5cce STKBOT=5cce STKEND=5cce PC=15e8
+EDIT E_LINE=5d3c K_CUR=5d3c WORKSP=5d4b STKBOT=5d4b STKEND=5d4b PC=10b0
+after 5000000 PC=b061 SP=f8bd DOS=0
+after 10000000 PC=b057 SP=f8bf DOS=0
+key d pc=b061
+key d pc=b057
+key d pc=b062
+key d pc=b062
+key d pc=b058
+key d pc=b05f
+key d pc=b061
+key d pc=b05b
+key d pc=b057
+key d pc=b059
+key d pc=b05f
+key d pc=b061
+key e pc=3fdb
+key . pc=b059
+key z pc=b062
+key s pc=b05f
+key   pc=b057
+key . pc=b057
+driver entry visits=0 rst 10 steps=78 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0000 HLp=f7b7 DEp=0000 ST=50
+cnf=f7b7 cache=81af
+04 f3 a6 3d 68 af 81 1d 2f f7 29 ed 7e e4 1d d6
+c9 c4 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+23 9f f3 a6 bd a1 e5 d0 90 d1 00 00 00 1d 19 fb
+c0 63 c0 64 d6 03 00 cd 3f f9 33 33 33 33 c9 1f
+00 c9 fb c9 00 00 00 00 00 00 00 00 00 00 00 00
+driver entry visits=0 rst 51 steps=582 pc=5dc1 sp=f8bf/f8bf A=f9 F=62 HL=6f00 HLp=a15d DEp=6f00 ST=50
+ide+6 channel=a15d base=a6f3 len=1279
+driver entry visits=0 rst 51 steps=2535 pc=5dc1 sp=f8bf/f8bf A=25 F=a1 HL=6f00 HLp=0000 DEp=a1bd ST=50
+ide+5 not registered PASS
+driver entry visits=0 rst 16 steps=206 pc=5dc1 sp=f8bf/f8bf A=00 F=8a HL=0000 HLp=9f3b DEp=a1bd ST=50
+device A channel f8 parameter 00
+driver entry visits=0 rst 16 steps=333 pc=5dc1 sp=f8bf/f8bf A=01 F=a2 HL=0000 HLp=a172 DEp=a1bd ST=50
+device B channel f9 parameter 01
+driver entry visits=0 rst 16 steps=346 pc=5dc1 sp=f8bf/f8bf A=02 F=a2 HL=0000 HLp=a17f DEp=a1bd ST=50
+device C channel f9 parameter 02
+driver entry visits=0 rst 16 steps=359 pc=5dc1 sp=f8bf/f8bf A=03 F=a2 HL=0000 HLp=a18c DEp=a1bd ST=50
+device D channel f9 parameter 03
+driver entry visits=0 rst 16 steps=372 pc=5dc1 sp=f8bf/f8bf A=04 F=a2 HL=0000 HLp=a199 DEp=a1bd ST=50
+device E channel f9 parameter 04
+driver entry visits=0 rst 16 steps=385 pc=5dc1 sp=f8bf/f8bf A=05 F=a2 HL=0000 HLp=a1a6 DEp=a1bd ST=50
+device F channel f9 parameter 05
+driver entry visits=0 rst 16 steps=398 pc=5dc1 sp=f8bf/f8bf A=06 F=a2 HL=0000 HLp=a1b3 DEp=a1bd ST=50
+device G channel f9 parameter 06
+driver entry visits=0 rst 16 steps=307 pc=5dc1 sp=f8bf/f8bf A=07 F=a2 HL=0000 HLp=a150 DEp=a1bd ST=50
+device H channel fa parameter 07
+B-G attached to ide+6; A and H unaffected PASS
+ide_tune geometry and offsets PASS
+driver entry visits=0 rst 02 steps=3287 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=414 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=2 rst 1c steps=1731 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0000 HLp=a15d DEp=a1bd ST=50
+driver entry visits=2 rst 20 steps=3680 pc=5dc1 sp=f8bf/f8bf A=03 F=60 HL=0000 HLp=8423 DEp=0001 ST=50
+driver entry visits=1 rst 25 steps=6505 pc=5dc1 sp=f8bf/f8bf A=41 F=54 HL=6f00 HLp=ee9a DEp=eeba ST=50
+file dev=1 descriptor=ee9a len=823 start=1359
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 29 steps=6203 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=8523 DEp=0501 ST=50
+driver entry visits=0 rst 29 steps=2202 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=0000 DEp=0000 ST=50
+$rpart cold/warm 511 bytes across blocks PASS
+driver entry visits=1 rst 2b steps=2534 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=7300 DEp=0509 ST=50
+$rifle blocks 1..3 PASS
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 3d steps=1955 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=8323 DEp=0501 ST=50
+driver entry visits=0 rst 3d steps=650 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=ed64 DEp=ede1 ST=50
+$rvblk cold/warm PASS
+driver entry visits=0 rst 29 steps=147 pc=5dc1 sp=f8bf/f8bf A=64 F=bb HL=0334 HLp=ffff DEp=0000 ST=50
+driver entry visits=0 rst 2b steps=156 pc=5dc1 sp=f8bf/f8bf A=65 F=a1 HL=7000 HLp=ed40 DEp=f5ed ST=50
+EOF errors PASS
+driver entry visits=0 rst 02 steps=2634 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=360 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=2 rst 2a steps=4902 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=0089 HLp=8523 DEp=0501 ST=50
+driver entry visits=3 rst 02 steps=6451 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8523 DEp=0502 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 29 steps=6109 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=8523 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2656 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=2 rst 2a steps=4808 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=0089 HLp=8523 DEp=0501 ST=50
+driver entry visits=3 rst 02 steps=6357 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8523 DEp=0502 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 29 steps=6203 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=8523 DEp=0501 ST=50
+$wpart write/read/restore PASS device 1
+driver entry visits=0 rst 02 steps=2656 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 2c steps=1806 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=7200 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2712 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=358 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=3600 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7200 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2739 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=362 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 2c steps=1806 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=7200 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2618 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=358 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=3600 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7200 DEp=0501 ST=50
+$wifle write/read/restore PASS device 1
+driver entry visits=0 rst 02 steps=2645 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=362 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=0 rst 3e steps=875 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=7000 HLp=ed66 DEp=ede8 ST=50
+driver entry visits=3 rst 02 steps=5093 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8323 DEp=0508 ST=50
+driver entry visits=0 rst 01 steps=360 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=2509 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7100 DEp=0508 ST=50
+driver entry visits=0 rst 02 steps=2728 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=360 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=0 rst 3e steps=875 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=7000 HLp=ed66 DEp=ede8 ST=50
+driver entry visits=3 rst 02 steps=4999 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8323 DEp=0508 ST=50
+driver entry visits=0 rst 01 steps=454 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=2509 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7100 DEp=0508 ST=50
+$wvblk write/read/restore PASS device 1
+driver entry visits=3 rst 1c steps=1955 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0000 HLp=a15d DEp=a1bd ST=50
+driver entry visits=2 rst 20 steps=3720 pc=5dc1 sp=f8bf/f8bf A=03 F=60 HL=0000 HLp=8523 DEp=0001 ST=50
+driver entry visits=1 rst 25 steps=6778 pc=5dc1 sp=f8bf/f8bf A=41 F=54 HL=6f00 HLp=ee9a DEp=eeba ST=50
+file dev=2 descriptor=ee9a len=823 start=1359
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 29 steps=6147 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=8623 DEp=0501 ST=50
+driver entry visits=0 rst 29 steps=2244 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=0000 DEp=0000 ST=50
+$rpart cold/warm 511 bytes across blocks PASS
+driver entry visits=1 rst 2b steps=2534 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=7300 DEp=0509 ST=50
+$rifle blocks 1..3 PASS
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 3d steps=1971 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=8423 DEp=0501 ST=50
+driver entry visits=0 rst 3d steps=664 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=ed64 DEp=ede1 ST=50
+$rvblk cold/warm PASS
+driver entry visits=0 rst 29 steps=147 pc=5dc1 sp=f8bf/f8bf A=64 F=bb HL=0334 HLp=ffff DEp=0000 ST=50
+driver entry visits=0 rst 2b steps=156 pc=5dc1 sp=f8bf/f8bf A=65 F=a1 HL=7000 HLp=ed40 DEp=f5ed ST=50
+EOF errors PASS
+driver entry visits=0 rst 02 steps=2645 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=360 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=2 rst 2a steps=4950 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=0089 HLp=8623 DEp=0501 ST=50
+driver entry visits=3 rst 02 steps=12881 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8523 DEp=0502 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 29 steps=6203 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=8523 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2766 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=2 rst 2a steps=4808 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=0089 HLp=8523 DEp=0501 ST=50
+driver entry visits=3 rst 02 steps=6467 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8523 DEp=0502 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 29 steps=6109 pc=5dc1 sp=f8bf/f8bf A=00 F=54 HL=0089 HLp=8523 DEp=0501 ST=50
+$wpart write/read/restore PASS device 2
+driver entry visits=0 rst 02 steps=2766 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=364 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 2c steps=1806 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=7200 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2618 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=358 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=3600 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7200 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2645 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=362 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=3 rst 2c steps=1806 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=7000 HLp=7200 DEp=0501 ST=50
+driver entry visits=0 rst 02 steps=2712 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=358 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=3600 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7200 DEp=0501 ST=50
+$wifle write/read/restore PASS device 2
+driver entry visits=0 rst 02 steps=2739 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=362 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=0 rst 3e steps=875 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=7000 HLp=ed66 DEp=ede8 ST=50
+driver entry visits=3 rst 02 steps=4999 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8323 DEp=0508 ST=50
+driver entry visits=0 rst 01 steps=360 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=2603 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7100 DEp=0508 ST=50
+driver entry visits=0 rst 02 steps=2634 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f734 DEp=fe98 ST=50
+driver entry visits=0 rst 01 steps=360 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=0 rst 3e steps=875 pc=5dc1 sp=f8bf/f8bf A=00 F=02 HL=7000 HLp=ed66 DEp=ede8 ST=50
+driver entry visits=3 rst 02 steps=5093 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=8323 DEp=0508 ST=50
+driver entry visits=0 rst 01 steps=360 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0000 HLp=f732 DEp=fc2f ST=50
+driver entry visits=1 rst 29 steps=2509 pc=5dc1 sp=f8bf/f8bf A=00 F=44 HL=0100 HLp=7100 DEp=0508 ST=50
+$wvblk write/read/restore PASS device 2

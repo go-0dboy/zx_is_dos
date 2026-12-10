@@ -1,0 +1,22 @@
+EDIT E_LINE=5ccc K_CUR=5ccc WORKSP=5cce STKBOT=5cce STKEND=5cce PC=15e8
+EDIT E_LINE=5d3c K_CUR=5d3c WORKSP=5d4b STKBOT=5d4b STKEND=5d4b PC=10b0
+after 5000000 PC=b061 SP=f8bd DOS=0
+after 10000000 PC=b057 SP=f8bf DOS=0
+after 15000000 PC=fac3 SP=f8ab DOS=0
+after 20000000 PC=b059 SP=f8bf DOS=0
+after 25000000 PC=b059 SP=f8bf DOS=0
+key d pc=b05f
+key d pc=b05c
+key d pc=b05b
+key d pc=b061
+key d pc=b05b
+key d pc=b05f
+key d pc=b061
+key d pc=b057
+key d pc=b059
+key d pc=b05f
+key d pc=b057
+key d pc=b05f
+key e pc=3fdf
+key . pc=b062
+PASS: all 1125 resident bytes at 0xa6f3 match expected relocation, 75 table records

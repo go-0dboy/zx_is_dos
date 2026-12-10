@@ -1,0 +1,4 @@
+base=b000 body=1125 relocated=75
+Sector Count forced zero for every read; odd 3 READ and WRITE PASS (actual reads of register: 0)
+READ missing DRQ: A=7 CY=1, 65540 status reads (4 settling + 65536 poll), stack balanced PASS
+WRITE missing DRQ: A=7 CY=1, 65540 status reads (4 settling + 65536 poll), stack balanced PASS

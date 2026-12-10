@@ -1,0 +1,2 @@
+read patch bytes 80 wait bytes 53 copy length 491 half 0x5f35
+PASS: patched ROM, 512 KiB BIN, DSK and uni_Clas reproducible

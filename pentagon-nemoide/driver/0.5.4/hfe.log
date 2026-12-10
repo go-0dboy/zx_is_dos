@@ -1,0 +1,1 @@
+PASS: original HFE/DSK all 830 sectors match; patched 8; all 830 output data and ID CRCs verified against new DSK

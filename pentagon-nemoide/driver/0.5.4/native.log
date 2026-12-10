@@ -1,0 +1,13 @@
+base=9800 body=1125 relocated=75
+base=9800 device=0 cylinder=0 read=56 write_restore=56
+base=9800 device=1 cylinder=64 read=56 write_restore=56
+base=9800 invalid count/wrap PASS
+base=b000 body=1125 relocated=75
+base=b000 device=0 cylinder=0 read=56 write_restore=56
+base=b000 device=1 cylinder=64 read=56 write_restore=56
+base=b000 invalid count/wrap PASS
+base=e000 body=1125 relocated=75
+base=e000 device=0 cylinder=0 read=56 write_restore=56
+base=e000 device=1 cylinder=64 read=56 write_restore=56
+base=e000 invalid count/wrap PASS
+ABRT: A=7 carry=1 stack balanced PASS

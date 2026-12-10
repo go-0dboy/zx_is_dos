@@ -1,0 +1,10 @@
+body 1125 file 1279 relocs 75 2102a2d293fd7b1359f1e36f7a2143ec1bd8d0567026852f4ca8d8e0bee6147c {'read_tail': 4277, 'write_native': 4299, 'write_track': 4323, 'write_last': 4341, 'invalid': 4348, 'read_chunk': 4511, 'read_full': 4536, 'read_second': 4544, 'read_exit': 4553, 'wait_drq': 4555, 'wait_end': 4560, 'poll_init': 4563, 'poll': 4574, 'poll_next': 4593, 'poll_fail': 4598, 'poll_ok': 4601, 'write_chunk': 4605, 'write_full': 4652, 'write_first': 4658, 'write_second': 4661, 'write_exit': 4672, 'write_done': 4674, 'write_cmd': 4679, 'read_one_pos': 4688, 'read_one': 4692, 'saved_write': 4703, 'read_half': 4763, 'fast_half': 5096, 'half_loop': 5098, 'write_tail': 5150, 'div_cyl': 5188, 'div_slow': 5210, 'div_loop': 5213}
+driver block 2912 installer block 1165 changed raw sectors 8
+PASS: original HFE/DSK all 830 sectors match; patched 8; all 830 output data and ID CRCs verified against new DSK
+code 13413 driver 2102a2d293fd7b1359f1e36f7a2143ec1bd8d0567026852f4ca8d8e0bee6147c entry 0x8da1
+ide+6.blk: OK
+ISDOS_IDE_DISK03_IDE6.DSK: OK
+ISDOS_IDE_DISK03_IDE6.HFE: OK
+diagnostic/NEMODIAG.trd: OK
+diagnostic/NEMODIAG.scl: OK
+diagnostic/nemotest.bin: OK

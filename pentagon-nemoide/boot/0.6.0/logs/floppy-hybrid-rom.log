@@ -1,0 +1,21 @@
+EDIT E_LINE=5ccc K_CUR=5ccc WORKSP=5cce STKBOT=5cce STKEND=5cce PC=15e8
+EDIT E_LINE=5d3c K_CUR=5d3c WORKSP=5d4b STKBOT=5d4b STKEND=5d4b PC=10b0
+after 5000000 PC=10af SP=ff2a DOS=0
+after 10000000 PC=10a8 SP=ff2a DOS=0
+after 15000000 PC=15eb SP=ff2c DOS=0
+after 20000000 PC=15fb SP=ff2c DOS=0
+after 25000000 PC=15f9 SP=ff2c DOS=0
+key d pc=15e1
+key d pc=10ac
+key d pc=15fe
+key d pc=15ed
+key d pc=15e2
+key d pc=10af
+key d pc=15f8
+key d pc=15e6
+key d pc=10b4
+key d pc=15fa
+key d pc=15e8
+key d pc=15ff
+key e pc=3fe0
+key . pc=b05b

@@ -1,0 +1,28 @@
+EDIT E_LINE=5ccc K_CUR=5ccc WORKSP=5cce STKBOT=5cce STKEND=5cce PC=15e8
+EDIT E_LINE=5d3c K_CUR=5d3c WORKSP=5d4b STKBOT=5d4b STKEND=5d4b PC=10b0
+after 5000000 PC=b061 SP=f8bd DOS=0
+after 10000000 PC=b057 SP=f8bf DOS=0
+key d pc=b061
+key d pc=b057
+key d pc=b062
+key d pc=b062
+key d pc=b058
+key d pc=b05f
+key d pc=b061
+key d pc=b05b
+key d pc=b057
+key d pc=b059
+key d pc=b05f
+key d pc=b061
+key e pc=3fdb
+key . pc=b05f
+key z pc=b062
+key s pc=b062
+key   pc=b058
+key . pc=b058
+COMMAND L_S /C steps=12393 PC=7001 SP=f8bf/f8bf A=00 F=44 ATA=50
+COMMAND L_Q /C steps=11187 PC=7001 SP=f8bf/f8bf A=00 F=44 ATA=50
+COMMAND L_T /C steps=11221 PC=7001 SP=f8bf/f8bf A=00 F=44 ATA=50
+COMMAND CAT C:BOOT steps=25974 PC=7001 SP=f8bf/f8bf A=f3 F=44 ATA=50
+COMMAND C:BOOT\sv.com is steps=516148 PC=7001 SP=f8bf/f8bf A=f2 F=42 ATA=50
+COMMAND C:BOOT\uni_con.com steps=85545 PC=7001 SP=f8bf/f8bf A=f4 F=44 ATA=50
