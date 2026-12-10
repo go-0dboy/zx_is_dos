@@ -1,0 +1,66 @@
+[
+  {
+    "path": "reference/collections/isdos_Ilyasov_old.zip",
+    "size": 10523460,
+    "sha256": "c6e536f1b207e50364eb2fe5fa7b25f745b75a788e45241b32d53a50088194cb",
+    "parts": [
+      {
+        "path": "reference/collections/isdos_Ilyasov_old.zip.parts/part-01.bin",
+        "size": 2457600,
+        "sha256": "364e7877dd04987d79a8e4ea13d423a9c916901a6caca4a807cf916fb4fc22f2"
+      },
+      {
+        "path": "reference/collections/isdos_Ilyasov_old.zip.parts/part-02.bin",
+        "size": 2457600,
+        "sha256": "fd4bd89d5ba21f8479af029c8ebae759e7803ff3f6b225d9751e4cb9c47284e2"
+      },
+      {
+        "path": "reference/collections/isdos_Ilyasov_old.zip.parts/part-03.bin",
+        "size": 2457600,
+        "sha256": "428aefa9d96fa21c9e9bccf605cb635a63eabb57e69ca9dfdf7ee351674ef09e"
+      },
+      {
+        "path": "reference/collections/isdos_Ilyasov_old.zip.parts/part-04.bin",
+        "size": 2457600,
+        "sha256": "e6db77cf601483dae4eb7b1914c89e87c64dc5e1aa1df548c64489994e860eb9"
+      },
+      {
+        "path": "reference/collections/isdos_Ilyasov_old.zip.parts/part-05.bin",
+        "size": 693060,
+        "sha256": "f1d4e8824221fe3b7518d0d52446d2ffff1eb63a871c12d2ec2522d09fa9a95c"
+      }
+    ]
+  },
+  {
+    "path": "converted-media/isdos_Ilyasov_old_DSK.zip",
+    "size": 10529482,
+    "sha256": "1c3bc0023dbd752436f6ad7478c3d29ffe315063f8538ce1bd25387977b2549f",
+    "parts": [
+      {
+        "path": "converted-media/isdos_Ilyasov_old_DSK.zip.parts/part-01.bin",
+        "size": 2457600,
+        "sha256": "40dda54615ab9050a28a9bb2183613f786c330b0ba0516bc4521a891bcfed4b9"
+      },
+      {
+        "path": "converted-media/isdos_Ilyasov_old_DSK.zip.parts/part-02.bin",
+        "size": 2457600,
+        "sha256": "bed7fb32adadb22c457d779cf118ec7c7ff7a7e0570200f7516bc139588081eb"
+      },
+      {
+        "path": "converted-media/isdos_Ilyasov_old_DSK.zip.parts/part-03.bin",
+        "size": 2457600,
+        "sha256": "2df013dd4064ec117091054f7f265643dec275ba90c5c2debcecddd37e425637"
+      },
+      {
+        "path": "converted-media/isdos_Ilyasov_old_DSK.zip.parts/part-04.bin",
+        "size": 2457600,
+        "sha256": "5ba92d3c5acbafb8d82cc9c5633ea47dd10733aa0003fd1d2baae8d3b0db84dc"
+      },
+      {
+        "path": "converted-media/isdos_Ilyasov_old_DSK.zip.parts/part-05.bin",
+        "size": 699082,
+        "sha256": "e24e55dbe4fe88ec11c0268cea9d55e98847eb5b11288674b5c17c14cd5837bd"
+      }
+    ]
+  }
+]
