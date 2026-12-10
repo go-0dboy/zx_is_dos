@@ -6,6 +6,7 @@
 
 | Что нужно | Раздел |
 |---|---|
+| Установка iS-DOS Classic на HDD / CF с NemoIDE, драйвер ide+6 и ROM Pentagon | [Pentagon CE — готовый комплект](pentagon-nemoide/README.md) |
 | Понять систему и порядок исследования | [Библиотека](library/README.md) |
 | Состав и настройки системных дисков | [Дистрибутивы](library/distributions/README.md) |
 | Читать книги и оригинальные руководства | [Руководства](library/manuals/README.md) |
