@@ -175,9 +175,17 @@
       "sha256": "5e958e30e14d6ab2ab8f5108069412a449ec145d733a7d4fdf3703cd1cecab07",
       "git_blob_sha": "912ee0af3a282f1879e90da843d29acb716b31b9",
       "source_files": 26
+    },
+    {
+      "stage": 23,
+      "archive": "stage23/MFS-Scorpion-Lab-23.zip",
+      "size_bytes": 19849,
+      "sha256": "a38d051101ad8e7245f4f7e780043b054c0b14fe1fdf58fb0e650b6b2cd74ba7",
+      "git_blob_sha": "204c30ec32b3790f8a2d1d6521718f06b71b610b",
+      "source_files": 11
     }
   ],
-  "archive_count": 22,
-  "total_archive_bytes": 13599240,
-  "total_source_files": 325
+  "archive_count": 23,
+  "total_archive_bytes": 13619089,
+  "total_source_files": 336
 }
