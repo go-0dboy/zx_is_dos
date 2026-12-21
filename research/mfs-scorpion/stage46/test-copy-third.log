@@ -1,0 +1,23 @@
+copy-cancel PASS mode=copy-cancel fdc_cmds=134 fdc_read=51 ata_read=14 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+Traceback (most recent call last):
+  File "/workspace/scratch/582e8f1a5be1/lab/stage46/test-copy.py", line 36, in <module>
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as e:list(e.map(run,cases))
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/582e8f1a5be1/lab/stage46/test-copy.py", line 20, in run
+    assert q.returncode==0,(mode,log[-1500:])
+           ^^^^^^^^^^^^^^^
+AssertionError: ('copy-import', "RESET stock_menu PC=3685 P7=07\nBOOT TRD sectors_read_commands=51 copied_segments=19 bytes=7587 PC=d600 P7=16\nPAGE 16 PC=8c28\nBROWSER scan=00 browser=a5 ata_identify=1 ata_reads=3\nPAGE 06 PC=ab66\nPAGE 16 PC=ab7d\nKEY 66 BC=fdfe HL=aa12\nPAGE 10 PC=ac3e\nCOPY_RETURN status=a6 slot=1/0 range=0403 left=0\nPAGE 16 PC=ac57\nKEY 79 BC=dffe HL=aa27\nPAGE 10 PC=ac3e\nCOPY_RETURN status=e7 slot=1/0 range=0403 left=0\nPAGE 16 PC=ac57\nCOPY status=e7 tracks=0 verified=0 fdc_write=0 fdc_read=0 ata_write=0\nboot: boot.c:227: main: Assertion `status==0xa5&&tracks==160&&verified==1280' failed.\n")

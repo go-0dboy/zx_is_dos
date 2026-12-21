@@ -1,0 +1,10 @@
+{
+  "reader": {
+    "bytes": 1539,
+    "sha256": "b661fa80beb3f8a9cb2645e6820190c65a85bf0bb8ac11c071558de4987cb9aa"
+  },
+  "writer": {
+    "bytes": 1608,
+    "sha256": "492f14f04cd46e9c85235654d6118e40ebd6745a29cce612bb04d4a5a82884bd"
+  }
+}

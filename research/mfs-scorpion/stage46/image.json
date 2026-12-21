@@ -1,0 +1,12 @@
+{
+  "sha256": "f8e37a1e313ff9321266fd4ff456064f4bddd83f15d97e5a678349f2148958a5",
+  "basic_bytes": 7935,
+  "module_bytes": 3272,
+  "module_lba": 48,
+  "reader_address": 45056,
+  "reader_bytes": 1539,
+  "writer_address": 46720,
+  "writer_bytes": 1608,
+  "module_sha256": "76b86f95092e50d5bbea1ee93975098e5f06dd99d9b9fa9c6d744eda18f1c710",
+  "boot_payload_bytes": 7587
+}

@@ -1,0 +1,7 @@
+manage-rename PASS mode=manage-rename fdc_cmds=134 fdc_read=51 ata_read=13 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+manage-delete PASS mode=manage-delete fdc_cmds=134 fdc_read=51 ata_read=13 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+manage-cancel PASS mode=manage-cancel fdc_cmds=134 fdc_read=51 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+manage-pad PASS mode=manage-pad fdc_cmds=134 fdc_read=51 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+manage-middle PASS mode=manage-middle fdc_cmds=134 fdc_read=51 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+manage-duplicate PASS mode=manage-duplicate fdc_cmds=134 fdc_read=51 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+manage-stale PASS mode=manage-stale fdc_cmds=134 fdc_read=51 ata_read=12 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
