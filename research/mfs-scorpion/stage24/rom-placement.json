@@ -1,0 +1,45 @@
+{
+  "rom_sha256": "10cb8139edcc77f9d62e528387cded90c035b275c8c42a111290eb0c8890f9f8",
+  "regions": [
+    [
+      2437,
+      4503
+    ],
+    [
+      4587,
+      5145
+    ],
+    [
+      10373,
+      10376
+    ],
+    [
+      10104,
+      10114
+    ]
+  ],
+  "read_only_storage": 2624,
+  "loader_bytes": 101,
+  "old_storage": 2908,
+  "defines": {
+    "LOADER_START": 2437,
+    "LOADER_END": 2538,
+    "COMMON_START": 2538,
+    "COMMON_LEN": 400,
+    "COMMON_RAM_LEN": 476,
+    "SCANNER_START": 2938,
+    "SCANNER_LEN": 1203,
+    "SCANNER_RAM_LEN": 1540,
+    "BROWSER_START": 4141,
+    "BROWSER_FIRST_LEN": 362,
+    "BROWSER2_START": 4587,
+    "BROWSER2_LEN": 558,
+    "BROWSER_LEN": 920,
+    "BROWSER_RAM_LEN": 1091,
+    "SCAN_RETURN": 2475,
+    "REGION_START": 2437,
+    "REGION_END": 4503,
+    "REGION2_START": 4587,
+    "REGION2_END": 5145
+  }
+}

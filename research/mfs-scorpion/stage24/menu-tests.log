@@ -1,0 +1,60 @@
+manager 0  ST=50
+PORT 7ffd count 8724
+PORT 80f0 count 29
+STAGE seen=0 diff=0 sector_count_reads=0 injected=0 ATA_WRITES=0
+HOOK_TRACE hook=2 loader=2 scanner=2 scan_return=2 ram=2 returned=2
+LEGACY_READS 0 M1 0
+VECTOR 011b count=0
+VECTOR 011e count=0
+VECTOR 0121 count=0
+VECTOR 0124 count=0
+VECTOR 0127 count=0
+VECTOR 012a count=0
+RAM_BRIDGE 5b2f=0 5b34=0
+BRIDGE_SIGNATURE ROM2=0,0 OTHER=0,0
+FDC_COMMANDS=0 READ=0 WRITE=0
+COVERAGE bank=0 opcode=12 data=41
+COVERAGE bank=1 opcode=0 data=0
+COVERAGE bank=2 opcode=807 data=3477
+COVERAGE bank=3 opcode=819 data=958
+
+after_hdd 0 000 PC=b062 A=00 F=54
+dev.ppm PC=b062 SP=f897 DOS=0 ROM=1 P7FFD=10 commands=37
+MARKER a0 PC=b062 HALT=0 ST=50
+HOOK_TRACE hook=1 loader=1 scanner=1 scan_return=1 ram=1 returned=1
+LEGACY_READS 0 M1 0
+VECTOR 011b count=0
+VECTOR 011e count=0
+VECTOR 0121 count=0
+VECTOR 0124 count=0
+VECTOR 0127 count=0
+VECTOR 012a count=0
+RAM_BRIDGE 5b2f=0 5b34=0
+BRIDGE_SIGNATURE ROM2=0,0 OTHER=0,0
+FDC_COMMANDS=0 READ=0 WRITE=0
+COVERAGE bank=0 opcode=12 data=41
+COVERAGE bank=1 opcode=7 data=501
+COVERAGE bank=2 opcode=809 data=3479
+COVERAGE bank=3 opcode=819 data=961
+
+scan_overlap 0  ST=50
+PORT 7ffd count 5058
+PORT 80f0 count 12
+STAGE seen=0 diff=0 sector_count_reads=0 injected=0 ATA_WRITES=0
+HOOK_TRACE hook=1 loader=1 scanner=1 scan_return=1 ram=1 returned=1
+LEGACY_READS 0 M1 0
+VECTOR 011b count=0
+VECTOR 011e count=0
+VECTOR 0121 count=0
+VECTOR 0124 count=0
+VECTOR 0127 count=0
+VECTOR 012a count=0
+RAM_BRIDGE 5b2f=0 5b34=0
+BRIDGE_SIGNATURE ROM2=0,0 OTHER=0,0
+FDC_COMMANDS=0 READ=0 WRITE=0
+COVERAGE bank=0 opcode=12 data=41
+COVERAGE bank=1 opcode=0 data=0
+COVERAGE bank=2 opcode=807 data=3477
+COVERAGE bank=3 opcode=819 data=950
+
+PASS 3 cases

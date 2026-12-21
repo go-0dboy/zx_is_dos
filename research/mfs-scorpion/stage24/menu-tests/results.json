@@ -1,0 +1,23 @@
+{
+  "cases": {
+    "manager": {
+      "screen_matches": 14,
+      "manager_entries": 2,
+      "ata_writes": 0,
+      "fdc_writes": 0
+    },
+    "after_hdd": {
+      "screen_matches": 13,
+      "manager_entries": 1,
+      "ata_writes": 0,
+      "fdc_writes": 0
+    },
+    "scan_overlap": {
+      "screen_matches": 6,
+      "manager_entries": 1,
+      "ata_writes": 0,
+      "fdc_writes": 0
+    }
+  },
+  "inputs_unchanged": true
+}

@@ -1,0 +1,65 @@
+{
+  "play_static_path": [
+    "token A4",
+    "17EA: descriptor pointer #17AC",
+    "17AC: parser code 0E then #2317",
+    "18C3: offset 05 -> #18C8",
+    "18CD..18D5: read target and RET",
+    "2317..2333: original handler",
+    "2333 JP #0985"
+  ],
+  "play_token_text": "#359C PLA D9, immediately after SPECTRUM",
+  "table_32bd": [
+    {
+      "address": "0x32be",
+      "key": "0xd",
+      "target": "0x35cc"
+    },
+    {
+      "address": "0x32c1",
+      "key": "0x1",
+      "target": "0x35da"
+    },
+    {
+      "address": "0x32c4",
+      "key": "0x12",
+      "target": "0x335a"
+    },
+    {
+      "address": "0x32c7",
+      "key": "0x13",
+      "target": "0x335a"
+    },
+    {
+      "address": "0x32ca",
+      "key": "0x14",
+      "target": "0x335a"
+    },
+    {
+      "address": "0x32cd",
+      "key": "0x15",
+      "target": "0x335a"
+    },
+    {
+      "address": "0x32d0",
+      "key": "0x10",
+      "target": "0x335a"
+    },
+    {
+      "address": "0x32d3",
+      "key": "0x11",
+      "target": "0x335a"
+    }
+  ],
+  "false_positive": "#32C2 is the low byte of #35DA, record starting #32C1. #3307 passes table #32BD to #3FCE.",
+  "remaining_static_candidates": [
+    "011b jp #0A05",
+    "1959 jp z,#11EB",
+    "195d jp z,#11F2",
+    "1961 jp z,#11F9",
+    "1964 jp #1200",
+    "1c14 call #1393",
+    "2333 jp #0985"
+  ],
+  "dynamic_execution_not_proven": true
+}
