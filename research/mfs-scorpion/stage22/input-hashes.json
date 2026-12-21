@@ -1,0 +1,12 @@
+{
+  "../../project_sources/01-Pentagon1024zp_CE_MX29F004T.BIN": "96609d723d3518bbaa79267a568599c886ff96692042c0711dc8f55532b2fc97",
+  "../stage11/target.rom": "5fb12872060f5caddfeeaf826f1d7842d8b6ffcfc825854165673b337f9dbc93",
+  "../stage21/experimental.rom": "f3596a094bb5184ffb8d73b940da3267639ef693bc44d4b86c5098794f1345db",
+  "packed.rom": "92396ca456ed7572d146c6ec7377b4f4ab9d0eae2f47e727cf33988d366d27cb",
+  "../stage10/bin/HDDMGR.trd": "411d75f8483cfa4d31c40de94098b3c10029bdf43f050a129b24801bf0e78256",
+  "../stage11/boot.hdi": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+  "../stage21/fixtures/fat32/fat-slave.hdi": "d3129cc6ece1f2a475650dd0e50bf8537ce67f4bc50d267c0de62d137e2baf37",
+  "../stage21/fixtures/bad-mbr.hdi": "b80497ba4cb2b31b7c6ecd68165be8bbe1fbeade335867c243388474f952921f",
+  "../stage21/fixtures/bad-moa.hdi": "ed23da95d4868b60f3498b1c873c41b0be44894e84850422a7f95fc4a94cb8d2",
+  "../stage21/fixtures/overlap.hdi": "c13dfbe24c95771549a5cfb6514ac3f71997d689e3cd2bc885c519739a1dd03f"
+}

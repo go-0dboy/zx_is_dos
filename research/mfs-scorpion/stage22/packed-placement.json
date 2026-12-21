@@ -1,0 +1,45 @@
+{
+  "start": 2437,
+  "end_exclusive": 5338,
+  "loader_bytes": 86,
+  "scanner_stored": 1538,
+  "browser_stored": 1277,
+  "total_stored": 2901,
+  "window_bytes": 4352,
+  "untouched_window_bytes": 1451,
+  "net_saved_vs_Lab21": 655,
+  "rom_sha256": "92396ca456ed7572d146c6ec7377b4f4ab9d0eae2f47e727cf33988d366d27cb",
+  "regions": [
+    [
+      2437,
+      5338
+    ],
+    [
+      10373,
+      10376
+    ],
+    [
+      10104,
+      10114
+    ]
+  ],
+  "original_bank_hashes": [
+    "2e5bc8be94ab2af3caae6836ae194cd2794bd4bc5a0a25fade78e114feb2f7ff",
+    "d0d90dde12d648a7a9d51c5f73fe2c19f95875e64cf95380d66dd4b8f80a9103",
+    "ae46a046816df362e045b31a85e4e27d297a5867da0aabe3ff48c44a72cc417b",
+    "8d93c3342321e9d1e51d60afcd7d15f6a7afd978c231b43435a7c0757c60b9a3"
+  ],
+  "packed_bank_hashes": [
+    "2e5bc8be94ab2af3caae6836ae194cd2794bd4bc5a0a25fade78e114feb2f7ff",
+    "d0d90dde12d648a7a9d51c5f73fe2c19f95875e64cf95380d66dd4b8f80a9103",
+    "d0e217294e36ed5252306802d1a4c9089c68c7febd8aa083e6af0f371de6a703",
+    "8d93c3342321e9d1e51d60afcd7d15f6a7afd978c231b43435a7c0757c60b9a3"
+  ],
+  "loader_symbols": {
+    "after_scan": 2466,
+    "unpack": 2478,
+    "match": 2493,
+    "packed_scan": 2523,
+    "packed_browser": 4061
+  }
+}

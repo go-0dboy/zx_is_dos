@@ -1,0 +1,324 @@
+{
+  "layouts": {
+    "Lab21": {
+      "regions": [
+        [
+          1536,
+          1581
+        ],
+        [
+          1600,
+          3581
+        ],
+        [
+          3581,
+          5111
+        ]
+      ],
+      "direct_candidates": [
+        "011b jp #0A05",
+        "011e jp #11A3",
+        "0121 jp #06D8",
+        "0124 jp #07CA",
+        "0127 jp #08A3",
+        "012a jp #08F0",
+        "1411 jp z,#1219",
+        "1468 jp z,#1219",
+        "148b jp z,#1219",
+        "1498 jp z,#1219",
+        "14ac jp z,#1219",
+        "14e6 jp nz,#1219",
+        "151e jp nz,#121D",
+        "1757 call c,#0622",
+        "1959 jp z,#11EB",
+        "195d jp z,#11F2",
+        "1961 jp z,#11F9",
+        "1964 jp #1200",
+        "1c14 call #1393",
+        "21a7 jp #08F0",
+        "2333 jp #0985",
+        "32c2 jp c,#1235"
+      ],
+      "count": 22,
+      "vectors": [
+        {
+          "entry": "0x11b",
+          "target": "0xa05",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x11e",
+          "target": "0x11a3",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x121",
+          "target": "0x6d8",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x124",
+          "target": "0x7ca",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x127",
+          "target": "0x8a3",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x12a",
+          "target": "0x8f0",
+          "target_replaced": true
+        }
+      ],
+      "embedded_RAM_bridge": [
+        {
+          "source": "0x9a",
+          "copied_cpu_address": "0x5b2f",
+          "target": "0x6d8",
+          "target_replaced": true
+        },
+        {
+          "source": "0x9f",
+          "copied_cpu_address": "0x5b34",
+          "target": "0x7ca",
+          "target_replaced": true
+        }
+      ]
+    },
+    "packed": {
+      "regions": [
+        [
+          2437,
+          5338
+        ]
+      ],
+      "direct_candidates": [
+        "011b jp #0A05",
+        "011e jp #11A3",
+        "14e6 jp nz,#1219",
+        "151e jp nz,#121D",
+        "1959 jp z,#11EB",
+        "195d jp z,#11F2",
+        "1961 jp z,#11F9",
+        "1964 jp #1200",
+        "1c14 call #1393",
+        "2333 jp #0985",
+        "32c2 jp c,#1235"
+      ],
+      "count": 11,
+      "vectors": [
+        {
+          "entry": "0x11b",
+          "target": "0xa05",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x11e",
+          "target": "0x11a3",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x121",
+          "target": "0x6d8",
+          "target_replaced": false
+        },
+        {
+          "entry": "0x124",
+          "target": "0x7ca",
+          "target_replaced": false
+        },
+        {
+          "entry": "0x127",
+          "target": "0x8a3",
+          "target_replaced": false
+        },
+        {
+          "entry": "0x12a",
+          "target": "0x8f0",
+          "target_replaced": false
+        }
+      ],
+      "embedded_RAM_bridge": [
+        {
+          "source": "0x9a",
+          "copied_cpu_address": "0x5b2f",
+          "target": "0x6d8",
+          "target_replaced": false
+        },
+        {
+          "source": "0x9f",
+          "copied_cpu_address": "0x5b34",
+          "target": "0x7ca",
+          "target_replaced": false
+        }
+      ]
+    },
+    "split": {
+      "regions": [
+        [
+          2437,
+          4515
+        ],
+        [
+          4587,
+          5417
+        ]
+      ],
+      "direct_candidates": [
+        "011b jp #0A05",
+        "1959 jp z,#11EB",
+        "195d jp z,#11F2",
+        "1961 jp z,#11F9",
+        "1964 jp #1200",
+        "1c14 call #1393",
+        "2333 jp #0985",
+        "32c2 jp c,#1235"
+      ],
+      "count": 8,
+      "vectors": [
+        {
+          "entry": "0x11b",
+          "target": "0xa05",
+          "target_replaced": true
+        },
+        {
+          "entry": "0x11e",
+          "target": "0x11a3",
+          "target_replaced": false
+        },
+        {
+          "entry": "0x121",
+          "target": "0x6d8",
+          "target_replaced": false
+        },
+        {
+          "entry": "0x124",
+          "target": "0x7ca",
+          "target_replaced": false
+        },
+        {
+          "entry": "0x127",
+          "target": "0x8a3",
+          "target_replaced": false
+        },
+        {
+          "entry": "0x12a",
+          "target": "0x8f0",
+          "target_replaced": false
+        }
+      ],
+      "embedded_RAM_bridge": [
+        {
+          "source": "0x9a",
+          "copied_cpu_address": "0x5b2f",
+          "target": "0x6d8",
+          "target_replaced": false
+        },
+        {
+          "source": "0x9f",
+          "copied_cpu_address": "0x5b34",
+          "target": "0x7ca",
+          "target_replaced": false
+        }
+      ]
+    }
+  },
+  "coverage_files": 21,
+  "observed_rom2_read_bytes": 2348,
+  "gaps_at_least_256": [
+    {
+      "start": "0x321",
+      "end_inclusive": "0x560",
+      "bytes": 576,
+      "direct_candidates": 5,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x5ac",
+      "end_inclusive": "0x6d7",
+      "bytes": 300,
+      "direct_candidates": 34,
+      "intersects_Lab19_window": true
+    },
+    {
+      "start": "0x7e0",
+      "end_inclusive": "0x11a2",
+      "bytes": 2499,
+      "direct_candidates": 6,
+      "intersects_Lab19_window": true
+    },
+    {
+      "start": "0x11eb",
+      "end_inclusive": "0x1706",
+      "bytes": 1308,
+      "direct_candidates": 23,
+      "intersects_Lab19_window": true
+    },
+    {
+      "start": "0x18de",
+      "end_inclusive": "0x1af0",
+      "bytes": 531,
+      "direct_candidates": 10,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x1b53",
+      "end_inclusive": "0x1c63",
+      "bytes": 273,
+      "direct_candidates": 4,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x1c87",
+      "end_inclusive": "0x1f1f",
+      "bytes": 665,
+      "direct_candidates": 17,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x1f5f",
+      "end_inclusive": "0x21ee",
+      "bytes": 656,
+      "direct_candidates": 3,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x2317",
+      "end_inclusive": "0x2576",
+      "bytes": 608,
+      "direct_candidates": 0,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x28f1",
+      "end_inclusive": "0x2e1a",
+      "bytes": 1322,
+      "direct_candidates": 27,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x2e2d",
+      "end_inclusive": "0x35b8",
+      "bytes": 1932,
+      "direct_candidates": 56,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x3888",
+      "end_inclusive": "0x3a6c",
+      "bytes": 485,
+      "direct_candidates": 1,
+      "intersects_Lab19_window": false
+    },
+    {
+      "start": "0x3c25",
+      "end_inclusive": "0x3fb9",
+      "bytes": 917,
+      "direct_candidates": 4,
+      "intersects_Lab19_window": false
+    }
+  ],
+  "warning": "Not safe/free: linear disassembly can decode data, indirect/relative transfers not exhausted. No extra gap claimed or overwritten."
+}

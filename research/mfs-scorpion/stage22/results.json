@@ -1,0 +1,92 @@
+{
+  "layouts": {
+    "packed": {
+      "storage_bytes": 2901,
+      "untouched_window_bytes": 1451,
+      "direct_full_screens": 10,
+      "direct_label_only_screens": 27,
+      "post_manager_exact_screens": 8,
+      "manager_examples_exact": 5,
+      "manager_invocations": 12,
+      "normal_legacy_rom2_read_count": 0
+    },
+    "split": {
+      "storage_bytes": 2908,
+      "untouched_window_bytes": 1444,
+      "direct_full_screens": 10,
+      "direct_label_only_screens": 27,
+      "post_manager_exact_screens": 8,
+      "manager_examples_exact": 5,
+      "manager_invocations": 12,
+      "normal_legacy_rom2_read_count": 0
+    }
+  },
+  "basic_screen_comparisons_byte_identical": 50,
+  "ramdisk_evidence_comparisons": 5,
+  "ramdisk_bytes_each": 256,
+  "fdc_tracks_each": 2,
+  "vector_11e_port_sequence": [
+    [
+      "fffd",
+      "0e"
+    ],
+    [
+      "bffd",
+      "fa"
+    ],
+    [
+      "bffd",
+      "fe"
+    ],
+    [
+      "bffd",
+      "fa"
+    ],
+    [
+      "bffd",
+      "fe"
+    ],
+    [
+      "bffd",
+      "fa"
+    ],
+    [
+      "bffd",
+      "fa"
+    ],
+    [
+      "bffd",
+      "fe"
+    ],
+    [
+      "bffd",
+      "fa"
+    ],
+    [
+      "bffd",
+      "fe"
+    ],
+    [
+      "bffd",
+      "fe"
+    ]
+  ],
+  "raw_negative_vector_test": "guard exit 98 on actual physical ROM2 #06D8",
+  "static_candidates": {
+    "Lab21": 22,
+    "packed": 11,
+    "split": 8
+  },
+  "fatall_bridge_signature_cases": 10,
+  "fatall_bridge_address_counts": [
+    2236,
+    2156
+  ],
+  "fatall_ROM2_bridge_signature_hits": 0,
+  "all_inputs_sha256_unchanged": true,
+  "original_unchanged_rom_pages": [
+    0,
+    1,
+    3
+  ]
+}
