@@ -1,0 +1,442 @@
+{
+  "source_ranges": [
+    [
+      5,
+      5075,
+      5085
+    ],
+    [
+      5,
+      5373,
+      5394
+    ],
+    [
+      5,
+      5424,
+      5452
+    ],
+    [
+      5,
+      5484,
+      5514
+    ],
+    [
+      5,
+      5525,
+      5534
+    ],
+    [
+      5,
+      11026,
+      11031
+    ],
+    [
+      5,
+      10408,
+      10428
+    ],
+    [
+      5,
+      11260,
+      11285
+    ],
+    [
+      6,
+      9482,
+      9492
+    ],
+    [
+      6,
+      9203,
+      9219
+    ],
+    [
+      6,
+      9572,
+      9674
+    ],
+    [
+      2,
+      13763,
+      13784
+    ],
+    [
+      2,
+      13567,
+      13584
+    ]
+  ],
+  "source_bytes": 314,
+  "ram_start": 51712,
+  "ram_bytes": 336,
+  "entry": 51712,
+  "checkpoint": 51722,
+  "draw_line": 51744,
+  "line_return": 51734,
+  "highlight": 51773,
+  "callback": 51861,
+  "loop_address": 51715,
+  "state": {
+    "callback_pointer": 59552,
+    "row_base": 59554,
+    "row_end": 59556,
+    "saved_a": 59558,
+    "type": 59559,
+    "mask": 59560,
+    "callback_table": 59568,
+    "string": 59584
+  },
+  "derived_mask": 154,
+  "row_ids": [
+    0,
+    3,
+    4,
+    6
+  ],
+  "sha256": "24ffcfd05b072bf53915f8a486d40ffca634a55d9790a4e2a412e2bf408041ed",
+  "patches": [
+    {
+      "bank": 5,
+      "source": 5428,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 5,
+      "source": 5447,
+      "old": 247,
+      "new": 52029,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 5,
+      "source": 11280,
+      "old": 247,
+      "new": 52006,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 2,
+      "source": 13778,
+      "old": 215,
+      "new": 51280,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 2,
+      "source": 13579,
+      "old": 215,
+      "new": 51280,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9594,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9611,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9619,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9637,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9648,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9655,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9660,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 6,
+      "source": 9668,
+      "old": 231,
+      "new": 51837,
+      "kind": "rst-call"
+    },
+    {
+      "bank": 5,
+      "source": 5075,
+      "old": 5373,
+      "new": 51723,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5078,
+      "old": 5078,
+      "new": 51715,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5082,
+      "old": 5484,
+      "new": 51773,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5381,
+      "old": 5424,
+      "new": 51744,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5384,
+      "old": 5502,
+      "new": 51791,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5430,
+      "old": 5525,
+      "new": 51803,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5434,
+      "old": 56713,
+      "new": 59556,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5443,
+      "old": 10408,
+      "new": 51817,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5494,
+      "old": 5424,
+      "new": 51744,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5525,
+      "old": 59905,
+      "new": 59554,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5531,
+      "old": 11026,
+      "new": 51812,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 10413,
+      "old": 59903,
+      "new": 59552,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 10416,
+      "old": 11026,
+      "new": 51812,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 10424,
+      "old": 56743,
+      "new": 59558,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 11261,
+      "old": 11266,
+      "new": 51843,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 11268,
+      "old": 56427,
+      "new": 59584,
+      "kind": "word"
+    },
+    {
+      "bank": 6,
+      "source": 9482,
+      "old": 63101,
+      "new": 59559,
+      "kind": "word"
+    },
+    {
+      "bank": 6,
+      "source": 9487,
+      "old": 9674,
+      "new": 51871,
+      "kind": "word"
+    },
+    {
+      "bank": 6,
+      "source": 9203,
+      "old": 63116,
+      "new": 59560,
+      "kind": "word"
+    },
+    {
+      "bank": 6,
+      "source": 9572,
+      "old": 9203,
+      "new": 51872,
+      "kind": "word"
+    },
+    {
+      "bank": 2,
+      "source": 13769,
+      "old": 56427,
+      "new": 59584,
+      "kind": "word"
+    },
+    {
+      "bank": 5,
+      "source": 5387,
+      "old": 5381,
+      "new": 51731,
+      "kind": "relative"
+    },
+    {
+      "bank": 5,
+      "source": 5440,
+      "old": 5447,
+      "new": 51769,
+      "kind": "relative"
+    },
+    {
+      "bank": 5,
+      "source": 11276,
+      "old": 11271,
+      "new": 51848,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9490,
+      "old": 9572,
+      "new": 51888,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9210,
+      "old": 9208,
+      "new": 51877,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9213,
+      "old": 9208,
+      "new": 51877,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9576,
+      "old": 9619,
+      "new": 51939,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9580,
+      "old": 9637,
+      "new": 51959,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9582,
+      "old": 9660,
+      "new": 51988,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9586,
+      "old": 9668,
+      "new": 51998,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9588,
+      "old": 9660,
+      "new": 51988,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9592,
+      "old": 9611,
+      "new": 51929,
+      "kind": "relative"
+    },
+    {
+      "bank": 6,
+      "source": 9646,
+      "old": 9655,
+      "new": 51981,
+      "kind": "relative"
+    },
+    {
+      "bank": 2,
+      "source": 13779,
+      "old": 13772,
+      "new": 52015,
+      "kind": "relative"
+    },
+    {
+      "bank": 2,
+      "source": 13580,
+      "old": 13579,
+      "new": 52041,
+      "kind": "relative"
+    }
+  ]
+}

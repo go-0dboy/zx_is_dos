@@ -1,0 +1,11 @@
+LINE_ENTRY case=0 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=0 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=1 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=1 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=2 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=2 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=3 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=3 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=4 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=4 kind=1 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+MENU_PASS rows=4 highlight=1 checks=5 glyphs=95 callbacks=5 steps=22585 reads=38464 writes=4328 screen_writes=1255 PC=ca0a SP=ffde P7=06

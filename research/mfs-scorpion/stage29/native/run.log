@@ -1,0 +1,91 @@
+start ROMslot=0 ROMpage=0 byte0=f3 dos=0 page=00 clock=3.5
+MENU_PHASE 0 key=0 P1=00 P7=07 SP=5bfb writes=5
+end PC=3683 instructions=3000000 ticks=25453442 RAM=262144 result=00 p7FFD=07 DOS=0 ROM=0 screen=5
+MENU_PHASE 1 key=E P1=00 P7=07 SP=5bef writes=5
+step=1 key=E PC=3c59 ticks=26153446 page=07 ATAcmd=20 sec=3a cyl=0000 head=e0 state=50
+MENU_PHASE 2 key=. P1=00 P7=10 SP=ff2c writes=5
+step=2 key=. PC=15e6 ticks=66175241 page=10 ATAcmd=20 sec=03 cyl=0000 head=a0 state=50
+MENU_PHASE 3 key=~ P1=12 P7=10 SP=e32c writes=5
+step=3 key=~ PC=0470 ticks=75771429 page=10 ATAcmd=20 sec=03 cyl=0000 head=a0 state=50
+MENU_PHASE 4 key=. P1=12 P7=10 SP=e32e writes=5
+step=4 key=. PC=02dc ticks=131948911 page=10 ATAcmd=20 sec=03 cyl=0000 head=a0 state=50
+MENU_PHASE 5 key=h P1=10 P7=10 SP=e328 writes=5
+step=5 key=h PC=2c21 ticks=132648920 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 6 key=, P1=10 P7=10 SP=e31a writes=5
+step=6 key=, PC=19fe ticks=137761278 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 7 key=p P1=12 P7=10 SP=e2e8 writes=5
+step=7 key=p PC=3857 ticks=138461285 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 8 key=, P1=12 P7=10 SP=e30a writes=5
+step=8 key=, PC=0478 ticks=144026929 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 9 key=E P1=12 P7=10 SP=e2f0 writes=5
+step=9 key=E PC=38a9 ticks=144726942 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 10 key=, P1=12 P7=10 SP=e30a writes=5
+step=10 key=, PC=0474 ticks=150293143 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 11 key=v P1=12 P7=10 SP=e30c writes=5
+step=11 key=v PC=02e1 ticks=150993148 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 12 key=, P1=12 P7=10 SP=e308 writes=5
+step=12 key=, PC=0479 ticks=156612259 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+LINE_TRACE case=0 bank=5 PC=1530 A=00 BC=0000 DE=e0cf HL=0000 SP=e306 IX0=00
+LINE_TRACE case=0 bank=2 PC=35c3 A=00 BC=0000 DE=e0cf HL=1536 SP=e2fc IX0=00
+LINE_TRACE case=0 bank=5 PC=1595 A=00 BC=0000 DE=e0cf HL=0000 SP=e304 IX0=00
+LINE_TRACE case=0 bank=5 PC=28a8 A=00 BC=0000 DE=0003 HL=0000 SP=e304 IX0=00
+LINE_TRACE case=0 bank=5 PC=28b8 A=32 BC=0000 DE=0003 HL=0000 SP=e302 IX0=00
+LINE_TRACE case=0 bank=6 PC=2564 A=02 BC=0000 DE=0003 HL=0000 SP=e2fe IX0=00
+LINE_TRACE case=0 bank=6 PC=23f3 A=02 BC=0000 DE=0003 HL=0000 SP=e2fc IX0=00
+LINE_TRACE case=0 bank=6 PC=06aa A=00 BC=0000 DE=0003 HL=0000 SP=e2fc IX0=00
+LINE_TRACE case=0 bank=6 PC=06b0 A=00 BC=0000 DE=0003 HL=2594 SP=e2fa IX0=00
+LINE_TRACE case=0 bank=2 PC=35c3 A=00 BC=0000 DE=0003 HL=25a4 SP=e2f4 IX0=00
+LINE_TRACE case=0 bank=2 PC=34ff A=00 BC=0000 DE=0003 HL=0000 SP=e300 IX0=00
+LINE case=0 kind=0 row=0 col=1 width=19 attr=32 selected_attr=29 list=0000 end=0003 table=2c3c steps=5409 glyphs=19 flags=0 screen_delta=77
+LINE_TRACE case=1 bank=5 PC=1530 A=03 BC=0000 DE=0003 HL=0000 SP=e306 IX0=01
+LINE_TRACE case=1 bank=2 PC=35c3 A=03 BC=0000 DE=0003 HL=1536 SP=e2fc IX0=01
+LINE_TRACE case=1 bank=5 PC=1595 A=03 BC=0000 DE=0003 HL=0000 SP=e304 IX0=01
+LINE_TRACE case=1 bank=5 PC=28a8 A=01 BC=0000 DE=0002 HL=0001 SP=e304 IX0=01
+LINE_TRACE case=1 bank=5 PC=28b8 A=32 BC=0000 DE=0002 HL=0001 SP=e302 IX0=01
+LINE_TRACE case=1 bank=6 PC=2564 A=02 BC=0000 DE=0002 HL=0001 SP=e2fe IX0=01
+LINE_TRACE case=1 bank=6 PC=23f3 A=02 BC=0000 DE=0002 HL=0001 SP=e2fc IX0=01
+LINE_TRACE case=1 bank=6 PC=06aa A=03 BC=0000 DE=0002 HL=0003 SP=e2fc IX0=01
+LINE_TRACE case=1 bank=6 PC=06b0 A=03 BC=0000 DE=0002 HL=25bd SP=e2fa IX0=01
+LINE_TRACE case=1 bank=2 PC=35c3 A=03 BC=0000 DE=0002 HL=25c3 SP=e2f4 IX0=01
+LINE_TRACE case=1 bank=2 PC=34ff A=03 BC=0000 DE=0002 HL=0003 SP=e300 IX0=01
+LINE case=1 kind=0 row=1 col=19 width=19 attr=32 selected_attr=29 list=0000 end=0003 table=2c3c steps=5323 glyphs=19 flags=0 screen_delta=34
+LINE_TRACE case=2 bank=5 PC=1530 A=03 BC=0000 DE=0002 HL=0003 SP=e306 IX0=02
+LINE_TRACE case=2 bank=2 PC=35c3 A=03 BC=0000 DE=0002 HL=1536 SP=e2fc IX0=02
+LINE_TRACE case=2 bank=5 PC=1595 A=03 BC=0000 DE=0002 HL=0003 SP=e304 IX0=02
+LINE_TRACE case=2 bank=5 PC=28a8 A=02 BC=0000 DE=0001 HL=0002 SP=e304 IX0=02
+LINE_TRACE case=2 bank=5 PC=28b8 A=32 BC=0000 DE=0001 HL=0002 SP=e302 IX0=02
+LINE_TRACE case=2 bank=6 PC=2564 A=02 BC=0000 DE=0001 HL=0002 SP=e2fe IX0=02
+LINE_TRACE case=2 bank=6 PC=23f3 A=02 BC=0000 DE=0001 HL=0002 SP=e2fc IX0=02
+LINE_TRACE case=2 bank=6 PC=06aa A=04 BC=0000 DE=0001 HL=0004 SP=e2fc IX0=02
+LINE_TRACE case=2 bank=6 PC=06b0 A=04 BC=0000 DE=0001 HL=25c5 SP=e2fa IX0=02
+LINE_TRACE case=2 bank=2 PC=35c3 A=04 BC=0000 DE=0001 HL=25c9 SP=e2f4 IX0=02
+LINE_TRACE case=2 bank=2 PC=34ff A=04 BC=0000 DE=0001 HL=0004 SP=e300 IX0=02
+LINE case=2 kind=0 row=2 col=19 width=19 attr=32 selected_attr=29 list=0000 end=0003 table=2c3c steps=5310 glyphs=19 flags=0 screen_delta=26
+LINE_TRACE case=3 bank=5 PC=1530 A=03 BC=0000 DE=0001 HL=0004 SP=e306 IX0=03
+LINE_TRACE case=3 bank=2 PC=35c3 A=03 BC=0000 DE=0001 HL=1536 SP=e2fc IX0=03
+LINE_TRACE case=3 bank=5 PC=1595 A=03 BC=0000 DE=0001 HL=0004 SP=e304 IX0=03
+LINE_TRACE case=3 bank=5 PC=28a8 A=03 BC=0000 DE=0000 HL=0003 SP=e304 IX0=03
+LINE_TRACE case=3 bank=5 PC=28b8 A=32 BC=0000 DE=0000 HL=0003 SP=e302 IX0=03
+LINE_TRACE case=3 bank=6 PC=2564 A=02 BC=0000 DE=0000 HL=0003 SP=e2fe IX0=03
+LINE_TRACE case=3 bank=6 PC=23f3 A=02 BC=0000 DE=0000 HL=0003 SP=e2fc IX0=03
+LINE_TRACE case=3 bank=6 PC=06aa A=06 BC=0000 DE=0000 HL=0006 SP=e2fc IX0=03
+LINE_TRACE case=3 bank=6 PC=06b0 A=06 BC=0000 DE=0000 HL=258c SP=e2fa IX0=03
+LINE_TRACE case=3 bank=2 PC=35c3 A=06 BC=0000 DE=0000 HL=2592 SP=e2f4 IX0=03
+LINE_TRACE case=3 bank=2 PC=34ff A=06 BC=0000 DE=0000 HL=0006 SP=e300 IX0=03
+LINE case=3 kind=0 row=3 col=19 width=19 attr=32 selected_attr=29 list=0000 end=0003 table=2c3c steps=5341 glyphs=19 flags=0 screen_delta=33
+LINE_TRACE case=4 bank=5 PC=1530 A=29 BC=0000 DE=0000 HL=13d6 SP=e304 IX0=00
+LINE_TRACE case=4 bank=2 PC=35c3 A=29 BC=0000 DE=0000 HL=1536 SP=e2fa IX0=00
+LINE_TRACE case=4 bank=5 PC=1595 A=29 BC=0000 DE=0000 HL=13d6 SP=e302 IX0=00
+LINE_TRACE case=4 bank=5 PC=28a8 A=00 BC=0000 DE=0003 HL=0000 SP=e302 IX0=00
+LINE_TRACE case=4 bank=5 PC=28b8 A=32 BC=0000 DE=0003 HL=0000 SP=e300 IX0=00
+LINE_TRACE case=4 bank=6 PC=2564 A=02 BC=0000 DE=0003 HL=0000 SP=e2fc IX0=00
+LINE_TRACE case=4 bank=6 PC=23f3 A=02 BC=0000 DE=0003 HL=0000 SP=e2fa IX0=00
+LINE_TRACE case=4 bank=6 PC=06aa A=00 BC=0000 DE=0003 HL=0000 SP=e2fa IX0=00
+LINE_TRACE case=4 bank=6 PC=06b0 A=00 BC=0000 DE=0003 HL=2594 SP=e2f8 IX0=00
+LINE_TRACE case=4 bank=2 PC=35c3 A=00 BC=0000 DE=0003 HL=25a4 SP=e2f2 IX0=00
+LINE_TRACE case=4 bank=2 PC=34ff A=00 BC=0000 DE=0003 HL=0000 SP=e2fe IX0=00
+LINE case=4 kind=1 row=0 col=19 width=19 attr=32 selected_attr=29 list=0000 end=0003 table=2c3c steps=5417 glyphs=19 flags=0 screen_delta=14
+LINE_CAPTURE count=5
+MENU_PHASE 13 key=E P1=12 P7=10 SP=e304 writes=5
+step=13 key=E PC=02f4 ticks=157312277 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+post_keys PC=02f4 mark=c3
