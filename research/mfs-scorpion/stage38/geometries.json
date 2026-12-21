@@ -1,0 +1,110 @@
+[
+  {
+    "geometry": [
+      65,
+      16,
+      32
+    ],
+    "capacity": 33280,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "000020005300fe812000000000800000",
+    "type": 83,
+    "start": 32,
+    "length": 32768,
+    "tail": 480,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  },
+  {
+    "geometry": [
+      99,
+      8,
+      32
+    ],
+    "capacity": 25344,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "000020005300fe622000000000600000",
+    "type": 83,
+    "start": 32,
+    "length": 24576,
+    "tail": 736,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  },
+  {
+    "geometry": [
+      121,
+      16,
+      63
+    ],
+    "capacity": 121968,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "00003f0053006edc3f00000000d80100",
+    "type": 83,
+    "start": 63,
+    "length": 120832,
+    "tail": 1073,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  },
+  {
+    "geometry": [
+      1000,
+      16,
+      63
+    ],
+    "capacity": 1008000,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "00003f0053007e613f00000000600f00",
+    "type": 83,
+    "start": 63,
+    "length": 1007616,
+    "tail": 321,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  }
+]

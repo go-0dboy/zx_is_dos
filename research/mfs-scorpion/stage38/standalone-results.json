@@ -1,0 +1,138 @@
+[
+  {
+    "case": "256-16-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "1024-16-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "1960-8-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "980-16-63",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "64-16-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "65-16-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "99-8-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "121-16-63",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "1000-16-63",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "512-16-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "980-16-32",
+    "status": "a5",
+    "writes": [
+      "0"
+    ],
+    "full_image_match": true
+  },
+  {
+    "case": "preflight",
+    "status": "a6",
+    "writes": [],
+    "full_image_match": true
+  },
+  {
+    "case": "dirty-mbr",
+    "status": "ec",
+    "writes": [],
+    "full_image_match": true
+  },
+  {
+    "case": "dirty-service2",
+    "status": "ec",
+    "writes": [],
+    "full_image_match": true
+  },
+  {
+    "case": "dirty-service58",
+    "status": "ec",
+    "writes": [],
+    "full_image_match": true
+  },
+  {
+    "case": "dirty-root",
+    "status": "ec",
+    "writes": [],
+    "full_image_match": true
+  },
+  {
+    "case": "dirty-root2",
+    "status": "ec",
+    "writes": [],
+    "full_image_match": true
+  },
+  {
+    "case": "tiny",
+    "status": "e3",
+    "writes": [],
+    "full_image_match": true
+  },
+  {
+    "case": "unsupported",
+    "status": "e3",
+    "writes": [],
+    "full_image_match": true
+  }
+]

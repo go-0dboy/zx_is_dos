@@ -1,0 +1,10 @@
+RESET stock_menu PC=3685 P7=07
+BOOT TRD sectors_read_commands=34 copied_segments=17 bytes=7547 PC=d600 P7=16
+PAGE 16 PC=8c28
+BROWSER scan=00 browser=a5 ata_identify=1 ata_reads=3
+MODAL_RETURN 1 next=8ded restored_screen=1
+MODAL_RETURN 2 next=8c66 restored_screen=1
+LOCAL_PARTITIONS read_lba=0,32,33; DELETE Enter ignored
+PAGE 07 PC=8f10
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=valid fdc_cmds=86 fdc_read=34 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

@@ -1,0 +1,51 @@
+EDIT E_LINE=5ccc K_CUR=5ccc WORKSP=5cce STKBOT=5cce STKEND=5cce PC=15e8
+EDIT E_LINE=5d3c K_CUR=5d3c WORKSP=5d4b STKBOT=5d4b STKEND=5d4b PC=10b0
+after 5000000 PC=b061 SP=f8bd DOS=0
+after 10000000 PC=b057 SP=f8bf DOS=0
+key d pc=b061
+key d pc=b057
+key d pc=b062
+key d pc=b062
+key d pc=b058
+key d pc=b05f
+key d pc=b061
+key d pc=b05b
+key d pc=b057
+key d pc=b059
+key d pc=b05f
+key d pc=b058
+key e pc=3fd9
+key . pc=b05b
+key z pc=b061
+key s pc=b059
+key   pc=b05f
+key . pc=b05f
+LBA_BASE=953e
+ATA READ target lba=2307 n=1
+ATA READ target lba=2308 n=1
+ATA READ target lba=2307 n=1
+ATA READ target lba=2308 n=1
+COMMAND CAT D: steps=175865 PC=7001 SP=f8bd/f8bd A=f3 F=44 WRITE=0 READ=9
+ATA READ target lba=2307 n=1
+ATA READ target lba=2310 n=1
+ATA WRITE lba=2310 n=1
+ATA READ target lba=2310 n=1
+ATA WRITE lba=2310 n=1
+ATA READ target lba=2311 n=1
+ATA WRITE lba=2311 n=1
+ATA READ target lba=2311 n=1
+ATA WRITE lba=2311 n=1
+ATA READ target lba=2307 n=1
+ATA WRITE lba=2307 n=1
+ATA READ target lba=2308 n=1
+ATA WRITE lba=2308 n=1
+COMMAND A:SHELL\copy.com A:readme.txt D: steps=900449 PC=7001 SP=f8bd/f8bd A=f4 F=44 WRITE=6 READ=16
+ATA READ target lba=2308 n=1
+COMMAND CAT D: steps=13914 PC=7001 SP=f8bd/f8bd A=f3 F=44 WRITE=6 READ=17
+SCAN=a5 SKIPPED=0 VIRTUAL_BPC=8 END=128
+DEVICE 2 LBA=0 BLOCKS=0 SLOT=0 STATE=0
+DEVICE 3 LBA=2307 BLOCKS=1024 SLOT=2 STATE=1
+DEVICE 4 LBA=0 BLOCKS=0 SLOT=0 STATE=0
+DEVICE 5 LBA=0 BLOCKS=0 SLOT=0 STATE=0
+DEVICE 6 LBA=0 BLOCKS=0 SLOT=0 STATE=0
+DEVICE 7 LBA=0 BLOCKS=0 SLOT=0 STATE=0

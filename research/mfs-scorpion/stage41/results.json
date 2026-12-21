@@ -1,0 +1,33 @@
+[
+  {
+    "step": "format.hdi",
+    "commands": 45,
+    "changed": [
+      2307,
+      2308
+    ],
+    "sha256": "5d229405fee41b28339c6ac2693588f29ab673dca74c7ec3e4836d6ca53027d9"
+  },
+  {
+    "step": "file.hdi",
+    "commands": 6,
+    "changed": [
+      2307,
+      2308,
+      2310,
+      2311
+    ],
+    "sha256": "1ae03a4286014408c17b5ba855a84e49eed414be15ede4e1ab965a56e3fad1a1"
+  },
+  {
+    "step": "readback.hdi",
+    "commands": 6,
+    "changed": [
+      2307,
+      2308,
+      2312,
+      2313
+    ],
+    "sha256": "45460e09d349903ac4bd29329888f28a93d7d555df88833669599888568d8bba"
+  }
+]

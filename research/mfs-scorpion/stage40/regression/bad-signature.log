@@ -1,0 +1,10 @@
+RESET stock_menu PC=3685 P7=07
+BOOT TRD sectors_read_commands=34 copied_segments=17 bytes=7547 PC=d600 P7=16
+PAGE 16 PC=8c28
+BROWSER scan=00 browser=e2 ata_identify=1 ata_reads=1
+DIAG mode=bad-signature status=e2 retry_before_reads=1
+PAGE 16 PC=8c28
+DIAG_RETRY same_status=e2 extra_reads=1
+PAGE 07 PC=8f10
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=bad-signature fdc_cmds=86 fdc_read=34 ata_read=2 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

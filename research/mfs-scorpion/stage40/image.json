@@ -1,0 +1,128 @@
+{
+  "sha256": "870efe368504920562d8a3f67672a0aa4fd7548d3757da1f98b5c67b3d121ab6",
+  "basic_bytes": 7869,
+  "loader_bytes": 266,
+  "payload_bytes": 7547,
+  "allocated_sectors": 31,
+  "segments": [
+    {
+      "address": 35872,
+      "length": 1854,
+      "offset": 271,
+      "name": "browser",
+      "sha256": "21dd0e9fc2e7c5d63a9dc6175e54ca251bcd9695b0a2993a84a3afb0a2d4afa4"
+    },
+    {
+      "address": 37888,
+      "length": 476,
+      "offset": 2125,
+      "name": "browser common",
+      "sha256": "c30a75195de007dff94714dded1d474f1d515736833cc2fd70efe8b43933a317"
+    },
+    {
+      "address": 38912,
+      "length": 527,
+      "offset": 2601,
+      "name": "initializer",
+      "sha256": "ab224a1791cea5c7a64f7624f107a953db6196af888d8f7dbba0c9fa1a2eaff4"
+    },
+    {
+      "address": 40960,
+      "length": 1366,
+      "offset": 3128,
+      "name": "creator",
+      "sha256": "9bce2d96be7a101d3466376a9493c5b599628a8329cb01d778dcf114dd18a1d4"
+    },
+    {
+      "address": 43008,
+      "length": 577,
+      "offset": 4494,
+      "name": "create-ui",
+      "sha256": "34c41e95b3c634baa3280a2325ab41b5a934168b1500c9569bc69eb9906937c9"
+    },
+    {
+      "address": 50944,
+      "length": 258,
+      "offset": 5071,
+      "name": "glyph",
+      "sha256": "e8e7d0883a714514f82ba6b007f71c363b665011ec96f718d582f911b1b0706d"
+    },
+    {
+      "address": 51280,
+      "length": 16,
+      "offset": 5329,
+      "name": "renderer bridge",
+      "sha256": "c4310064cd2c0d39c7392246e5930fbaca82f8a90f32033e8a9f52f7f1563420"
+    },
+    {
+      "address": 51456,
+      "length": 189,
+      "offset": 5345,
+      "name": "frame",
+      "sha256": "838fec804dc901d14feafe95c07ae10172dab423ba47f24e2b6f04ae35a0de2f"
+    },
+    {
+      "address": 51712,
+      "length": 336,
+      "offset": 5534,
+      "name": "menu",
+      "sha256": "5b27ea08b111aa6ae1bddff834eb5b96254c6e4ead457127d55e35382bcfbd2a"
+    },
+    {
+      "address": 52064,
+      "length": 296,
+      "offset": 5870,
+      "name": "transition",
+      "sha256": "bff69563e7234cc261cbe9f285bf1702bb21f7f51666fb842b72f01f989f7a13"
+    },
+    {
+      "address": 52480,
+      "length": 319,
+      "offset": 6166,
+      "name": "navigation",
+      "sha256": "ca1d6a0139e21d93c5387a6ec197d6505e223d9e35937937a3f7774ef15ad768"
+    },
+    {
+      "address": 54272,
+      "length": 106,
+      "offset": 6485,
+      "name": "caller bridge",
+      "sha256": "d11206f678f2694527cf4416ae712fc27fcb16512cb832b535467c19106c34ed"
+    },
+    {
+      "address": 54528,
+      "length": 80,
+      "offset": 6591,
+      "name": "frame descriptor template",
+      "sha256": "51adc40dbe6fb8a4dc00e619754037efbc611723f67391c35203a3806b50112b"
+    },
+    {
+      "address": 54784,
+      "length": 19,
+      "offset": 6671,
+      "name": "font decode then scanner/browser",
+      "sha256": "d7b3ae9ae736d4718d317c0d75a9a48e4e220828adc66f49e50ce03dd0312909"
+    },
+    {
+      "address": 55296,
+      "length": 1108,
+      "offset": 6690,
+      "name": "font stream and decoder",
+      "sha256": "ef3309b14a96eca97fb7761f4a9eaccf7283423605709b7999f08a0b9cf205c4"
+    },
+    {
+      "address": 59552,
+      "length": 18,
+      "offset": 7798,
+      "name": "menu state",
+      "sha256": "9d239f98eb8876a520d51bebe8a611658c7020a44589f6137977b8dad4ac50dd"
+    },
+    {
+      "address": 59907,
+      "length": 2,
+      "offset": 7816,
+      "name": "font pointer",
+      "sha256": "548431144999ce11132441250358e8e03153d5cd91cb82cc27a8dbdcf8e1e80d"
+    }
+  ]
+}

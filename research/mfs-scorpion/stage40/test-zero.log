@@ -1,0 +1,1 @@
+create-zero PASS mode=create-zero fdc_cmds=86 fdc_read=34 ata_read=3627 ATA_WRITE=6 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

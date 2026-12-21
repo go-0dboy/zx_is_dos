@@ -1,0 +1,7 @@
+PASS rename-preview a6
+PASS rename a5
+PASS remove-middle ea
+PASS remove-pad ea
+PASS rename-duplicate ea
+PASS remove-preview a6
+PASS remove-last a5

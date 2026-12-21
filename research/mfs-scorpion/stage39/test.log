@@ -1,0 +1,6 @@
+PASS init a5 [0]
+PASS trd a6 []
+PASS trd a5 [1024, 1025, 33, 32]
+PASS isdos a5 [32]
+PASS isdos ea []
+PASS fresh MBR -> collection -> iS-DOS descriptor; full image match
