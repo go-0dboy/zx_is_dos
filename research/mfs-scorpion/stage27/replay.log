@@ -1,0 +1,5 @@
+REPLAY C steps=251 native_steps=251 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 reads=407 writes=40 screen_writes=17 PC=c680 SP=ffe2 P7=06
+REPLAY o steps=267 native_steps=267 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 reads=423 writes=40 screen_writes=17 PC=c680 SP=ffe2 P7=06
+REPLAY p steps=171 native_steps=171 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 reads=287 writes=16 screen_writes=9 PC=c680 SP=ffe2 P7=06
+REPLAY y steps=153 native_steps=153 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 reads=267 writes=16 screen_writes=9 PC=c680 SP=ffe2 P7=06
+COPY GLYPH REPLAY PASS

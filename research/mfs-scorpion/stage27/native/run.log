@@ -1,0 +1,35 @@
+start ROMslot=0 ROMpage=0 byte0=f3 dos=0 page=00 clock=3.5
+MENU_PHASE 0 key=0 P1=00 P7=07 SP=5bfb writes=5
+end PC=3683 instructions=3000000 ticks=25453442 RAM=262144 result=00 p7FFD=07 DOS=0 ROM=0 screen=5
+MENU_PHASE 1 key=E P1=00 P7=07 SP=5bef writes=5
+step=1 key=E PC=3c59 ticks=26153446 page=07 ATAcmd=20 sec=3a cyl=0000 head=e0 state=50
+MENU_PHASE 2 key=. P1=00 P7=10 SP=ff2c writes=5
+step=2 key=. PC=15e6 ticks=66175241 page=10 ATAcmd=20 sec=03 cyl=0000 head=a0 state=50
+MENU_PHASE 3 key=~ P1=12 P7=10 SP=e32c writes=5
+step=3 key=~ PC=0470 ticks=75771429 page=10 ATAcmd=20 sec=03 cyl=0000 head=a0 state=50
+MENU_PHASE 4 key=. P1=12 P7=10 SP=e32e writes=5
+step=4 key=. PC=02dc ticks=131948911 page=10 ATAcmd=20 sec=03 cyl=0000 head=a0 state=50
+MENU_PHASE 5 key=h P1=10 P7=10 SP=e328 writes=5
+step=5 key=h PC=2c21 ticks=132648920 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 6 key=, P1=10 P7=10 SP=e31a writes=5
+step=6 key=, PC=19fe ticks=137761278 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 7 key=p P1=12 P7=10 SP=e2e8 writes=5
+step=7 key=p PC=3857 ticks=138461285 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 8 key=, P1=12 P7=10 SP=e30a writes=5
+step=8 key=, PC=0478 ticks=144026929 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 9 key=E P1=12 P7=10 SP=e2f0 writes=5
+step=9 key=E PC=38a9 ticks=144726942 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 10 key=, P1=12 P7=10 SP=e30a writes=5
+step=10 key=, PC=0474 ticks=150293143 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 11 key=v P1=12 P7=10 SP=e30c writes=5
+step=11 key=v PC=02e1 ticks=150993148 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+MENU_PHASE 12 key=, P1=12 P7=10 SP=e308 writes=5
+step=12 key=, PC=0479 ticks=156612259 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+GLYPH C A=43 IX=e0c1 IY=e019 font=f7c0 width=6 row=2 col=1 ret=3730 steps=251 screen_delta=11
+GLYPH o A=6f IX=e0c1 IY=e019 font=f7c0 width=6 row=2 col=2 ret=3730 steps=267 screen_delta=6
+GLYPH p A=70 IX=e0c1 IY=e019 font=f7c0 width=6 row=2 col=3 ret=3730 steps=171 screen_delta=6
+GLYPH y A=79 IX=e0c1 IY=e019 font=f7c0 width=6 row=2 col=4 ret=3730 steps=153 screen_delta=6
+MENU_PHASE 13 key=E P1=12 P7=10 SP=e304 writes=5
+step=13 key=E PC=02f4 ticks=157312277 page=10 ATAcmd=20 sec=01 cyl=0000 head=a0 state=50
+GLYPH_CAPTURE total=118 matched=4 found=1
+post_keys PC=02f4 mark=c3

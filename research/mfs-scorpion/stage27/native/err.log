@@ -1,0 +1,77 @@
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 0e PC=02b5 layer=2 DOS=1
+RTC OUT bff7 ff PC=02b5 layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 3f PC=02b5 layer=2 DOS=1
+RTC IN bff7 ff adr=00 PC=02af layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 3f PC=02b5 layer=2 DOS=1
+RTC OUT bff7 55 PC=02b5 layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 3f PC=02b5 layer=2 DOS=1
+RTC IN bff7 ff adr=00 PC=02af layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+SC25 ATA WRITE lba=2 count=1 phase=0
+SC25 ATA WRITE lba=2 count=1 phase=0
+SC25 ATA WRITE lba=2 count=1 phase=0
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 0e PC=02b5 layer=2 DOS=1
+RTC OUT bff7 ff PC=02b5 layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+SC25 ATA WRITE lba=2 count=1 phase=0
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 0e PC=02b5 layer=2 DOS=1
+RTC OUT bff7 ff PC=02b5 layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 0e PC=02b5 layer=2 DOS=1
+RTC OUT bff7 ff PC=02b5 layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+SC25 ATA WRITE lba=2 count=1 phase=0
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 0e PC=02b5 layer=2 DOS=1
+RTC OUT bff7 ff PC=02b5 layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 38 adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=02b5 layer=2 DOS=1
+RTC OUT dff7 0e PC=02b5 layer=2 DOS=1
+RTC OUT bff7 ff PC=02b5 layer=2 DOS=1
+RTC OUT eff7 00 PC=02b5 layer=2 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 38 adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 ff adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 ff adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 ff adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 38 adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 ff adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 38 adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1
+RTC OUT eff7 80 PC=0a09 layer=0 DOS=1
+RTC OUT dff7 0e PC=0a0f layer=0 DOS=1
+RTC IN bff7 38 adr=00 PC=0a13 layer=0 DOS=1
+RTC OUT eff7 00 PC=0a19 layer=0 DOS=1

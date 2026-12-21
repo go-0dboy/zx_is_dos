@@ -1,0 +1,52 @@
+{
+  "source_ranges": [
+    [
+      14417,
+      14596
+    ],
+    [
+      14739,
+      14818
+    ]
+  ],
+  "destination": [
+    50944,
+    51202
+  ],
+  "bytes": 258,
+  "call_relocations": [
+    {
+      "rom_call": 14436,
+      "ram_call": 50963,
+      "rom_target": 14771,
+      "ram_target": 51155
+    },
+    {
+      "rom_call": 14488,
+      "ram_call": 51015,
+      "rom_target": 14739,
+      "ram_target": 51123
+    },
+    {
+      "rom_call": 14739,
+      "ram_call": 51123,
+      "rom_target": 14800,
+      "ram_target": 51184
+    },
+    {
+      "rom_call": 14771,
+      "ram_call": 51155,
+      "rom_target": 14800,
+      "ram_target": 51184
+    },
+    {
+      "rom_call": 14785,
+      "ram_call": 51169,
+      "rom_target": 14800,
+      "ram_target": 51184
+    }
+  ],
+  "source_sha256": "298938180d9cb8ec5e8a7f58eb48cf4e376742ab6c4f7bbc04e8db1f4a289e40",
+  "relocated_sha256": "e8e7d0883a714514f82ba6b007f71c363b665011ec96f718d582f911b1b0706d",
+  "font_pointer_address": 59907
+}

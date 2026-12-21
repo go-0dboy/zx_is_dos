@@ -1,0 +1,88 @@
+{
+  "native_capture_word": "Copy",
+  "native_glyph_calls_until_match": 118,
+  "native_ata_write_commands_lba2": 5,
+  "native_clone_sha256_unchanged": true,
+  "replay_cases": [
+    {
+      "steps": 251,
+      "native_steps": 251,
+      "screen_diff": 0,
+      "ix_diff": 0,
+      "iy_diff": 0,
+      "reg_diff": 0,
+      "reads": 407,
+      "writes": 40,
+      "screen_writes": 17,
+      "letter": "C",
+      "pc": "c680",
+      "sp": "ffe2",
+      "paging": "06"
+    },
+    {
+      "steps": 267,
+      "native_steps": 267,
+      "screen_diff": 0,
+      "ix_diff": 0,
+      "iy_diff": 0,
+      "reg_diff": 0,
+      "reads": 423,
+      "writes": 40,
+      "screen_writes": 17,
+      "letter": "o",
+      "pc": "c680",
+      "sp": "ffe2",
+      "paging": "06"
+    },
+    {
+      "steps": 171,
+      "native_steps": 171,
+      "screen_diff": 0,
+      "ix_diff": 0,
+      "iy_diff": 0,
+      "reg_diff": 0,
+      "reads": 287,
+      "writes": 16,
+      "screen_writes": 9,
+      "letter": "p",
+      "pc": "c680",
+      "sp": "ffe2",
+      "paging": "06"
+    },
+    {
+      "steps": 153,
+      "native_steps": 153,
+      "screen_diff": 0,
+      "ix_diff": 0,
+      "iy_diff": 0,
+      "reg_diff": 0,
+      "reads": 267,
+      "writes": 16,
+      "screen_writes": 9,
+      "letter": "y",
+      "pc": "c680",
+      "sp": "ffe2",
+      "paging": "06"
+    }
+  ],
+  "font": {
+    "rom_bank": 4,
+    "source_start": 1395,
+    "source_end_exclusive": 2435,
+    "decoder_start": 2863,
+    "decoded_bytes": 2048,
+    "decoded_sha256": "617a3b8afcb3349d01184bdbc6731de31c1d68280ba2e2c85a259f39d841809c",
+    "live_font_sha256": "617a3b8afcb3349d01184bdbc6731de31c1d68280ba2e2c85a259f39d841809c",
+    "mismatch_bytes": 0
+  },
+  "input_sha256": {
+    "../stage25/private/ProfRomZS256_v4n.rom": "307e1099f34a8ad32bb21dc396d03070e7f2b4b67dbb7c9d24b91801992c6d45",
+    "../stage11/target.rom": "5fb12872060f5caddfeeaf826f1d7842d8b6ffcfc825854165673b337f9dbc93",
+    "../../project_sources/01-Pentagon1024zp_CE_MX29F004T.BIN": "96609d723d3518bbaa79267a568599c886ff96692042c0711dc8f55532b2fc97",
+    "../stage11/boot.hdi": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "native/temp.hdi": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137"
+  },
+  "successful_emulator_processes": 2,
+  "initial_observer_compile_failures": 1,
+  "production_rom_modified": false
+}

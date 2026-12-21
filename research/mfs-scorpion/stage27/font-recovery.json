@@ -1,0 +1,10 @@
+{
+  "rom_bank": 4,
+  "source_start": 1395,
+  "source_end_exclusive": 2435,
+  "decoder_start": 2863,
+  "decoded_bytes": 2048,
+  "decoded_sha256": "617a3b8afcb3349d01184bdbc6731de31c1d68280ba2e2c85a259f39d841809c",
+  "live_font_sha256": "617a3b8afcb3349d01184bdbc6731de31c1d68280ba2e2c85a259f39d841809c",
+  "mismatch_bytes": 0
+}
