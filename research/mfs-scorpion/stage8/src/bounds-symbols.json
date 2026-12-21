@@ -1,0 +1,21 @@
+{
+  "guard_init": 5221,
+  "init_keep": 5262,
+  "init_keep_fail": 5279,
+  "guard_read": 5287,
+  "guard_write": 5294,
+  "validate_profile": 5301,
+  "profile_bad_pop": 5370,
+  "reject": 5371,
+  "check_request": 5375,
+  "count_bad": 5413,
+  "config_bad": 5419,
+  "count_good": 5426,
+  "validate_active": 5431,
+  "profile_hs": 5467,
+  "profile_bpc": 5469,
+  "profile_devices": 5471,
+  "pending_device": 5503,
+  "active_device": 5504,
+  "checked_limit": 5505
+}

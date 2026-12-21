@@ -1,0 +1,30 @@
+{
+  "rom_sha256": "5fb12872060f5caddfeeaf826f1d7842d8b6ffcfc825854165673b337f9dbc93",
+  "physical_bank": 2,
+  "table_cpu_address": "2744",
+  "entries": [
+    [
+      0,
+      "2831"
+    ],
+    [
+      1,
+      "2816"
+    ],
+    [
+      2,
+      "286C"
+    ],
+    [
+      3,
+      "2885"
+    ],
+    [
+      4,
+      "1B47"
+    ]
+  ],
+  "calculator_text_cpu_address": "2778",
+  "calculator_target_static": "2885",
+  "runtime_hook_verified": false
+}

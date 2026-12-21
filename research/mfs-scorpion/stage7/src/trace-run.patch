@@ -1,0 +1,33 @@
+--- ../stage2/headless/run.c	2026-12-20 00:00:56.352140003 +0300
++++ trace-run.c	2026-12-20 16:15:40.815883304 +0300
+@@ -43,6 +43,20 @@
+         if(c->dif->fdc->flp!=c->dif->fdc->flop[d] || c->dif->fdc->side!=side) fdd_select_errors++;
+     }
+ }
++/* lab07 observation only. */
++static cbHwIwr saved_sc_out;
++static cbHwIrd saved_sc_in;
++static unsigned long count_in[256],count_out[256];
++static int relevant(int p) {int v=p&255;return v==0x10||v==0x11||v==0x30||v==0x50||v==0x70||v==0x90||v==0xb0||v==0xd0||v==0xf0;}
++static void sc_io_out(Computer *c,int port,int val){
++    int pc=cpu_get_pc(c->cpu);xAdr a=mem_get_xadr(c->mem,pc);
++    if(relevant(port))count_out[port&255]++;
++    if((port&255)==0xf0 || port==0x1ffd || port==0x7ffd)
++      fprintf(stderr,"IO OUT %04x=%02x PC=%04x MEM=%d BANK=%d SP=%04x P1=%02x P7=%02x DOS=%d BDI=%d\n",port,val,pc,a.type,a.abs/16384,cpu_get_sp(c->cpu),c->p1FFD,c->p7FFD,c->flgDOS,c->flgBDI);
++    saved_sc_out(c,port,val);
++}
++static int sc_io_in(Computer *c,int port){if(relevant(port))count_in[port&255]++;return saved_sc_in(c,port);}
++static void sc_io_summary(void){for(int i=0;i<256;i++)if(count_in[i]||count_out[i])fprintf(stderr,"IO count low=%02x IN=%lu OUT=%lu\n",i,count_in[i],count_out[i]);}
+ static int croc_run(int argc,char**argv) {
+     // croc ROM512 slot instructions screen.ppm [disk.img] [compat=0/1]
+     if(argc<6) return 2;
+@@ -167,6 +181,9 @@
+         compDestroy(c);return 0;
+     }
+     compReset(c,getenv("SCORP_RESET")?atoi(getenv("SCORP_RESET")):RES_128);
++    HardWare sc_saved=*c->hw;
++    if(getenv("SC_IO_TRACE")){saved_sc_out=sc_saved.out;saved_sc_in=sc_saved.in;sc_saved.out=sc_io_out;sc_saved.in=sc_io_in;c->hw=&sc_saved;atexit(sc_io_summary);}
++
+     comp_kbd_release(c);
+     if(getenv("CROC_FDD_TRACE")){original_hw_out=c->hw->out;c->hw->out=trace_fdd_out;}
+     if(getenv("CROC_INT_TRACE")){original_video_irq=c->vid->xirq;c->vid->xirq=trace_video_irq;}

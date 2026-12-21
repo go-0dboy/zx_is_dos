@@ -1,0 +1,92 @@
+{
+  "tests/browse_boot/key04-e.png": [
+    "MFS PARTITIONS PAGE 00",
+    "# TY NAME   START    SECTORS",
+    "1 04 pad    00000022 000003DE",
+    "2 83 system 00000400 00007E00",
+    "3 01 games  00008200 00000A04",
+    "1-4 OPEN N/P PAGE R/0 BACK Q",
+    "READ ONLY HEX LBA / 512B COUNT",
+    ""
+  ],
+  "tests/browse_boot/key05-3.png": [
+    "TRD COLLECTION PAGE 00",
+    "# TY NAME   START    SECTORS",
+    "1 01 Disk01 00008202 00000501",
+    "2 01 Disk02 00008703 00000501",
+    "1-4 OPEN N/P PAGE R/0 BACK Q",
+    "READ ONLY HEX LBA / 512B COUNT",
+    "",
+    ""
+  ],
+  "tests/last_slot/key05-p.png": [
+    "MFS PARTITIONS PAGE 0F",
+    "# TY NAME   START    SECTORS",
+    "3 01 games  00008200 00000A04",
+    "1-4 OPEN N/P PAGE R/0 BACK Q",
+    "READ ONLY HEX LBA / 512B COUNT",
+    "",
+    "",
+    ""
+  ],
+  "tests/last_slot/key06-4.png": [
+    "MFS PARTITIONS PAGE 0F",
+    "# TY NAME   START    SECTORS",
+    "3 01 games  00008200 00000A04",
+    "1-4 OPEN N/P PAGE R/0 BACK Q",
+    "READ ONLY HEX LBA / 512B COUNT",
+    "",
+    "",
+    ""
+  ],
+  "tests/last_slot/key07-3.png": [
+    "TRD COLLECTION PAGE 00",
+    "# TY NAME   START    SECTORS",
+    "1 01 Disk01 00008202 00000501",
+    "2 01 Disk02 00008703 00000501",
+    "1-4 OPEN N/P PAGE R/0 BACK Q",
+    "READ ONLY HEX LBA / 512B COUNT",
+    "",
+    ""
+  ],
+  "tests/last_slot/key08-n.png": [
+    "TRD COLLECTION PAGE 01",
+    "# TY NAME   START    SECTORS",
+    "1-4 OPEN N/P PAGE R/0 BACK Q",
+    "READ ONLY HEX LBA / 512B COUNT",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "tests/bad_child/key05-3.png": [
+    "MFS READ ERROR: E6",
+    "Q EXIT",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "tests/bad_mbr/key04-e.png": [
+    "MFS READ ERROR: E2",
+    "Q EXIT",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "tests/no_disk/key04-e.png": [
+    "MFS READ ERROR: E1",
+    "Q EXIT",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "preflight": {
+    "status": "a6",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": false,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "injection": {},
+    "changes": []
+  },
+  "fat32_adjacent": {
+    "status": "a6",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": false,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "a1ea940a1106dab9c02e0e45fb582e393137c7e9c2c531477b1697e0d21d8a52",
+    "after_sha256": "a1ea940a1106dab9c02e0e45fb582e393137c7e9c2c531477b1697e0d21d8a52",
+    "injection": {},
+    "changes": [
+      [
+        974,
+        "000001000c00010020a00700e0070000"
+      ]
+    ]
+  },
+  "bad_mbr": {
+    "status": "e2",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "b80497ba4cb2b31b7c6ecd68165be8bbe1fbeade335867c243388474f952921f",
+    "after_sha256": "b80497ba4cb2b31b7c6ecd68165be8bbe1fbeade335867c243388474f952921f",
+    "injection": {},
+    "changes": [
+      [
+        1022,
+        "0000"
+      ]
+    ]
+  },
+  "mbr_overlap": {
+    "status": "e4",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "70c759174fc43d0899754ec9461754a59269783d7a71df8b0da81a0c7b05ef6e",
+    "after_sha256": "70c759174fc43d0899754ec9461754a59269783d7a71df8b0da81a0c7b05ef6e",
+    "injection": {},
+    "changes": [
+      [
+        974,
+        "000001000c000100f49f070032000000"
+      ]
+    ]
+  },
+  "mbr_duplicate": {
+    "status": "e2",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "5b51e6ef0fb0a4685a94bdbd59405234b876b85a9b62a57bbdc0fa3789acb4b4",
+    "after_sha256": "5b51e6ef0fb0a4685a94bdbd59405234b876b85a9b62a57bbdc0fa3789acb4b4",
+    "injection": {},
+    "changes": [
+      [
+        974,
+        "000001005300010020a0070010000000"
+      ]
+    ]
+  },
+  "mbr_unknown": {
+    "status": "e2",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "90211e83cfc85de2e1eb3805a410a21921fd3d0a80685c91cc25849e46b00fa5",
+    "after_sha256": "90211e83cfc85de2e1eb3805a410a21921fd3d0a80685c91cc25849e46b00fa5",
+    "injection": {},
+    "changes": [
+      [
+        974,
+        "000001008300010020a0070010000000"
+      ]
+    ]
+  },
+  "local_overlap": {
+    "status": "e4",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "d0a1d2a9a31308e4e8f26cf2dcb9503ac1bf70f2a21e9809cedd122dfb2607e6",
+    "after_sha256": "d0a1d2a9a31308e4e8f26cf2dcb9503ac1bf70f2a21e9809cedd122dfb2607e6",
+    "injection": {},
+    "changes": [
+      [
+        16929,
+        "ff810000"
+      ]
+    ]
+  },
+  "local_unsorted": {
+    "status": "e4",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "0b54f19d333e5a3619ba580162953050a37e8e20ca76512adc723578479798a7",
+    "after_sha256": "0b54f19d333e5a3619ba580162953050a37e8e20ca76512adc723578479798a7",
+    "injection": {},
+    "changes": [
+      [
+        16896,
+        "830004000000007e000073797374656d042200000000de030000706164202020"
+      ]
+    ]
+  },
+  "local_unknown": {
+    "status": "e4",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "12bfc00b18eb4c5fd357d5c7099c374696fdb34d8316404c2b10bf1aa1139514",
+    "after_sha256": "12bfc00b18eb4c5fd357d5c7099c374696fdb34d8316404c2b10bf1aa1139514",
+    "injection": {},
+    "changes": [
+      [
+        16912,
+        "77"
+      ]
+    ]
+  },
+  "local_overflow": {
+    "status": "e4",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "3051da1ccc67f0a1d0088f8ac9045ff0a215c28a734ba589694f4189afbf3714",
+    "after_sha256": "3051da1ccc67f0a1d0088f8ac9045ff0a215c28a734ba589694f4189afbf3714",
+    "injection": {},
+    "changes": [
+      [
+        16929,
+        "f0ffffff"
+      ],
+      [
+        16934,
+        "00010000"
+      ]
+    ]
+  },
+  "child_overlap": {
+    "status": "e4",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "e6e5a02b37082963c2767e811db060700b80ea7793e7ab62060ff47f31c99093",
+    "after_sha256": "e6e5a02b37082963c2767e811db060700b80ea7793e7ab62060ff47f31c99093",
+    "injection": {},
+    "changes": [
+      [
+        17039889,
+        "02870000"
+      ]
+    ]
+  },
+  "child_bad_length": {
+    "status": "e4",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "f619977bf319f39073b017eda82af10e8d8a73cf76b9f467d54dc9fba26ab899",
+    "after_sha256": "f619977bf319f39073b017eda82af10e8d8a73cf76b9f467d54dc9fba26ab899",
+    "injection": {},
+    "changes": [
+      [
+        17039878,
+        "00050000"
+      ]
+    ]
+  },
+  "child_bad_marker": {
+    "status": "e6",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "46f2826c881b2cf8e636e5903b9d46caa3954b02cd0604936e3b1b043dae5045",
+    "after_sha256": "46f2826c881b2cf8e636e5903b9d46caa3954b02cd0604936e3b1b043dae5045",
+    "injection": {},
+    "changes": [
+      [
+        17040892,
+        "0000"
+      ]
+    ]
+  },
+  "header_unknown": {
+    "status": "eb",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "4c16eb36684b7d8f8245039ce508b7297abb93134b6e5a27b1ac53b44465db8c",
+    "after_sha256": "4c16eb36684b7d8f8245039ce508b7297abb93134b6e5a27b1ac53b44465db8c",
+    "injection": {},
+    "changes": [
+      [
+        17040896,
+        "01"
+      ]
+    ]
+  },
+  "invalid_slot": {
+    "status": "ea",
+    "collection_slot": 63,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "injection": {},
+    "changes": []
+  },
+  "not_collection": {
+    "status": "ea",
+    "collection_slot": 1,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "injection": {},
+    "changes": []
+  },
+  "empty_disk": {
+    "status": "ea",
+    "collection_slot": 2,
+    "disk_slot": 2,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "injection": {},
+    "changes": []
+  },
+  "bad_source_geometry": {
+    "status": "e7",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "injection": {
+      "BAD_SOURCE": "1"
+    },
+    "changes": []
+  },
+  "missing_source": {
+    "status": "HOST_GUARD",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 0,
+    "verified": 0,
+    "committed": 0,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "injection": {
+      "NO_SOURCE": "1"
+    },
+    "changes": []
+  },
+  "write_error": {
+    "status": "e8",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 9,
+    "verified": 8,
+    "committed": 8,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "34a8095c3cd61ede7deb1b583dd908ffb52b7155c252eead166a1f068ce30a57",
+    "injection": {
+      "FAIL_WRITE": "9"
+    },
+    "changes": []
+  },
+  "verify_error": {
+    "status": "e9",
+    "collection_slot": 2,
+    "disk_slot": 0,
+    "confirmed": true,
+    "writes": 2,
+    "verified": 1,
+    "committed": 2,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "56ce4504afd41efd3eba0dca3ea366de089fd5eee3bde877ca0de70842ea2aaa",
+    "injection": {
+      "FAIL_READBACK": "2"
+    },
+    "changes": []
+  },
+  "disk02_selected": {
+    "status": "e8",
+    "collection_slot": 2,
+    "disk_slot": 1,
+    "confirmed": true,
+    "writes": 2,
+    "verified": 1,
+    "committed": 1,
+    "watchdog": 0,
+    "before_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after_sha256": "177c60942fc38e4efbb8f77202821a7d08bf39f1b1c47afefd7fc8fb2c411aae",
+    "injection": {
+      "FAIL_WRITE": "2",
+      "BOUND_LO": "34564"
+    },
+    "changes": []
+  }
+}

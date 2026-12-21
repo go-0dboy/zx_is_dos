@@ -1,0 +1,113 @@
+{
+  "sha256": {
+    "readback-test.hdi": "fbceb316a4a8dcbf4e84e4cb1bff7e465d9488083bdb3410d05c5a01a611b4cc",
+    "01-Pentagon1024zp_CE_MX29F004T.BIN": "96609d723d3518bbaa79267a568599c886ff96692042c0711dc8f55532b2fc97",
+    "target.rom": "5fb12872060f5caddfeeaf826f1d7842d8b6ffcfc825854165673b337f9dbc93",
+    "unaligned-format.hdi": "f9d1ae28e97f0ebd0d50125d3b8492a358cd4e36bc94d07f2a4e4ffa21e29888",
+    "trace-format.hdi": "f9d1ae28e97f0ebd0d50125d3b8492a358cd4e36bc94d07f2a4e4ffa21e29888",
+    "actual-file.hdi": "b8747b224f7cf81304e7ce08d0fa8221951c0116ec85fbecae4a792e2e812ce6",
+    "actual-readback.hdi": "b785d53e35c09e61003802827d19e709a6a205303063edc0f3dbe645e9aabb8e",
+    "seeded-copy.hdi": "9eefde042c519c8d5df75f1e76a9cd6a5b95c8989569be8633ca5879c37d7a1f",
+    "mfs-lba.blk": "b157fc3f541ce884cdcb3a1de36d75d1b8d4f8576acd6746304d19bd49b5012e",
+    "mfs-lba-maint.blk": "3e49866f2c29aede9a692553d2013b454b48ec59ebe001f2402fd3941a6ffb44",
+    "normal.DSK": "e593eace71381ccbe50ef6f563656ea280b03e7972f073648edacb31f2da3225",
+    "maint.DSK": "0a59cf8b64db1c7be99dcd30b141d7f678ad560b2f7e9df971919c205fb586cf",
+    "manager.bin": "0a5258cbaaae5c668468fc73a46950c08908817ba156838cfe45a1ed471f2774"
+  },
+  "diff": {
+    "unaligned-format.hdi": [
+      38408,
+      38409
+    ],
+    "trace-format.hdi": [],
+    "actual-file.hdi": [
+      38408,
+      38409,
+      38411,
+      38412,
+      38413
+    ],
+    "actual-readback.hdi": [
+      38408,
+      38409,
+      38413,
+      38414,
+      38415
+    ],
+    "seeded-copy.hdi": [
+      38408,
+      38409,
+      38415,
+      38416,
+      38417
+    ]
+  },
+  "files": {
+    "actual-file.hdi:readme  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "726561646d652020747874430000370300070000000000000000c77b04002d27"
+    },
+    "actual-readback.hdi:readme  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "726561646d652020747874430000370300070000000000000000c77b04002d27"
+    },
+    "actual-readback.hdi:verify  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "76657269667920207478744300003703000b0000000000000000c77b04002d27"
+    },
+    "seeded-copy.hdi:readme  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "726561646d652020747874430000370300070000000000000000c77b04002d27"
+    },
+    "seeded-copy.hdi:verify  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "76657269667920207478744300003703000b0000000000000000c77b04002d27"
+    },
+    "seeded-copy.hdi:new     txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "6e657720202020207478744300003703000f0000000000000000c77b04002d27"
+    }
+  },
+  "traces": {
+    "unaligned-format.log": {
+      "writes": 46,
+      "distinct_written": 21,
+      "changed_sectors": 2
+    },
+    "trace-format.log": {
+      "writes": 46,
+      "distinct_written": 21,
+      "changed_sectors": 0
+    },
+    "actual-file.log": {
+      "writes": 6,
+      "distinct_written": 5,
+      "changed_sectors": 5
+    },
+    "actual-readback.log": {
+      "writes": 6,
+      "distinct_written": 5,
+      "changed_sectors": 5
+    },
+    "seeded-copy.log": {
+      "writes": 6,
+      "distinct_written": 5,
+      "changed_sectors": 5
+    }
+  },
+  "assertions": [
+    "normal-final.hdi exact base after tests",
+    "maintenance-native.hdi exact base after tests",
+    "kernel-normal.hdi exact base after tests",
+    "native seeded image matches reconstructed fixture",
+    "4 read-only manager API tests passed",
+    "original HDD boot kernel exact, no ATA writes; DEV completion unproven",
+    "SV failed without any disk delta"
+  ]
+}

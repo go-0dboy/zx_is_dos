@@ -1,0 +1,31 @@
+--- a/src/libxpeccy/hardware/hardware.c
++++ b/src/libxpeccy/hardware/hardware.c
+@@ -13,6 +13,7 @@
+ extern HardWare alf_hw_core;
+ extern HardWare pnt_hw_core;
+ extern HardWare p1m_hw_core;
++extern HardWare croc_hw_core;
+ extern HardWare sco_hw_core;
+ extern HardWare atm_hw_core;
+ extern HardWare prf_hw_core;
+@@ -38,6 +39,7 @@
+ 	{HW_ALF, &alf_hw_core},
+ 	{HW_PENT, &pnt_hw_core},
+ 	{HW_P1024, &p1m_hw_core},
++	{HW_CROCODILE, &croc_hw_core},
+ 	{HW_SCORP, &sco_hw_core},
+ 	{HW_ATM2, &atm_hw_core},
+ 	{HW_PROFI, &prf_hw_core},
+--- a/src/libxpeccy/hardware/hardware.h
++++ b/src/libxpeccy/hardware/hardware.h
+@@ -33,7 +33,8 @@
+ 	HW_BK0011M,	// BK0011m
+ 	HW_SPCLST,	// PC Specialist
+ 	HW_IBM_PC,	// IBM PC AT/XT
+-	HW_PC9801	// NEC PC 9801
++	HW_PC9801,	// NEC PC 9801
++	HW_CROCODILE
+ };
+ 
+ // hw group
+

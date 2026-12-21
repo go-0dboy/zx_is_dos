@@ -1,0 +1,42 @@
+{
+  "payload": 1513,
+  "packed": 1266,
+  "loader": 66,
+  "chunks": [
+    709,
+    557
+  ],
+  "remaining": 332,
+  "patched_sha256": "c3a2576321e2af2ec9c6efcaa8abfd4a19731d968a8d6da127f5dbb1cd38f292",
+  "modified_bytes": 1365,
+  "regions": [
+    {
+      "bank": 2,
+      "address": "0x2885",
+      "bytes": 25
+    },
+    {
+      "bank": 2,
+      "address": "0x2778",
+      "bytes": 10
+    },
+    {
+      "bank": 1,
+      "address": "0x3d88",
+      "bytes": 3
+    },
+    {
+      "bank": 1,
+      "address": "0xaf7",
+      "bytes": 775
+    },
+    {
+      "bank": 1,
+      "address": "0x38b9",
+      "bytes": 557
+    }
+  ],
+  "extended": false,
+  "loader_addr": "0xaf7",
+  "stream_capacity": 1598
+}

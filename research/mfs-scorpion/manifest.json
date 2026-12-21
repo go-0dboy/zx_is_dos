@@ -1,0 +1,167 @@
+{
+  "stages": [
+    {
+      "stage": 1,
+      "archive": "stage1/MFS-Scorpion-Lab-01.zip",
+      "size_bytes": 18911,
+      "sha256": "c7ca90f5296448a6f62d94db7ba45d6ea79d57124dd30ab59334eab7d26a229c",
+      "git_blob_sha": "9ec644703c483ef434955815fab5509c0a0ccd47",
+      "source_files": 5
+    },
+    {
+      "stage": 2,
+      "archive": "stage2/MFS-Scorpion-Lab-02.zip",
+      "size_bytes": 282783,
+      "sha256": "d3e0d7e1285faece672db372f36395d4934199261293fb7b02e87da431697750",
+      "git_blob_sha": "1b571f1bcca0fc7f87d7e4f9aaa094038890416f",
+      "source_files": 6
+    },
+    {
+      "stage": 3,
+      "archive": "stage3/MFS-Scorpion-Lab-03.zip",
+      "size_bytes": 104995,
+      "sha256": "c689289248fe11e34eddaeb0f074b943df06e2af166df8bbd03d9a9baf53c9e0",
+      "git_blob_sha": "2465fbb3fcedc12fd63b550055b248f271e04e99",
+      "source_files": 6
+    },
+    {
+      "stage": 4,
+      "archive": "stage4/MFS-Scorpion-Lab-04.zip",
+      "size_bytes": 92541,
+      "sha256": "86be409a2e9f8a4e7dfe1fa41bda8223b75218867c21f524a2333a31aa5008ea",
+      "git_blob_sha": "8320d1f36a1ce97ab84da56e307d4842c705c0d8",
+      "source_files": 14
+    },
+    {
+      "stage": 5,
+      "archive": "stage5/MFS-Scorpion-Lab-05.zip",
+      "size_bytes": 99402,
+      "sha256": "b9f56c90d94ea6040f10b7d3d11e399035e3bbdb70f8af16accacb4d70d8a6b5",
+      "git_blob_sha": "4d7b55b57474a0af9116ff3d071faf482902b9c0",
+      "source_files": 16
+    },
+    {
+      "stage": 6,
+      "archive": "stage6/MFS-Scorpion-Lab-06.zip",
+      "size_bytes": 233696,
+      "sha256": "7eca62af5d614b716c7a6bda93d5a8a323d1f4e774290eb412b575be594af811",
+      "git_blob_sha": "f1e699fdc8166378460660be539c959d8a4523ab",
+      "source_files": 2
+    },
+    {
+      "stage": 7,
+      "archive": "stage7/MFS-Scorpion-Lab-07.zip",
+      "size_bytes": 2322871,
+      "sha256": "278c8f71fa36fe71a22b7c4aa4a74d364866b9cb47c6bf391bba0d9fbef59fcb",
+      "git_blob_sha": "a651d62b3fd6186bf2c0d9ab1b4d3e5a0ec54f25",
+      "source_files": 5
+    },
+    {
+      "stage": 8,
+      "archive": "stage8/MFS-Scorpion-Lab-08.zip",
+      "size_bytes": 713570,
+      "sha256": "9b91882cc4f508491e07eca2d83673679a253fa2f4e9d3a1e32fd7169f607fff",
+      "git_blob_sha": "3c1216bff37fa158ec8b9a07fcd5ad9a29653fae",
+      "source_files": 16
+    },
+    {
+      "stage": 9,
+      "archive": "stage9/MFS-Scorpion-Lab-09.zip",
+      "size_bytes": 1122254,
+      "sha256": "33dce77529c4e8dd715a710afb768bedc73f91ae1e878007292cd1df544bc9b8",
+      "git_blob_sha": "140a6ca246c42d75d815b9d576ea9a998b456efd",
+      "source_files": 10
+    },
+    {
+      "stage": 10,
+      "archive": "stage10/MFS-Scorpion-Lab-10.zip",
+      "size_bytes": 63816,
+      "sha256": "26d6a2f60e2478a04c0a9d5abc0ba7c84af6d33ea4b9d86cffecac4316caab57",
+      "git_blob_sha": "8de6f5a4af18cea0eb0d5b27889124fd793fd80f",
+      "source_files": 15
+    },
+    {
+      "stage": 11,
+      "archive": "stage11/MFS-Scorpion-Lab-11.zip",
+      "size_bytes": 158111,
+      "sha256": "a7e0682de357f4304be22677c42eeaea3bc01f575e0a9df9409090489dfb0b44",
+      "git_blob_sha": "7ae4dd6a638d1847ad378678faeed1a2781463ef",
+      "source_files": 15
+    },
+    {
+      "stage": 12,
+      "archive": "stage12/MFS-Scorpion-Lab-12.zip",
+      "size_bytes": 282450,
+      "sha256": "337644a82aa62968303f64190ab8ca1a0e8704d8e8b45eece9742fcda2a1499f",
+      "git_blob_sha": "2e31a374c214bc73fd9218132f0bcce7662bcb67",
+      "source_files": 24
+    },
+    {
+      "stage": 13,
+      "archive": "stage13/MFS-Scorpion-Lab-13.zip",
+      "size_bytes": 2023574,
+      "sha256": "9e0baa992c9bd26ea35dc8f5d0e5b00dc4c6399a4c2d741aa0396fcad1a96204",
+      "git_blob_sha": "be5e41f0543762f16241b2b5126662327ab9a7b7",
+      "source_files": 17
+    },
+    {
+      "stage": 14,
+      "archive": "stage14/MFS-Scorpion-Lab-14.zip",
+      "size_bytes": 2008515,
+      "sha256": "864bcca240a95fdcc4f7303c90340bb51aa71450fdd7e10a22c857c81840bac4",
+      "git_blob_sha": "3a69fdc1195c97bafa4efaf2a65207c4f6dc72d9",
+      "source_files": 19
+    },
+    {
+      "stage": 15,
+      "archive": "stage15/MFS-Scorpion-Lab-15.zip",
+      "size_bytes": 1347621,
+      "sha256": "65a4c2b4da0a0785b87bcbe8f816a684586f97538b1769fc63ea6e87f46349a0",
+      "git_blob_sha": "b17faa8af3cdaedd4355e4aa193f6af18d6697e7",
+      "source_files": 18
+    },
+    {
+      "stage": 16,
+      "archive": "stage16/MFS-Scorpion-Lab-16.zip",
+      "size_bytes": 157754,
+      "sha256": "5f7f1457914bf7046c993c642eb02fc157db6e2cacd0b7df9a224a7b456feed7",
+      "git_blob_sha": "b41bb387cdded63d1bf43230e307b4a6c0a4f6cb",
+      "source_files": 17
+    },
+    {
+      "stage": 17,
+      "archive": "stage17/MFS-Scorpion-Lab-17.zip",
+      "size_bytes": 130247,
+      "sha256": "1ac2a86d46936e5d1695c40a3c04a7791256dddee19030e2b5af5b6a3c0af33f",
+      "git_blob_sha": "917d921b1f412de96f2243aca3917590caba964c",
+      "source_files": 24
+    },
+    {
+      "stage": 18,
+      "archive": "stage18/MFS-Scorpion-Lab-18.zip",
+      "size_bytes": 137491,
+      "sha256": "2779d87256eefe803b30024f5a90d94d68795045be9de3f1e654440f542d7169",
+      "git_blob_sha": "8be3ba06a0c6bd465df37cd949d91b0e34282266",
+      "source_files": 30
+    },
+    {
+      "stage": 19,
+      "archive": "stage19/MFS-Scorpion-Lab-19.zip",
+      "size_bytes": 310833,
+      "sha256": "455e5c5c5cd5fc501af2f99f9a9df025b34f1e7de5febfbb5f7a557769d986c2",
+      "git_blob_sha": "06e220bd832ff1e89b4c107aeb583580cd23f815",
+      "source_files": 9
+    },
+    {
+      "stage": 20,
+      "archive": "stage20/MFS-Scorpion-Lab-20.zip",
+      "size_bytes": 545141,
+      "sha256": "3e499ca138ea40a96ee4f8ca27bc3353fe4cc5498415f4e13dccbbfd49223ee5",
+      "git_blob_sha": "b077fce42629b571a4b12aa60860574d5d42b938",
+      "source_files": 11
+    }
+  ],
+  "archive_count": 20,
+  "total_archive_bytes": 12156576,
+  "total_source_files": 279
+}

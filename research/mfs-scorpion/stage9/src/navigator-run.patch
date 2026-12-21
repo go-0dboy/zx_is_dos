@@ -1,0 +1,27 @@
+--- stage7/trace-run.c
++++ navigator-run.c
+@@ -168,11 +168,16 @@
+        c->ide->master->type=IDE_ATA; c->ide->master->hasLBA=1;
+        ideSetImage(c->ide,IDE_MASTER,argv[6]); if(!c->ide->master->file)return 5;
+     }
++    if(getenv("SCORP_SLAVE")){
++       c->ide->slave->type=IDE_ATA;c->ide->slave->hasLBA=1;
++       ideSetImage(c->ide,IDE_SLAVE,getenv("SCORP_SLAVE"));if(!c->ide->slave->file)return 5;
++    }
+     for (int d=0; d<4; d++) {
+         char var[16]; snprintf(var,sizeof(var),"CROC_TRD%d",d);
+         const char *file=getenv(var);
+         if(file && loadTRD(c,file,d)!=ERR_OK) {fprintf(stderr,"Cannot load floppy %d: %s\n",d,file);return 6;}
+     }
++    if(getenv("CROC_TRD0"))c->dif->fdc->flop[0]->protect=1;
+     load(argv[2],c->mem->romData,MEM_256K);
+     if(getenv("SCORP_DISASM")){int bk=atoi(getenv("SCORP_DISASM"));int start=strtol(argv[4],NULL,16),end=strtol(argv[5],NULL,16);unsigned char *r=c->mem->romData+bk*16384;for(int adr=start;adr<end;){char buf[128];xMnem m=cpuDisasm(c->cpu,adr,buf,disasm_read,r);printf("%02d:%04x %s\n",bk,adr,buf);adr+=m.len>0?m.len:1;}return 0;}
+     if(getenv("CROC_DISASM")){
+@@ -224,6 +229,7 @@
+         for(;;) {int next=*q?*q++:(getenv("SCORP_INTERACTIVE")?getchar():EOF);if(next==EOF||next=='#')break; keybuf[0]=next;const char *k=keybuf;
+             int row=0, mask=0;
+             for(int r=0;r<8;r++){const char *p=strchr(rows[r],*k);if(p){row=r;mask=1<<(p-rows[r]);break;}}
++            if(*k=='R'||*k=='W'){row=5;mask=*k=='R'?8:2;c->keyb->map[0]&=~2;}
+             if(*k=='v' || *k=='^' || *k=='B'){row=3;mask=(*k=='B')?1:((*k=='v')?16:8);c->keyb->map[7]&=~1;}
+             if(*k=='~'){
+                 memWr(c->mem,0x8000,0xc3);memWr(c->mem,0x8001,0);memWr(c->mem,0x8002,0x80);cpu_set_pc(c->cpu,0x8000);c->flgNMIRQ=1;compExec(c);c->flgNMIRQ=0;

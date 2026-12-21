@@ -1,0 +1,71 @@
+--- a/Xpeccy-0.6.20260820/src/libxpeccy/hdd.c
++++ b/Xpeccy-0.6.20260820/src/libxpeccy/hdd.c
+@@ -124,6 +124,7 @@
+ void ataReadSector(ATADev* dev) {
+ 	long nps;
+ 	ataSetLBA(dev);
++ fprintf(stderr,"ATA Read LBA=%d max=%d mode=%s\n",dev->lba,dev->maxlba,(dev->reg.head&HDF_LBA)?"LBA":"CHS");
+ 	if (dev->lba >= dev->maxlba) {					// sector not found
+ 		dev->reg.state |= HDF_ERR;
+ 		dev->reg.err |= (HDF_ABRT | HDF_IDNF);
+@@ -140,6 +141,7 @@
+ 
+ void ataWriteSector(ATADev* dev) {
+ 	ataSetLBA(dev);
++ fprintf(stderr,"ATA Write LBA=%d max=%d mode=%s\n",dev->lba,dev->maxlba,(dev->reg.head&HDF_LBA)?"LBA":"CHS");
+ 	if (dev->lba >= dev->maxlba) {			// sector not found
+ 		dev->reg.state |= HDF_ERR;
+ 		dev->reg.err |= (HDF_ABRT | HDF_IDNF);
+@@ -158,6 +160,7 @@
+ }
+ 
+ void ataExec(ATADev* dev, unsigned char cm) {
++ fprintf(stderr,"ATA cmd=%02x head=%02x cyl=%04x sec=%02x count=%02x type=%d\n",cm,dev->reg.head,dev->reg.cyl,dev->reg.sec,dev->reg.count,dev->type);
+ 	dev->reg.state = HDF_DRDY | HDF_DSC;
+ 	dev->reg.err = 0x00;
+ 	switch (dev->type) {
+@@ -718,6 +721,7 @@
+ 
+ ataAddr ide_smuc_decode(int port, int dosen, int wr) {
+ 	ataAddr res;
++ if ((port & 0x18a3)==0x18a2 && port!=0xf8be && port!=0xd8be) fprintf(stderr,"SMUC %s port=%04x dosen=%d\n",wr?"OUT":"IN",port,dosen);
+ 	res.iorq = (((port & 0x18a3) == 0x18a2) && dosen) ? 1 : 0;
+ 	res.hdd = ((port & 0xf8ff) == 0xf8be) ? 1 : 0;
+ 	if (port == 0xd8be) {
+--- a/Xpeccy-0.6.20260820/src/libxpeccy/hardware/scorpion.c
++++ b/Xpeccy-0.6.20260820/src/libxpeccy/hardware/scorpion.c
+@@ -1,4 +1,8 @@
+ #include "../spectrum.h"
++#include <stdio.h>
++#include <stdlib.h>
++static unsigned count[262144];
++static void save_cov(void){const char *name=getenv("SCORP_COV");if(!name)return;FILE*f=fopen(name,"w");if(!f)return;for(int i=0;i<262144;i++)if(count[i])fprintf(f,"%05x %u\n",i,count[i]);fclose(f);}
+ 
+ /*
+ ProfROM switch:
+@@ -66,7 +70,9 @@
+ 		comp->prt2 = ZSLays[(adr & 0x000c) >> 2][comp->prt2 & 3] & 0xff;
+ 		comp->hw->mapMem(comp);
+ 	}
+-	return stdMRd(comp,adr,m1);
++	int val=stdMRd(comp,adr,m1);
++ if(m1 && adr<0x4000 && getenv("SCORP_COV")){static int init=0;if(!init){atexit(save_cov);init=1;}xAdr a=mem_get_xadr(comp->mem,adr);if(a.type==MEM_ROM && a.abs>=0 && a.abs<262144)count[a.abs]++;}
++ return val;
+ }
+ 
+ // in
+@@ -124,12 +130,14 @@
+ };
+ 
+ void scoOut(Computer* comp, int port, int val) {
++ if ((port&255)==0xba||(port&255)==0xbe) fprintf(stderr,"SCORP OUT %04x %02x PC=%04x DOS=%d BDI=%d P1=%02x L=%d\n",port,val,cpu_get_pc(comp->cpu),comp->flgDOS,comp->flgBDI,comp->p1FFD,comp->prt2);
+ 	difOut(comp->dif, port, val, comp->flgBDI);
+ 	zx_dev_wr(comp, port, val);
+ 	hwOut(scrpPortMap, comp, port, val, 1);
+ }
+ 
+ int scoIn(Computer* comp, int port) {
++ if ((port&255)==0xba||(port&255)==0xbe) fprintf(stderr,"SCORP IN %04x PC=%04x DOS=%d BDI=%d P1=%02x L=%d\n",port,cpu_get_pc(comp->cpu),comp->flgDOS,comp->flgBDI,comp->p1FFD,comp->prt2);
+ 	int res = -1;
+ 	if (difIn(comp->dif, port, &res, comp->flgBDI)) return res;
+ 	if (zx_dev_rd(comp, port, &res)) return res;

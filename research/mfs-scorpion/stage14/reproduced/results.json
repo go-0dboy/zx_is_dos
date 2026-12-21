@@ -1,0 +1,22 @@
+{
+  "disk01": {
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "5edeb8a32e8d6c8e91ac723346730b46d0aed8050b8272725ecb755bfb179471",
+    "payload": "8063fea5405be4c8dcdd3bcc0c0bacc3d2158f357e6a4350ddb621f503ef4a2c",
+    "verified_sectors": 1280,
+    "range": [
+      33283,
+      34563
+    ]
+  },
+  "disk02": {
+    "before": "5edeb8a32e8d6c8e91ac723346730b46d0aed8050b8272725ecb755bfb179471",
+    "after": "beded5a7844d16afce418a45f440f2eef36a60c6a4711e2028a3c91fbb132e7e",
+    "payload": "8063fea5405be4c8dcdd3bcc0c0bacc3d2158f357e6a4350ddb621f503ef4a2c",
+    "verified_sectors": 1280,
+    "range": [
+      34564,
+      35844
+    ]
+  }
+}

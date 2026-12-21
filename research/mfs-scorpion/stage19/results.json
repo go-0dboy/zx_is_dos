@@ -1,0 +1,147 @@
+{
+  "cases": {
+    "menu": {
+      "screens": 12,
+      "rom2_distinct_read_bytes": 1503,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "fatall": {
+      "screens": 2,
+      "rom2_distinct_read_bytes": 1517,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "hdd": {
+      "screens": 5,
+      "rom2_distinct_read_bytes": 1534,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "no_hdd": {
+      "screens": 4,
+      "rom2_distinct_read_bytes": 1534,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "trdos": {
+      "screens": 4,
+      "rom2_distinct_read_bytes": 2098,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "basic48": {
+      "screens": 6,
+      "rom2_distinct_read_bytes": 1548,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "manager": {
+      "screens": 14,
+      "rom2_distinct_read_bytes": 1682,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "manager_then_boot": {
+      "screens": 13,
+      "rom2_distinct_read_bytes": 1686,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "manager_then_trdos": {
+      "screens": 8,
+      "rom2_distinct_read_bytes": 2150,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "manager_then_basic": {
+      "screens": 11,
+      "rom2_distinct_read_bytes": 1697,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    },
+    "fat32": {
+      "screens": 2,
+      "rom2_distinct_read_bytes": 1517,
+      "candidate_reads": 0,
+      "logs_identical": true,
+      "coverage_identical": true
+    }
+  },
+  "screens_identical": 81,
+  "bank2_union_read_distinct": 2236,
+  "unused_gaps_at_least_256": [
+    [
+      801,
+      1376,
+      576
+    ],
+    [
+      1452,
+      5894,
+      4443
+    ],
+    [
+      6366,
+      6896,
+      531
+    ],
+    [
+      6995,
+      7267,
+      273
+    ],
+    [
+      7303,
+      7967,
+      665
+    ],
+    [
+      8031,
+      8686,
+      656
+    ],
+    [
+      8983,
+      9590,
+      608
+    ],
+    [
+      10481,
+      11802,
+      1322
+    ],
+    [
+      11821,
+      13752,
+      1932
+    ],
+    [
+      14472,
+      14956,
+      485
+    ],
+    [
+      15397,
+      16313,
+      917
+    ]
+  ],
+  "candidate_rom2_range": [
+    1536,
+    5888
+  ],
+  "stored_bytes": 3517,
+  "test_filler_bytes": 835,
+  "direct_reference_candidates": 32
+}

@@ -1,0 +1,85 @@
+--- a/src/libxpeccy/hdd.c
++++ b/src/libxpeccy/hdd.c
+@@ -1,6 +1,14 @@
+ #include <stdlib.h>
+ #include <stdio.h>
+ #include <string.h>
++#include <stdint.h>
++#ifdef _WIN32
++#define seek64 _fseeki64
++#define tell64 _ftelli64
++#else
++#define seek64 fseeko
++#define tell64 ftello
++#endif
+ 
+ #include "hdd.h"
+ #include "filetypes/filetypes.h"
+@@ -122,16 +130,19 @@
+ }
+ 
+ void ataReadSector(ATADev* dev) {
+-	long nps;
++	int64_t nps;
+ 	ataSetLBA(dev);
+ 	if (dev->lba >= dev->maxlba) {					// sector not found
+ 		dev->reg.state |= HDF_ERR;
+ 		dev->reg.err |= (HDF_ABRT | HDF_IDNF);
+ 	} else {
+ 		if (dev->file) {
+-			nps = dev->lba * dev->pass.bps + dev->offset;
+-			fseek(dev->file,nps,SEEK_SET);			// if filesize < nps, there will be 0xFF in buf
+-			fread((char*)dev->buf.data,dev->pass.bps,1,dev->file);
++			nps = (int64_t)dev->lba * dev->pass.bps + dev->offset;
++			if (seek64(dev->file,nps,SEEK_SET) != 0 || fread(dev->buf.data,dev->pass.bps,1,dev->file) != 1) {
++				ataClearBuf(dev);
++				dev->reg.state |= HDF_ERR;
++				dev->reg.err |= HDF_IDNF;
++			}
+ 		} else {
+ 			ataClearBuf(dev);
+ 		}
+@@ -145,9 +156,11 @@
+ 		dev->reg.err |= (HDF_ABRT | HDF_IDNF);
+ 	} else {
+ 		if (dev->file) {
+-			long pos = dev->lba * dev->pass.bps + dev->offset;
+-			fseek(dev->file, pos, SEEK_SET);
+-			fwrite((char*)dev->buf.data, dev->pass.bps, 1, dev->file);
++			int64_t pos = (int64_t)dev->lba * dev->pass.bps + dev->offset;
++			if (seek64(dev->file,pos,SEEK_SET) != 0 || fwrite(dev->buf.data,dev->pass.bps,1,dev->file) != 1) {
++				dev->reg.state |= HDF_ERR;
++				dev->reg.err |= HDF_ABRT;
++			}
+ 		}
+ 	}
+ }
+@@ -319,6 +332,7 @@
+ 				copyStringToBuffer(&dev->buf.data[46],dev->pass.mcver,8);	// microcode version (8 bytes)
+ 				copyStringToBuffer(&dev->buf.data[54],dev->pass.model,10);	// model (40 bytes)
+ 				dev->buf.data[99] = (dev->hasDMA ? 0x01 : 0x00) | (dev->hasLBA ? 0x02 : 0x00);	// lba/dma support
++				if (dev->hasLBA) for (int i=0;i<4;i++) dev->buf.data[120+i] = (dev->maxlba >> (8*i)) & 0xff;
+ 				dev->buf.pos = 0;
+ 				dev->buf.mode = HDB_READ;
+ 				dev->reg.state |= HDF_DRQ;
+@@ -504,13 +518,14 @@
+ // TODO: check extension
+ 
+ void ata_load_raw(ATADev* dev) {
+-	fseek(dev->file, 0, SEEK_END);
+-	long fsz = ftell(dev->file);
+-	long rsz = 16*63*512;			// 1 cylinder size (16 heads, 63 sectors, 512 bytes/sec)
+-	dev->maxlba = (fsz / rsz) + ((fsz % rsz) ? rsz : 0);		// in 512byte units
++	int64_t fsz = seek64(dev->file, 0, SEEK_END) == 0 ? tell64(dev->file) : -1;
++	int64_t sectors = fsz > 0 ? fsz / 512 : 0;
++	if (sectors > 0x10000000LL) sectors = 0x10000000LL;
++	dev->maxlba = (int)sectors;
+ 	dev->pass.hds = 16;
+ 	dev->pass.spt = 63;
+-	dev->pass.cyls = (dev->maxlba / 16 / 63);
++	int cyls = dev->maxlba / (16 * 63);
++	dev->pass.cyls = cyls > 16383 ? 16383 : cyls;
+ 	rewind(dev->file);
+ 	dev->offset = 0;
+ }
+

@@ -1,0 +1,72 @@
+{
+  "sha256": {
+    "isdos.hdi": "5c71350c6c48673b2422fd7c1c3abeaa6e1e0328d2a752562a3265f7209dd87a",
+    "aligned.hdi": "96971339fd7307a6459259ce5a94411b844c773fdcebdedf434fd8387e0ca4a7",
+    "format-test2.hdi": "856ee397ba56b84f20d7441d5fd4ed5dcdb483051e2cfbac8c60fec3de888193",
+    "file-test.hdi": "fcb3f5aa1627536671d1a52441646dd72d56c09b0ad6e7cc6e063a78780fbbb3",
+    "readback-test.hdi": "fbceb316a4a8dcbf4e84e4cb1bff7e465d9488083bdb3410d05c5a01a611b4cc"
+  },
+  "diff": {
+    "format-test2.hdi": [
+      40960,
+      40961
+    ],
+    "file-test.hdi": [
+      40960,
+      40961,
+      40963,
+      40964,
+      40965
+    ],
+    "readback-test.hdi": [
+      40960,
+      40961,
+      40965,
+      40966,
+      40967
+    ]
+  },
+  "files": {
+    "file-test.hdi:readme  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "726561646d652020747874430000370300070000000000000000c77b04002d27"
+    },
+    "readback-test.hdi:readme  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "726561646d652020747874430000370300070000000000000000c77b04002d27"
+    },
+    "readback-test.hdi:verify  txt": {
+      "length": 823,
+      "sha256": "2d93ab9b8d540554168e5d40d07659104b6b2549a4fefe218476bda7ac9fc21d",
+      "descriptor": "76657269667920207478744300003703000b0000000000000000c77b04002d27"
+    }
+  },
+  "traces": {
+    "interactive2.log": {
+      "write_cmds": 14,
+      "sector_transfers": 25,
+      "distinct_written": 21,
+      "read_cmds_target": 112
+    },
+    "file-test.log": {
+      "write_cmds": 4,
+      "sector_transfers": 5,
+      "distinct_written": 5,
+      "read_cmds_target": 7
+    },
+    "readback-test.log": {
+      "write_cmds": 4,
+      "sector_transfers": 5,
+      "distinct_written": 5,
+      "read_cmds_target": 9
+    }
+  },
+  "cold_boot": {
+    "kernel_diff": 0,
+    "length": 25600,
+    "ATA_WRITES": 0,
+    "DEV_completed": false
+  }
+}

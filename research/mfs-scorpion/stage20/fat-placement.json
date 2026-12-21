@@ -1,0 +1,54 @@
+{
+  "padding": {
+    "payload_bytes": 504,
+    "ranges": [
+      [
+        144,
+        256
+      ],
+      [
+        357,
+        391
+      ],
+      [
+        394,
+        512
+      ],
+      [
+        16128,
+        16368
+      ]
+    ],
+    "bootstrap_bytes": 0,
+    "sha256": "5c75b1f581cac34cee30cf7db8c3ffd87e01e9af15ddc95baf346606f6872737",
+    "actual_changed_bytes": 501
+  },
+  "restore": {
+    "payload_bytes": 953,
+    "ranges": [
+      [
+        144,
+        256
+      ],
+      [
+        357,
+        391
+      ],
+      [
+        394,
+        512
+      ],
+      [
+        16170,
+        16368
+      ],
+      [
+        664,
+        1155
+      ]
+    ],
+    "bootstrap_bytes": 42,
+    "sha256": "3aba03e9891bb28d73cd2cd50b9327f5bed5227a68db4d9bc3e462aaa2ba63c1",
+    "actual_changed_bytes": 991
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "bank0_prior_coverage": {
+    "read_distinct": 15692,
+    "unread": 692,
+    "unread_ff": 523
+  },
+  "capacity_bytes": {
+    "padding": 504,
+    "restore_net": 953,
+    "rom2": 4352,
+    "combined_tested_storage": 5305,
+    "rom2_manager_size": 3517,
+    "remaining_candidate_space": 1788
+  },
+  "regression": {
+    "padding": {
+      "cases": 1,
+      "screens_identical": 4,
+      "handoff": {
+        "fat32": {
+          "sha256_ram": "1aeec97f8b03a6e09c89170b8b377ad3fd2c79ef1df57baa19c7abf9a8fb9ac1",
+          "register_line": "FAT_HANDOFF PC=015c A=00 F=40 BC=0000 DE=5d41 HL=3f00 IX=fd6c IY=5c3a SP=5fe6 P7FFD=00 DOS=1 ROM=0",
+          "restore_reads_and_writes_each": 0
+        }
+      }
+    },
+    "restore": {
+      "cases": 11,
+      "screens_identical": 83,
+      "handoff": {
+        "fat32": {
+          "sha256_ram": "1aeec97f8b03a6e09c89170b8b377ad3fd2c79ef1df57baa19c7abf9a8fb9ac1",
+          "register_line": "FAT_HANDOFF PC=015c A=00 F=40 BC=0000 DE=5d41 HL=3f00 IX=fd6c IY=5c3a SP=5fe6 P7FFD=00 DOS=1 ROM=0",
+          "restore_reads_and_writes_each": 491
+        },
+        "fatall": {
+          "sha256_ram": "1aeec97f8b03a6e09c89170b8b377ad3fd2c79ef1df57baa19c7abf9a8fb9ac1",
+          "register_line": "FAT_HANDOFF PC=015c A=00 F=40 BC=0000 DE=5d41 HL=3f00 IX=fd6c IY=5c3a SP=5fe6 P7FFD=00 DOS=1 ROM=0",
+          "restore_reads_and_writes_each": 491
+        }
+      }
+    },
+    "combined": {
+      "cases": 11,
+      "screens_identical": 83,
+      "handoff": {
+        "fat32": {
+          "sha256_ram": "1aeec97f8b03a6e09c89170b8b377ad3fd2c79ef1df57baa19c7abf9a8fb9ac1",
+          "register_line": "FAT_HANDOFF PC=015c A=00 F=40 BC=0000 DE=5d41 HL=3f00 IX=fd6c IY=5c3a SP=5fe6 P7FFD=00 DOS=1 ROM=0",
+          "restore_reads_and_writes_each": 491
+        },
+        "fatall": {
+          "sha256_ram": "1aeec97f8b03a6e09c89170b8b377ad3fd2c79ef1df57baa19c7abf9a8fb9ac1",
+          "register_line": "FAT_HANDOFF PC=015c A=00 F=40 BC=0000 DE=5d41 HL=3f00 IX=fd6c IY=5c3a SP=5fe6 P7FFD=00 DOS=1 ROM=0",
+          "restore_reads_and_writes_each": 491
+        }
+      }
+    }
+  },
+  "file_hashes": {
+    "../../project_sources/01-Pentagon1024zp_CE_MX29F004T.BIN": "96609d723d3518bbaa79267a568599c886ff96692042c0711dc8f55532b2fc97",
+    "../stage11/target.rom": "5fb12872060f5caddfeeaf826f1d7842d8b6ffcfc825854165673b337f9dbc93",
+    "../stage19/extended.rom": "b47a98d55563f29ccbb94ffd529ba5ca3bfa0644d64023951fc178d784314272",
+    "../stage11/boot.hdi": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "../stage19/fat-fixture/fat-slave.hdi": "d3129cc6ece1f2a475650dd0e50bf8537ce67f4bc50d267c0de62d137e2baf37",
+    "padding.rom": "5c75b1f581cac34cee30cf7db8c3ffd87e01e9af15ddc95baf346606f6872737",
+    "restore.rom": "3aba03e9891bb28d73cd2cd50b9327f5bed5227a68db4d9bc3e462aaa2ba63c1",
+    "combined.rom": "ff4f141205882ffada076007c06cd1b018a25047e511e0ca0f249d5eddaf9297"
+  }
+}

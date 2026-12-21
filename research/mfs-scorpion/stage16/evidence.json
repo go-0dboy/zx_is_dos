@@ -1,0 +1,97 @@
+{
+  "comparisons": [
+    [
+      "../stage14/reproduced/disk02.hdi",
+      "reference/collection.hdi",
+      [
+        32,
+        35844,
+        35845
+      ]
+    ],
+    [
+      "reference/collection.hdi",
+      "reference/isdos.hdi",
+      [
+        32
+      ]
+    ],
+    [
+      "../stage14/reproduced/disk02.hdi",
+      "native/collection.hdi",
+      [
+        32,
+        35844,
+        35845
+      ]
+    ],
+    [
+      "native/collection.hdi",
+      "native/isdos.hdi",
+      [
+        32
+      ]
+    ],
+    [
+      "reference/collection.hdi",
+      "native/collection.hdi",
+      [
+        35844
+      ]
+    ],
+    [
+      "reference/isdos.hdi",
+      "native/isdos.hdi",
+      [
+        35844
+      ]
+    ],
+    [
+      "reference/isdos.hdi",
+      "../stage14/lab16-reference-newdisk.hdi",
+      []
+    ]
+  ],
+  "sha256": {
+    "base": "beded5a7844d16afce418a45f440f2eef36a60c6a4711e2028a3c91fbb132e7e",
+    "reference_collection": "a17c5a477524f438f1aaf9f952d1a2b0f3acd720bc8754a6df2b53c120ad8ad8",
+    "reference_isdos": "4242b3ed21c2a86b8d56e0fedbcf56f0419285e1f31838100f6b1a91b28b4397",
+    "native_collection": "70b772b55ce537b942571faafc902ee527ea41c7b0217d610f3260517c02a879",
+    "native_isdos": "5c71350c6c48673b2422fd7c1c3abeaa6e1e0328d2a752562a3265f7209dd87a",
+    "native_copy": "f302764a8f30521d8c91d334abb7c81549b6b148cb477a3300313fbcff9f2433",
+    "reference_copy": "4242b3ed21c2a86b8d56e0fedbcf56f0419285e1f31838100f6b1a91b28b4397",
+    "original_rom": "307e1099f34a8ad32bb21dc396d03070e7f2b4b67dbb7c9d24b91801992c6d45",
+    "pentagon_original": "96609d723d3518bbaa79267a568599c886ff96692042c0711dc8f55532b2fc97",
+    "pentagon_current": "5fb12872060f5caddfeeaf826f1d7842d8b6ffcfc825854165673b337f9dbc93",
+    "source_trd": "8063fea5405be4c8dcdd3bcc0c0bacc3d2158f357e6a4350ddb621f503ef4a2c"
+  },
+  "reference_child_slots_2_3": "000082000000040a000067616d65732001048c000000040a00006c6162313620",
+  "child_exact_different_offsets": [
+    34,
+    38,
+    39,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    54,
+    55,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "native_copy_changed_sectors": 1274,
+  "native_copy_range_exclusive": [
+    35847,
+    37127
+  ],
+  "screens_identical": true
+}

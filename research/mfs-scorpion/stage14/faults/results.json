@@ -1,0 +1,98 @@
+{
+  "missing_disk": {
+    "reason": 2,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 516
+  },
+  "signals_missing": {
+    "reason": 1,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 458779
+  },
+  "early_irq": {
+    "reason": 3,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 539
+  },
+  "data_signals_missing": {
+    "reason": 1,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 590350
+  },
+  "end_irq_missing": {
+    "reason": 1,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 592142
+  },
+  "extra_drq": {
+    "reason": 4,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 4939
+  },
+  "busy_stuck": {
+    "reason": 6,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 459259
+  },
+  "crc_first": {
+    "reason": 2,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 4980
+  },
+  "crc_track1": {
+    "reason": 2,
+    "committed": 8,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "34a8095c3cd61ede7deb1b583dd908ffb52b7155c252eead166a1f068ce30a57",
+    "forced": 1,
+    "max_steps": 499194
+  },
+  "actual_128_byte": {
+    "reason": 3,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 3307
+  },
+  "actual_512_byte": {
+    "reason": 4,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 4939
+  },
+  "missing_sector": {
+    "reason": 3,
+    "committed": 0,
+    "before": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "after": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+    "forced": 1,
+    "max_steps": 657828
+  }
+}

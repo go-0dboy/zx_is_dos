@@ -1,0 +1,30 @@
+{
+  "preflight": {
+    "before": "5c71350c6c48673b2422fd7c1c3abeaa6e1e0328d2a752562a3265f7209dd87a",
+    "after": "5c71350c6c48673b2422fd7c1c3abeaa6e1e0328d2a752562a3265f7209dd87a",
+    "status": "a6",
+    "writes": []
+  },
+  "dirty-last": {
+    "before": "15bf0fba5e3ea3af0f764cf273d0d5831b3c30996584bf482030e6f62f88637d",
+    "after": "15bf0fba5e3ea3af0f764cf273d0d5831b3c30996584bf482030e6f62f88637d",
+    "status": "ec",
+    "writes": []
+  },
+  "trd-regression": {
+    "before": "beded5a7844d16afce418a45f440f2eef36a60c6a4711e2028a3c91fbb132e7e",
+    "after": "70b772b55ce537b942571faafc902ee527ea41c7b0217d610f3260517c02a879",
+    "status": "a5",
+    "writes": [
+      35844,
+      35845,
+      32
+    ]
+  },
+  "no-space": {
+    "before": "f780bc5c462370d87d538fda46cc3c1e1dfe52468d6cadb166c1b7781b51980a",
+    "after": "f780bc5c462370d87d538fda46cc3c1e1dfe52468d6cadb166c1b7781b51980a",
+    "status": "e4",
+    "writes": []
+  }
+}

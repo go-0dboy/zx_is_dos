@@ -1,0 +1,33 @@
+{
+  "interrupted_sha256": "fb1cd3296978278a332b8821097c6553dcc0af1593f275b022c74057ed93f724",
+  "interrupted_changes": [
+    40960,
+    40961
+  ],
+  "interruption_diff_from_complete_LBA40961_offsets": [
+    277,
+    278,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    303,
+    307,
+    318,
+    319
+  ],
+  "interrupted_cat_returned_carry_0": true,
+  "interrupted_cat_changed_sectors": [],
+  "recovery_diff_from_interrupted": [
+    40961
+  ],
+  "recovered_matches_complete_full_image": true
+}

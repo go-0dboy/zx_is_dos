@@ -1,0 +1,94 @@
+--- stage3/run.c
++++ clone-run.c
+@@ -1,4 +1,5 @@
+ #include <stdio.h>
++#include <assert.h>
+ #include <stdlib.h>
+ #include <string.h>
+ #include "spectrum.h"
+@@ -143,7 +144,17 @@
+  * ports. Not an assertion of physical hardware compatibility. */
+ static cbHwIwr saved_out;
+ static cbHwIrd saved_in;
+-static int rtc_enable;
++static int rtc_enable, copy_active;
++static unsigned copy_writes;
++static void check_write(Computer*c,int port,int val){
++    if(!copy_active || (port&255)!=0xf0 || (val!=0x30 && val!=0x31))return;
++    ATADev*d=c->ide->master;
++    unsigned lba=(d->reg.head&HDF_LBA)?d->reg.sec+(d->reg.cyl<<8)+((d->reg.head&15)<<24):
++        ((d->reg.cyl*16+(d->reg.head&15))*32)+d->reg.sec-1;
++    if(lba<33283 || lba>=34563 || d->reg.count!=1 || (d->reg.head&16)){
++        fprintf(stderr,"Blocked ATA write LBA=%u n=%d head=%02x\n",lba,d->reg.count,d->reg.head);abort();}
++    copy_writes++;
++}
+ static void trace_out(Computer *c,int port,int val){
+     if(port==0xeff7||port==0xdff7||port==0xbff7) {
+         fprintf(stderr,"RTC OUT %04x %02x PC=%04x layer=%d DOS=%d\n",port,val,cpu_get_pc(c->cpu),c->prt2,c->flgDOS);
+@@ -153,6 +164,7 @@
+             if(rtc_enable&&port==0xbff7){cmos_wr(&c->cmos,CMOS_DATA,val);return;}
+         }
+     }
++    check_write(c,port,val);
+     saved_out(c,port,val);
+ }
+ static int trace_in(Computer *c,int port){
+@@ -231,27 +243,38 @@
+             for(int r=0;r<8;r++){const char *p=strchr(rows[r],*k);if(p){row=r;mask=1<<(p-rows[r]);break;}}
+             if(*k=='v' || *k=='^' || *k=='B'){row=3;mask=(*k=='B')?1:((*k=='v')?16:8);c->keyb->map[7]&=~1;}
+             if(*k=='X'){
+-                const char *prog=getenv("MFS_TEST_CODE"); if(!prog)return 8;
+-                FILE *f=fopen(prog,"rb");if(!f)return 8;
+-                int a=0x9000,b;while((b=fgetc(f))!=EOF)memWr(c->mem,a++,b);fclose(f);
+-                for(int i=0;i<0x1000;i++)memWr(c->mem,0xa000+i,0xcc);
+-                for(int i=0;i<512;i++)memWr(c->mem,0xa200+i,(i*73+19+(i>>8)*41)&255);
+-                for(int i=0;i<16;i++)memWr(c->mem,0x8f00+i,0);
+-                printf("TEST begin PC=%04x ROM=%d DOS=%d P1=%02x P7=%02x layer=%d SP=%04x\n",cpu_get_pc(c->cpu),c->flgROM,c->flgDOS,c->p1FFD,c->p7FFD,c->prt2,c->cpu->regSP);
+-                c->cpu->flgHALT=0;cpu_set_pc(c->cpu,0x9000);
+-                int old=-1,phase=-1;unsigned long steps=0;
+-                for(;steps<10000000;steps++){
+-                    int pc=cpu_get_pc(c->cpu);
+-                    int ph=memRd(c->mem,0x8f00);
+-                    if(ph!=phase){printf("TEST phase=%02x PC=%04x step=%lu\n",ph,pc,steps);phase=ph;}
+-                    if(pc==0x3d13)printf("TEST call #3d13 BC=%04x DE=%04x HL=%04x A=%02x\n",c->cpu->regBC,c->cpu->regDE,c->cpu->regHL,c->cpu->regA);
+-                    int bank=(c->p1FFD&2)?2:((c->flgDOS?2:0)|(c->flgROM?1:0));bank|=(c->prt2&3)<<2;
+-                    if(bank!=old){printf("TEST bank=%d PC=%04x step=%lu\n",bank,pc,steps);old=bank;}
+-                    if(ph==0xa5)break;
+-                    compExec(c);ticks+=c->cpu->t;
++                const char *path=getenv("CROC_TRD0"); assert(path);
++                FILE *f=fopen(path,"rb"); assert(f);
++                unsigned char expected[4096];
++                unsigned char code[]={0xf3,0x31,0xf0,0xbf,0x3e,0,0x01,0,0,0x11,0,0,0x21,0,0xa0,0xcd,0x13,0x3d,0x76};
++                c->dif->fdc->flop[0]->protect=1;
++                int tracks=getenv("COPY_TRACKS")?atoi(getenv("COPY_TRACKS")):160;
++                assert(tracks>=1 && tracks<=160);
++                int start=getenv("COPY_START")?atoi(getenv("COPY_START")):0;
++                assert(start>=0 && start+tracks<=160);
++                assert(!fseek(f,start*4096L,SEEK_SET));
++                copy_active=1;
++                for(int t=start;t<start+tracks;t++){
++                    assert(fread(expected,1,4096,f)==4096);
++                    for(int i=0;i<4096;i++)memWr(c->mem,0xa000+i,0xcc);
++                    for(int op=0;op<5;op++){
++                        // SELECT A, READ track, SELECT B, WRITE track, READ track.
++                        code[5]=(op>=2)?1:0;code[7]=(op==0||op==2)?1:(op==3?6:5);
++                        code[8]=(op==0||op==2)?0:16;code[11]=t;
++                        if(op==4)for(int i=0;i<4096;i++)memWr(c->mem,0xa000+i,0xcc);
++                        for(int j=0;j<sizeof(code);j++)memWr(c->mem,0x9000+j,code[j]);
++                        c->cpu->flgHALT=0;cpu_set_pc(c->cpu,0x9000);
++                        long steps=0;while(cpu_get_pc(c->cpu)!=0x9012 && steps<30000000){compExec(c);ticks+=c->cpu->t;steps++;}
++                        if(steps>=30000000){fprintf(stderr,"Timeout tr=%d op=%d pc=%04x\n",t,op,cpu_get_pc(c->cpu));return 9;}
++                        if(op==1||op==4){
++                            int diff=0;for(int i=0;i<4096;i++)diff+=memRd(c->mem,0xa000+i)!=expected[i];
++                            printf("track=%d op=%d diff=%d steps=%ld drive=%d A=%02x F=%02x error=%02x\n",t,op,diff,steps,memRd(c->mem,0x5cf6),c->cpu->regA,cpu_get_flag(c->cpu),memRd(c->mem,0x5d0f));fflush(stdout);
++                            if(diff)return 10;
++                        }else {printf("track=%d op=%d steps=%ld drive=%d A=%02x F=%02x error=%02x\n",t,op,steps,memRd(c->mem,0x5cf6),c->cpu->regA,cpu_get_flag(c->cpu),memRd(c->mem,0x5d0f));fflush(stdout);}
++                    }
+                 }
+-                printf("TEST end PC=%04x steps=%lu phase=%02x ROM=%d DOS=%d P1=%02x P7=%02x layer=%d\n",cpu_get_pc(c->cpu),steps,memRd(c->mem,0x8f00),c->flgROM,c->flgDOS,c->p1FFD,c->p7FFD,c->prt2);
+-                char fn[1024];snprintf(fn,sizeof(fn),"%s.ram",argv[5]);f=fopen(fn,"wb");for(int i=0x8000;i<0xc000;i++)fputc(memRd(c->mem,i),f);fclose(f);
++                printf("Copy finished tracks=%d ATA WRITE commands=%u\n",tracks,copy_writes);
++                copy_active=0;fclose(f);
+             }else if(*k=='~'){
+                 memWr(c->mem,0x8000,0xc3);memWr(c->mem,0x8001,0);memWr(c->mem,0x8002,0x80);cpu_set_pc(c->cpu,0x8000);c->flgNMIRQ=1;compExec(c);c->flgNMIRQ=0;
+                 for(long n=0;n<1000000;n++){compExec(c);ticks+=c->cpu->t;}

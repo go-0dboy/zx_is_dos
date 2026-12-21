@@ -1,0 +1,768 @@
+; Lab16 append-only creator on initialized MFS. RAM-only standalone.
+; 9002=type 1 collection or 3 iS-DOS; 9003=count disks; 9004=59 confirm;
+; 9006=size in KiB for 03; 9010..9015 name lower-case/digits, space padded.
+; Output 9000 status, 9001 verified metadata writes, 9008..900f [new start,end).
+org $8000
+    di
+    ld sp,$bff0
+    xor a
+    ld ($9000),a
+    ld ($9001),a
+    ld (armed),a
+    ld hl,0
+    ld ($9008),hl
+    ld ($900a),hl
+    ld ($900c),hl
+    ld ($900e),hl
+    ; Validate name, never allow leading spaces or embedded spaces.
+    ld hl,$9010
+    ld a,(hl)
+    cp 32
+    jp z,error_selection
+    ld b,6
+name_loop:
+    ld a,(hl)
+    cp 32
+    jr z,name_padding
+    cp 48
+    jp c,error_selection
+    cp 58
+    jr c,name_next
+    cp 97
+    jp c,error_selection
+    cp 123
+    jp nc,error_selection
+name_next:
+    inc hl
+    djnz name_loop
+    jr name_done
+name_padding:
+    ld a,(hl)
+    cp 32
+    jp nz,error_selection
+    inc hl
+    djnz name_padding
+name_done:
+    ld a,($9002)
+    cp 1
+    jr z,calc_collection
+    cp 3
+    jp nz,error_selection
+    ld hl,($9006)
+    ld a,h
+    or a
+    jp z,error_selection
+    cp 128
+    jp nc,error_selection
+    add hl,hl
+    ld de,0
+    jr length_ready
+calc_collection:
+    ld a,($9003)
+    or a
+    jp z,error_selection
+    cp 64
+    jp nc,error_selection
+    ld hl,2
+    ld de,0
+    ld bc,1281
+calc_loop:
+    add hl,bc
+    jr nc,calc_no_carry
+    inc de
+calc_no_carry:
+    dec a
+    jr nz,calc_loop
+length_ready:
+    ld (request_len),hl
+    ld (request_len+2),de
+    ld de,0
+    ld hl,0
+    ld bc,$9200
+    call ata_identify
+    jp c,error_ata
+    ld a,($9263)
+    bit 1,a
+    jp z,error_ata
+    ld a,($9002)
+    cp 3
+    jr nz,geometry_ok
+    ld hl,($9206)
+    ld de,16
+    or a
+    sbc hl,de
+    jp nz,error_bounds
+    ld hl,($920c)
+    ld de,32
+    or a
+    sbc hl,de
+    jp nz,error_bounds
+geometry_ok:
+    ld hl,($9278)
+    ld de,($927a)
+    ld (capacity),hl
+    ld (capacity+2),de
+    ; Conservative LBA28 profile, reject capacity outside the 28-bit address space.
+    ld a,d
+    cp $10
+    jp nc,error_bounds
+    or e
+    or h
+    or l
+    jp z,error_bounds
+    ld de,0
+    ld hl,0
+    ld bc,$9200
+    call checked_read
+    jp c,error_ata
+    ld hl,($93fe)
+    ld de,$aa55
+    or a
+    sbc hl,de
+    jp nz,error_mbr
+    ; Validate all nonempty MBR primary entries in increasing, nonoverlapping order.
+    ; Known MFS profile starts at >=32; allow only 53h or FAT32 0Bh/0Ch.
+    ld hl,32
+    ld (range_lo),hl
+    ld hl,0
+    ld (range_lo+2),hl
+    ld hl,(capacity)
+    ld (range_hi),hl
+    ld hl,(capacity+2)
+    ld (range_hi+2),hl
+    ld hl,$93be
+    ld (scan_ptr),hl
+    ld a,4
+    ld (remaining),a
+    xor a
+    ld (found),a
+mbr_loop:
+    ld hl,(scan_ptr)
+    ld a,(hl)
+    or a
+    jr z,mbr_flag_ok
+    cp $80
+    jp nz,error_mbr
+mbr_flag_ok:
+    ld de,4
+    add hl,de
+    ld a,(hl)
+    or a
+    jr z,mbr_next
+    ld (entry_type),a
+    cp $53
+    jr z,mbr_type_ok
+    cp $0b
+    jr z,mbr_type_ok
+    cp $0c
+    jp nz,error_mbr
+mbr_type_ok:
+    ld de,4
+    add hl,de
+    call load_span
+    call verify_span
+    jp c,error_bounds
+    call advance_range
+    ld a,(entry_type)
+    cp $53
+    jr nz,mbr_next
+    ld a,(found)
+    or a
+    jp nz,error_mbr
+    call save_chosen
+mbr_next:
+    ld hl,(scan_ptr)
+    ld de,16
+    add hl,de
+    ld (scan_ptr),hl
+    ld a,(remaining)
+    dec a
+    ld (remaining),a
+    jr nz,mbr_loop
+    ld a,(found)
+    or a
+    jp z,error_mbr
+    call restore_chosen
+    ld hl,(span_start)
+    ld (root_lba),hl
+    ld hl,(span_start+2)
+    ld (root_lba+2),hl
+    call index_limits
+    jp c,error_bounds
+    ld bc,$9200
+    call read_pair
+    jp c,error_ata
+    ld hl,($95fe)
+    ld de,$aa54
+    or a
+    sbc hl,de
+    jp nz,error_collection
+    ; Root table: contiguous active descriptors then completely empty slots.
+    ; Existing root names, spans and types preserved. Never fill gaps.
+    ld hl,$9200
+    ld (scan_ptr),hl
+    xor a
+    ld (empty_seen),a
+    ld a,63
+    ld (remaining),a
+root_loop:
+    ld hl,(scan_ptr)
+    ld a,(hl)
+    or a
+    jr z,root_empty
+    ld a,(empty_seen)
+    or a
+    jp nz,error_bounds
+    ld a,(hl)
+    cp 1
+    jr z,root_type_ok
+    cp 3
+    jr z,root_type_ok
+    cp $83
+    jr z,root_type_ok
+    cp 4
+    jp nz,error_bounds
+root_type_ok:
+    inc hl
+    call load_descriptor_span
+    call verify_span
+    jp c,error_bounds
+    call advance_range
+    ld hl,(scan_ptr)
+    ld de,10
+    add hl,de
+    ld de,$9010
+    ld b,6
+duplicate_loop:
+    ld a,(de)
+    cp (hl)
+    jr nz,root_next
+    inc hl
+    inc de
+    djnz duplicate_loop
+    jp error_selection
+root_empty:
+    ld b,16
+empty_loop:
+    ld a,(hl)
+    or a
+    jp nz,error_bounds
+    inc hl
+    djnz empty_loop
+    ld a,(empty_seen)
+    or a
+    jr nz,root_next
+    inc a
+    ld (empty_seen),a
+    ld hl,(scan_ptr)
+    ld (new_ptr),hl
+root_next:
+    ld hl,(scan_ptr)
+    ld de,16
+    add hl,de
+    ld (scan_ptr),hl
+    ld a,(remaining)
+    dec a
+    ld (remaining),a
+    jp nz,root_loop
+    ld a,(empty_seen)
+    or a
+    jp z,error_full
+    ; New region must be beyond reserved service LBA58; never use earlier gap.
+    ld hl,(range_lo)
+    ld de,(range_lo+2)
+    ld a,d
+    or e
+    jr nz,append_start_ok
+    ld bc,59
+    or a
+    sbc hl,bc
+    jp c,error_bounds
+    ld hl,(range_lo)
+append_start_ok:
+    ld a,($9002)
+    cp 3
+    jr nz,aligned_start
+    ld bc,511
+    add hl,bc
+    jr nc,align_no_carry
+    inc de
+align_no_carry:
+    ld l,0
+    ld a,h
+    and $fe
+    ld h,a
+aligned_start:
+    ld (span_start),hl
+    ld (span_start+2),de
+    ld hl,(request_len)
+    ld de,(request_len+2)
+    ld (span_len),hl
+    ld (span_len+2),de
+    call verify_span
+    jp c,error_bounds
+    ld hl,(span_start)
+    ld de,(span_start+2)
+    ld (new_start),hl
+    ld (new_start+2),de
+    ld ($9008),hl
+    ld ($900a),de
+    ld (iter_lba),hl
+    ld (iter_lba+2),de
+    ld hl,(span_end)
+    ld de,(span_end+2)
+    ld (new_end),hl
+    ld (new_end+2),de
+    ld ($900c),hl
+    ld ($900e),de
+    ; Conservative: ALL candidate data must be zero before publishing any entry.
+    ; No implicit formatting, no overwriting residual unallocated bytes.
+zero_scan:
+    ld hl,(iter_lba)
+    ld de,(iter_lba+2)
+    ld bc,$b000
+    call checked_read
+    jp c,error_ata
+    ld hl,$b000
+    ld bc,512
+zero_loop:
+    ld a,(hl)
+    or a
+    jp nz,error_nonzero
+    inc hl
+    dec bc
+    ld a,b
+    or c
+    jr nz,zero_loop
+    ld hl,(iter_lba)
+    ld de,(iter_lba+2)
+    inc hl
+    ld a,h
+    or l
+    jr nz,zero_inc_ok
+    inc de
+zero_inc_ok:
+    ld (iter_lba),hl
+    ld (iter_lba+2),de
+    ld bc,(new_end)
+    or a
+    sbc hl,bc
+    jr nz,zero_scan
+    ld hl,(new_end+2)
+    or a
+    sbc hl,de
+    jr nz,zero_scan
+    ld a,($9004)
+    cp $59
+    jp nz,preflight_only
+    ld (armed),a
+    ; Build root entry in memory only, retaining the rest of the table.
+    ld a,($9002)
+    ld (record),a
+    ld hl,(new_start)
+    ld (record+1),hl
+    ld hl,(new_start+2)
+    ld (record+3),hl
+    ld hl,(request_len)
+    ld (record+6),hl
+    ld hl,(request_len+2)
+    ld (record+8),hl
+    ld hl,$9010
+    ld de,record+10
+    ld bc,6
+    ldir
+    ld hl,record
+    ld de,(new_ptr)
+    ld bc,16
+    ldir
+    ld a,($9002)
+    cp 3
+    jp z,publish_root
+    ; Canonical new collection: clean unused records, no copied scratch entries.
+    ld hl,$a000
+    ld de,$a001
+    ld bc,1023
+    ld (hl),0
+    ldir
+    ld hl,$5254
+    ld ($a3fc),hl
+    ld hl,$aa54
+    ld ($a3fe),hl
+    ld hl,$a000
+    ld (child_ptr),hl
+    ld hl,(new_start)
+    ld de,(new_start+2)
+    ld bc,2
+    add hl,bc
+    jr nc,child_first_ok
+    inc de
+child_first_ok:
+    ld (child_lba),hl
+    ld (child_lba+2),de
+    ld hl,1281
+    ld (record+6),hl
+    ld hl,0
+    ld (record+8),hl
+    ld hl,disk_prefix
+    ld de,record+10
+    ld bc,6
+    ldir
+    ld a,($9003)
+    ld (remaining),a
+child_loop:
+    ld hl,(child_lba)
+    ld de,(child_lba+2)
+    ld (record+1),hl
+    ld (record+3),de
+    ld hl,record
+    ld de,(child_ptr)
+    ld bc,16
+    ldir
+    ld (child_ptr),de
+    ld hl,(child_lba)
+    ld de,(child_lba+2)
+    ld bc,1281
+    add hl,bc
+    jr nc,child_next_ok
+    inc de
+child_next_ok:
+    ld (child_lba),hl
+    ld (child_lba+2),de
+    ld hl,record+15
+    inc (hl)
+    ld a,(hl)
+    cp 58
+    jr nz,child_digit_ok
+    ld (hl),48
+    dec hl
+    inc (hl)
+child_digit_ok:
+    ld a,(remaining)
+    dec a
+    ld (remaining),a
+    jr nz,child_loop
+    ; Verify calculated child end against independently validated new end.
+    ld hl,(child_lba)
+    ld de,(new_end)
+    or a
+    sbc hl,de
+    jp nz,error_bounds
+    ld hl,(child_lba+2)
+    ld de,(new_end+2)
+    or a
+    sbc hl,de
+    jp nz,error_bounds
+    ; Child table published first; headers already verified all-zero.
+    ld hl,(new_start)
+    ld de,(new_start+2)
+    ld bc,$a000
+    call write_verified
+    ld hl,(new_start)
+    ld de,(new_start+2)
+    inc hl
+    ld a,h
+    or l
+    jr nz,child_second_ok
+    inc de
+child_second_ok:
+    ld bc,$a200
+    call write_verified
+publish_root:
+    ; Single changed root sector: each 16-byte entry is entirely inside a sector.
+    ld hl,(new_ptr)
+    ld a,h
+    cp $94
+    ld hl,(root_lba)
+    ld de,(root_lba+2)
+    ld bc,$9200
+    jr c,root_write
+    inc hl
+    ld a,h
+    or l
+    jr nz,root_second_ok
+    inc de
+root_second_ok:
+    ld bc,$9400
+root_write:
+    call write_verified
+    ld a,$a5
+    jr finish
+preflight_only:
+    ld a,$a6
+    jr finish
+error_ata:
+    ld a,$e1
+    jr finish
+error_mbr:
+    ld a,$e2
+    jr finish
+error_bounds:
+    ld a,$e4
+    jr finish
+error_collection:
+    ld a,$e5
+    jr finish
+error_write:
+    ld a,$e8
+    jr finish
+error_verify:
+    ld a,$e9
+    jr finish
+error_selection:
+    ld a,$ea
+    jr finish
+error_nonzero:
+    ld a,$ec
+    jr finish
+error_full:
+    ld a,$ed
+finish:
+    ld ($9000),a
+    xor a
+    ld (armed),a
+    ld sp,$bff0
+    di
+halt_loop:
+    halt
+    jp halt_loop
+
+; Only explicit metadata callsites reach ATA write; complete readback verification.
+; BC source, DE:HL LBA. No calls to BIOS. Does not publish parent on child failure.
+write_verified:
+    ld a,(armed)
+    cp $59
+    jp nz,error_write
+    call ata_write
+    jp c,error_write
+    push bc
+    ld bc,$b200
+    call checked_read
+    jp c,error_verify
+    pop hl
+    ld de,$b200
+    ld bc,512
+write_compare:
+    ld a,(de)
+    cp (hl)
+    jp nz,error_verify
+    inc hl
+    inc de
+    dec bc
+    ld a,b
+    or c
+    jr nz,write_compare
+    ld a,($9001)
+    inc a
+    ld ($9001),a
+    ret
+
+root_lba:
+    dw 0
+    dw 0
+new_start:
+    dw 0
+    dw 0
+new_end:
+    dw 0
+    dw 0
+request_len:
+    dw 0
+    dw 0
+iter_lba:
+    dw 0
+    dw 0
+child_lba:
+    dw 0
+    dw 0
+new_ptr:
+    dw 0
+child_ptr:
+    dw 0
+empty_seen:
+    db 0
+armed:
+    db 0
+record:
+    defs 16
+disk_prefix:
+    db 68,105,115,107,48,49
+advance_range:
+    ld hl,(span_end)
+    ld (range_lo),hl
+    ld hl,(span_end+2)
+    ld (range_lo+2),hl
+    ret
+save_chosen:
+    ld hl,(span_start)
+    ld (chosen_start),hl
+    ld hl,(span_start+2)
+    ld (chosen_start+2),hl
+    ld hl,(span_end)
+    ld (chosen_end),hl
+    ld hl,(span_end+2)
+    ld (chosen_end+2),hl
+    ld a,1
+    ld (found),a
+    ret
+restore_chosen:
+    ld hl,(chosen_start)
+    ld (span_start),hl
+    ld hl,(chosen_start+2)
+    ld (span_start+2),hl
+    ld hl,(chosen_end)
+    ld (span_end),hl
+    ld hl,(chosen_end+2)
+    ld (span_end+2),hl
+    ret
+
+
+scan_ptr: 
+    dw 0
+remaining:
+    db 0
+entry_type:
+    db 0
+found:
+    db 0
+table_mode:
+    db 0
+slot:
+    db 0
+wanted:
+    db 0
+chosen_start:
+    dw 0
+    dw 0
+chosen_end:
+    dw 0
+    dw 0
+
+; Load 4-byte start and 4-byte length from MBR (contiguous).
+load_span:
+    ld de,span_start
+    ld bc,8
+    ldir
+    ret
+; MFS descriptor address from +1, length from +6 (skip byte+5).
+load_descriptor_span:
+    ld de,span_start
+    ld bc,4
+    ldir
+    inc hl
+    ld bc,4
+    ldir
+    ret
+
+; Verify length >0 and [start,end) inside [range_lo,range_hi).
+; 32-bit unsigned addition and comparisons, carry on invalid.
+verify_span:
+    ld hl,(span_len)
+    ld de,(span_len+2)
+    ld a,h
+    or l
+    or d
+    or e
+    jr z,span_bad
+    ld bc,(span_start)
+    add hl,bc
+    ex de,hl
+    ld bc,(span_start+2)
+    adc hl,bc
+    jr c,span_bad
+    ld (span_end),de
+    ld (span_end+2),hl
+    ld hl,(span_start)
+    ld bc,(range_lo)
+    or a
+    sbc hl,bc
+    ld hl,(span_start+2)
+    ld bc,(range_lo+2)
+    sbc hl,bc
+    jr c,span_bad
+    ld hl,(range_hi)
+    ld bc,(span_end)
+    or a
+    sbc hl,bc
+    ld hl,(range_hi+2)
+    ld bc,(span_end+2)
+    sbc hl,bc
+    jr c,span_bad
+    or a
+    ret
+span_bad:
+    scf
+    ret
+
+; Require two index sectors; set child range [start+2,span_end).
+index_limits:
+    ld hl,(span_start)
+    ld de,(span_start+2)
+    ld bc,2
+    add hl,bc
+    jr nc,index_add
+    inc de
+index_add:
+    ld (range_lo),hl
+    ld (range_lo+2),de
+    ld hl,(span_end)
+    ld (range_hi),hl
+    ld hl,(span_end+2)
+    ld (range_hi+2),hl
+    ld hl,(range_hi)
+    ld bc,(range_lo)
+    or a
+    sbc hl,bc
+    ld hl,(range_hi+2)
+    ld bc,(range_lo+2)
+    sbc hl,bc
+    ret
+
+; Read 2 consecutive sectors at span_start into BC.
+read_pair:
+    ld hl,(span_start)
+    ld de,(span_start+2)
+    call checked_read
+    ret c
+    inc hl
+    ld a,h
+    or l
+    jr nz,read_next
+    inc de
+read_next:
+    inc b
+    inc b
+    jp checked_read
+; Reject LBA >= IDENTIFY capacity. Preserve BC/DE/HL. Driver checks LBA28.
+checked_read:
+    push hl
+    push bc
+    ld bc,(capacity)
+    or a
+    sbc hl,bc
+    ld h,d
+    ld l,e
+    ld bc,(capacity+2)
+    sbc hl,bc
+    pop bc
+    pop hl
+    jr nc,span_bad
+    jp ata_read
+
+capacity:
+    dw 0
+    dw 0
+range_lo:
+    dw 0
+    dw 0
+range_hi:
+    dw 0
+    dw 0
+span_start:
+    dw 0
+    dw 0
+span_len:
+    dw 0
+    dw 0
+span_end:
+    dw 0
+    dw 0

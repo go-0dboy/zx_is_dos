@@ -1,0 +1,29 @@
+{
+  "browse_boot": {
+    "screen": "key11-e.png",
+    "baseline": "cold_base/key03-e.png",
+    "ata": {
+      "ec": 1,
+      "20": 8,
+      "21": 20
+    }
+  },
+  "trdos_after": {
+    "screen": "key07-e.png",
+    "baseline": "trdos_base/key02-e.png",
+    "ata": {
+      "ec": 1,
+      "20": 3,
+      "21": 0
+    }
+  },
+  "basic_after": {
+    "screen": "key10-e.png",
+    "baseline": "basic_base/key05-e.png",
+    "ata": {
+      "ec": 1,
+      "20": 3,
+      "21": 0
+    }
+  }
+}

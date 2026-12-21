@@ -1,0 +1,174 @@
+{
+  "cases": {
+    "browse_boot": {
+      "ata": {
+        "ec": 1,
+        "20": 8,
+        "21": 20
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=1 loader=1 ram=1 returned=1"
+    },
+    "cold_base": {
+      "ata": {
+        "ec": 0,
+        "20": 0,
+        "21": 20
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=0 loader=0 ram=0 returned=0"
+    },
+    "cold_patch": {
+      "ata": {
+        "ec": 0,
+        "20": 0,
+        "21": 20
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=0 loader=0 ram=0 returned=0"
+    },
+    "bad_mbr": {
+      "ata": {
+        "ec": 1,
+        "20": 1,
+        "21": 0
+      },
+      "hd_sha256": "b80497ba4cb2b31b7c6ecd68165be8bbe1fbeade335867c243388474f952921f",
+      "last": "HOOK_TRACE hook=1 loader=1 ram=1 returned=1"
+    },
+    "no_disk": {
+      "ata": {
+        "ec": 0,
+        "20": 0,
+        "21": 0
+      },
+      "hd_sha256": null,
+      "last": "HOOK_TRACE hook=1 loader=1 ram=1 returned=1"
+    },
+    "trdos_base": {
+      "ata": {
+        "ec": 0,
+        "20": 0,
+        "21": 0
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=0 loader=0 ram=0 returned=0"
+    },
+    "trdos_patch": {
+      "ata": {
+        "ec": 0,
+        "20": 0,
+        "21": 0
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=0 loader=0 ram=0 returned=0"
+    },
+    "trdos_after": {
+      "ata": {
+        "ec": 1,
+        "20": 3,
+        "21": 0
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=1 loader=1 ram=1 returned=1"
+    },
+    "basic_base": {
+      "ata": {
+        "ec": 0,
+        "20": 0,
+        "21": 0
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=0 loader=0 ram=0 returned=0"
+    },
+    "basic_patch": {
+      "ata": {
+        "ec": 0,
+        "20": 0,
+        "21": 0
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=0 loader=0 ram=0 returned=0"
+    },
+    "basic_after": {
+      "ata": {
+        "ec": 1,
+        "20": 3,
+        "21": 0
+      },
+      "hd_sha256": "826d7531ece0ee1aec37da954416587ae9e6be7c45cfa2ea16ce630b3432d137",
+      "last": "HOOK_TRACE hook=1 loader=1 ram=1 returned=1"
+    }
+  },
+  "comparisons": [
+    {
+      "a": "browse_boot/start.png",
+      "b": "browse_boot/key08-q.png",
+      "region": [
+        0,
+        0,
+        256,
+        184
+      ],
+      "difference_bbox": null
+    },
+    {
+      "a": "bad_mbr/start.png",
+      "b": "bad_mbr/key05-q.png",
+      "region": [
+        0,
+        0,
+        256,
+        184
+      ],
+      "difference_bbox": null
+    },
+    {
+      "a": "no_disk/start.png",
+      "b": "no_disk/key05-q.png",
+      "region": [
+        0,
+        0,
+        256,
+        184
+      ],
+      "difference_bbox": null
+    },
+    {
+      "a": "trdos_base/key02-e.png",
+      "b": "trdos_patch/key02-e.png",
+      "region": null,
+      "difference_bbox": null
+    },
+    {
+      "a": "trdos_base/key02-e.png",
+      "b": "trdos_after/key07-e.png",
+      "region": null,
+      "difference_bbox": null
+    },
+    {
+      "a": "basic_base/key05-e.png",
+      "b": "basic_patch/key05-e.png",
+      "region": null,
+      "difference_bbox": null
+    },
+    {
+      "a": "basic_base/key05-e.png",
+      "b": "basic_after/key10-e.png",
+      "region": null,
+      "difference_bbox": null
+    },
+    {
+      "a": "cold_base/key03-e.png",
+      "b": "cold_patch/key03-e.png",
+      "region": null,
+      "difference_bbox": null
+    },
+    {
+      "a": "cold_base/key03-e.png",
+      "b": "browse_boot/key11-e.png",
+      "region": null,
+      "difference_bbox": null
+    }
+  ]
+}
