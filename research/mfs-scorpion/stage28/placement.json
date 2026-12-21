@@ -1,0 +1,114 @@
+{
+  "source_ranges": [
+    [
+      5631,
+      5754
+    ],
+    [
+      5780,
+      5811
+    ],
+    [
+      5985,
+      6009
+    ]
+  ],
+  "source_code_bytes": 154,
+  "source_table_bytes": 24,
+  "frame_address": 51456,
+  "frame_bytes": 189,
+  "code_end_exclusive": 51621,
+  "reference_checkpoint": 51579,
+  "bridge_address": 51280,
+  "bridge_bytes": 16,
+  "save_address": 59520,
+  "table_address": 51621,
+  "patches": [
+    {
+      "rom_address": 5632,
+      "old": 63035,
+      "new": 59520,
+      "kind": "word"
+    },
+    {
+      "rom_address": 5780,
+      "old": 63035,
+      "new": 59520,
+      "kind": "word"
+    },
+    {
+      "rom_address": 5678,
+      "old": 5985,
+      "new": 51621,
+      "kind": "word"
+    },
+    {
+      "rom_address": 5694,
+      "old": 5792,
+      "new": 51596,
+      "kind": "word"
+    },
+    {
+      "rom_address": 5735,
+      "old": 5792,
+      "new": 51596,
+      "kind": "word"
+    },
+    {
+      "rom_address": 5702,
+      "old": 5728,
+      "new": 51557,
+      "kind": "relative"
+    },
+    {
+      "rom_address": 5726,
+      "old": 5712,
+      "new": 51537,
+      "kind": "relative"
+    },
+    {
+      "rom_address": 5752,
+      "old": 5780,
+      "new": 51584,
+      "kind": "relative"
+    },
+    {
+      "rom_address": 5806,
+      "old": 5804,
+      "new": 51610,
+      "kind": "relative"
+    },
+    {
+      "rom_address": 5720,
+      "old": 16,
+      "new": 51280,
+      "kind": "rst-call"
+    },
+    {
+      "rom_address": 5725,
+      "old": 16,
+      "new": 51280,
+      "kind": "rst-call"
+    },
+    {
+      "rom_address": 5798,
+      "old": 16,
+      "new": 51280,
+      "kind": "rst-call"
+    },
+    {
+      "rom_address": 5805,
+      "old": 16,
+      "new": 51280,
+      "kind": "rst-call"
+    },
+    {
+      "rom_address": 5809,
+      "old": 16,
+      "new": 51280,
+      "kind": "rst-call"
+    }
+  ],
+  "frame_sha256": "838fec804dc901d14feafe95c07ae10172dab423ba47f24e2b6f04ae35a0de2f",
+  "bridge_sha256": "c4310064cd2c0d39c7392246e5930fbaca82f8a90f32033e8a9f52f7f1563420"
+}

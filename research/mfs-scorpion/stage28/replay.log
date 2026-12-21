@@ -1,0 +1,3 @@
+FRAME_REPLAY glyphs=40 native_glyphs=40 steps=4290 native_steps=9890 screen_diff=0 ix_diff=0 iy_diff=0 saved_diff=0 reg_diff=0 SP=ffe0
+FRAME_RETURN checkpoint=1 PC=c680 SP=ffe2 P7=06 screen_diff=0 restored_ix_diff=0 iy_diff=0 saved_diff=0 reads=8367 writes=1230 screen_writes=360
+FRAME PASS
