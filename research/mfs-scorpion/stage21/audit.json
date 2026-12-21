@@ -1,0 +1,53 @@
+{
+  "direct_branch_candidates": [
+    "011b jp #0A05",
+    "011e jp #11A3",
+    "0121 jp #06D8",
+    "0124 jp #07CA",
+    "0127 jp #08A3",
+    "012a jp #08F0",
+    "1411 jp z,#1219",
+    "1468 jp z,#1219",
+    "148b jp z,#1219",
+    "1498 jp z,#1219",
+    "14ac jp z,#1219",
+    "14e6 jp nz,#1219",
+    "151e jp nz,#121D",
+    "1757 call c,#0622",
+    "1959 jp z,#11EB",
+    "195d jp z,#11F2",
+    "1961 jp z,#11F9",
+    "1964 jp #1200",
+    "1c14 call #1393",
+    "21a7 jp #08F0",
+    "2333 jp #0985",
+    "32c2 jp c,#1235"
+  ],
+  "confirmed_jump_table_bytes": [
+    {
+      "offset": 283,
+      "target": 2565
+    },
+    {
+      "offset": 286,
+      "target": 4515
+    },
+    {
+      "offset": 289,
+      "target": 1752
+    },
+    {
+      "offset": 292,
+      "target": 1994
+    },
+    {
+      "offset": 295,
+      "target": 2211
+    },
+    {
+      "offset": 298,
+      "target": 2288
+    }
+  ],
+  "limitations": "Linear decoding may interpret data as instructions; indirect and relative branches not covered. No claim of full safety. Other ROM pages may contain same CPU addresses but are different physical pages."
+}
