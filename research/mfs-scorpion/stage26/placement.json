@@ -1,0 +1,29 @@
+{
+  "rom_sha256": "bf59d458c94c1b3d840bb25341693ee7ae7ed077765d7f6a8042dd352acfe0b0",
+  "origin": 2437,
+  "end_exclusive": 4039,
+  "stored_bytes": 2078,
+  "loader_bytes": 62,
+  "bank": 6,
+  "scanner_bytes": 1540,
+  "common_bytes": 476,
+  "after_scan": 2486,
+  "regions": [
+    [
+      2437,
+      4039
+    ],
+    [
+      4587,
+      5063
+    ],
+    [
+      10373,
+      10376
+    ],
+    [
+      10104,
+      10114
+    ]
+  ]
+}

@@ -1,0 +1,38 @@
+OUT 7ffd 00 PC=5b08 DOS=0 CHS=0000/00/01
+OUT 7ffd 07 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 06 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 05 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 04 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 03 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 02 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 01 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 00 PC=00d1 DOS=0 CHS=0000/00/01
+OUT 7ffd 07 PC=1c7d DOS=0 CHS=0000/00/01
+OUT 7ffd 00 PC=1c7d DOS=0 CHS=0000/00/01
+OUT 7ffd 10 PC=5b10 DOS=0 CHS=0000/00/01
+start.ppm PC=3685 SP=5bfb DOS=0 ROM=0 P7FFD=07 commands=0
+MARKER 00 PC=3685 HALT=0 ST=50
+key01-d.ppm PC=3685 SP=5bfb DOS=0 ROM=0 P7FFD=07 commands=0
+MARKER 00 PC=3685 HALT=0 ST=50
+key02-e.ppm PC=10af SP=ff2e DOS=0 ROM=1 P7FFD=10 commands=0
+MARKER 00 PC=10af HALT=0 ST=50
+BIOS drive=3 op=1 track=0 sector=0 count=0 steps=148 PC=9012 SP=bff0 BC=0000 selected=03
+BIOS drive=3 op=5 track=124 sector=0 count=1 steps=1694 PC=9012 SP=bff0 BC=0000 selected=03
+RAMDISK bank8 track124 sector0 payload_diff=0 bank8_diff=0 physical_reads=258 physical_writes=0
+PORT 7ffd count 2333
+STAGE seen=0 diff=0 sector_count_reads=0 injected=0 ATA_WRITES=0
+HOOK_TRACE hook=0 loader=0 scanner=0 scan_return=0 ram=0 returned=0
+LEGACY_READS 0 M1 0
+VECTOR 011b count=0
+VECTOR 011e count=0
+VECTOR 0121 count=0
+VECTOR 0124 count=0
+VECTOR 0127 count=0
+VECTOR 012a count=0
+RAM_BRIDGE 5b2f=0 5b34=0
+BRIDGE_SIGNATURE ROM2=0,0 OTHER=0,0
+FDC_COMMANDS=4 READ=0 WRITE=0
+COVERAGE bank=0 opcode=12 data=41
+COVERAGE bank=1 opcode=558 data=754
+COVERAGE bank=2 opcode=969 data=1129
+COVERAGE bank=3 opcode=1725 data=1586

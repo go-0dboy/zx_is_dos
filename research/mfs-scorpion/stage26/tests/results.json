@@ -1,0 +1,23 @@
+{
+  "cases": {
+    "valid_hdd": {
+      "bank6_changed_bytes": 3638,
+      "bank6_writes": 12510,
+      "other_ram_diff": 0,
+      "outside_work_ranges_diff": 0,
+      "scan_api": "a5000000000000000000000000000000000000000000000000000000000000000004000000fc010100000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "restored_paging": 7,
+      "hdd_boot_verified": true
+    },
+    "overlap": {
+      "bank6_changed_bytes": 3638,
+      "bank6_writes": 12135,
+      "other_ram_diff": 0,
+      "outside_work_ranges_diff": 0,
+      "scan_api": "e400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "restored_paging": 7,
+      "hdd_boot_verified": false
+    }
+  },
+  "input_hashes_unchanged": true
+}
