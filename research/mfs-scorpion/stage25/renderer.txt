@@ -1,0 +1,36 @@
+06:06aa ex (sp),hl
+06:06ab call #06B0
+06:06ae ex (sp),hl
+06:06af ret
+06:06b0 push de
+06:06b1 push af
+06:06b2 ld de,#DC6B
+06:06b5 ld a,(hl)
+06:06b6 ld (de),a
+06:06b7 inc hl
+06:06b8 inc de
+06:06b9 rlca
+06:06ba jr nc,#06B5
+06:06bc pop af
+06:06bd pop de
+06:06be rst #30
+06:06bf jp #0235
+06:06c2 ret
+06:06c3 push hl
+06:06c4 ld hl,(#DC69)
+06:06c7 ld (hl),a
+06:06c8 inc hl
+06:06c9 ld (#DC69),hl
+06:06cc ld (hl),#00
+06:06ce pop hl
+06:06cf ret
+06:06d0 bit 3,(iy+#27)
+06:06d4 ret z
+06:06d5 ld hl,(#E3B4)
+06:06d8 ld de,#E0CF
+06:06db or a
+06:06dc sbc hl,de
+06:06de ret nz
+06:06df ld hl,#DB69
+06:06e2 push hl
+06:06e3 ld d,#A0

@@ -1,0 +1,421 @@
+{
+  "prof_rom_sha256": "307e1099f34a8ad32bb21dc396d03070e7f2b4b67dbb7c9d24b91801992c6d45",
+  "fat_rom_sha256": "5fb12872060f5caddfeeaf826f1d7842d8b6ffcfc825854165673b337f9dbc93",
+  "rom6_menu_text": {
+    "select": {
+      "address": "0x24ea",
+      "length": 8
+    },
+    "partition": {
+      "address": "0x24f9",
+      "length": 10
+    },
+    "create_with_type": {
+      "address": "0x2525",
+      "length": 8
+    },
+    "local_partitions": {
+      "address": "0x2594",
+      "length": 16
+    },
+    "create": {
+      "address": "0x25a6",
+      "length": 7
+    },
+    "copy": {
+      "address": "0x25c5",
+      "length": 4
+    }
+  },
+  "scorpion_phases": {
+    "0": {
+      "rom_banks": {
+        "0": 608,
+        "1": 687,
+        "2": 1447,
+        "4": 505,
+        "5": 537,
+        "6": 358,
+        "7": 1157,
+        "10": 2,
+        "11": 60
+      },
+      "ram8_distinct_opcode_bytes": 211,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xfff1"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": true,
+      "renderer_06aa": true,
+      "screen_sha256": null
+    },
+    "1": {
+      "rom_banks": {
+        "0": 313,
+        "1": 563
+      },
+      "ram8_distinct_opcode_bytes": 0,
+      "ram8_cpu_range": [],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": false,
+      "renderer_06aa": false,
+      "screen_sha256": "e876881d4726a889871bacd3f5f5bf0bda68958836bf392758fcf7974b9a197e"
+    },
+    "2": {
+      "rom_banks": {
+        "0": 354,
+        "1": 1577,
+        "2": 714,
+        "3": 845,
+        "5": 152,
+        "6": 119,
+        "7": 795,
+        "11": 28
+      },
+      "ram8_distinct_opcode_bytes": 189,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xfff1"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": false,
+      "renderer_06aa": false,
+      "screen_sha256": "2b17eacd5702ce8f5506a70f4b98a9ffe62e82fed80763d17ed67623a3fc3552"
+    },
+    "3": {
+      "rom_banks": {
+        "2": 1011,
+        "3": 22,
+        "5": 807,
+        "6": 79,
+        "7": 26
+      },
+      "ram8_distinct_opcode_bytes": 158,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": false,
+      "renderer_06aa": false,
+      "screen_sha256": "783a31445577b2a6a068418a061df68278e06578ecc74a98cf65690f1e80333b"
+    },
+    "4": {
+      "rom_banks": {
+        "2": 5,
+        "5": 233,
+        "6": 75
+      },
+      "ram8_distinct_opcode_bytes": 117,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": false,
+      "renderer_06aa": false,
+      "screen_sha256": "783a31445577b2a6a068418a061df68278e06578ecc74a98cf65690f1e80333b"
+    },
+    "5": {
+      "rom_banks": {
+        "2": 389,
+        "5": 605,
+        "6": 470,
+        "7": 284
+      },
+      "ram8_distinct_opcode_bytes": 161,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": false,
+      "renderer_06aa": false,
+      "screen_sha256": "2e8918905753c33b9d5482316d2c8abb07fdc2a35e221acfc1943c8790a394ce"
+    },
+    "6": {
+      "rom_banks": {
+        "2": 390,
+        "5": 780,
+        "6": 79,
+        "7": 42
+      },
+      "ram8_distinct_opcode_bytes": 158,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": false,
+      "renderer_06aa": false,
+      "screen_sha256": "c76e8ce1b8ff369c56cdb026151791d5a3f5bf8af48473c912b73050a96fb5d9"
+    },
+    "7": {
+      "rom_banks": {
+        "2": 366,
+        "5": 650,
+        "6": 283,
+        "7": 26,
+        "9": 6
+      },
+      "ram8_distinct_opcode_bytes": 158,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 8,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": true,
+      "renderer_06aa": true,
+      "screen_sha256": "93c4062359880e982ce559ac0ee2fcca160b9e47a246864c750ca4974d0559ba"
+    },
+    "8": {
+      "rom_banks": {
+        "2": 234,
+        "5": 317,
+        "6": 114,
+        "7": 26
+      },
+      "ram8_distinct_opcode_bytes": 158,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": true,
+      "renderer_06aa": true,
+      "screen_sha256": "99e82fe6c32e6edb46b5bfdc2070c8cd41492c4d513b86fcf1c4f16b51619d37"
+    },
+    "9": {
+      "rom_banks": {
+        "2": 382,
+        "5": 500,
+        "6": 594,
+        "7": 327,
+        "9": 17
+      },
+      "ram8_distinct_opcode_bytes": 161,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 8,
+        "partition": 10,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": true,
+      "renderer_06aa": true,
+      "screen_sha256": "7d93e486d571eb515a4194b4b1056fd057c701b194c8ded720338e5a1929d289"
+    },
+    "10": {
+      "rom_banks": {
+        "2": 297,
+        "5": 317,
+        "6": 144,
+        "7": 88
+      },
+      "ram8_distinct_opcode_bytes": 158,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": true,
+      "renderer_06aa": true,
+      "screen_sha256": "36a324cd3af09100deb8435deb2a16107958bed79e236c8bb40fbe0a0ade5e62"
+    },
+    "11": {
+      "rom_banks": {
+        "2": 297,
+        "5": 351,
+        "6": 288,
+        "7": 88,
+        "9": 10
+      },
+      "ram8_distinct_opcode_bytes": 158,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": true,
+      "renderer_06aa": true,
+      "screen_sha256": "0a0013feacb07d6783593b75d961b9c68d591df814910bf945df3c29ea5ea993"
+    },
+    "12": {
+      "rom_banks": {
+        "2": 5,
+        "5": 233,
+        "6": 75
+      },
+      "ram8_distinct_opcode_bytes": 117,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 0,
+        "create": 0,
+        "copy": 0
+      },
+      "renderer_rst20": false,
+      "renderer_06aa": false,
+      "screen_sha256": "0a0013feacb07d6783593b75d961b9c68d591df814910bf945df3c29ea5ea993"
+    },
+    "13": {
+      "rom_banks": {
+        "2": 391,
+        "5": 506,
+        "6": 421,
+        "7": 88,
+        "9": 22
+      },
+      "ram8_distinct_opcode_bytes": 158,
+      "ram8_cpu_range": [
+        "0xe3c3",
+        "0xe519"
+      ],
+      "text_bytes_read": {
+        "select": 0,
+        "partition": 0,
+        "create_with_type": 0,
+        "local_partitions": 16,
+        "create": 0,
+        "copy": 4
+      },
+      "renderer_rst20": true,
+      "renderer_06aa": true,
+      "screen_sha256": "43163840f160b9ca6ec4659b15c59c8b7932b4e96f5b850e137fdf31dc8a3cc1"
+    }
+  },
+  "scorpion_ata_writes": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "scorpion_clone_changed_sectors": 0,
+  "fatall_copy": [
+    {
+      "src": "#0200",
+      "dst": "#5D41",
+      "bytes": 15009,
+      "diff": 0
+    },
+    {
+      "src": "#3CBF",
+      "dst": "#5B00",
+      "bytes": 577,
+      "diff": 0
+    }
+  ],
+  "fatall_entry": "#5D87",
+  "fatall_stack": "#5FE6",
+  "fatall_ata_writes": 0,
+  "fatall_fdc_writes": 0
+}
