@@ -1,0 +1,76 @@
+/tmp/mfs36/pentagon-nemoide/reference/Pentagon1024zp_CE_MX29F004T.BIN: OK
+../stage11/target.rom: OK
+../stage11/boot.hdi: OK
+NAV bytes=319 buffer=864 start=0xcd00, closed=0xcda4
+browser #8c20..#9239, table #8800..#8bff, common #9400, modal bridge #d400..#d469
+MFS-Pentagon-Lab-36-diag.trd 4f1700fc24ac8bc8a8595b285efaa0a5a464437f621980e6ba7e1fea89fda045 BASIC=7108 payload=6801 loader=251 sectors=28
+SCAN started after native Z80 font decode
+PAGE 16 PC=8c28
+BROWSER scan=a5 browser=a5 ata_identify=2 ata_reads=10
+MODAL_RETURN 1 next=8de7 restored_screen=1
+MODAL_RETURN 2 next=8c60 restored_screen=1
+LOCAL_PARTITIONS read_lba=0,32,33; DELETE Enter ignored
+PAGE 07 PC=8efa
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=valid fdc_cmds=80 fdc_read=31 ata_read=13 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+../../../stage11/boot.hdi: OK
+BOOT TRD sectors_read_commands=31 copied_segments=16 bytes=6801 PC=d600 P7=16
+SCAN started after native Z80 font decode
+PAGE 16 PC=8c28
+BROWSER scan=e4 browser=e1 ata_identify=0 ata_reads=0
+DIAG mode=absent status=e1 retry_before_reads=0
+PAGE 16 PC=8c28
+DIAG_RETRY same_status=e1 extra_reads=0
+PAGE 07 PC=8efa
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=absent fdc_cmds=80 fdc_read=31 ata_read=0 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+SCAN started after native Z80 font decode
+PAGE 16 PC=8c28
+BROWSER scan=e4 browser=e8 ata_identify=2 ata_reads=2
+DIAG mode=blank status=e8 retry_before_reads=2
+PAGE 16 PC=8c28
+DIAG_RETRY same_status=e8 extra_reads=1
+PAGE 07 PC=8efa
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=blank fdc_cmds=80 fdc_read=31 ata_read=3 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+../../fixtures/blank.hdi: OK
+SCAN started after native Z80 font decode
+PAGE 16 PC=8c28
+BROWSER scan=e4 browser=e7 ata_identify=2 ata_reads=2
+DIAG mode=foreign status=e7 retry_before_reads=2
+PAGE 16 PC=8c28
+DIAG_RETRY same_status=e7 extra_reads=1
+PAGE 07 PC=8efa
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=foreign fdc_cmds=80 fdc_read=31 ata_read=3 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+../../fixtures/foreign.hdi: OK
+SCAN started after native Z80 font decode
+PAGE 16 PC=8c28
+BROWSER scan=e4 browser=e2 ata_identify=2 ata_reads=2
+DIAG mode=bad-signature status=e2 retry_before_reads=2
+PAGE 16 PC=8c28
+DIAG_RETRY same_status=e2 extra_reads=1
+PAGE 07 PC=8efa
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=bad-signature fdc_cmds=80 fdc_read=31 ata_read=3 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+../../fixtures/bad-signature.hdi: OK
+SCAN started after native Z80 font decode
+PAGE 16 PC=8c28
+BROWSER scan=e4 browser=e5 ata_identify=2 ata_reads=5
+DIAG mode=bad-root status=e5 retry_before_reads=5
+PAGE 16 PC=8c28
+DIAG_RETRY same_status=e5 extra_reads=3
+PAGE 07 PC=8efa
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=bad-root fdc_cmds=80 fdc_read=31 ata_read=8 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+../../fixtures/bad-root.hdi: OK
+RESET stock_menu PC=3685 P7=07
+BOOT TRD sectors_read_commands=31 copied_segments=16 bytes=6801 PC=d600 P7=16
+SCAN started after native Z80 font decode
+PAGE 16 PC=8c28
+BROWSER scan=e4 browser=a5 ata_identify=2 ata_reads=8
+FRESH_MFS valid container, empty local table accepted
+PAGE 07 PC=8efa
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=fresh-mfs fdc_cmds=80 fdc_read=31 ata_read=8 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+../../ref-980/blank.hdi: OK

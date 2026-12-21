@@ -1,0 +1,6 @@
+../stage25/private/ProfRomZS256_v4n.rom: OK
+../stage11/boot.hdi: OK
+steps=2872 changed=56 screen_writes=513
+screen_writes_by_location: {('2', '36bb'): 448, ('2', '36cc'): 56, ('2', '38fd'): 8, ('2', '3883'): 1}
+all 56 attribute changes: ROM2 #36CC, #39 -> #32, rows 9..12, cols 9..22 (zero-based)
+ATA: 5 one-sector writes at LBA2 during phase 0; none in transition

@@ -1,0 +1,75 @@
+{
+  "ref-512": {
+    "cylinders": 512,
+    "capacity": 262144,
+    "mbr_type": "53",
+    "mfs_start_lba": 32,
+    "mfs_length_sectors": 260096,
+    "unused_tail_sectors": 2016,
+    "startup_write_lbas": [
+      2,
+      58
+    ],
+    "user_action_write_lbas": [
+      0
+    ],
+    "nonzero_lbas": [
+      0,
+      2,
+      58
+    ],
+    "has_local_table_marker": false
+  },
+  "ref-980": {
+    "cylinders": 980,
+    "capacity": 501760,
+    "mbr_type": "53",
+    "mfs_start_lba": 32,
+    "mfs_length_sectors": 499712,
+    "unused_tail_sectors": 2016,
+    "startup_write_lbas": [
+      2,
+      58
+    ],
+    "user_action_write_lbas": [
+      0
+    ],
+    "nonzero_lbas": [
+      0,
+      2,
+      58
+    ],
+    "has_local_table_marker": false
+  },
+  "ref-first": {
+    "cylinders": 980,
+    "capacity": 501760,
+    "mbr_type": "53",
+    "mfs_start_lba": 32,
+    "mfs_length_sectors": 499712,
+    "unused_tail_sectors": 2016,
+    "startup_write_lbas": [
+      2,
+      58
+    ],
+    "user_action_write_lbas": [
+      0,
+      32,
+      33
+    ],
+    "nonzero_lbas": [
+      0,
+      2,
+      32,
+      33,
+      58
+    ],
+    "has_local_table_marker": true,
+    "reference_first_descriptor": {
+      "type": "04 (BAD, experiment only)",
+      "lba": 34,
+      "sectors": 990,
+      "name": "pad"
+    }
+  }
+}

@@ -231,9 +231,73 @@
       "sha256": "3a6a7ff0efd4ebf5851498a8782f122084198374aa95069ddd280cb7ae257866",
       "git_blob_sha": "043a960ece1e26a8406b0c2653abc0f16fddc9ae",
       "source_files": 12
+    },
+    {
+      "stage": 30,
+      "archive": "stage30/MFS-Scorpion-Lab-30-trace.zip",
+      "size_bytes": 4886,
+      "sha256": "b51e63fca9253e52efb49af3c2ce3ea16f077826c6bb3800ac909b2927738bc3",
+      "git_blob_sha": "5839f4b88bed8ddcdb14c4ad97937cfb9f878185",
+      "source_files": 5
+    },
+    {
+      "stage": 31,
+      "archive": "stage31/MFS-Pentagon-Lab-31.zip",
+      "size_bytes": 10389,
+      "sha256": "92575dcc2ebde354eb2338c6c5ed3b45c80b9dc14dd4a361eceea44e7b7159bc",
+      "git_blob_sha": "83a8d7df53a01c0dad991f566cb7d667176e663b",
+      "source_files": 8
+    },
+    {
+      "stage": 32,
+      "archive": "stage32/MFS-Pentagon-Lab-32.zip",
+      "size_bytes": 9425,
+      "sha256": "94fe9068b828bf120b492cc8cf07e7d8ecc765012c66eaf22072e00488727a54",
+      "git_blob_sha": "b99ca70ffeb5159501f456cd1c6c266757a6fbe7",
+      "source_files": 6
+    },
+    {
+      "stage": 33,
+      "archive": "stage33/MFS-Pentagon-Lab-33.zip",
+      "size_bytes": 11440,
+      "sha256": "9a723d6055be2915d3a707f242b9b492909fde5a8dd7cbdbd67751f76a277801",
+      "git_blob_sha": "4ea6fbdd8e53208faaba7327054ec051f4b7f563",
+      "source_files": 10
+    },
+    {
+      "stage": 34,
+      "archive": "stage34/MFS-Pentagon-Lab-34.zip",
+      "size_bytes": 12817,
+      "sha256": "c5df6af146c15f9e4c91983594d75ab2d1ca461b12fd765bd018b8dd2f20578c",
+      "git_blob_sha": "e551a6c199a012d709898c531634da85617ea3ed",
+      "source_files": 11
+    },
+    {
+      "stage": 35,
+      "archive": "stage35/MFS-Pentagon-Lab-35-source.zip",
+      "size_bytes": 12247,
+      "sha256": "56d28f4cdf9727a4b22f2ce9e55bc7cc34ca42aff4012786d6b34a7764b83106",
+      "git_blob_sha": "08ce69e34c6219f43cc015309a3eff81798ebd85",
+      "source_files": 7
+    },
+    {
+      "stage": 36,
+      "archive": "stage36/MFS-Pentagon-Lab-36-source.zip",
+      "size_bytes": 13251,
+      "sha256": "8beeccc8fcf95c0a4d86570ddce81d0cc123c2c19e8ab7665376ce41f595184a",
+      "git_blob_sha": "53adb8a7f733f8700c0a808c876f14f87db3c4ed",
+      "source_files": 11
+    },
+    {
+      "stage": 37,
+      "archive": "stage37/MFS-Pentagon-Lab-37-source.zip",
+      "size_bytes": 12837,
+      "sha256": "642abfd57d72dbd666bd73783b55965c294d54e49e2a4f5eea9a69b8133c3e5a",
+      "git_blob_sha": "14dc05c17d87b9b311ce6bcb13cdc31e5a62cc11",
+      "source_files": 13
     }
   ],
-  "archive_count": 29,
-  "total_archive_bytes": 13853149,
-  "total_source_files": 429
+  "archive_count": 37,
+  "total_archive_bytes": 13940441,
+  "total_source_files": 500
 }

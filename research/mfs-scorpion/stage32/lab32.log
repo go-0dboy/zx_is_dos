@@ -1,0 +1,23 @@
+FRAME screen_diff=0 ix_diff=0 iy_diff=0 save_diff=0 glyphs=40
+TRANSITION screen_diff=0 pixel_slots=448 nonzero_before=0 attribute_slots=56 spaces=1
+LINE_ENTRY case=0 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=0 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=1 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=1 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=2 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=2 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=3 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=3 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=4 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=4 kind=1 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+MENU_PASS rows=4 highlight=1 checks=5 glyphs=95 callbacks=5 steps=30671 reads=54415 writes=7173 screen_writes=2128 PC=ca0a SP=ffde P7=06
+GUARD Enter and conflicting cursor chords ignored
+NAV key=v row=0->1 ref_window_diff=0 outside_changed=0 external_ref_diff=13
+NAV key=v row=1->2 ref_window_diff=0 outside_changed=0 external_ref_diff=0
+NAV key=v row=2->3 ref_window_diff=0 outside_changed=0 external_ref_diff=13
+NAV key=v row=3->0 ref_window_diff=0 outside_changed=0 external_ref_diff=13
+NAV key=^ row=0->3 ref_window_diff=0 outside_changed=0 external_ref_diff=13
+NAV key=^ row=3->2 ref_window_diff=0 outside_changed=0 external_ref_diff=13
+NAV key=^ row=2->1 ref_window_diff=0 outside_changed=0 external_ref_diff=13
+EXIT ref_window_diff=0 outside_changed=0 external_ref_diff=59 restored_full_screen_diff=0 stack=ffe0
+NAV_PASS transitions=7 keyboard_reads=36087 exit=1 held_repeat=0 disk_io=0

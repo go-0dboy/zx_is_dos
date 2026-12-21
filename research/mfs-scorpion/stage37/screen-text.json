@@ -1,0 +1,92 @@
+{
+  "plan-32": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 0007A800",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN START: 00000020",
+    "PLAN SIZE: 0007A000",
+    "4 META SECTORS ZERO ONLY",
+    "R RETRY  Q EXIT / READ ONLY"
+  ],
+  "plan-63": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 000F12C0",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN START: 0000003F",
+    "PLAN SIZE: 000F1000",
+    "4 META SECTORS ZERO ONLY",
+    "R RETRY  Q EXIT / READ ONLY"
+  ],
+  "plan-dirty-2": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 0007A800",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN START: 00000020",
+    "PLAN SIZE: 0007A000",
+    "META NOT EMPTY - STOP",
+    "R RETRY  Q EXIT / READ ONLY"
+  ],
+  "plan-dirty-58": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 0007A800",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN START: 00000020",
+    "PLAN SIZE: 0007A000",
+    "META NOT EMPTY - STOP",
+    "R RETRY  Q EXIT / READ ONLY"
+  ],
+  "plan-dirty-later": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 0007A800",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN START: 00000020",
+    "PLAN SIZE: 0007A000",
+    "4 META SECTORS ZERO ONLY",
+    "R RETRY  Q EXIT / READ ONLY"
+  ],
+  "plan-dirty-root": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 0007A800",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN START: 00000020",
+    "PLAN SIZE: 0007A000",
+    "META NOT EMPTY - STOP",
+    "R RETRY  Q EXIT / READ ONLY"
+  ],
+  "plan-dirty-root2": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 0007A800",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN START: 00000020",
+    "PLAN SIZE: 0007A000",
+    "META NOT EMPTY - STOP",
+    "R RETRY  Q EXIT / READ ONLY"
+  ],
+  "plan-tiny": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 00000400",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN UNAVAILABLE",
+    "R RETRY  Q EXIT / READ ONLY",
+    "",
+    ""
+  ],
+  "plan-unsupported": [
+    "NO MFS - LBA0 ALL ZERO",
+    "DISK MAY HOLD OTHER DATA",
+    "LBA SECTORS: 00041140",
+    "MBR TYPES: 00 00 00 00",
+    "PLAN UNAVAILABLE",
+    "R RETRY  Q EXIT / READ ONLY",
+    "",
+    ""
+  ]
+}

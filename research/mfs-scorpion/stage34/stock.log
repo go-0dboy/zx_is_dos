@@ -1,0 +1,19 @@
+STOCK menu PC=3685 SP=5bfb P7=07 DOS=0 ROM=0
+BANK 0 changed=159 writes=18192 data_reads=18021 exec=0
+BANK 1 changed=0 writes=16385 data_reads=16385 exec=0
+BANK 2 changed=0 writes=16385 data_reads=16385 exec=0
+BANK 3 changed=0 writes=16385 data_reads=16385 exec=0
+BANK 4 changed=0 writes=16385 data_reads=16385 exec=0
+BANK 5 changed=1523 writes=57839 data_reads=890230 exec=34282
+BANK 6 changed=0 writes=16385 data_reads=16385 exec=0
+BANK 7 changed=197 writes=17950 data_reads=16391 exec=0
+PATH 17ea=0 18c8=0 2317=0 2333=0 0985=0
+STOCK d PC=3685 SP=5bfb P7=07 DOS=0 ROM=0
+BANK 5 changed=43 writes=17130 data_reads=1040602 exec=9136
+BANK 7 changed=1 writes=1 data_reads=5 exec=0
+PATH 17ea=0 18c8=0 2317=0 2333=0 0985=0
+STOCK e PC=10a8 SP=ff2e P7=10 DOS=0 ROM=1
+BANK 0 changed=79 writes=495048 data_reads=495006 exec=0
+BANK 5 changed=1266 writes=17161 data_reads=498698 exec=1746
+BANK 7 changed=2 writes=12 data_reads=1554 exec=0
+PATH 17ea=0 18c8=0 2317=0 2333=0 0985=0

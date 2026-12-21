@@ -1,0 +1,2 @@
+FRAME screen_diff=0 ix_diff=0 iy_diff=0 save_diff=0 glyphs=40
+TRANSITION screen_diff=446 pixel_slots=448 nonzero_before=448 attribute_slots=56 spaces=1

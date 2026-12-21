@@ -1,0 +1,114 @@
+{
+  "ROM2_lab24_bytes_not_certified_safe": 2624,
+  "old_lab21_entire_experimental_window_not_certified_safe": 4352,
+  "blocks": {
+    "scanner": {
+      "raw": 1540,
+      "packed": 1203
+    },
+    "scanner_common": {
+      "raw": 476,
+      "packed": 400
+    },
+    "browser_no_padding": {
+      "raw": 1110,
+      "packed": 936
+    },
+    "browser_relocated_common": {
+      "raw": 476,
+      "packed": 400
+    },
+    "glyph_code": {
+      "raw": 258,
+      "packed": 244
+    },
+    "frame": {
+      "raw": 189,
+      "packed": 173
+    },
+    "bridge": {
+      "raw": 16,
+      "packed": 18
+    },
+    "menu_patched": {
+      "raw": 336,
+      "packed": 330
+    },
+    "transition": {
+      "raw": 296,
+      "packed": 294
+    },
+    "nav": {
+      "raw": 319,
+      "packed": 292
+    },
+    "modal_call_shim": {
+      "raw": 106,
+      "packed": 90
+    },
+    "frame_template": {
+      "raw": 80,
+      "packed": 76
+    },
+    "font": {
+      "raw": 2048,
+      "packed": 1315
+    }
+  },
+  "total_raw": 7250,
+  "individual_packed": 5771,
+  "combined_packed_without_scatter_loader": 5430,
+  "combined_using_original_packed_font_and_unverified_Z80_font_decoder": 5228,
+  "excluded_from_measurement": [
+    "real loader and scatter table",
+    "save/restore ownership logic",
+    "mutable initializers",
+    "future operations"
+  ],
+  "original_ROM2_anchors": {
+    "PLAY_dispatch": "2333 JP 0985",
+    "first_two_bytes": "F3 C5"
+  },
+  "RAMdisk_D_160_tracks_banks": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ]
+}

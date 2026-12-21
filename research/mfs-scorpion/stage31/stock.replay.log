@@ -1,0 +1,13 @@
+FRAME screen_diff=0 ix_diff=0 iy_diff=0 save_diff=0 glyphs=40
+TRANSITION screen_diff=0 pixel_slots=448 nonzero_before=0 attribute_slots=56 spaces=1
+LINE_ENTRY case=0 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=0 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=1 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=1 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=2 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=2 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=3 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=3 kind=0 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+LINE_ENTRY case=4 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0
+LINE_REPLAY case=4 kind=1 glyphs=19 screen_diff=0 ix_diff=0 iy_diff=0 reg_diff=0 attr=32
+MENU_PASS rows=4 highlight=1 checks=5 glyphs=95 callbacks=5 steps=29029 reads=50481 writes=6189 screen_writes=2128 PC=ca0a SP=ffde P7=06

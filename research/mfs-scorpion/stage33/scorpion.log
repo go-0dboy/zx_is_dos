@@ -1,0 +1,2 @@
+SCORPION cancel clone_identical=1 startup_writes=5 blocked_lba2=0
+SCORPION local clone_identical=1 startup_writes=5 blocked_lba2=1

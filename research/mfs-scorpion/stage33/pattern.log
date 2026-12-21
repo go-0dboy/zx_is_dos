@@ -1,0 +1,8 @@
+PARENT scan=a5 browser=a5 initial_reads=10
+RETURN 1 PC=8dc0 SP=b000 parent_ram_diff=0 screen_diff=0 page=0 level=0
+PARENT page advanced after cancel
+RETURN 2 PC=8dc0 SP=b000 parent_ram_diff=0 screen_diff=0 page=1 level=0
+GUARD Enter on Delete ignored, no ATA command
+RETURN 3 PC=8c60 SP=b000 parent_ram_diff=0 screen_diff=0 page=2 level=0
+LOCAL_PARTITIONS read_lba=0,32,33
+PARENT_PASS modals=3 page=0 local_partitions_reads=3 identify=2 modal_key_reads=52 modal_screen_writes=10984 ATA_WRITES=0

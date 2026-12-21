@@ -1,0 +1,137 @@
+[
+  {
+    "geometry": [
+      256,
+      16,
+      32
+    ],
+    "capacity": 131072,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "000020005300feff2000000000f80100",
+    "type": 83,
+    "start": 32,
+    "length": 129024,
+    "tail": 2016,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  },
+  {
+    "geometry": [
+      1024,
+      16,
+      32
+    ],
+    "capacity": 524288,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "000020005300feff2000000000f80700",
+    "type": 83,
+    "start": 32,
+    "length": 522240,
+    "tail": 2016,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  },
+  {
+    "geometry": [
+      1960,
+      8,
+      32
+    ],
+    "capacity": 501760,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "000020005300fea72000000000a00700",
+    "type": 83,
+    "start": 32,
+    "length": 499712,
+    "tail": 2016,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  },
+  {
+    "geometry": [
+      980,
+      16,
+      63
+    ],
+    "capacity": 987840,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "00003f005300be123f00000000100f00",
+    "type": 83,
+    "start": 63,
+    "length": 987136,
+    "tail": 641,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  },
+  {
+    "geometry": [
+      64,
+      16,
+      32
+    ],
+    "capacity": 32768,
+    "exit": 0,
+    "mbr_signature": "55aa",
+    "entry": "000020005300fe7f2000000000780000",
+    "type": 83,
+    "start": 32,
+    "length": 30720,
+    "tail": 2016,
+    "startup_writes": [
+      2,
+      58
+    ],
+    "user_writes": [
+      0
+    ],
+    "changed_lbas": [
+      0,
+      2,
+      58
+    ]
+  }
+]
