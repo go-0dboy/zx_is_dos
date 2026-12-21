@@ -1,0 +1,85 @@
+{
+  "source_sha256": "713e154682fe5479b745e5cb3232fd93f0d3e7cc6e27e22101ef151db6b585bb",
+  "cases": {
+    "hole": {
+      "changed_lbas": [],
+      "sha256": "713e154682fe5479b745e5cb3232fd93f0d3e7cc6e27e22101ef151db6b585bb",
+      "first_records": [
+        "042200000000de030000706164202020",
+        "030309000000000200006973646f7320",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000"
+      ],
+      "writes_trace": [
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0"
+      ]
+    },
+    "reuse": {
+      "changed_lbas": [
+        32
+      ],
+      "sha256": "488fd496bc6480713989626bee51e60eb7bf8bf1acb79944868aaf2b8d68190b",
+      "first_records": [
+        "042200000000de030000706164202020",
+        "030004000000000200006e6577202020",
+        "030309000000000200006973646f7320",
+        "00000000000000000000000000000000"
+      ],
+      "writes_trace": [
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=32 count=1 phase=56",
+        "SC25 ATA WRITE lba=33 count=1 phase=56"
+      ]
+    },
+    "recalc": {
+      "changed_lbas": [],
+      "sha256": "713e154682fe5479b745e5cb3232fd93f0d3e7cc6e27e22101ef151db6b585bb",
+      "first_records": [
+        "042200000000de030000706164202020",
+        "030309000000000200006973646f7320",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000"
+      ],
+      "writes_trace": [
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0"
+      ]
+    },
+    "recalc-confirm": {
+      "changed_lbas": [],
+      "sha256": "713e154682fe5479b745e5cb3232fd93f0d3e7cc6e27e22101ef151db6b585bb",
+      "first_records": [
+        "042200000000de030000706164202020",
+        "030309000000000200006973646f7320",
+        "00000000000000000000000000000000",
+        "00000000000000000000000000000000"
+      ],
+      "writes_trace": [
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=2 count=1 phase=0",
+        "SC25 ATA WRITE lba=32 count=1 phase=26",
+        "SC25 ATA WRITE lba=33 count=1 phase=26"
+      ]
+    }
+  },
+  "reused_payload": {
+    "lba_start": 1024,
+    "sector_count": 512,
+    "nonzero_bytes": 255579,
+    "sha256": "081a9730a5b678ea1de285fdd11d3b1031715b6101d4327098b715e514728492"
+  }
+}

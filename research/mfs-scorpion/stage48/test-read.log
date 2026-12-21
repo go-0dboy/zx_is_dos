@@ -1,0 +1,6 @@
+absent PASS mode=absent fdc_cmds=134 fdc_read=51 ata_read=0 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+valid PASS mode=valid fdc_cmds=134 fdc_read=51 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+foreign PASS mode=foreign fdc_cmds=134 fdc_read=51 ata_read=2 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+fresh-mfs PASS mode=fresh-mfs fdc_cmds=134 fdc_read=51 ata_read=3 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+bad-signature PASS mode=bad-signature fdc_cmds=134 fdc_read=51 ata_read=2 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+bad-root PASS mode=bad-root fdc_cmds=134 fdc_read=51 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

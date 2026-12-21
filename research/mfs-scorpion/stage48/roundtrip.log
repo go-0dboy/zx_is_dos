@@ -1,0 +1,3 @@
+copy-import PASS mode=copy-import fdc_cmds=2854 fdc_read=2611 ata_read=1300 ATA_WRITE=1280 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+copy-export PASS mode=copy-export fdc_cmds=8294 fdc_read=5171 ata_read=1300 ATA_WRITE=0 FDC_WRITE=2560 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+PASS sequential round-trip, byte exact 8063fea5405be4c8dcdd3bcc0c0bacc3d2158f357e6a4350ddb621f503ef4a2c

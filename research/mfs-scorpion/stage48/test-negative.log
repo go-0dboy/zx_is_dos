@@ -1,0 +1,6 @@
+copy-stale PASS mode=copy-stale fdc_cmds=134 fdc_read=51 ata_read=19 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+copy-stock PASS mode=copy-stock fdc_cmds=134 fdc_read=51 ata_read=8 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+copy-cancel PASS mode=copy-cancel fdc_cmds=134 fdc_read=51 ata_read=14 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+copy-protected PASS mode=copy-protected fdc_cmds=152 fdc_read=67 ata_read=28 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+copy-missing PASS mode=copy-missing fdc_cmds=136 fdc_read=51 ata_read=20 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+copy-bootdisk PASS mode=copy-bootdisk fdc_cmds=151 fdc_read=67 ata_read=20 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
