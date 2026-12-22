@@ -1,0 +1,17 @@
+preview STATUS=a6 start=1024 end=1536 writes=0 verified=0 read=3 identify=1 steps=17095
+reuse-dirty STATUS=a5 start=1024 end=1536 writes=1 verified=1 read=4 identify=1 steps=27671
+stale STATUS=ea start=1024 end=1536 writes=0 verified=0 read=3 identify=1 steps=17101
+too-big STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17068
+duplicate STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=11244
+no-hole STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17068
+normal-append STATUS=a6 start=2819 end=3331 writes=0 verified=0 read=515 identify=1 steps=3485378
+wrong-type STATUS=ea start=0 end=0 writes=0 verified=0 read=0 identify=0 steps=93
+bad-mode STATUS=ea start=0 end=0 writes=0 verified=0 read=0 identify=0 steps=87
+exact-fit STATUS=a5 start=1024 end=1536 writes=1 verified=1 read=4 identify=1 steps=27671
+carry-65536 STATUS=a5 start=65524 end=66036 writes=1 verified=1 read=4 identify=1 steps=27694
+cross-sector-refusal STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17770
+second-sector STATUS=a5 start=16896 end=17408 writes=1 verified=1 read=4 identify=1 steps=28389
+full-root STATUS=ed start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17002
+overlap STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=11130
+service-gap STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17041
+earliest-fit STATUS=a6 start=1024 end=1536 writes=0 verified=0 read=3 identify=1 steps=17094

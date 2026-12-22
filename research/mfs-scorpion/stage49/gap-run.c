@@ -1,0 +1,62 @@
+/* Native Z80 creator execution, inherited Lab16/Lab48 Crocodile mapping.
+   Tests only independent synthetic HDI files. No ROM or HDD hardware writes. */
+#include <stdio.h>
+#include <stdlib.h>
+#include <stdint.h>
+#include <assert.h>
+#include <string.h>
+#include <sys/stat.h>
+#include <unistd.h>
+#include <limits.h>
+#include "spectrum.h"
+#include "filetypes/filetypes.h"
+#include "cpu/Z80/z80.h"
+#include "../stage22/croc_model.h"
+static int writes,reads,ids,data_bytes,allowed;
+static unsigned target;
+static void out(Computer*c,int p,int v){
+ if(p==0x8010||p==0x8011){assert(writes==1&&data_bytes<512);data_bytes++;}
+ if((p&255)==0xf0){
+  ATADev*d=c->ide->master;
+  if(v==0x30){
+   unsigned lba=d->reg.sec+((unsigned)d->reg.cyl<<8)+((unsigned)(d->reg.head&15)<<24);
+   assert(allowed&&writes==0&&p==0x80f0&&d->reg.count==1&&(d->reg.head&HDF_LBA)&&!(d->reg.head&HDF_DRV)&&lba==target);
+   writes++;printf("WRITE LBA=%u\n",lba);
+  } else if(v==0x20)reads++;
+  else if(v==0xec)ids++;
+  else {fprintf(stderr,"Unexpected disk command %02x\n",v);exit(93);}
+ }
+ assert(!((p&255)==0x1f&&c->flgBDI));
+ croc_out(c,p,v);
+}
+static unsigned get32(Computer*c,unsigned a){unsigned v=0;for(int i=0;i<4;i++)v|=(unsigned)memRd(c->mem,a+i)<<(8*i);return v;}
+static void put32(Computer*c,unsigned a,unsigned v){for(int i=0;i<4;i++)memWr(c->mem,a+i,v>>(8*i));}
+static void load(Computer*c,int addr,const char*path,int max){
+ FILE*f=fopen(path,"rb");assert(f);int n=0,v;while((v=fgetc(f))!=EOF){assert(n<max);memWr(c->mem,addr+n++,v);}fclose(f);
+}
+int main(int argc,char**argv){
+ /* creator common independent.hdi gap type KiB name confirm expected_start expected_end expected_write_lba */
+ assert(argc==12);
+ struct stat st;char path[PATH_MAX],cwd[PATH_MAX];
+ assert(!lstat(argv[3],&st)&&S_ISREG(st.st_mode)&&st.st_nlink==1&&realpath(argv[3],path)&&getcwd(cwd,sizeof cwd)&&!strncmp(path,cwd,strlen(cwd))&&path[strlen(cwd)]=='/'&&!strcmp(path+strlen(path)-4,".hdi"));
+ target=atoi(argv[11]);allowed=target!=0;assert(!allowed||atoi(argv[8]));
+ Computer*c=compCreate();assert(compSetHardware(c,"Pentagon1024SL"));memSetSize(c->mem,MEM_1M,MEM_512K);
+ HardWare hw=*c->hw;hw.mapMem=croc_map;hw.out=out;hw.in=croc_in;hw.mrd=stdMRd;hw.mwr=stdMWr;c->hw=&hw;c->reg[510]=0;c->reg[511]=0;
+ vLayout lay={{448,320},{74,48},{64,32},{256,192},{0,0},32};comp_set_layout(c,&lay);
+ difSetHW(c->dif,DIF_BDI);ide_set_type(c->ide,IDE_NEMO);c->ide->master->type=IDE_ATA;c->ide->master->hasLBA=1;
+ ideSetImage(c->ide,IDE_MASTER,path);assert(c->ide->master->file);
+ if(!allowed){fclose(c->ide->master->file);c->ide->master->file=fopen(path,"rb");assert(c->ide->master->file);}
+ compReset(c,RES_SHADOW);
+ load(c,0x4000,argv[1],0x700);load(c,0x9400,argv[2],0x400);
+ for(int i=0;i<64;i++)memWr(c->mem,0x4700+i,0);
+ memWr(c->mem,0x4702,atoi(argv[5]));memWr(c->mem,0x4703,1);memWr(c->mem,0x4704,atoi(argv[8])?0x59:0);memWr(c->mem,0x4705,atoi(argv[4]));
+ put32(c,0x4706,atoi(argv[6]));assert(strlen(argv[7])<=6);for(int i=0;i<6;i++)memWr(c->mem,0x4710+i,i<strlen(argv[7])?argv[7][i]:32);
+ put32(c,0x4718,atoi(argv[9]));put32(c,0x471c,atoi(argv[10]));
+ c->cpu->flgHALT=0;cpu_set_pc(c->cpu,0x4000);
+ long long n=0;
+ while(n<30000000&&cpu_get_pc(c->cpu)!=0xa800){compExec(c);n++;}
+ printf("IDENT capacity=%u geom=%u/%u/%u read-capacity=%u\n",c->ide->master->maxlba,c->ide->master->pass.cyls,c->ide->master->pass.hds,c->ide->master->pass.spt,get32(c,0x4878));
+ printf("STATUS=%02x start=%u end=%u writes=%d verified=%d read=%d identify=%d steps=%lld\n",memRd(c->mem,0x4700),get32(c,0x4708),get32(c,0x470c),writes,memRd(c->mem,0x4701),reads,ids,n);
+ assert(n<30000000&&data_bytes==writes*512);
+ ideCloseFiles(c->ide);return 0;
+}

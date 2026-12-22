@@ -1,0 +1,4 @@
+gap-confirm PASS mode=gap-confirm fdc_cmds=136 fdc_read=52 ata_read=13 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+gap-cancel PASS mode=gap-cancel fdc_cmds=136 fdc_read=52 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+gap-stale PASS mode=gap-stale fdc_cmds=136 fdc_read=52 ata_read=12 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+gap-then-append PASS mode=gap-then-append fdc_cmds=136 fdc_read=52 ata_read=527 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

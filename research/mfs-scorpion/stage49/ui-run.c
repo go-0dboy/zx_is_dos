@@ -1,0 +1,209 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <assert.h>
+#include <sys/stat.h>
+#include <unistd.h>
+#include <limits.h>
+#include "spectrum.h"
+#include "cpu/Z80/z80.h"
+#include "filetypes/filetypes.h"
+#include "../stage22/croc_model.h"
+typedef struct {unsigned address,size,offset,stored,packed;} Chunk;
+#include "image-layout.h"
+#define P_KEY_POLL 0x8e01
+#define P_CREATE_PROMPT 0xa806
+#define P_CREATE_TYPE 0xa813
+#define P_CREATE_CONFIRM 0xa92c
+#define P_UI_RESULT 0xaa4f
+#define P_CREATE_FOUND 0xaa05
+static unsigned char trd[655360],preserved[1048576],stock_rom[524288],screen0[6912],bank2[16384];
+static unsigned booted,scanner,ready,native_return,fdc_cmds,fdc_reads,ata_read,ata_identify,modal,after,returned;
+static unsigned last_lba[20000],pc_prev;
+static unsigned watch_writes[64], ata_write, data_out, allow_write, zero_mode, manage_mode;
+static int manage_cross,manage_second,manage_last,manage_stale_delete;
+static int reached_confirm,reached_error,gap_mode,copy_mode,copy_import,copy_export,copy_active,fdc_write,fdc_at_start;
+static int rom2(Computer*c,int a){xAdr p=mem_get_xadr(c->mem,a);return p.type==MEM_ROM&&p.abs/16384==2;}
+static void get(const char*p,void*b,size_t n){FILE*f=fopen(p,"rb");assert(f&&fread(b,1,n,f)==n&&fgetc(f)==EOF);fclose(f);}
+static int mread(Computer*c,int a,int m){return stdMRd(c,a,m);}
+static void wr(Computer*c,int a,int v){
+ xAdr p=mem_get_xadr(c->mem,a);
+ if(booted&&!native_return&&p.type==MEM_RAM){unsigned b=p.abs/16384;watch_writes[b]++;assert(b==2||b==5||b==6||(copy_active&&b==0&&a>=0xc000&&a<0xe400));}
+ stdMWr(c,a,v);
+}
+static void out(Computer*c,int p,int v){
+ if(c->flgBDI&&(p&255)==0x1f){
+  fdc_cmds++;if(copy_active&&fdc_reads-fdc_at_start<2)printf("FDC cmd=%02x trk=%d side=%d\n",v,c->dif->fdc->trk,c->dif->fdc->side);
+  if((v&0xe0)==0xa0||(v&0xf0)==0xf0){
+    FDC*d=c->dif->fdc;
+    assert(copy_active&&copy_export&&fdc_write<2560&&v==(d->side?0xaa:0xa2)&&d->flp==d->flop[0]&&!d->flp->protect&&d->trk*2+d->side==fdc_write/16&&d->sec==fdc_write%16+1);
+    fdc_write++;
+  }
+  if((v&0xe0)==0x80)fdc_reads++;
+ }
+ if(p==0x8010||p==0x8011){assert(allow_write&&ata_write>=1&&data_out<ata_write*512);data_out++;}
+ if((p&255)==0xf0){
+  if(v==0x30&&p==0x80f0){
+   ATADev*d=c->ide->master;
+   unsigned plan[]={0,1024,1025,33,32,32};
+   unsigned lba=d->reg.sec+((unsigned)d->reg.cyl<<8)+((unsigned)(d->reg.head&15)<<24);
+   assert(booted&&allow_write&&ata_write==0&&(d->reg.head&HDF_LBA)&&!(d->reg.head&HDF_DRV)&&d->reg.count==1&&lba==32&&data_out==0);
+   printf("WRITE LBA=%u\n",lba);
+   ata_write++;
+  }else if(!((!booted||p==0x80f0)&&(v==0x20||v==0xec||(!booted&&(v==0x91||(v&0xf0)==0x10))))){fprintf(stderr,"ATA OUT %04x %02x PC=%04x booted=%u\n",p,v,cpu_get_pc(c->cpu),booted);exit(99);}
+  if(v==0x20&&booted){
+   ATADev*d=c->ide->master;
+   assert(ata_read<20000&&(d->reg.head&HDF_LBA)&&!(d->reg.head&HDF_DRV)&&d->reg.count==1);
+   last_lba[ata_read++]=(unsigned)d->reg.sec+((unsigned)d->reg.cyl<<8)+((unsigned)(d->reg.head&15)<<24);
+  }else if(v==0xec&&booted)ata_identify++;
+ }
+ if(booted&&!native_return&&p==0x7ffd){assert(v==0x16||v==7||(copy_mode&&(v==6||v==0x10)));printf("PAGE %02x PC=%04x\n",v,cpu_get_pc(c->cpu));}
+ croc_out(c,p,v);
+}
+static int in(Computer*c,int p){int v=croc_in(c,p);if(copy_active&&c->flgBDI&&(p&255)==0x1f&&fdc_reads-fdc_at_start<2)printf("FDC status=%02x\n",v);return v;}
+static void step(Computer*c){
+ int pc=cpu_get_pc(c->cpu);if(pc==P_CREATE_CONFIRM)reached_confirm=1;if(pc==0xa94c)reached_error=1;
+
+ if(!booted&&pc==0xd600&&c->p7FFD==0x16){
+  for(unsigned i=0;i<sizeof chunks/sizeof *chunks;i++){
+   const Chunk*b=&chunks[i];
+   unsigned char expected[16384];unsigned n=0,i=0;
+   const unsigned char*src=trd+4096+b->offset;
+   if(!b->packed){assert(b->size==b->stored);memcpy(expected,src,b->size);n=b->size;}
+   else{
+    while(i<b->stored){
+     unsigned t=src[i++];if(!t){assert(i==b->stored);break;}
+     if(t<128){assert(i+t<=b->stored&&n+t<=b->size);memcpy(expected+n,src+i,t);i+=t;n+=t;}
+     else{assert(i<b->stored);unsigned d=((t&7)<<8)|src[i++],len=((t>>3)&15)+3;assert(d&&d<=n&&n+len<=b->size);
+      while(len--){expected[n]=expected[n-d];n++;}}
+    }
+   }
+   assert(n==b->size);
+   for(unsigned j=0;j<b->size;j++)if(memRd(c->mem,b->address+j)!=expected[j]){
+    fprintf(stderr,"BOOT COPY mismatch address=%04x\n",b->address+j);exit(95);
+   }
+  }
+  assert(fdc_reads);
+  booted=1;scanner=1;
+  printf("BOOT TRD sectors_read_commands=%u copied_segments=%zu bytes=%u PC=%04x P7=%02x\n",fdc_reads,sizeof chunks/sizeof *chunks,Z80_PAYLOAD_BYTES,pc,c->p7FFD);
+ }
+ if(booted&&pc==0&&rom2(c,pc)){native_return=1;puts("RETURN entered original ROM2 reset entry at #0000");}
+ if(pc==P_CREATE_FOUND)printf("KEY %02x BC=%04x HL=%04x\n",memRd(c->mem,cpu_get_reg(c->cpu,"HL",NULL)),cpu_get_reg(c->cpu,"BC",NULL),cpu_get_reg(c->cpu,"HL",NULL));pc_prev=pc;compExec(c);
+}
+static void tick(Computer*c,unsigned n){while(n--)step(c);}
+static void shot(Computer*c,const char*path);
+static void until(Computer*c,int addr,unsigned limit){
+ for(unsigned n=0;n<limit;n++){
+  if(cpu_get_pc(c->cpu)==addr)return;step(c);
+ }
+ shot(c,"timeout.scr");
+ fprintf(stderr,"TIMEOUT expected=%04x PC=%04x prev=%04x SP=%04x P7=%02x DOS=%d ROM=%d reads=%u booted=%u\n",addr,cpu_get_pc(c->cpu),pc_prev,cpu_get_sp(c->cpu),c->p7FFD,c->flgDOS,c->flgROM,fdc_reads,booted);
+ exit(97);
+}
+static void key(Computer*c,int r,int bit,int shift){
+ comp_kbd_release(c);c->keyb->map[r]&=~(1<<bit);if(shift)c->keyb->map[7]&=~1;
+}
+static void keyline(Computer*c,int r,int bit,int symbol){
+ key(c,r,bit,0);if(symbol)c->keyb->map[0]&=~2;
+ tick(c,30000);comp_kbd_release(c);tick(c,90000);
+}
+static void tap(Computer*c,int r,int bit,int shift,int addr){
+ key(c,r,bit,shift);step(c);until(c,addr,2000000);comp_kbd_release(c);
+}
+static void shot(Computer*c,const char*path){
+ FILE*f=fopen(path,"wb");assert(f);
+ assert(fwrite(c->mem->ramData+5*16384,1,6912,f)==6912);
+ fclose(f);
+}
+int main(int argc,char**argv){
+ assert(argc==6||argc==7); copy_mode=!strncmp(argv[5],"copy-",5);copy_import=!strcmp(argv[5],"copy-import");copy_export=!strcmp(argv[5],"copy-export")||!strcmp(argv[5],"copy-protected")||!strcmp(argv[5],"copy-bootdisk");assert((argc==7)==copy_mode);
+ get(argv[1],stock_rom,524288);get(argv[2],stock_rom,65536);get(argv[3],trd,sizeof trd);
+ Computer*c=compCreate();assert(compSetHardware(c,"Pentagon1024SL"));memSetSize(c->mem,MEM_1M,MEM_512K);
+ memcpy(c->mem->romData,stock_rom,sizeof stock_rom);
+ HardWare hw=*c->hw;hw.mapMem=croc_map;hw.out=out;hw.in=in;hw.mwr=wr;hw.mrd=mread;c->hw=&hw;
+ c->reg[510]=0;c->reg[511]=0;
+ vLayout lay={{448,320},{74,48},{64,32},{256,192},{0,0},32};comp_set_layout(c,&lay);
+ difSetHW(c->dif,DIF_BDI);ide_set_type(c->ide,IDE_NEMO);c->ide->master->type=IDE_ATA;c->ide->master->hasLBA=1;
+ if(strcmp(argv[4],"none")){
+  ideSetImage(c->ide,IDE_MASTER,argv[4]);assert(c->ide->master->file);fclose(c->ide->master->file);
+  manage_mode=!strncmp(argv[5],"manage-",7);
+  manage_cross=!strcmp(argv[5],"manage-cross");manage_second=!strcmp(argv[5],"manage-second");manage_last=!strcmp(argv[5],"manage-last63");manage_stale_delete=!strcmp(argv[5],"manage-stale-delete");
+  int writable=1; zero_mode=!strcmp(argv[5],"create-zero");
+  if(writable){
+   struct stat st; char p[PATH_MAX],cwd[PATH_MAX];
+   assert(getenv("LAB38_WRITE")&&!strcmp(getenv("LAB38_WRITE"),"YES"));
+   assert(!lstat(argv[4],&st)&&S_ISREG(st.st_mode)&&st.st_nlink==1&&realpath(argv[4],p)&&getcwd(cwd,sizeof cwd)&&!strncmp(p,cwd,strlen(cwd))&&p[strlen(cwd)]=='/');
+  }
+  c->ide->master->file=fopen(argv[4],writable?"r+b":"rb");assert(c->ide->master->file);
+ }
+ compReset(c,RES_SHADOW);
+ assert(loadTRD(c,argv[3],0)==ERR_OK);
+ c->dif->fdc->flop[0]->protect=1;
+ comp_kbd_release(c);
+ tick(c,2000000);
+ assert(c->p7FFD==7&&rom2(c,cpu_get_pc(c->cpu))&&cpu_get_pc(c->cpu)>=0x3680&&cpu_get_pc(c->cpu)<0x3688);
+ printf("RESET stock_menu PC=%04x P7=%02x\n",cpu_get_pc(c->cpu),c->p7FFD);
+ shot(c,"reset.scr");
+ // Disk data canaries only: the test never writes machine code to RAM.
+ // The D filesystem metadata and directory are not touched.
+ for(unsigned i=0;i<256;i++){
+  c->mem->ramData[8*16384+0x100+i]=(i*73+0x81)&255;
+  c->mem->ramData[63*16384+0x3000+i]=(i*41+0x39)&255;
+ }
+ memcpy(preserved,c->mem->ramData,sizeof preserved);
+ // Select the second item (TR-DOS) from the stock cold-start menu.
+ key(c,3,4,1);tick(c,100000);comp_kbd_release(c);tick(c,2000000);
+ key(c,1,0,0);tick(c,100000);comp_kbd_release(c);tick(c,2000000);
+ // TR-DOS command line, using its keyboard lexer (R = RUN).
+ keyline(c,5,3,0);
+ keyline(c,2,0,1);
+ keyline(c,0,4,0);keyline(c,2,1,0);keyline(c,2,1,0);keyline(c,5,4,0);
+ keyline(c,2,0,1);
+ shot(c,"run-command.scr");
+ keyline(c,1,0,0);
+ until(c,P_KEY_POLL,16000000);step(c);
+ assert(booted&&memRd(c->mem,0x8c00)==0xa5);shot(c,"browser.scr");
+ tap(c,7,3,0,P_CREATE_PROMPT);until(c,P_CREATE_TYPE,2000000);tick(c,1000);shot(c,"create.scr");
+ keyline(c,6,4,0); // G
+ keyline(c,4,0,0); // 1
+ keyline(c,0,3,0);keyline(c,5,2,0);keyline(c,5,1,0); // new
+ keyline(c,1,0,0);
+ if(!reached_confirm)until(c,P_CREATE_CONFIRM,20000000);tick(c,1000);shot(c,"preview.scr");
+ assert(memRd(c->mem,P_UI_RESULT)==0xa6&&!ata_write);
+ assert(memRd(c->mem,0xaa50)==0&&memRd(c->mem,0xaa51)==4&&memRd(c->mem,0xaa54)==0&&memRd(c->mem,0xaa55)==6);
+ if(!strcmp(argv[5],"gap-cancel")){
+  keyline(c,5,0,0);until(c,P_KEY_POLL,20000000);assert(!ata_write);
+ }else if(!strcmp(argv[5],"gap-stale")){
+  // Change only the predecessor's extent on the independent test fixture.
+  FILE*f=c->ide->master->file;assert(fseek(f,33*512+6,SEEK_SET)==0&&fputc(0xe8,f)!=EOF&&fputc(3,f)!=EOF&&!fflush(f));
+  keyline(c,2,4,0);if(!reached_error)until(c,0xa94c,2000000);tick(c,1000);
+  assert(memRd(c->mem,P_UI_RESULT)==0xea&&!ata_write);
+  keyline(c,5,0,0);until(c,P_KEY_POLL,20000000);
+ }else if(!strcmp(argv[5],"gap-then-append")){
+  keyline(c,5,0,0);until(c,P_KEY_POLL,20000000);assert(!ata_write);
+  reached_confirm=0;tap(c,7,3,0,P_CREATE_PROMPT);until(c,P_CREATE_TYPE,2000000);tick(c,1000);
+  keyline(c,2,2,0);keyline(c,4,0,0); // I, 1
+  keyline(c,0,3,0);keyline(c,5,2,0);keyline(c,5,1,0);keyline(c,1,0,0);
+  if(!reached_confirm)until(c,P_CREATE_CONFIRM,20000000);tick(c,1000);
+  assert(memRd(c->mem,P_UI_RESULT)==0xa6&&!ata_write);
+  assert(memRd(c->mem,0xaa50)==3&&memRd(c->mem,0xaa51)==11&&memRd(c->mem,0xaa54)==3&&memRd(c->mem,0xaa55)==13);
+  keyline(c,5,0,0);until(c,P_KEY_POLL,20000000);
+ }else{
+  allow_write=1;keyline(c,2,4,0);until(c,P_KEY_POLL,20000000);
+  assert(memRd(c->mem,P_UI_RESULT)==0xa5&&ata_write==1&&data_out==512);
+  allow_write=0;shot(c,"created.scr");
+ }
+ // Verify both loaded copy modules remained intact through all UI operations.
+ const Chunk*overlay=&chunks[sizeof chunks/sizeof *chunks-1];
+ assert(overlay->address==0xb000&&!overlay->packed);
+ for(unsigned i=0;i<overlay->size;i++)assert(memRd(c->mem,overlay->address+i)==trd[4096+overlay->offset+i]);
+ puts("OVERLAY bytes intact before exit");
+ // Quit via the real browser Q to native firmware cold entry.
+ key(c,5,0,0);tick(c,50000);comp_kbd_release(c);
+ until(c,0x3683,4000000);
+ assert(native_return&&c->p7FFD==7&&rom2(c,0x3683)&&!memcmp(c->mem->romData,stock_rom,sizeof stock_rom));
+ for(unsigned b=8;b<64;b++)assert(!memcmp(c->mem->ramData+b*16384,preserved+b*16384,16384)&&!watch_writes[b]);
+ printf("PASS mode=%s fdc_cmds=%u fdc_read=%u ata_read=%u ATA_WRITE=%u FDC_WRITE=%u ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1\n",argv[5],fdc_cmds,fdc_reads,ata_read,ata_write,fdc_write);
+ ideCloseFiles(c->ide);
+ return 0;
+}

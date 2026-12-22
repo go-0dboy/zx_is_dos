@@ -1,0 +1,10 @@
+{
+  "clear_gap": 44518,
+  "pick_gap": 44525,
+  "pick_normal": 44537,
+  "invoke_gap": 44545,
+  "invoke_done": 44565,
+  "choose_confirmation": 44568,
+  "ui_gap": 44580,
+  "gap_warning": 44581
+}
