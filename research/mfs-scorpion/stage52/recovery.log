@@ -1,0 +1,6 @@
+PASS exact boundary recovery
+PASS refused extra
+PASS refused protected
+PASS refused unchanged
+PASS refused wrong-slot
+PASS refused torn

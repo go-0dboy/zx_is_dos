@@ -1,0 +1,1 @@
+copy-stock PASS mode=copy-stock fdc_cmds=142 fdc_read=55 ata_read=8 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1 23701c3b2997e0fb0485c9331d4cea557a37f28c0dabc4604e7003b7f3199f9e

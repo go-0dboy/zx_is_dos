@@ -1,0 +1,5 @@
+python3 build-image.py
+manager 1714 helper 667
+BASIC bytes 8191 headroom 64 UI bytes 1624
+aa224fcfad4a0b4fd0f9d889de2bf2ed40a00238994ea6fd92e6390098b1d107
+PASS isolated build

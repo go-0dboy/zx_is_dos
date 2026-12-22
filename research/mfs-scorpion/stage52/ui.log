@@ -1,0 +1,13 @@
+H-ui PASS mode=H-ui fdc_cmds=142 fdc_read=55 ata_read=12 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+gap-confirm PASS mode=gap-confirm fdc_cmds=142 fdc_read=55 ata_read=16 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+gap-cancel PASS mode=gap-cancel fdc_cmds=142 fdc_read=55 ata_read=12 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+gap-stale PASS mode=gap-stale fdc_cmds=142 fdc_read=55 ata_read=15 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+gap-then-append PASS mode=gap-then-append fdc_cmds=142 fdc_read=55 ata_read=18 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+page-cancel PASS mode=page-cancel fdc_cmds=142 fdc_read=55 ata_read=12 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+list-cancel PASS mode=list-cancel fdc_cmds=142 fdc_read=55 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+list-empty PASS mode=list-empty fdc_cmds=142 fdc_read=55 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-1 PASS mode=menu-1 fdc_cmds=142 fdc_read=55 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-2 PASS mode=menu-2 fdc_cmds=142 fdc_read=55 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-3 PASS mode=menu-3 fdc_cmds=142 fdc_read=55 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-0 PASS mode=menu-0 fdc_cmds=142 fdc_read=55 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-1-delete PASS mode=menu-1-delete fdc_cmds=142 fdc_read=55 ata_read=13 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

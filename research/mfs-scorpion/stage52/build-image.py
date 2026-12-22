@@ -1,0 +1,75 @@
+from pathlib import Path
+import struct,json,hashlib,subprocess,sys
+from packer import pack
+if not __debug__:raise SystemExit("Assertions required")
+r=Path(__file__).resolve().parent
+def sha(x):return hashlib.sha256(x).hexdigest()
+def w(n):return struct.pack('<H',n)
+data=(r/'segments.json').read_bytes()
+assert sha(data)=='3a2c30723ecfa6ebe811f2c4d2a0131b05735bc93492c9c2016a090ac78974fa'
+assets={k:bytes.fromhex(v) for k,v in json.loads(data).items()}
+(r/'base-common.bin').write_bytes(assets['9400'])
+subprocess.run([sys.executable,str(r/'build-manager.py')],check=True)
+creator=(r/'creator.bin').read_bytes()
+ui=bytearray(assets['a800'])
+def patch(addr,old,new):
+ i=addr-0xa800
+ assert ui[i:i+len(old)]==old and len(old)==len(new),(hex(addr),ui[i:i+len(old)].hex())
+ ui[i:i+len(old)]=new
+labels=json.loads((r/'helper-symbols.json').read_text())
+def jump(label):return b'\xc3'+w(labels[label])
+patch(0xa800,bytes.fromhex('c3cda8'),jump('return_gap'))
+patch(0xadf2,b'\x01',b'\x02')
+patch(0xa8a3,w(1789),w(len(creator)))
+patch(0xae01,bytes.fromhex('3a24ae'),jump('invoke_gap'))
+patch(0xadf9,bytes.fromhex('fe69ca'),jump('pick_trd'))
+patch(0xa926,bytes.fromhex('cd18ae'),b'\xcd'+w(labels['confirm_type']))
+old=b'LOCAL PARTITIONS\rT TRD I ISDOS G GAP\rR REN D DELETE X EXIT\r\0'
+new=b'T TRD I ISDOS\rG GAP ISDOS H GAP TRD\rR REN D DEL X EXIT\r\0'
+patch(0xaa58,old,new.ljust(len(old),b'\0'))
+
+from assembler import assemble
+extra,ext=assemble((r/'menu-extra.asm').read_text(),0xbf9b)
+menu=(r/'menu.asm').read_text()
+for key in ('copy_text','verify_prompt'):menu=menu.replace(key,str(ext[key]))
+bridge,syms=assemble(menu,0xbcc8)
+assert len(bridge)<=56 and len(extra)<=53,(len(bridge),len(extra))
+for key,offset,old,new in [('cd00',0x46,'b720c21852','c39dcd0000'),('8c20',0x204,'b7caf68dc3668c','c3c8bc00000000')]:
+ b=bytearray(assets[key]);assert b[offset:offset+len(bytes.fromhex(old))]==bytes.fromhex(old)
+ b[offset:offset+len(bytes.fromhex(old))]=bytes.fromhex(new);assets[key]=bytes(b)
+chunks=[]
+assets['a000']=creator
+assets['a800']=bytes(ui)
+for addr,packed in [(50688, False), (35872, True), (37888, True), (38912, True), (40960, True), (43008, True), (50944, True), (51280, False), (51456, True), (51712, True), (52064, True), (52480, True), (54272, True), (54528, True), (54784, False), (55296, False), (59552, False), (59907, False)]:
+ b=assets[f'{addr:04x}']
+ raw=b''.join(pack(b))+bytes(1) if packed else b
+ chunks.append([addr,b,raw,packed])
+def copy(off,a,n,packed):
+ return bytes.fromhex('2a535c11')+w(off)+bytes.fromhex('1911')+w(a)+(bytes.fromhex('cd00c6') if packed else b'\x01'+w(n)+bytes.fromhex('edb0'))
+prefix=bytes.fromhex('f301fd7f3e16ed7931f0bf');suffix=bytes.fromhex('c300d6')
+offset=5+len(prefix)+len(suffix)+sum(len(copy(0,a,len(raw),packed)) for a,b,raw,packed in chunks)
+loader=bytearray(prefix);payload=bytearray();manifest=[]
+for a,b,raw,packed in chunks:
+ o=offset+len(payload);loader+=copy(o,a,len(raw),packed);payload+=raw
+ manifest.append(dict(address=a,length=len(b),offset=o,stored_length=len(raw),packed=packed,sha256=sha(b)))
+loader+=suffix;assert len(loader)+5==offset
+def line(n,b):return struct.pack('>H',n)+w(len(b)+1)+b+b'\r'
+
+basic=line(0,b'\xea'+loader+payload)+assets['basic']
+print('BASIC bytes',len(basic),'headroom',32767-24000-512-len(basic),'UI bytes',len(ui))
+assert 24000+len(basic)+512<0x8000
+rec=basic+b'\x80\xaa\x01\x00\x00';n=(len(rec)+255)//256
+module=assets['module'];assert sha(module)=='76b86f95092e50d5bbea1ee93975098e5f06dd99d9b9fa9c6d744eda18f1c710'
+module=(module+bridge).ljust(0xd00,b"\0")+(r/"helper.bin").read_bytes()
+assert len(module)==0xf9b
+module+=extra
+disk=bytearray(655360);disk[:16]=b'boot    B'+w(len(basic))+w(len(basic))+bytes([n,0,1]);disk[4096:4096+len(rec)]=rec
+s=16+n;m=(len(module)+255)//256
+disk[16:32]=b'module  C'+w(0xb000)+w(len(module))+bytes([m,s%16,s//16])
+disk[s*256:s*256+len(module)]=module
+manifest.append(dict(address=0xb000,length=len(module),offset=s*256-4096,stored_length=len(module),packed=False,sha256=sha(module)))
+s+=m;off=2048;disk[off:off+256]=assets['catalog'];disk[off+225:off+231]=bytes([s%16,s//16,0x16,2,(2560-s)&255,(2560-s)>>8])
+(r/'MFS-Pentagon-Lab-52.trd').write_bytes(disk)
+meta=dict(sha256=sha(disk),basic_bytes=len(basic),boot_payload_bytes=len(payload),segments=manifest)
+(r/'image.json').write_text(json.dumps(meta,indent=2)+'\n')
+print(meta['sha256'])
