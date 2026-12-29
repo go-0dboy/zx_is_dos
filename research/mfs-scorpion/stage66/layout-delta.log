@@ -1,0 +1,4 @@
+ROM1 #09F9–#09FB restored to original FF; no new allocation
+Creator, UI Creator-length operand and linked helper module changed: ['0xa000', '0xa800', '0xb000']
+ROM1/ROM2 occupied: [(1794, 1791), (6135, 6135)]
+ROM bytes outside allocation equal base; Copy/shared/menu/extra module byte-identical; 20 helper relocation bytes changed

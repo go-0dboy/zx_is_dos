@@ -1,0 +1,7 @@
+no-child: steps 20251 -> 20184 (-67), gap records 0 -> 0, 3 read / 0 write, HDI identical
+two-child: steps 32718 -> 32577 (-141), gap records 0 -> 0, 7 read / 0 write, HDI identical
+max-root: steps 404197 -> 401898 (-2299), gap records 0 -> 0, 127 read / 0 write, HDI identical
+stale-gap-1: steps 32833 -> 32577 (-256), gap records 0 -> 0, 7 read / 0 write, HDI identical
+stale-gap-2: steps 32805 -> 32577 (-228), gap records 0 -> 0, 7 read / 0 write, HDI identical
+stale-gap-3: steps 32821 -> 32577 (-244), gap records 0 -> 0, 7 read / 0 write, HDI identical
+stale-gap-255: steps 32833 -> 32577 (-256), gap records 0 -> 0, 7 read / 0 write, HDI identical

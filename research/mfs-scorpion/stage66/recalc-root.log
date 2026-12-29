@@ -1,0 +1,9 @@
+valid a6 no writes; full image identical
+middle-empty e4 no writes; full image identical
+overlap e4 no writes; full image identical
+unsorted e4 no writes; full image identical
+duplicate-boundary e4 no writes; full image identical
+bad-signature e5 no writes; full image identical
+zero-root e5 no writes; full image identical
+unknown-type e4 no writes; full image identical
+full-root a6 no writes; full image identical
