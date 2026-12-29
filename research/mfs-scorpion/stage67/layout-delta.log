@@ -1,0 +1,5 @@
+ROM2 #2A00–#2A06, #2A1A–#2A24, #2E40–#2E62 restored (53 bytes)
+ROM2 #2888–#28AF retired Calculator only (40 bytes), ROM1 FF #0B1B–#0B1F and #09F9–#0A00 (13 bytes)
+ROM1/ROM2 occupied: [(1791, 1804), (6135, 6122)]
+Packed payload, RAM decoder schedule, all 19 decoded resources exactly unchanged
+New 10-entry copy table matches layout; shared Calculator/exit tail exact; all other original bytes preserved

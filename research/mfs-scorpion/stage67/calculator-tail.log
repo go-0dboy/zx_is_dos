@@ -1,0 +1,4 @@
+ROM2 table #2744: item 3 -> #2885; exclusive retired body #2888–#28B0; shared tail #28B1–#28BD remains
+Confirmed JR #2883 -> #28B1 (shared entry); deliberately preserved
+No same-bank absolute CALL/JP opcode candidates (all byte offsets); no linear JR/DJNZ candidates to body
+Indirect and cross-bank reachability not proved; stock menu modes must pass runtime guards

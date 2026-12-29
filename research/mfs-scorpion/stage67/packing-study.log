@@ -1,0 +1,8 @@
+Original RAM2 5177; RAM6 1429; sum 6606; compressed font 1040 -> 2048 glyph bytes.
+lo+hi 15375 6574
+hi+lo 15375 6579
+lo-reversed 11260 5189
+hi-reversed 4115 1404
+hi-font 5648 2473
+font-repack 2048 1042
+Rejected: combined streams save only 32/27 bytes before additional copy schedule and scratch-region changes; reverse RAM6 saves 25 before reverse decoder/swap costs (RAM2 reversal grows 12); hi+font increases 4 before overhead; repacking existing glyphs grows 2 bytes. Keep exact Lab66 payload.
