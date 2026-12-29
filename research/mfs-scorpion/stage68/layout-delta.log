@@ -1,0 +1,4 @@
+Exactly 43 bytes released, no new occupied ROM bytes
+ROM1/ROM2 occupied: [(1804, 1791), (6122, 6092)]
+ROM2 #2E63–#2E80 and 13 ROM1 original FF bytes restored
+All retained ZX0/raw resources identical after decoding; 256 bytes of bank6 excluded

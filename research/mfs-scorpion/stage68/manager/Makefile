@@ -1,0 +1,36 @@
+SHELL := /bin/bash
+.SHELLFLAGS := -eu -o pipefail -c
+.PHONY: build harness test-fast test-hdd test-menu test-copy test-recovery test-recalc test-recalc-opt test-shared-mbr test-root-policy test-codec test-native-init test-preserve test-after-manager test-full
+build:
+	python3 build-image.py
+harness: build
+	bash build-tests.sh
+test-fast: harness
+	python3 test-delete.py | tee delete.log
+test-hdd: test-fast
+	d=$$(mktemp -d); MFS_RESULTS=$$d python3 test-gap.py | tee gap.log; echo "HDI test logs $$d"
+test-menu: harness
+	d=$$(mktemp -d); MFS_UI_RESULTS=$$d python3 test-ui.py | tee ui.log; echo "UI test logs $$d"
+test-copy: harness
+	python3 ../test-native-copy.py | tee finalcopy.log
+	python3 ../test-native-copy-faults.py | tee copy-faults.log
+test-recovery:
+	python3 test-recover.py | tee recovery.log
+test-recalc: harness
+	python3 test-recalc.py | tee recalc.log
+	python3 test-recalc-children.py | tee recalc-children.log
+test-recalc-opt: harness
+	python3 test-recalc-optimization.py ../../stage65/manager | tee recalc-optimization.log
+test-shared-mbr: harness
+	python3 test-shared-mbr.py | tee shared-mbr.log
+test-root-policy: harness
+	python3 test-root-policy.py | tee root-policy.log
+test-codec: harness
+	python3 test-zxpack.py | tee codec.log
+test-native-init: harness
+	python3 ../test-native-init.py | tee native-init.log
+test-preserve: harness
+	python3 ../test-preserve.py | tee preserve.log
+test-after-manager: harness
+	python3 ../test-after-manager.py | tee after-manager.log
+test-full: test-native-init test-hdd test-menu test-copy test-recovery test-recalc test-shared-mbr test-root-policy test-codec

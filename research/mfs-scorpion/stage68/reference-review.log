@@ -1,0 +1,24 @@
+ROM1 #28B1 DATA: C=0C -> #28F2, table #288C
+ROM2 #1757 DATA: syntax-token data, #1704 -> #1755, parser #1800
+ROM2 #27E9 DATA: final high-bit t of Exit label
+ROM2 #32C2 DATA: handler pointer DA35, counted menu table #32BD
+Removed direct candidates: []
+Newly visible direct candidates: []
+ROM1 raw=1 proven_data=1 remaining=0 (not a proof of reachability)
+ROM2 raw=19 proven_data=3 remaining=16 (not a proof of reachability)
+  011B->0A05
+  0121->06D8
+  0124->07CA
+  1959->11EB
+  195D->11F2
+  1961->11F9
+  1964->1200
+  2333->0985
+  264A->152F
+  2650->2944
+  26E1->152F
+  29A4->152F
+  29CD->152F
+  29D7->2BEA
+  29E4->2C09
+  3D9D->2D54

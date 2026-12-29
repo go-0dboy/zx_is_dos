@@ -1,0 +1,9 @@
+#8EBD: LD DE,#ACC6, not an address of the retired routine
+#8F95: AND #0F; ADD A,#30, not an address of the retired routine
+#8F9B: JR C,+2; ADD A,#07, not an address of the retired routine
+#8FCA: AND #18; ADD A,#40, not an address of the retired routine
+#98DA: LD (#89C6),HL, not an address of the retired routine
+#AC28: LD HL,#ACC6, not an address of the retired routine
+No absolute JP/CALL byte candidates in the 18 retained resources. All six address-like pairs classified.
+TRD stores no mode-1/RLE chunks; unchanged TRD includes the old decoder for legacy compatibility.
+This is not a proof of computed control transfers; runtime read/write guard required.

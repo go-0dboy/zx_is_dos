@@ -1,0 +1,766 @@
+; Lab51. #4702 type, #4704 confirm, #4705 gap mode, #4718 expected range or descriptor.
+org $4000
+    di
+    ld sp,$5800
+    xor a
+    ld ($4700),a
+    ld ($4701),a
+    ld ($8200),a
+    ld ($820e),a
+    ld (armed),a
+    ld (fresh),a
+    ld hl,0
+    ld ($4708),hl
+    ld ($470a),hl
+    ld ($470c),hl
+    ld ($470e),hl
+    ld a,($4716)
+    cp 3
+    jp z,scan_root
+    ; Validate name, never allow leading spaces or embedded spaces.
+    ld hl,$4710
+    ld a,(hl)
+    cp 32
+    jp z,error_selection
+    ld b,6
+name_loop:
+    ld a,(hl)
+    cp 32
+    jr z,name_padding
+    cp 48
+    jp c,error_selection
+    cp 58
+    jr c,name_next
+    cp 97
+    jp c,error_selection
+    cp 123
+    jp nc,error_selection
+name_next:
+    inc hl
+    djnz name_loop
+    jr name_done
+name_padding:
+    ld a,(hl)
+    cp 32
+    jp nz,error_selection
+    inc hl
+    djnz name_padding
+name_done:
+    ld a,($4705)
+    or a
+    jr z,normal_type
+    cp 4
+    jp nc,error_selection
+    ld a,($4716)
+    or a
+    jp nz,error_selection
+    ld a,($4705)
+    cp 1
+    jr nz,normal_type
+    ld a,($4702)
+    cp 3
+    jp nz,error_selection
+normal_type:
+    ld a,($4702)
+    cp 1
+    jr z,calc_collection
+    cp 3
+    jp nz,error_selection
+    ld hl,($4706)
+    ld a,h
+    or a
+    jp z,error_selection
+    cp 128
+    jp nc,error_selection
+    add hl,hl
+    ld de,0
+    jr length_ready
+calc_collection:
+    ld a,($4703)
+    or a
+    jp z,error_selection
+    cp 64
+    jp nc,error_selection
+    ld hl,2
+    ld de,0
+    ld bc,1281
+calc_loop:
+    add hl,bc
+    jr nc,calc_no_carry
+    inc de
+calc_no_carry:
+    dec a
+    jr nz,calc_loop
+length_ready:
+    ld (request_len),hl
+    ld (request_len+2),de
+scan_root:
+    call scan_mbr
+    jp c,finish
+    ld hl,(span_start)
+    ld (root_lba),hl
+    ld hl,(span_start+2)
+    ld (root_lba+2),hl
+    call index_limits
+    jp c,error_bounds
+    ld bc,$4800
+    call read_pair
+    jp c,error_ata
+    ld hl,($4bfe)
+    ld de,$aa54
+    or a
+    sbc hl,de
+    jr z,root_ready
+    ld a,($4716)
+    cp 3
+    jp z,error_collection
+    ; A completely zero root is the original ProfROM state after MBR creation.
+    ld hl,$4800
+    ld bc,1024
+    call zero_bytes
+    jp nz,error_collection
+    ; Use the observed original PAD policy: reserve from root+2 to LBA1024.
+    ld hl,(root_lba+2)
+    ld a,h
+    or l
+    jp nz,error_bounds
+    ld hl,(root_lba)
+    ld a,l
+    cp 32
+    jr z,fresh_supported
+    cp 63
+    jp nz,error_bounds
+fresh_supported:
+    inc hl
+    inc hl
+    ld ($4801),hl
+    ex de,hl
+    ld hl,1024
+    or a
+    sbc hl,de
+    ld ($4806),hl
+    ld a,4
+    ld ($4800),a
+    ld hl,pad_name
+    ld de,$480a
+    ld bc,6
+    ldir
+    ld hl,$aa54
+    ld ($4bfe),hl
+    ld a,1
+    ld (fresh),a
+root_ready:
+    ; Root table: contiguous active descriptors then completely empty slots.
+    ; Validate the entire root before publishing any change.
+    ld hl,$4800
+    ld (scan_ptr),hl
+    xor a
+    ld (empty_seen),a
+    ld a,63
+    ld (remaining),a
+root_loop:
+    ld hl,(scan_ptr)
+    ld a,(hl)
+    or a
+    jr z,root_empty
+    ld a,(empty_seen)
+    or a
+    jp nz,error_bounds
+    ld a,(hl)
+    call root_type_allowed
+    jp nz,error_bounds
+    inc hl
+    call load_descriptor_span
+    call verify_span
+    jp c,error_bounds
+    ld a,($4716)
+    or a
+    call z,helper_base
+    call advance_range
+    ld a,($4716)
+    cp 2
+    jr nc,root_next
+    ld hl,(scan_ptr)
+    ld de,10
+    add hl,de
+    ld de,$4710
+    ld bc,6
+    call compare_bytes
+    jp z,error_selection
+    jr root_next
+root_empty:
+    ld bc,16
+    call zero_bytes
+    jp nz,error_bounds
+    ld a,(empty_seen)
+    or a
+    jr nz,root_next
+    inc a
+    ld (empty_seen),a
+    ld hl,(scan_ptr)
+    ld (new_ptr),hl
+root_next:
+    call next_descriptor
+    ld hl,remaining
+    dec (hl)
+    jr nz,root_loop
+    ld a,($4716)
+    cp 3
+    jp z,recalc_children
+    or a
+    jp nz,manage
+    ld a,(empty_seen)
+    or a
+    jp z,error_full
+    ld a,($4705)
+    or a
+    jr z,append_region
+    cp 2
+    jp z,list_done
+    ld hl,(gap_ptr)
+    ld a,h
+    or l
+    jp z,error_bounds
+    ; Single-sector insertion only: avoid a new two-sector partial-update case.
+    ld de,(new_ptr)
+    ld a,h
+    xor d
+    bit 1,a
+    jp nz,error_selection
+    jp use_gap
+append_region:
+    ; New region must be beyond reserved service LBA58; never use earlier gap.
+    ld hl,(range_lo)
+    ld de,(range_lo+2)
+    ld a,d
+    or e
+    jr nz,append_start_ok
+    ld bc,59
+    or a
+    sbc hl,bc
+    jp c,error_bounds
+    ld hl,(range_lo)
+append_start_ok:
+    ld (span_start),hl
+    ld (span_start+2),de
+    ld hl,(request_len)
+    ld de,(request_len+2)
+    ld (span_len),hl
+    ld (span_len+2),de
+    call verify_span
+    jp c,error_bounds
+    ld hl,(span_start)
+    ld de,(span_start+2)
+    ld (new_start),hl
+    ld (new_start+2),de
+    ld ($4708),hl
+    ld ($470a),de
+    ld hl,(span_end)
+    ld de,(span_end+2)
+    ld (new_end),hl
+    ld (new_end+2),de
+    ld ($470c),hl
+    ld ($470e),de
+    jp validate_preview
+use_gap:
+    ; new_start/end were saved by find_gap; explicit metadata-only allocation.
+    ld hl,new_start
+    ld de,$4708
+    ld bc,8
+    ldir
+validate_preview:
+    ld a,($4704)
+    cp $59
+    jp nz,preflight_only
+    ; Require unchanged preview range (not silently choose a different hole).
+    ld hl,new_start
+    ld de,$4718
+    ld bc,8
+    call compare_bytes
+    jp nz,error_selection
+    ld a,($4705)
+    or a
+    jp z,prepare_record
+    ; Shift [insertion,empty) up one slot; empty slot and insert same sector.
+    ld hl,(new_ptr)
+    ld de,(gap_ptr)
+    or a
+    sbc hl,de
+    ld b,h
+    ld c,l
+    ld hl,(new_ptr)
+    dec hl
+    push hl
+    ld de,16
+    add hl,de
+    ex de,hl
+    pop hl
+    db 237,184 ; LDDR
+    ld hl,(gap_ptr)
+    ld (new_ptr),hl
+prepare_record:
+    ld hl,new_start
+    ld de,iter_lba
+    ld bc,4
+    ldir
+    ld a,$59
+commit_record:
+    ld (armed),a
+    ; Build root entry in memory only, retaining the rest of the table.
+    ld a,($4702)
+    ld (record),a
+    ld hl,(new_start)
+    ld (record+1),hl
+    ld hl,(new_start+2)
+    ld (record+3),hl
+    ld hl,(request_len)
+    ld (record+6),hl
+    ld hl,(request_len+2)
+    ld (record+8),hl
+    ld hl,$4710
+    ld de,record+10
+    ld bc,6
+    ldir
+    ld hl,record
+    ld de,(new_ptr)
+    ld bc,16
+    ldir
+    ld a,($4702)
+    cp 3
+    jp z,check_isdos
+    ; Canonical new collection: clean unused records, no copied scratch entries.
+    ld hl,$4c00
+    ld de,$4c01
+    ld bc,1023
+    ld (hl),0
+    ldir
+    ld hl,$5254
+    ld ($4ffc),hl
+    ld hl,$aa54
+    ld ($4ffe),hl
+    ld hl,$4c00
+    ld (child_ptr),hl
+    ld hl,(new_start)
+    ld de,(new_start+2)
+    ld bc,2
+    add hl,bc
+    jr nc,child_first_ok
+    inc de
+child_first_ok:
+    ld (child_lba),hl
+    ld (child_lba+2),de
+    ld hl,1281
+    ld (record+6),hl
+    ld hl,0
+    ld (record+8),hl
+    ld hl,disk_prefix
+    ld de,record+10
+    ld bc,6
+    ldir
+    ld a,($4703)
+    ld (remaining),a
+child_loop:
+    ld hl,(child_lba)
+    ld de,(child_lba+2)
+    ld (record+1),hl
+    ld (record+3),de
+    ld hl,record
+    ld de,(child_ptr)
+    ld bc,16
+    ldir
+    ld (child_ptr),de
+    ld hl,(child_lba)
+    ld de,(child_lba+2)
+    ld bc,1281
+    add hl,bc
+    jr nc,child_next_ok
+    inc de
+child_next_ok:
+    ld (child_lba),hl
+    ld (child_lba+2),de
+    ld hl,record+15
+    inc (hl)
+    ld a,(hl)
+    cp 58
+    jr nz,child_digit_ok
+    ld (hl),48
+    dec hl
+    inc (hl)
+child_digit_ok:
+    ld hl,remaining
+    dec (hl)
+    jr nz,child_loop
+    ; Verify calculated child end against independently validated new end.
+    ld hl,(child_lba)
+    ld de,(new_end)
+    or a
+    sbc hl,de
+    jp nz,error_bounds
+    ld hl,(child_lba+2)
+    ld de,(new_end+2)
+    or a
+    sbc hl,de
+    jp nz,error_bounds
+    jr zero_scan
+check_isdos:
+    ld a,($4705)
+    or a
+    jp nz,publish_root
+zero_scan:
+    ld hl,(iter_lba)
+    ld de,(iter_lba+2)
+    ld bc,$5000
+    call checked_read
+    jp c,error_ata
+    ld hl,$5000
+    ld bc,512
+    call zero_bytes
+    jr nz,check_resume
+    jr checked_sector
+check_resume:
+    call helper_base+6
+checked_sector:
+    ld hl,(iter_lba)
+    ld de,(iter_lba+2)
+    inc hl
+    ld a,h
+    or l
+    jr nz,zero_inc_ok
+    inc de
+zero_inc_ok:
+    ld (iter_lba),hl
+    ld (iter_lba+2),de
+    ld bc,(new_end)
+    or a
+    sbc hl,bc
+    jr nz,zero_scan
+    ld hl,(new_end+2)
+    or a
+    sbc hl,de
+    jr nz,zero_scan
+    ld a,($4702)
+    cp 3
+    jp z,publish_root
+    ; Only exact child metadata may be replayed after an interrupted write.
+    ld hl,(new_start)
+    ld de,(new_start+2)
+    ld bc,$4c00
+    call write_verified
+    ld hl,(new_start)
+    ld de,(new_start+2)
+    inc hl
+    ld a,h
+    or l
+    jr nz,child_second_ok
+    inc de
+child_second_ok:
+    ld bc,$4e00
+    call write_verified
+    jp publish_root
+manage:
+    ; Only already initialized root; never touch PAD or active SYSTEM.
+    ld a,(fresh)
+    or a
+    jp nz,error_selection
+    ld a,($4717)
+    cp 63
+    jp nc,error_selection
+    ld l,a
+    ld h,0
+    add hl,hl
+    add hl,hl
+    add hl,hl
+    add hl,hl
+    ld de,$4800
+    add hl,de
+    ld (new_ptr),hl
+    ld a,(hl)
+    cp 1
+    jr z,manage_type_ok
+    cp 3
+    jp nz,error_selection
+manage_type_ok:
+    push hl
+    ld de,$4718
+    ld bc,16
+    call compare_bytes
+    jp nz,error_selection
+    pop hl
+    ld a,($4716)
+    cp 1
+    jr z,manage_validate
+    cp 2
+    jp nz,error_selection
+manage_validate:
+    ld a,($4704)
+    cp $59
+    jp nz,preflight_only
+    ld (armed),a
+    ld hl,(new_ptr)
+    ld a,($4716)
+    cp 2
+    jr z,manage_remove
+    ld de,10
+    add hl,de
+    ex de,hl
+    ld hl,$4710
+    ld bc,6
+    ldir
+    jr publish_root
+manage_remove:
+    ; Reject a two-sector shift until a durable recovery protocol exists.
+    ld a,h
+    cp $4a
+    jr nc,compact_shift
+    ld a,($4a00)
+    or a
+    jp nz,error_selection
+compact_shift:
+    ld de,$4be0
+    or a
+    sbc hl,de
+    jr z,compact_clear
+    ; BC = last descriptor address minus selected address.
+    ex de,hl
+    ld hl,0
+    or a
+    sbc hl,de
+    ld b,h
+    ld c,l
+    ld hl,(new_ptr)
+    ex de,hl
+    ld hl,16
+    add hl,de
+    ldir
+compact_clear:
+    ld hl,$4be0
+    ld b,16
+compact_zero:
+    ld (hl),0
+    inc hl
+    djnz compact_zero
+    ; First sector before second: interruption may duplicate boundary
+    ; descriptor, but does not intentionally drop the surviving record.
+publish_root:
+    ; In a new root, publish the marker sector before the descriptor sector.
+    ; Interrupted initialization leaves an invalid root and requires inspection.
+    ld a,(fresh)
+    or a
+    jr z,normal_publish
+    ld hl,(root_lba)
+    inc hl
+    ld de,0
+    ld bc,$4a00
+    call write_verified
+normal_publish:
+    ; Single changed root sector: each 16-byte entry is entirely inside a sector.
+    ld hl,(new_ptr)
+    ld a,h
+    cp $4a
+    ld hl,(root_lba)
+    ld de,(root_lba+2)
+    ld bc,$4800
+    jr c,root_write
+    inc hl
+    ld a,h
+    or l
+    jr nz,root_second_ok
+    inc de
+root_second_ok:
+    ld bc,$4a00
+root_write:
+    call write_verified
+    ld a,$a5
+    jr finish
+preflight_only:
+    ld a,$a6
+    jr finish
+error_ata:
+    ld a,$e1
+    jr finish
+error_mbr:
+    ld a,$e2
+    jr finish
+error_bounds:
+    ld a,$e4
+    jr finish
+error_collection:
+    ld a,$e5
+    jr finish
+error_write:
+    ld a,$e8
+    jr finish
+error_verify:
+    ld a,$e9
+    jr finish
+error_selection:
+    ld a,$ea
+    jr finish
+error_nonzero:
+    ld a,$ec
+    jr finish
+error_full:
+    ld a,$ed
+finish:
+    ld ($4700),a
+    xor a
+    ld (armed),a
+    ld sp,$5800
+    di
+halt_loop:
+    jp $a800
+
+; Only explicit metadata callsites reach ATA write; complete readback verification.
+; BC source, DE:HL LBA. No calls to BIOS. Does not publish parent on child failure.
+write_verified:
+    ld a,(armed)
+    cp $59
+    jp nz,error_write
+    call ata_write
+    jp c,error_write
+    push bc
+    ld bc,$5200
+    call checked_read
+    jp c,error_verify
+    pop hl
+    ld de,$5200
+    ld bc,512
+    call compare_bytes
+    jp nz,error_verify
+    ld a,($4701)
+    inc a
+    ld ($4701),a
+    ret
+
+root_lba:
+    dw 0
+    dw 0
+new_start:
+    dw 0
+    dw 0
+new_end:
+    dw 0
+    dw 0
+request_len:
+    dw 0
+    dw 0
+iter_lba:
+    dw 0
+    dw 0
+child_lba:
+    dw 0
+    dw 0
+new_ptr:
+    dw 0
+child_ptr:
+    dw 0
+empty_seen:
+    db 0
+armed:
+    db 0
+record:
+    defs 16
+disk_prefix:
+    db 68,105,115,107,48,49
+
+fresh:
+    db 0
+pad_name:
+    db 112,97,100,32,32,32
+gap_ptr:
+    dw 0
+list_done:
+    call helper_base+3
+    jp preflight_only
+ ; Recalc only: complete root validation succeeded. Reuse #4C00 child
+; buffer and common 32-bit bounds routines. No writes or selection changes.
+; Root is immutable in #4800; do not reuse Copy's selection/snapshot logic.
+recalc_children:
+    ld hl,$4800
+recalc_root_next:
+    ld a,(hl)
+    or a
+    jp z,preflight_only
+    cp 1
+    jr nz,recalc_skip
+    push hl
+    inc hl
+    call load_descriptor_span
+    ; The complete root was validated before entering this pass and the
+    ; child buffer does not overlap it. Recompute its exclusive end only.
+    ; No repeat of capacity, ordering, nonzero-length or overflow checks.
+    ld hl,(span_start)
+    ld de,(span_len)
+    add hl,de
+    ld (span_end),hl
+    ld hl,(span_start+2)
+    ld de,(span_len+2)
+    adc hl,de
+    ld (span_end+2),hl
+    call index_limits
+    jr c,recalc_bad
+    ld bc,$4c00
+    call read_pair
+    jr c,recalc_ata_bad
+    ld hl,($4ffc)
+    ld de,$5254
+    or a
+    sbc hl,de
+    jr nz,recalc_sig_bad
+    ld hl,($4ffe)
+    ld de,$aa54
+    or a
+    sbc hl,de
+    jr nz,recalc_sig_bad
+    ld hl,$4c00
+    ld (scan_ptr),hl
+    ld a,63
+    ld (remaining),a
+recalc_child_next:
+    ld hl,(scan_ptr)
+    ld a,(hl)
+    or a
+    jr z,recalc_child_skip
+    cp 1
+    jr nz,recalc_bad
+    inc hl
+    call load_descriptor_span
+    call verify_span
+    jr c,recalc_bad
+    ld hl,(span_len+2)
+    ld a,h
+    or l
+    jr nz,recalc_bad
+    ld hl,(span_len)
+    ld de,1281
+    or a
+    sbc hl,de
+    jr nz,recalc_bad
+    call advance_range
+recalc_child_skip:
+    call next_descriptor
+    ld hl,remaining
+    dec (hl)
+    jr nz,recalc_child_next
+    pop hl
+recalc_skip:
+    ld de,16
+    add hl,de
+    ld a,h
+    cp $4b
+    jp nz,recalc_root_next
+    ld a,l
+    cp $f0
+    jp nz,recalc_root_next
+    jp preflight_only
+recalc_bad:
+    pop hl
+    jp error_bounds
+recalc_ata_bad:
+    pop hl
+    jp error_ata
+recalc_sig_bad:
+    pop hl
+    jp error_collection
+
+local_end:
