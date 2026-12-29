@@ -1,0 +1,55 @@
+{
+  "source_sha256": "96609d723d3518bbaa79267a568599c886ff96692042c0711dc8f55532b2fc97",
+  "candidate_sha256": "18c43524ee5c9b92fbd6e8c9ef5175ad3b4e6a2c4fdd63b0b5e4013bff8a9d5c",
+  "changed_bytes": 382,
+  "hdd_boot_prior_changed_bytes": 0,
+  "regions": [
+    {
+      "offset": 18495,
+      "length": 383,
+      "changed": 368
+    },
+    {
+      "offset": 32136,
+      "length": 6,
+      "changed": 6
+    },
+    {
+      "offset": 41259,
+      "length": 8,
+      "changed": 8
+    }
+  ],
+  "untouched_banks": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ]
+}

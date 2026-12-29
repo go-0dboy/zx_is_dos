@@ -1,0 +1,52 @@
+{
+  "rom_sha256": "88db98f1e1261e41697c4489e97e094a69d66a67b934caa79aa62e921be59f18",
+  "trd_sha256": "71fb97d55383b41c649008fdb59f54d175ef8390795e6efdb34c6623b13e9893",
+  "boot_payload_bytes": 7858,
+  "code_overlay_bytes": 4047,
+  "code_overlay_packed_bytes": 2757,
+  "total_payload_without_loader": 10615,
+  "ff_runs_32_or_more": {
+    "0": [
+      {
+        "address": 144,
+        "length": 112
+      },
+      {
+        "address": 357,
+        "length": 34
+      },
+      {
+        "address": 394,
+        "length": 118
+      },
+      {
+        "address": 16128,
+        "length": 240
+      }
+    ],
+    "1": [
+      {
+        "address": 2494,
+        "length": 67
+      },
+      {
+        "address": 2807,
+        "length": 777
+      },
+      {
+        "address": 14521,
+        "length": 887
+      },
+      {
+        "address": 15533,
+        "length": 77
+      }
+    ],
+    "2": [],
+    "3": []
+  },
+  "rom1_ff_candidate_bytes": 1808,
+  "rom2_lab19_candidate_bytes": 4352,
+  "optimistic_capacity_excluding_fatall": 6160,
+  "shortfall_without_loader": 4455
+}

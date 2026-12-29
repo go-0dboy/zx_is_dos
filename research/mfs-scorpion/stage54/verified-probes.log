@@ -1,0 +1,81 @@
+=== proxy normal
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+FDC cmd=d0
+STATUS=e3 reason=0 len=109 data_reads=109 FDC_read=1 cmds=3 diff=254 halted=1 steps=4056 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== proxy missing
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=d0
+STATUS=e1 reason=0 len=0 data_reads=0 FDC_read=0 cmds=2 diff=253 halted=1 steps=437 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== proxy long
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+FDC cmd=d0
+STATUS=e3 reason=0 len=217 data_reads=217 FDC_read=1 cmds=3 diff=255 halted=1 steps=6774 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== proxy stall
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+FDC cmd=d0
+STATUS=e2 reason=0 len=0 data_reads=8 FDC_read=1 cmds=3 diff=253 halted=1 steps=1180296 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== burst normal
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+STATUS=a5 reason=0 len=256 data_reads=256 FDC_read=1 cmds=2 diff=0 halted=1 steps=4491 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== burst missing
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=d0
+STATUS=e1 reason=0 len=0 data_reads=0 FDC_read=0 cmds=2 diff=253 halted=1 steps=437 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== burst long
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+FDC cmd=d0
+STATUS=e5 reason=0 len=512 data_reads=512 FDC_read=1 cmds=3 diff=256 halted=1 steps=7426 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== burst stall
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+STATUS=00 reason=0 len=0 data_reads=8 FDC_read=1 cmds=2 diff=245 halted=0 steps=2000000 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== direct normal
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+FDC cmd=82
+STATUS=a5 reason=0 len=4096 data_reads=4096 FDC_read=16 cmds=17 diff=0 halted=1 steps=499218 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== direct missing
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=d0
+STATUS=e7 reason=2 len=0 data_reads=0 FDC_read=0 cmds=2 diff=4077 halted=1 steps=541 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== direct long
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+FDC cmd=d0
+STATUS=e7 reason=4 len=256 data_reads=256 FDC_read=1 cmds=3 diff=4080 halted=1 steps=4964 freq=3.5 turbo=1.0 ROM_DIFF=0
+=== direct stall
+BOOT PC=3c84 P7=10
+FDC cmd=0b
+FDC cmd=82
+FDC cmd=d0
+STATUS=e7 reason=1 len=8 data_reads=8 FDC_read=1 cmds=3 diff=4069 halted=1 steps=590431 freq=3.5 turbo=1.0 ROM_DIFF=0
