@@ -1,0 +1,3 @@
+TRDOS menu PC=15f7 P7=10 DOS=0
+COMMAND FORMAT D:LAB60 E_LINE=5d3c
+ramdisk-files: ramdisk-files.c:22: out: Assertion `v==0xd0' failed.

@@ -1,0 +1,5 @@
+11260 5415 5343 (0, 1)
+D500: stored 73 -> 70
+Total payload: 8044 -> 7969 (-75)
+ROM2 loader: 183 -> 191 (+8)
+Overall written ranges: 8270 -> 8203 (-67)

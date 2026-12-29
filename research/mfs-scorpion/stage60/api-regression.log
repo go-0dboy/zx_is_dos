@@ -1,0 +1,6 @@
+Lab59 conflict: CPU read ROM2 #08a3 before executing overwritten routine
+Both #011E and #0127: all 256 values, exact register/flag results and bus port timing versus base. #0127 controlled handshake 2 busy then ready.
+705f888a293c0fb382007853b43c01283eb035e2dd6e416204c2e13be78b0133  private/api-011e-base.txt
+fbfa156f952b0ce6267c14f92fd432176e4fbec804a1739fd1c54c8401186db7  private/api-0127-base.txt
+705f888a293c0fb382007853b43c01283eb035e2dd6e416204c2e13be78b0133  private/api-011e-candidate.txt
+fbfa156f952b0ce6267c14f92fd432176e4fbec804a1739fd1c54c8401186db7  private/api-0127-candidate.txt
