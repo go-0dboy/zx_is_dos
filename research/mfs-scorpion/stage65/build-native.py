@@ -1,0 +1,170 @@
+"""Lab65 read-only Recalc child traversal experimental cold-menu ROM integration; do not flash.
+Exact user original + known HDD Boot target; ROM0/ROM3 and other slots unchanged.
+Input TRD is a build dependency, NOT required by runtime.
+"""
+from pathlib import Path
+import sys,hashlib,json,struct,tempfile,runpy
+r=Path(__file__).resolve().parent;m=r/'manager';sys.path.insert(0,str(m))
+from assembler import assemble
+from zxpack import pack,unpack
+from pack_dp import best_pack,build_encoder
+if not __debug__:raise SystemExit("Assertions required; do not use -O")
+sha=lambda b:hashlib.sha256(b).hexdigest()
+def w(x):return struct.pack('<H',x)
+def assembled(src,a):return assemble(src,a)[0]
+def build(original,hdd,out):
+    if out.exists():raise FileExistsError(out)
+    with tempfile.TemporaryDirectory() as tmp:
+        base=Path(tmp)/'base.bin'
+        runpy.run_path(str(r/'build-rom.py'))['patch'](original,base,hdd)
+        rom=base.read_bytes()
+    assert len(rom)==524288 and sha(rom)=='88db98f1e1261e41697c4489e97e094a69d66a67b934caa79aa62e921be59f18'
+    t=(m/'MFS-Pentagon-Lab-65.trd').read_bytes()
+    d=json.loads((m/'image.json').read_text())
+    assert sha(t)==d['sha256']=='6776fe3ce031bd9a8999d09f615c56b2ca2b198e9fd46abb89ff49948e584915'
+    encoder_dir=tempfile.TemporaryDirectory()
+    encoder=build_encoder(encoder_dir.name)
+    beam=build_encoder(encoder_dir.name,"pack-beam.cpp")
+    # Group only the fixed-RAM2 program image, including deliberately zeroed inter-segment gaps.
+    # This changes initial contents of 3255 RAM2 bytes; tested by regression.
+    # No new RAM bank used.
+    payload=bytearray();cmd=["ld hl,$5d00"];segments=[];raw_segments=[]
+    staging=0x5d00
+    for s in d['segments']:
+        b=t[4096+s['offset']:4096+s['offset']+s['stored_length']]
+        mode=s['packed'];raw=unpack(b,s['length']) if mode==2 else b
+        assert mode in (0,2) and len(raw)==s['length'] and sha(raw)==s['sha256']
+        raw_segments.append((s,raw,b,mode))
+    grouped=[(s,raw) for s,raw,_,_ in raw_segments if 0x8c20<=s['address']<0xc000]
+    start=0x8c20;end=max(s['address']+len(raw) for s,raw in grouped)
+    assert end==0xb81c and len(grouped)==6
+    merged=bytearray(end-start);used=set()
+    for s,raw in grouped:
+        a=s['address']-start
+        assert not used.intersection(range(a,a+len(raw)))
+        used.update(range(a,a+len(raw)));merged[a:a+len(raw)]=raw
+    merged=bytes(merged);packed=best_pack(merged,encoder,beam);assert unpack(packed,len(merged))==merged
+    assert len(packed)==5180
+    # Group bank6 code/data below the existing decoder. Preserve all original
+    # segments; explicitly zero only holes of the cold-start bank6 image.
+    hi_start=0xc600;hi_end=0xd613
+    hi=bytearray(hi_end-hi_start);hi_used=set()
+    for x,raw,_,_ in raw_segments:
+        if hi_start<=x['address']<hi_end:
+            a=x['address']-hi_start
+            assert a+len(raw)<=len(hi) and not hi_used.intersection(range(a,a+len(raw)))
+            hi_used.update(range(a,a+len(raw)));hi[a:a+len(raw)]=raw
+    hi=bytes(hi);hi_packed=best_pack(hi,encoder,beam)
+    assert len(hi_packed)==1429 and unpack(hi_packed,len(hi))==hi
+    units=[]
+    for x,raw,b,mode in raw_segments:
+        if start<=x['address']<0xc000 or hi_start<=x['address']<hi_end:continue
+        units.append((x['address'],raw,b,mode))
+    assert units[0][0]==0xd800 and units[0][3]==0
+    units[1:1]=[(start,merged,packed,2),(hi_start,hi,hi_packed,2)]
+    bc_known_zero=False
+    for address,raw,b,mode in units:
+        loc=staging+len(payload)
+        # LDIR and the original ZX decoder both return HL at the next
+        # input byte; the stream is contiguous, so no redundant reloads.
+        cmd += [f'ld de,${address:04x}']
+        cmd += ['call $dc10'] if mode==2 else [f'ld c,{len(b)}' if bc_known_zero and len(b)<256 else f'ld bc,{len(b)}','ldir']
+        bc_known_zero=(mode==0)
+        payload+=b;segments.append(dict(address=address,source=loc,length=len(raw),stored=len(b),mode=mode,sha256=sha(raw)))
+    assert len(payload)==7737 and staging+len(payload)<=0x8000
+    # Validate that the merged stream still contains every original segment.
+    for s,raw,_,_ in raw_segments:
+        if start<=s['address']<0xc000:
+            a=s['address']-start;assert merged[a:a+len(raw)]==raw
+    # Stage code in RAM2; never overlaps destinations >= #8C20. M1 into
+    # #3D91 selects ROM1; M1 into #800A switches back to ROM48.
+    ram=assembled('org $8000\nld bc,$7ffd\nld a,$16\nout (c),a\njp $3d91',0x8000)
+    assert len(ram)==10
+    ram+=assembled('org $800a\n'+'\n'.join(cmd)+'\njp $d600',0x800a)
+    # Copy both stages together; no redundant HL/DE/BC/LDIR.
+    assert len(ram)<256
+    a2=0x2900
+    reserved=0x100
+    # Preserve #08F0..#0984 screen-output, #2A11..#2A19 state writer,
+    # #30D0..#30DE counted table/init routine; no new occupied ROM bytes.
+    # Preserve all Lab64 live ROM2 recovery; extend ROM1 FF payload only.
+    # #09BE is immediately after the FDD driver; put() verifies every byte is FF.
+    need=1041
+    cuts=[(2,0x0600,0x08a3),(2,0x0985,0x11a3),(2,0x11eb,0x1385),(2,0x13be,0x1630),(2,0x1639,0x1700),
+          (2,a2+reserved,0x2a07),(2,0x2a1a,0x2e00),
+          (2,0x2e40,0x30b4),(2,0x30df,0x321e),(2,0x322b,0x2e40+need),
+          (1,0x0b20,0x0e00),(1,0x38b9,0x3c30),(1,0x3cad,0x3cf7),(1,0x09be,0x09fc)]
+    assert sum(hi-lo for _,lo,hi in cuts)==len(payload)
+    pieces=[];p=0
+    for bank,lo,hi in cuts:
+        n=min(hi-lo,len(payload)-p)
+        if n<=0:break
+        pieces.append((bank,lo,bytes(payload[p:p+n])));p+=n
+    assert p==len(payload) and {b for b,_,_ in pieces}=={1,2}
+    assert sum(len(b) for _,_,b in pieces)==len(payload)
+    def transfer(pieces,prev_hl=None):
+        # BC is zero after a completed LDIR. HL points just past the
+        # previous source. Only load the changed half when possible.
+        lines=[]
+        for _,address,data in pieces:
+            length=len(data)
+            if prev_hl is not None and (prev_hl>>8)==(address>>8):
+                if prev_hl!=address:lines.append(f'ld l,${address&255:02x}')
+            elif prev_hl is not None and (prev_hl&255)==(address&255):lines.append(f'ld h,${address>>8:02x}')
+            else:lines.append(f'ld hl,${address:04x}')
+            if length<256:lines.append(f'ld c,{length}')
+            elif not length&255:lines.append(f'ld b,{length>>8}')
+            else:lines.append(f'ld bc,{length}')
+            lines.append('ldir')
+            prev_hl=address+length
+        return '\n'.join(lines)
+    # Stage code source starts immediately after first ROM loader.
+    first='org $2900\ndi\nld sp,$bff0\nld bc,$7ffd\nld a,6\nout (c),a\n'
+    first += 'ld hl,$0000\nld de,$8000\n'+f'ld bc,{len(ram)}\nldir\n'
+    # Keep the real stack in RAM throughout. Alternate HL walks the ROM
+    # table; the main DE accumulates the staging destination across LDIR.
+    chunks=[x for x in pieces if x[0]==2]
+    first+=f'ld hl,copy_table\nexx\nld de,${staging:04x}\nld a,{len(chunks)}\ncopy_loop:\n'
+    first+='exx\nld e,(hl)\ninc hl\nld d,(hl)\ninc hl\npush de\nld c,(hl)\ninc hl\nld b,(hl)\ninc hl\npush bc\nexx\npop bc\npop hl\nldir\ndec a\njr nz,copy_loop\njp $8000\ncopy_table:\n'
+    first+='\n'.join(f'dw {v}' for _,a,b in chunks for v in (a,len(b)))
+    size=len(assembled(first,a2))
+    first=first.replace('$0000',f'${a2+size:04x}',1)
+    code2=assembled(first,a2)+ram
+    assert len(code2)<=reserved,(len(code2),reserved)
+    assert len(next(b for bank,_,b in pieces if bank==1))>=256 and len(next(b for bank,_,b in pieces if bank==1))&255
+    code1=assembled('org $0af7\n'+transfer([x for x in pieces if x[0]==1])+'\njp $800a',0xaf7)
+    assert len(code1)<=0x0b20-0xaf7
+    result=bytearray(rom);ranges=[]
+    def put(bank,addr,data,kind):
+        off=bank*16384+addr;end=off+len(data)
+        assert all(end<=e['offset'] or off>=e['offset']+e['length'] for e in ranges)
+        assert end<=(bank+1)*16384
+        if bank==1:assert rom[off:end]==b'\xff'*len(data)
+        result[off:end]=data
+        ranges.append(dict(bank=bank,address=addr,offset=off,length=len(data),kind=kind,original_sha256=sha(rom[off:end]),sha256=sha(data)))
+    assert rom[0xa778:0xa782]==b'Calculato\xf2'
+    put(2,0x2778,b'HDD MFS  '+bytes([32|128]),'menu label')
+    # Label dispatch uses fixed pointers, final high bit terminates.
+    put(2,0x2885,b'\xc3'+w(a2),'menu hook')
+    put(2,a2,code2,'entry and RAM decoder schedule')
+    put(1,0xaf7,code1,'ROM1 copy')
+    put(1,0x3d91,b'\xc3'+w(0xaf7),'DOS entry')
+    for bank,lo,b in pieces:put(bank,lo,b,'payload')
+    assert result[:0x4000]==rom[:0x4000] and result[0xc000:]==rom[0xc000:]
+    assert result[0x91a3:0x91eb]==rom[0x91a3:0x91eb]
+    assert result[0x88a3:0x88f0]==rom[0x88a3:0x88f0]
+    assert result[0xaa07:0xaa11]==rom[0xaa07:0xaa11]
+    assert result[0xb21e:0xb22b]==rom[0xb21e:0xb22b]
+    assert result[0x88f0:0x8985]==rom[0x88f0:0x8985]
+    assert result[0xaa11:0xaa1a]==rom[0xaa11:0xaa1a]
+    assert result[0xb0d0:0xb0df]==rom[0xb0d0:0xb0df]
+    assert result[0x9385:0x93be]==rom[0x9385:0x93be]
+    assert result[0x9630:0x9639]==rom[0x9630:0x9639]
+    assert result[0xb0b4:0xb0d0]==rom[0xb0b4:0xb0d0]
+    encoder_dir.cleanup()
+    with out.open("xb") as f:f.write(result)
+    manifest=dict(base_sha256=sha(rom),candidate_sha256=sha(result),payload_bytes=len(payload),staging=[staging,staging+len(payload)],loader_rom2_bytes=len(code2),loader_rom1_bytes=len(code1),segments=segments,original_segments=d["segments"],grouped_zero_bytes=len(merged)-len(used),bank6_grouped_zero_bytes=hi_end-hi_start-len(hi_used),patches=ranges,changed_bytes=sum(a!=b for a,b in zip(result,rom)))
+    print(json.dumps(manifest,indent=2))
+if __name__=='__main__':
+    assert len(sys.argv)==4
+    build(*map(Path,sys.argv[1:]))

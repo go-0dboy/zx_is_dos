@@ -1,0 +1,28 @@
+valid recalc a6 no writes; image identical
+valid copy a6 no writes; image identical; matches old Copy
+root-system recalc a6 no writes; image identical
+root-system copy a6 no writes; image identical; matches old Copy
+root-pad recalc a6 no writes; image identical
+root-pad copy a6 no writes; image identical; matches old Copy
+root-trd recalc e5 no writes; image identical
+root-trd copy a6 no writes; image identical; matches old Copy
+root-unknown recalc e4 no writes; image identical
+root-unknown copy e4 no writes; image identical; matches old Copy
+root-overlap recalc e4 no writes; image identical
+root-overlap copy e4 no writes; image identical; matches old Copy
+root-hole recalc e4 no writes; image identical
+root-hole copy a6 no writes; image identical; matches old Copy
+root-inactive-metadata recalc e4 no writes; image identical
+root-inactive-metadata copy a6 no writes; image identical; matches old Copy
+root-zero-length recalc e4 no writes; image identical
+root-zero-length copy e4 no writes; image identical; matches old Copy
+child-unknown recalc e4 no writes; image identical
+child-unknown copy e4 no writes; image identical; matches old Copy
+child-wrong-length recalc e4 no writes; image identical
+child-wrong-length copy e4 no writes; image identical; matches old Copy
+child-overlap recalc e4 no writes; image identical
+child-overlap copy e4 no writes; image identical; matches old Copy
+child-inactive-metadata recalc a6 no writes; image identical
+child-inactive-metadata copy a6 no writes; image identical; matches old Copy
+child-boundary recalc e4 no writes; image identical
+child-boundary copy e4 no writes; image identical; matches old Copy

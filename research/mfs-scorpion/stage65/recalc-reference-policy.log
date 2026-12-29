@@ -1,0 +1,2 @@
+root-reserved-metadata a6 reads=[0, 32, 33, 1024, 1025] 0 writes; full HDI identical
+root-beyond-disk e4 reads=[0, 32, 33] 0 writes; full HDI identical

@@ -1,0 +1,30 @@
+Previous Lab63: Lab63 conflict ROM2 #1393
+PASS 28 cases; identical result, registers, flags, pointers, name bytes; timing differed in 2 cases
+run=0 case=0 len=0 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5ccf CH_ADD=5ccf STKEND=5cd1 name=a5a5a5a5a5a5a5a5a5a5 steps=307 T=2814
+run=0 case=1 len=1 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd0 CH_ADD=5cd0 STKEND=5cd2 name=a5a5a5a5a5a5a5a5a5a5 steps=318 T=2928
+run=0 case=2 len=2 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd1 CH_ADD=5cd1 STKEND=5cd3 name=a5a5a5a5a5a5a5a5a5a5 steps=329 T=3042
+run=0 case=3 len=3 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd2 CH_ADD=5cd2 STKEND=5cd4 name=a5a5a5a5a5a5a5a5a5a5 steps=340 T=3156
+run=0 case=4 len=4 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd3 CH_ADD=5cd3 STKEND=5cd5 name=a5a5a5a5a5a5a5a5a5a5 steps=351 T=3270
+run=0 case=5 len=5 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd4 CH_ADD=5cd4 STKEND=5cd6 name=a5a5a5a5a5a5a5a5a5a5 steps=362 T=3384
+run=0 case=6 len=6 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd5 CH_ADD=5cd5 STKEND=5cd7 name=a5a5a5a5a5a5a5a5a5a5 steps=373 T=3498
+run=0 case=7 len=7 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd6 CH_ADD=5cd6 STKEND=5cd8 name=a5a5a5a5a5a5a5a5a5a5 steps=384 T=3612
+run=0 case=8 len=8 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd7 CH_ADD=5cd7 STKEND=5cd9 name=a5a5a5a5a5a5a5a5a5a5 steps=395 T=3726
+run=0 case=9 len=9 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd8 CH_ADD=5cd8 STKEND=5cda name=a5a5a5a5a5a5a5a5a5a5 steps=406 T=3840
+run=0 case=10 len=10 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd9 CH_ADD=5cd9 STKEND=5cdb name=a5a5a5a5a5a5a5a5a5a5 steps=417 T=3954
+run=0 case=11 len=11 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cda CH_ADD=5cda STKEND=5cdc name=a5a5a5a5a5a5a5a5a5a5 steps=428 T=4068
+run=0 case=12 len=4 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd8 CH_ADD=5cd8 STKEND=5cda name=a5a5a5a5a5a5a5a5a5a5 steps=673 T=6053
+run=0 case=13 len=6 error=0 PC=8004 SP=bff0 A=0d F=5c BC=000d DE=0000 HL=5cd5 CH_ADD=5cd5 STKEND=5cd7 name=a5a5a5a5a5a5a5a5a5a5 steps=373 T=3498
+run=1 case=0 len=0 error=1 PC=05ac SP=bfea A=00 F=44 BC=0000 DE=5cce HL=5cd1 CH_ADD=5ccf STKEND=5cd1 name=a5a5a5a5a5a5a5a5a5a5 steps=409 T=3851
+run=1 case=1 len=1 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b68 HL=5ccf CH_ADD=5cd0 STKEND=5cd2 name=41202020202020202020 steps=463 T=4342
+run=1 case=2 len=2 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b69 HL=5cd0 CH_ADD=5cd1 STKEND=5cd3 name=41422020202020202020 steps=475 T=4477
+run=1 case=3 len=3 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6a HL=5cd1 CH_ADD=5cd2 STKEND=5cd4 name=41424320202020202020 steps=487 T=4612
+run=1 case=4 len=4 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6b HL=5cd2 CH_ADD=5cd3 STKEND=5cd5 name=41424344202020202020 steps=499 T=4747
+run=1 case=5 len=5 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6c HL=5cd3 CH_ADD=5cd4 STKEND=5cd6 name=41424344452020202020 steps=511 T=4882
+run=1 case=6 len=6 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6d HL=5cd4 CH_ADD=5cd5 STKEND=5cd7 name=41424344454620202020 steps=523 T=5017
+run=1 case=7 len=7 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6e HL=5cd5 CH_ADD=5cd6 STKEND=5cd8 name=41424344454647202020 steps=535 T=5152
+run=1 case=8 len=8 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6f HL=5cd6 CH_ADD=5cd7 STKEND=5cd9 name=41424344454647482020 steps=547 T=5287
+run=1 case=9 len=9 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b70 HL=5cd7 CH_ADD=5cd8 STKEND=5cda name=41424344454647484920 steps=559 T=5422
+run=1 case=10 len=10 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b71 HL=5cd8 CH_ADD=5cd9 STKEND=5cdb name=4142434445464748494a steps=571 T=5557
+run=1 case=11 len=11 error=1 PC=05ac SP=bfea A=0b F=bb BC=000b DE=5cce HL=ffff CH_ADD=5cda STKEND=5cdc name=a5a5a5a5a5a5a5a5a5a5 steps=533 T=5137
+run=1 case=12 len=4 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6b HL=5cde CH_ADD=5cd8 STKEND=5cde name=41426364202020202020 steps=1283 T=12013
+run=1 case=13 len=6 error=0 PC=8004 SP=bff0 A=0d F=98 BC=0000 DE=5b6d HL=5cd4 CH_ADD=5cd5 STKEND=5cd7 name=443a2078207920202020 steps=523 T=5017
