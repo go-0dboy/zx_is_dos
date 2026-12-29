@@ -1,0 +1,5 @@
+Lab57 NMI PASS loader_T=1046951 loader_ms_3.5MHz=299.129
+NMI seen=1 PC=8e14 SP before=b000 after=b000 DOS=0
+Lab58 NMI PASS loader_T=1192525 loader_ms_3.5MHz=340.721
+NMI seen=1 PC=8e48 SP before=b000 after=b000 DOS=0
+Loader delta: 145574 T (41.593 ms at 3.5 MHz)
