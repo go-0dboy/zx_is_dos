@@ -1,0 +1,2 @@
+copy-import PASS mode=copy-import fdc_cmds=2720 fdc_read=2560 ata_read=1300 ATA_WRITE=1280 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1 7f6416800e7057b1d5becff7ce8a913c0ab507bfe7fe701d746d14e2c6ec0c56
+copy-export PASS mode=copy-export fdc_cmds=8160 fdc_read=5120 ata_read=1300 ATA_WRITE=0 FDC_WRITE=2560 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1 7f6416800e7057b1d5becff7ce8a913c0ab507bfe7fe701d746d14e2c6ec0c56

@@ -1,0 +1,19 @@
+Lab62 conflict ROM2 #1630
+PASS 16 screens, 110592 screen bytes, register/flag results identical; timing differed in 5 cases
+SHA256 0759b82d2743e1c80f6f003dc46c7b4b7268bd65ce8577f449253b68e6cf63d5
+test=0 offset=1 last=0 clear_pixels=256 changed=288 steps=1296 T=11484 A=47 F=41 BC=1600 DE=0400 HL=5840
+test=1 offset=2 last=0 clear_pixels=256 changed=287 steps=1125 T=9900 A=47 F=41 BC=1500 DE=0400 HL=5860
+test=2 offset=3 last=0 clear_pixels=256 changed=288 steps=1125 T=9900 A=47 F=41 BC=1400 DE=0400 HL=5880
+test=3 offset=4 last=0 clear_pixels=256 changed=288 steps=1125 T=9900 A=47 F=41 BC=1300 DE=0400 HL=58a0
+test=4 offset=1 last=1 clear_pixels=512 changed=576 steps=2183 T=19067 A=47 F=41 BC=1500 DE=0400 HL=5860
+test=5 offset=2 last=1 clear_pixels=512 changed=575 steps=2379 T=20875 A=47 F=41 BC=1400 DE=0400 HL=5880
+test=6 offset=3 last=1 clear_pixels=512 changed=576 steps=2183 T=19067 A=47 F=41 BC=1300 DE=0400 HL=58a0
+test=7 offset=4 last=1 clear_pixels=512 changed=575 steps=2183 T=19067 A=47 F=41 BC=1200 DE=0400 HL=58c0
+test=8 offset=1 last=2 clear_pixels=768 changed=864 steps=3241 T=28234 A=47 F=41 BC=1400 DE=0400 HL=5880
+test=9 offset=2 last=2 clear_pixels=768 changed=864 steps=3241 T=28234 A=47 F=41 BC=1300 DE=0400 HL=58a0
+test=10 offset=3 last=2 clear_pixels=768 changed=864 steps=3241 T=28234 A=47 F=41 BC=1200 DE=0400 HL=58c0
+test=11 offset=4 last=2 clear_pixels=768 changed=863 steps=3412 T=29818 A=47 F=41 BC=1100 DE=0400 HL=58e0
+test=12 offset=1 last=3 clear_pixels=1024 changed=1151 steps=4299 T=37401 A=47 F=41 BC=1300 DE=0400 HL=58a0
+test=13 offset=2 last=3 clear_pixels=1024 changed=1152 steps=4495 T=39209 A=47 F=41 BC=1200 DE=0400 HL=58c0
+test=14 offset=3 last=3 clear_pixels=1024 changed=1152 steps=4299 T=37401 A=47 F=41 BC=1100 DE=0400 HL=58e0
+test=15 offset=4 last=3 clear_pixels=1024 changed=1151 steps=4470 T=38985 A=47 F=41 BC=1000 DE=0400 HL=5900
