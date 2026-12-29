@@ -1,0 +1,3 @@
+ROM1 #1F00..#1F15: 22 FF; explicit jumps around gap; no linear direct branches into gap.
+All 5 little-endian address-like pairs are instruction bytes (DEC B/RRA, LD B,0/RRA, INC B/RRA).
+Separate FF gap #1788..#17A4 not used: contains real data read #10B8 -> #17A0.

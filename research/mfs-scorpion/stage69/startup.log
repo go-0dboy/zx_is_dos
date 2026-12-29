@@ -1,0 +1,10 @@
+RESET stock_menu PC=3683 P7=07
+NATIVE startup page writes=1 values=16 ticks=1249883
+BANK6 cold decode verified zero_gaps=2240 unrelated_bytes_unchanged=11397
+BOOT ROM sectors_read_commands=0 copied_segments=18 bytes=7073 legacy_bank6_unchanged=256 PC=d600 P7=16
+PAGE 16 PC=8c28
+ERROR status=e1
+OVERLAY bytes intact before exit
+PAGE 07 PC=8f26
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=error-no-hdd fdc_cmds=0 fdc_read=0 ata_read=0 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

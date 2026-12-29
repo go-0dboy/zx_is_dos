@@ -1,0 +1,3 @@
+ROM1/ROM2 occupied: [(1791, 1826), (6092, 6050)]
+42 ROM2 bytes released; 35 original ROM1 FF occupied; net -7. Full #322B..#3269 restored.
+Two ZX0 streams one byte smaller each. All raw and decoded payload resources identical.
