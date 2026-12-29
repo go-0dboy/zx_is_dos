@@ -1,0 +1,12 @@
+baseline-files format PASS LAB60; 2544/2544
+baseline-files save PASS O.K.
+baseline-files cat PASS Title: LAB60; 1 File(s); 0 Del. File; D:LAB60   <C>  2; 2542 Free
+baseline-files load PASS O.K.
+candidate-files format PASS LAB60; 2544/2544
+candidate-files save PASS O.K.
+candidate-files cat PASS Title: LAB60; 1 File(s); 0 Del. File; D:LAB60   <C>  2; 2542 Free
+candidate-files load PASS O.K.
+candidate-files-hdd format PASS LAB60; 2544/2544
+candidate-files-hdd save PASS O.K.
+candidate-files-hdd cat PASS Title: LAB60; 1 File(s); 0 Del. File; D:LAB60   <C>  2; 2542 Free
+candidate-files-hdd load PASS O.K.

@@ -1,0 +1,5 @@
+Observed count select=34102 bits=375122 read=34102 other=92923 steps=18990620 PC=8004
+PASS 44 printer rows, 34102 bytes, 375122 serial bits; exact start/data/stop framing
+PASS 341020 within-frame relative T-state intervals identical
+Payload SHA256 f4a4d139d6dc165bf16e75b6abaa18599335a3eff662de981635d069d8cb86d8
+Full event counts base 536157 candidate 536249 ; full absolute timing not identical
