@@ -1,0 +1,29 @@
+{
+  "raw_decoder_resource": 1108,
+  "groups": [
+    {
+      "lo": "0x8c20",
+      "hi_exclusive": "0xb81c",
+      "raw": 11260,
+      "packed": 5415,
+      "gap_bytes": 3255
+    },
+    {
+      "lo": "0xc600",
+      "hi_exclusive": "0xd613",
+      "raw": 4115,
+      "packed": 1480,
+      "gap_bytes": 2451
+    },
+    {
+      "lo": "0xe8a0",
+      "hi_exclusive": "0xea05",
+      "raw": 357,
+      "packed": 25,
+      "gap_bytes": 337
+    }
+  ],
+  "direct_groups_total": 8028,
+  "scatter_stream_total": 7890,
+  "warning": "Estimates only: no loader, gap contents not validated; scatter staging not implemented."
+}
