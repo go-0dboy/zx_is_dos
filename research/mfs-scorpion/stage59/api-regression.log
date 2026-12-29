@@ -1,0 +1,4 @@
+Lab58 conflict: CPU read ROM2 #11a3 before executing overwritten routine
+Lab59: all 256 values, AY bus ports/values/timing, register/flag results and total T identical with base; no ROM changes
+705f888a293c0fb382007853b43c01283eb035e2dd6e416204c2e13be78b0133  private/api-baseline.txt
+705f888a293c0fb382007853b43c01283eb035e2dd6e416204c2e13be78b0133  private/api-candidate.txt

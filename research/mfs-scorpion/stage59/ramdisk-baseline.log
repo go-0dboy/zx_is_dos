@@ -1,0 +1,17 @@
+TRDOS menu PC=15f7 P7=10 DOS=0
+BIOS C=1 DE=0000 steps=142 PC=8003 SP=bff0 drive=03 pag=10
+BIOS C=6 DE=0102 steps=1710 PC=8003 SP=bff0 drive=03 pag=10
+WRITE target=0102 bank=63 offset=1200 only_expected_sector=1
+BIOS C=5 DE=0102 steps=1688 PC=8003 SP=bff0 drive=03 pag=10
+BIOS C=6 DE=0407 steps=1710 PC=8003 SP=bff0 drive=03 pag=10
+WRITE target=0407 bank=62 offset=0700 only_expected_sector=1
+BIOS C=5 DE=0407 steps=1688 PC=8003 SP=bff0 drive=03 pag=10
+BIOS C=6 DE=9f0e steps=1710 PC=8003 SP=bff0 drive=03 pag=10
+WRITE target=9f0e bank=48 offset=3e00 only_expected_sector=1
+BIOS C=5 DE=9f0e steps=1688 PC=8003 SP=bff0 drive=03 pag=10
+TRDOS menu PC=15ec P7=10 DOS=0
+BIOS C=1 DE=0000 steps=142 PC=8003 SP=bff0 drive=03 pag=10
+BIOS C=5 DE=0102 steps=1688 PC=8003 SP=bff0 drive=03 pag=10
+BIOS C=5 DE=0407 steps=1688 PC=8003 SP=bff0 drive=03 pag=10
+BIOS C=5 DE=9f0e steps=1688 PC=8003 SP=bff0 drive=03 pag=10
+PASS mode=baseline D_write=3 D_read=6 D_ROM_calls=9 RAM8_63_exact=1 FDC_WRITE=0 ATA_attached=0 guest_FDC_force_interrupt=11 MFS_entry=0 MFS_return=0
