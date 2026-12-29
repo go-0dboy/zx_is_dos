@@ -1,0 +1,7 @@
+Lab60 main RAM2 stream: 11260 raw, 5343 stored (unchanged).
+Lab60 bank6 C600..D612 segments: 1664 raw, 1498 stored, 10 units.
+Lab61 group: 4115 raw incl. 2451 zero-filled holes, 1471 stored, 1 unit.
+Payload 7969 -> 7942 (-27).
+ROM2 loader 191 -> 147 (-44).
+ROM1 loader 27 -> 27.
+All occupied ROM ranges: 8203 -> 8132 (-71).

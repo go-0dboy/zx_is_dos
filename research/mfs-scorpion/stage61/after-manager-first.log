@@ -1,0 +1,2 @@
+First fixed-delay keyboard sequence FAILED: Q return PC=0298 P7FFD=17; next d reached PC=3685 P7FFD=07; final Enter reached TR-DOS PC=15fe instead of HDD Boot; stage_seen assertion failed.
+No ROM modification between first and corrected readiness-synchronized retry.

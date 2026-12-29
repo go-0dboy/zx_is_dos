@@ -1,0 +1,6 @@
+Repeated build ROM and manifest byte-identical.
+SHA256 3663baf3bd1a98a5894041c2aa65e0a140e7dda420ea967c902dbb02d04fddb0
+No additional ROM ranges touched. Restored relative to Lab60:
+ROM2 #2993..#29BE 44 bytes, #2A07..#2A10 10 bytes,
+#321E..#322A 13 bytes, #3251..#3254 4 bytes; total 71.
+ROM0, ROM3 and remaining slots unchanged from base.
