@@ -1,0 +1,4 @@
+Repeat build and manifest byte-identical.
+SHA256 4572189d7a3d62c1dde765e905b9d3df08feb3f5449b616d952d02b2095d8d53
+Occupied intervals strictly subset of Lab61.
+176 restored ROM2 bytes: #08F0..#0984, #2990..#2992, #2A11..#2A19, #30D0..#30DE.

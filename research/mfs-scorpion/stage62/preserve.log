@@ -1,0 +1,8 @@
+/tmp/tmppv0u53z9
+fatall PASS screens_identical=1/2 final_identical=True patched_region_reads=0 ATA_WRITES=0
+hdd PASS screens_identical=2/5 final_identical=True patched_region_reads=0 ATA_WRITES=0
+no-hdd PASS screens_identical=1/4 final_identical=True patched_region_reads=0 ATA_WRITES=0
+menu PASS screens_identical=0/12 final_identical=False patched_region_reads=0 ATA_WRITES=0
+basic48 PASS screens_identical=1/6 final_identical=True patched_region_reads=0 ATA_WRITES=0
+trdos-cat PASS screens_identical=2/4 final_identical=True patched_region_reads=0 ATA_WRITES=0
+all input images unchanged
