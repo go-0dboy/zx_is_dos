@@ -1,0 +1,18 @@
+insert-32-31 a5 writes [33, 32] verified 2 exact HDI
+insert-62-1 a5 writes [33, 32] verified 2 exact HDI
+delete-33-31 a5 writes [32, 33] verified 2 exact HDI
+delete-63-1 a5 writes [32, 33] verified 2 exact HDI
+insert-deny-first e8 writes [] verified 0 exact HDI
+insert-deny-second e8 writes [33] verified 1 exact HDI
+insert-deny-second offline recovery PASS; unrelated modification refused
+insert-verify-first e9 writes [33] verified 0 exact HDI
+insert-verify-second e9 writes [33, 32] verified 1 exact HDI
+delete-deny-first e8 writes [] verified 0 exact HDI
+delete-deny-second e8 writes [32] verified 1 exact HDI
+delete-deny-second offline recovery PASS; unrelated modification refused
+delete-verify-first e9 writes [32] verified 0 exact HDI
+delete-verify-second e9 writes [32, 33] verified 1 exact HDI
+insert-preview a6 writes [] verified 0 exact HDI
+insert-list a6 writes [] verified 0 exact HDI
+insert-stale ea writes [] verified 0 exact HDI
+trd-cross-refusal ea writes [] verified 0 exact HDI

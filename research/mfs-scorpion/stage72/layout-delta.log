@@ -1,0 +1,4 @@
+Lab69/Lab70/Lab72 occupied 7876 / 7845 / 7875
+New vs Lab69: 0; reclaimed vs Lab69: 1; reoccupied vs Lab70: 30
+ROM0/ROM3/slots SA1+ unchanged vs Lab70.
+Changed resources: [('0xa000', 1568, 1593), ('0xa800', 1624, 1624), ('0xb000', 2076, 2076)]; all remaining identical.
