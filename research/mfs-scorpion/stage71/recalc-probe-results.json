@@ -1,0 +1,726 @@
+{
+  "cases": [
+    {
+      "case": "high-bit-trd",
+      "exit": 0,
+      "full_hdi_identical": true,
+      "changes": [],
+      "phase26": [
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 0,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "writes": [
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "phase26_rom_fetch_addresses": [
+        0,
+        0,
+        206,
+        0,
+        0,
+        354,
+        657,
+        144,
+        0,
+        69,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before_sha256": "e78d48945d6d69ca85a9ea4d2ed76e4454b0da19db68f7e2126bccad99788194",
+      "after_sha256": "e78d48945d6d69ca85a9ea4d2ed76e4454b0da19db68f7e2126bccad99788194"
+    },
+    {
+      "case": "late-root-trd",
+      "exit": 0,
+      "full_hdi_identical": true,
+      "changes": [],
+      "phase26": [
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 0,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "writes": [
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "phase26_rom_fetch_addresses": [
+        0,
+        0,
+        206,
+        0,
+        0,
+        359,
+        651,
+        144,
+        0,
+        69,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before_sha256": "2ae1fec61dd26d2ec567db9fd4d21199b3758097b26bf1d7fd9a3cdaf587f3c5",
+      "after_sha256": "2ae1fec61dd26d2ec567db9fd4d21199b3758097b26bf1d7fd9a3cdaf587f3c5"
+    },
+    {
+      "case": "short-container",
+      "exit": 0,
+      "full_hdi_identical": true,
+      "changes": [],
+      "phase26": [
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 1024,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 1025,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1024,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1025,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 0,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "writes": [
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1024,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1025,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "phase26_rom_fetch_addresses": [
+        0,
+        0,
+        158,
+        0,
+        0,
+        264,
+        643,
+        144,
+        0,
+        69,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before_sha256": "1d61c219b8034cef7ce6781485d5f46a8e74a6e0431cfb811b106724b2f81136",
+      "after_sha256": "1d61c219b8034cef7ce6781485d5f46a8e74a6e0431cfb811b106724b2f81136"
+    },
+    {
+      "case": "odd-child",
+      "exit": 0,
+      "full_hdi_identical": true,
+      "changes": [],
+      "phase26": [
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 1024,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 1025,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1024,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1025,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "READ",
+          "lba": 0,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "writes": [
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 2,
+          "count": 1,
+          "phase": 0,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 32,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 33,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1024,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 1025,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4096,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        },
+        {
+          "op": "WRITE",
+          "lba": 4097,
+          "count": 1,
+          "phase": 26,
+          "pc": "32bb"
+        }
+      ],
+      "phase26_rom_fetch_addresses": [
+        0,
+        0,
+        158,
+        0,
+        0,
+        264,
+        651,
+        144,
+        0,
+        69,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before_sha256": "3616c892b390e79b69b7d6fadd6351ce040a35bdf01ebc039e048f00263bc192",
+      "after_sha256": "3616c892b390e79b69b7d6fadd6351ce040a35bdf01ebc039e048f00263bc192"
+    }
+  ]
+}
