@@ -1,0 +1,27 @@
+Candidate changed pages relative to original:
+1 2667
+2 6040
+FATALLx, ROM48, other slots: identical to original
+Bank 1 linear direct-ref candidates from outside patched regions: 1
+28B1 jp 0D28
+Bank 2 linear direct-ref candidates from outside patched regions: 19
+011B jp 0A05
+0121 jp 06D8
+0124 jp 07CA
+1757 call 0622
+1959 jp 11EB
+195D jp 11F2
+1961 jp 11F9
+1964 jp 1200
+2333 jp 0985
+264A call 152F
+2650 call 2944
+26E1 call 152F
+27E9 call 16A0
+29A4 call 152F
+29CD call 152F
+29D7 call 2BEA
+29E4 call 2C09
+32C2 jp 1235
+3D9D call 2D54
+Direct branch candidates may be code or data; remaining indirect/cross-bank references not enumerated.

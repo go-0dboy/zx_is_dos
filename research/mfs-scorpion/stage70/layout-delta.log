@@ -1,0 +1,4 @@
+#8C20: 5176 -> 5170 packed bytes, 60 dictionary source bytes, exact decoded data
+#C700: 1385 -> 1366 packed bytes, 753 dictionary source bytes, exact decoded data
+ROM1/ROM2 occupied: [(1826, 1795), (6050, 6050)]
+31 original FF bytes released; no new address occupied; all decoded/raw resources identical.
