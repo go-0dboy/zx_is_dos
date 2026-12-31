@@ -1,0 +1,9 @@
+fresh-32 IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=a6 start=1024 end=1536 writes=0 verified=0 read=3 identify=1 steps=23137
+fresh-63 IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=a6 start=1024 end=1536 writes=0 verified=0 read=3 identify=1 steps=23139
+fresh-288 IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=16152
+fresh-319 IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=16152
+large-sector IDENT capacity=51200 geom=100/16/32 read-capacity=0 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=e1 start=0 end=0 writes=0 verified=0 read=0 identify=1 steps=2769
+legacy-sector IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=a6 start=2819 end=3331 writes=0 verified=0 read=3 identify=1 steps=17954
+invalid-final-status WRITE LBA=32 | INJECT FINAL STATUS 00 | IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=e8 start=1024 end=1536 writes=1 verified=0 read=3 identify=1 steps=21378
+single-flush WRITE LBA=32 | FLUSH CMD 1 | FLUSH OK 1 | IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=1 durable=1 | STATUS=a5 start=1024 end=1536 writes=1 verified=1 read=4 identify=1 steps=28727
+single-flush-error WRITE LBA=32 | FLUSH CMD 1 | IDENT capacity=51200 geom=100/16/32 read-capacity=51200 | GAPS=0 | FLUSH issued=1 durable=0 | STATUS=e8 start=1024 end=1536 writes=1 verified=1 read=4 identify=1 steps=28729
