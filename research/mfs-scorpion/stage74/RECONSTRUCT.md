@@ -1,0 +1,1 @@
+Stage74 in Git is an overlay over stage73. Copy stage73 to a fresh working directory, overlay stage74, obtain private segments.json from the checkpoint archive, and run manager/build-image.py. The complete standalone source and TRD are in the private archive. No native ROM.

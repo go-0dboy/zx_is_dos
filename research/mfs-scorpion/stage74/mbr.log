@@ -1,0 +1,6 @@
+valid recalc a6 no writes; image identical
+valid copy a6 no writes; image identical
+overlap recalc e4 no writes; image identical
+overlap copy e4 no writes; image identical
+bad-mbr-marker recalc e2 no writes; image identical
+bad-mbr-marker copy e2 no writes; image identical
