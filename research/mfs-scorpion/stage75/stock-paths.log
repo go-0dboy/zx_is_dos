@@ -1,0 +1,2 @@
+no-hdd PASS final screen identical, no ATA writes, patched-region read guard
+trdos-cat PASS final screen identical, no ATA writes, patched-region read guard

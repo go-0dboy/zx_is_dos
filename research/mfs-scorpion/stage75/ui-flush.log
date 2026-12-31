@@ -1,0 +1,16 @@
+gap-cross
+WRITE LBA=33
+FLUSH CMD 1
+FLUSH OK 1
+WRITE LBA=32
+FLUSH CMD 2
+FLUSH OK 2
+PASS mode=gap-cross fdc_cmds=0 fdc_read=0 ata_read=17 ATA_WRITE=2 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-1-delete-cross
+WRITE LBA=32
+FLUSH CMD 1
+FLUSH OK 1
+WRITE LBA=33
+FLUSH CMD 2
+FLUSH OK 2
+PASS mode=menu-1-delete-cross fdc_cmds=0 fdc_read=0 ata_read=14 ATA_WRITE=2 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

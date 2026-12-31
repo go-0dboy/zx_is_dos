@@ -1,0 +1,1 @@
+Git stage75 is an overlay over stage74, which is an overlay over stage73. Use a clean copy of stage73 source, overlay stage74 then stage75. Private checkpoint includes the complete source and segments.json/TRD, without emulator tree. The original ROM512 and verified HDD Boot ROM64 are build inputs; experiment BIN is a separate private deliverable.
