@@ -1,0 +1,3 @@
+New write addresses outside prior Lab75 regions: 0
+ROM0 and ROM3–31 identical; actual changed bytes: 4381
+Payload capacity 7754, payload 7719, reserve 35 bytes

@@ -1,0 +1,21 @@
+H-full a5 writes [1024, 1025, 33, 32] verified 4 flush 4 durable 4 exact HDI
+H-boundary-two-disks a5 writes [16384, 16385, 33, 32] verified 4 flush 4 durable 4 exact HDI
+H-preview a6 writes [] verified 0 flush 0 durable 0 exact HDI
+H-list a6 writes [] verified 0 flush 0 durable 0 exact HDI
+H-unsupported ea writes [] verified 0 flush 0 durable 0 exact HDI
+H-list-unsupported a6 writes [] verified 0 flush 0 durable 0 exact HDI
+H-stale ea writes [] verified 0 flush 0 durable 0 exact HDI
+H-dirty ec writes [] verified 0 flush 0 durable 0 exact HDI
+H-wrong-meta ec writes [] verified 0 flush 0 durable 0 exact HDI
+H-replay-one a5 writes [1024, 1025, 33, 32] verified 4 flush 4 durable 4 exact HDI
+H-replay-two a5 writes [1024, 1025, 33, 32] verified 4 flush 4 durable 4 exact HDI
+H-flush-1 e8 writes [1024] verified 1 flush 1 durable 0 exact HDI
+H-flush-2 e8 writes [1024, 1025] verified 2 flush 2 durable 1 exact HDI
+H-flush-3 e8 writes [1024, 1025, 33] verified 3 flush 3 durable 2 exact HDI
+H-flush-4 e8 writes [1024, 1025, 33, 32] verified 4 flush 4 durable 3 exact HDI
+H-deny-1 e8 writes [] verified 0 flush 0 durable 0 exact HDI
+H-deny-3 e8 writes [1024, 1025] verified 2 flush 2 durable 2 exact HDI
+H-deny-4 e8 writes [1024, 1025, 33] verified 3 flush 3 durable 3 exact HDI
+H-verify-2 e9 writes [1024, 1025] verified 1 flush 1 durable 1 exact HDI
+H-verify-3 e9 writes [1024, 1025, 33] verified 2 flush 2 durable 2 exact HDI
+H-verify-4 e9 writes [1024, 1025, 33, 32] verified 3 flush 3 durable 3 exact HDI
