@@ -1,0 +1,6 @@
+selected-decoy BOOT_TRACE selected=1 refused=0 legacy=0 kernel verified
+inactive BOOT_TRACE selected=0 refused=1 legacy=0 no kernel loaded
+mismatch BOOT_TRACE selected=0 refused=1 legacy=0 no kernel loaded
+bad-kay BOOT_TRACE selected=0 refused=1 legacy=0 no kernel loaded
+legacy BOOT_TRACE selected=0 refused=0 legacy=1 kernel verified
+no-hdd BOOT_TRACE selected=0 refused=1 legacy=0 no kernel loaded

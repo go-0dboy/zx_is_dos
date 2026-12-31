@@ -1,0 +1,6 @@
+trdos-cat original cat.ppm PC=10af SP=ff2e DOS=0 ROM=1 P7FFD=10 commands=0
+trdos-cat candidate cat.ppm PC=15fe SP=ff30 DOS=0 ROM=1 P7FFD=10 commands=0
+trdos-cat PASS identical screen, original ATA write count zero
+basic48 original key05-e.ppm PC=15e8 SP=ff4a DOS=0 ROM=1 P7FFD=30 commands=0
+basic48 candidate key04-e.ppm PC=10a8 SP=ff48 DOS=0 ROM=1 P7FFD=30 commands=0
+basic48 PASS identical screen, original ATA write count zero

@@ -1,0 +1,9 @@
+preview IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=a6 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=18266
+activate WRITE LBA=32 | FLUSH CMD 1 | FLUSH OK 1 | WRITE LBA=0 | FLUSH CMD 2 | FLUSH OK 2 | IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=2 durable=2 | STATUS=a5 start=0 end=0 writes=2 verified=2 read=5 identify=1 steps=39310
+deactivate WRITE LBA=32 | FLUSH CMD 1 | FLUSH OK 1 | WRITE LBA=0 | FLUSH CMD 2 | FLUSH OK 2 | IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=2 durable=2 | STATUS=a5 start=0 end=0 writes=2 verified=2 read=5 identify=1 steps=39314
+other-active IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=18247
+mismatch IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=18259
+no-flush IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=18263
+pad IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17766
+second-sector WRITE LBA=33 | FLUSH CMD 1 | FLUSH OK 1 | WRITE LBA=0 | FLUSH CMD 2 | FLUSH OK 2 | IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=2 durable=2 | STATUS=a5 start=0 end=0 writes=2 verified=2 read=5 identify=1 steps=38571
+interrupted WRITE LBA=32 | FLUSH CMD 1 | FLUSH OK 1 | DENY WRITE LBA=0 | IDENT capacity=501760 geom=980/16/32 read-capacity=501760 | GAPS=0 | FLUSH issued=1 durable=1 | STATUS=e8 start=0 end=0 writes=1 verified=1 read=4 identify=1 steps=28872
