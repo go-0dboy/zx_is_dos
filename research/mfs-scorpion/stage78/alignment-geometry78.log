@@ -1,0 +1,8 @@
+append-8x17 IDENT capacity=69632 geom=512/8/17 read-capacity=69632 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=a6 start=2856 end=3368 writes=0 verified=0 read=3 identify=1 steps=18394
+gap-8x17 IDENT capacity=69632 geom=512/8/17 read-capacity=69632 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=a6 start=2856 end=3368 writes=0 verified=0 read=3 identify=1 steps=18478
+alignment-no-fit IDENT capacity=69632 geom=512/8/17 read-capacity=69632 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=18452
+max-size IDENT capacity=65536 geom=128/16/32 read-capacity=65536 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=a6 start=3072 end=35836 writes=0 verified=0 read=3 identify=1 steps=18413
+size-overflow IDENT capacity=65536 geom=128/16/32 read-capacity=0 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=ea start=0 end=0 writes=0 verified=0 read=0 identify=0 steps=120
+invalid-capacity IDENT capacity=0 geom=0/1/1 read-capacity=0 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=e4 start=0 end=0 writes=0 verified=0 read=0 identify=1 steps=2795
+invalid-heads IDENT capacity=69632 geom=128/17/32 read-capacity=69632 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=ea start=0 end=0 writes=0 verified=0 read=1 identify=1 steps=5666
+invalid-spt IDENT capacity=65536 geom=128/8/64 read-capacity=65536 | GAPS=0 | FLUSH issued=0 durable=0 | STATUS=ea start=0 end=0 writes=0 verified=0 read=1 identify=1 steps=5676

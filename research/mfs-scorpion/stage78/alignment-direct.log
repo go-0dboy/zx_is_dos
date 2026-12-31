@@ -1,0 +1,7 @@
+preview STATUS=a6 start=1024 end=1536 writes=0 verified=0 read=3 identify=1 steps=18419
+normal-append STATUS=a6 start=3072 end=3584 writes=0 verified=0 read=3 identify=1 steps=18402
+carry-65536 STATUS=a5 start=65536 end=66048 writes=1 verified=1 read=4 identify=1 steps=29457
+select-second STATUS=a6 start=3072 end=3584 writes=0 verified=0 read=3 identify=1 steps=18486
+commit-second STATUS=a5 start=3072 end=3584 writes=1 verified=1 read=4 identify=1 steps=29117
+I-commit STATUS=a5 start=3072 end=3584 writes=1 verified=1 read=516 identify=1 steps=2718033
+H-replay-0 STATUS=a5 start=1024 end=2307 writes=3 verified=3 read=1289 identify=1 steps=6789048
