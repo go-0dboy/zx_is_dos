@@ -1,0 +1,8 @@
+valid STATUS=a6 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17881
+preview-set STATUS=a7 start=128 end=0 writes=0 verified=0 read=3 identify=1 steps=17891
+preview-clear STATUS=a7 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17887
+commit-set STATUS=a5 start=0 end=0 writes=1 verified=1 read=4 identify=1 steps=28413
+commit-clear STATUS=a5 start=0 end=0 writes=1 verified=1 read=4 identify=1 steps=28409
+no-flush STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17886
+stale-confirm STATUS=ea start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17893
+two-active STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17861

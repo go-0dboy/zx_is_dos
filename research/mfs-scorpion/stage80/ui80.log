@@ -1,0 +1,6 @@
+format-confirm PASS mode=format-confirm fdc_cmds=0 fdc_read=0 ata_read=526 ATA_WRITE=2 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+format-cancel PASS mode=format-cancel fdc_cmds=0 fdc_read=0 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-3-repair-confirm PASS mode=menu-3-repair-confirm fdc_cmds=0 fdc_read=0 ata_read=13 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-3-repair-cancel PASS mode=menu-3-repair-cancel fdc_cmds=0 fdc_read=0 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+active-activate PASS mode=active-activate fdc_cmds=0 fdc_read=0 ata_read=14 ATA_WRITE=2 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+menu-0 PASS mode=menu-0 fdc_cmds=0 fdc_read=0 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

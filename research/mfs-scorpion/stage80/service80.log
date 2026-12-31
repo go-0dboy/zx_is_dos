@@ -1,0 +1,7 @@
+root-57 recalc STATUS=e4 start=0 end=0 writes=0 verified=0 read=1 identify=1 steps=5578
+root-57 copy STATUS=e4 start=0 end=0 writes=0 verified=0 read=1 identify=1 steps=5569
+root-58 recalc STATUS=e4 start=0 end=0 writes=0 verified=0 read=1 identify=1 steps=5578
+root-58 copy STATUS=e4 start=0 end=0 writes=0 verified=0 read=1 identify=1 steps=5569
+payload-58 recalc STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=11024
+payload-58 copy STATUS=e4 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=11013
+valid recalc STATUS=a6 start=0 end=0 writes=0 verified=0 read=3 identify=1 steps=17865
