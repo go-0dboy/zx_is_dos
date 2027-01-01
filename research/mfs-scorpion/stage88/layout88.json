@@ -1,0 +1,7 @@
+{
+  "sha256": "a31eada395d3113c4306e9453c23d8333cc6f046b68a548289bd1ef16db883ea",
+  "code_bytes": 660,
+  "entry": "3d8e",
+  "return_gate": "3d30",
+  "ram_stub": "5cbf..5cc1"
+}
