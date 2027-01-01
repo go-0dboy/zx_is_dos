@@ -1,0 +1,8 @@
+context-edit PASS mode=context-edit fdc_cmds=0 fdc_read=0 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+context-small PASS mode=context-small fdc_cmds=0 fdc_read=0 ata_read=6 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+context-isdos-confirm PASS mode=context-isdos-confirm fdc_cmds=0 fdc_read=0 ata_read=13 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+active-context PASS mode=active-context fdc_cmds=0 fdc_read=0 ata_read=14 ATA_WRITE=2 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+context-trd PASS mode=context-trd fdc_cmds=0 fdc_read=0 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+context-isdos PASS mode=context-isdos fdc_cmds=0 fdc_read=0 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+context-delete PASS mode=context-delete fdc_cmds=0 fdc_read=0 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+window-navigation PASS mode=window-navigation fdc_cmds=0 fdc_read=0 ata_read=8 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1

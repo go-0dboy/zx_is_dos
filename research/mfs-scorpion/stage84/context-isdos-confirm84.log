@@ -1,0 +1,11 @@
+SIZE min=256 max=464
+selected range proposed 3072..3738
+RESET stock_menu PC=3683 P7=07
+BOOT ROM sectors_read_commands=0 copied_segments=22 bytes=9811 legacy_bank6_unchanged=256 PC=d600 P7=16
+PAGE 16 PC=8c28
+WRITE LBA=32
+PAGE 16 PC=8c28
+OVERLAY bytes intact before exit
+PAGE 07 PC=8f26
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=context-isdos-confirm fdc_cmds=0 fdc_read=0 ata_read=13 ATA_WRITE=1 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
