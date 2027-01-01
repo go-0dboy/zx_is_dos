@@ -1,0 +1,15 @@
+selected range proposed 1024..2307
+RESET stock_menu PC=3683 P7=07
+BOOT ROM sectors_read_commands=0 copied_segments=21 bytes=8894 legacy_bank6_unchanged=256 PC=d600 P7=16
+PAGE 16 PC=8c28
+KEY 31 BC=f7fe HL=aa19
+KEY 6e BC=7ffe HL=aa30
+KEY 65 BC=fbfe HL=aa16
+KEY 77 BC=fbfe HL=aa15
+KEY 0d BC=bffe HL=aa28
+KEY 71 BC=fbfe HL=aa14
+PAGE 16 PC=8c28
+OVERLAY bytes intact before exit
+PAGE 07 PC=8f26
+RETURN entered original ROM2 reset entry at #0000
+PASS mode=context-trd fdc_cmds=0 fdc_read=0 ata_read=9 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
