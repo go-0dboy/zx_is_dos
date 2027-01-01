@@ -1,0 +1,12 @@
+{
+  "rom_sha256": "0d17a1607a9effe5597126a9f664fa73e762857fe54d47a856090898920e5aa5",
+  "code_size": 420,
+  "crc_table_size": 258,
+  "ram_driver_size": 185,
+  "hooks": {
+    "read_entry": "0xaf7",
+    "write_entry": "0xafa"
+  },
+  "origin": "0AF7",
+  "remaining": 357
+}
