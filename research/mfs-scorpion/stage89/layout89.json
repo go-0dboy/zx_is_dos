@@ -1,0 +1,9 @@
+{
+  "sha256": "c8b6a6eda17c46945ea97d204274f452d9e1ec1eb1fafc96d9a87f529485e881",
+  "code_bytes": 270,
+  "transport_bytes": 680,
+  "crc_bytes": 258,
+  "entry": "3d8e",
+  "entry_target": "3a00",
+  "transport": "0af7"
+}

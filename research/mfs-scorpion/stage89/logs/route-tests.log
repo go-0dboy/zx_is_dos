@@ -1,0 +1,11 @@
+direct-b PASS RETURN A=01 F=08 pc=8002 end=8002 BC=0005 reads=1 fdc=0 cmds=1 identify=0 steps=6175
+direct-d-empty PASS RETURN A=d0 F=09 pc=8002 end=8002 BC=0005 reads=0 fdc=1 cmds=0 identify=0 steps=1386
+direct-c-empty PASS RETURN A=d0 F=09 pc=8002 end=8002 BC=0005 reads=0 fdc=1 cmds=0 identify=0 steps=1386
+direct-a PASS RETURN A=01 F=08 pc=8002 end=8002 BC=0005 reads=1 fdc=0 cmds=1 identify=0 steps=6175
+public-a PASS RETURN A=ff F=98 pc=8003 end=8003 BC=0000 reads=1 fdc=0 cmds=1 identify=0 steps=7881
+public-b PASS RETURN A=ff F=98 pc=8003 end=8003 BC=0000 reads=1 fdc=0 cmds=1 identify=0 steps=7881
+public-d PASS RETURN A=ff F=98 pc=8003 end=8003 BC=0000 reads=1 fdc=0 cmds=1 identify=0 steps=7878
+public-c PASS RETURN A=ff F=98 pc=8003 end=8003 BC=0000 reads=1 fdc=0 cmds=1 identify=0 steps=7878
+boot-ab PASS RTC_AFTER_BOOT=3f enabled=1
+boot-empty PASS RTC_AFTER_BOOT=ff enabled=1
+boot-cd PASS RTC_AFTER_BOOT=ff enabled=1

@@ -1,0 +1,8 @@
+direct-a PASS valid=1 start=67 last=1347 flag=80 games Disk01
+direct-b PASS valid=1 start=1348 last=2628 flag=80 games Disk02
+public-a PASS valid=1 start=67 last=1347 flag=80 games Disk01
+public-b PASS valid=1 start=1348 last=2628 flag=80 games Disk02
+public-c PASS valid=1 start=67 last=1347 flag=80 games Disk01
+public-d PASS valid=1 start=1348 last=2628 flag=80 games Disk02
+direct-c-empty PASS valid=0 start=67 last=1347 flag=80 games Disk01
+direct-d-empty PASS valid=0 start=67 last=1347 flag=80 games Disk01
