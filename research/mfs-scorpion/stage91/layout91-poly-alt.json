@@ -1,0 +1,29 @@
+{
+  "rom": "f74728b32c2d3922c7ec314cb0a3624ecbec26a4e087f7a0ab1dba313356ca02",
+  "guest": "8de77605583316b0c2968c1bf8b36c7e24c88656ed34180107f85ffd5609762c",
+  "origin": 45056,
+  "bytes": 1500,
+  "transport": 753,
+  "entry": 45056,
+  "workspace": 576,
+  "fields": {
+    "mount_names": 0,
+    "mount_lba": 12,
+    "chosen_start": 16,
+    "chosen_end": 20,
+    "range_lo": 24,
+    "range_hi": 28,
+    "span_start": 32,
+    "span_len": 36,
+    "span_end": 40,
+    "scan_ptr": 44,
+    "remaining": 46,
+    "found": 47,
+    "empty_seen": 48,
+    "entry_type": 49,
+    "scan_mode": 50,
+    "table_lba": 51,
+    "buf_ptr": 55,
+    "capacity": 57
+  }
+}

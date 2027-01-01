@@ -1,0 +1,48 @@
+{
+  "base": "a5b1986a40426b1715fdbbc4f07fabdef0b5ed8d1fb260051becf8307f8cf168",
+  "rom1_verified_windows": [
+    {
+      "start": "0x97d",
+      "end_exclusive": "0xa01",
+      "bytes": 132
+    },
+    {
+      "start": "0xaf7",
+      "end_exclusive": "0xe00",
+      "bytes": 777
+    },
+    {
+      "start": "0x38b9",
+      "end_exclusive": "0x3c30",
+      "bytes": 887
+    }
+  ],
+  "rom0_ff_candidates": [
+    {
+      "start": "0x386a",
+      "end_exclusive": "0x3cb4",
+      "bytes": 1098
+    },
+    {
+      "start": "0x3cb7",
+      "end_exclusive": "0x4000",
+      "bytes": 841
+    }
+  ],
+  "rom1_available": 1796,
+  "transport": 753,
+  "guest": 1500,
+  "direct_deficit": 457,
+  "compression": {
+    "validator-poly.local": {
+      "bytes": 1062,
+      "decoder_bytes": 68,
+      "shortfall_without_loader": 87
+    },
+    "validator-poly-alt.local": {
+      "bytes": 1062,
+      "decoder_bytes": 68,
+      "shortfall_without_loader": 87
+    }
+  }
+}
