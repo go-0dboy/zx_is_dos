@@ -1,0 +1,1 @@
+Git stage82 overlays stage81. Apply documented preceding overlays. Private archive contains complete source and pinned segments.json; no ROMs, HDIs, emulator executables. Use the current build-slot.py, not historical build-native.py. TRD is resource-only; never boot it as BASIC. Remove stale previous-stage TRDs. Stock ROM512 and known HDD Boot64 remain external prerequisites.
