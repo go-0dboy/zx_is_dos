@@ -1,0 +1,2 @@
+copy-missing PASS mode=copy-missing fdc_cmds=2 fdc_read=0 ata_read=20 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
+copy-bootdisk PASS mode=copy-bootdisk fdc_cmds=17 fdc_read=16 ata_read=20 ATA_WRITE=0 FDC_WRITE=0 ROM_DIFF=0 RAM8_63_DIFF=0 D_CANARIES=2 native_menu=1
