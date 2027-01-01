@@ -1,0 +1,57 @@
+{
+  "rom_sha256": "78af374798d9dde99e95d0e44ea35a392be5658b778d172fd284f276aa43379e",
+  "segments": {
+    "mounted-read": {
+      "address": "0xaf7",
+      "size": 432
+    },
+    "validator": {
+      "address": "0xca7",
+      "size": 256
+    },
+    "scan-table": {
+      "address": "0x3ac1",
+      "size": 240
+    },
+    "bounds": {
+      "address": "0x3bb1",
+      "size": 91
+    },
+    "read-table": {
+      "address": "0x97d",
+      "size": 105
+    },
+    "scan-helpers": {
+      "address": "0xda7",
+      "size": 54
+    }
+  },
+  "ram_size": 193,
+  "crc_size": 258,
+  "rom1_windows": [
+    {
+      "start": "0xaf7",
+      "end": "0xe00",
+      "free": 35
+    },
+    {
+      "start": "0x3ac1",
+      "end": "0x3c30",
+      "free": 36
+    },
+    {
+      "start": "0x97d",
+      "end": "0xa01",
+      "free": 27
+    },
+    {
+      "start": "0x39bb",
+      "end": "0x3a00",
+      "free": 69
+    }
+  ],
+  "hooks": {
+    "read_entry": "0xaf7",
+    "write_entry": "0xafa"
+  }
+}
